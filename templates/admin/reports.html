@@ -1,0 +1,265 @@
+{% extends 'base.html' %}
+{% block title %}System Reports & Analytics Visualizations — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-chart-pie me-2"></i> System Analytics & Performance Reports</h3>
+    <p class="mb-0 text-white-50 small">Classification line graphs, system performance telemetry, and aggregate spatial distributions</p>
+  </div>
+  <div>
+    <button class="btn btn-light btn-sm fw-semibold shadow-sm" onclick="window.print();">
+      <i class="fa-solid fa-print me-1"></i> Print / Export Report
+    </button>
+  </div>
+</div>
+
+<!-- Row 1: Model Accuracy Trend (Line) & Monthly Predictions (Bar) -->
+<div class="row g-4 mb-4">
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-line text-primary"></i> 1. Model Classification Accuracy Trend (12 Months)</h5>
+        <span class="badge bg-primary-subtle text-primary border">Line Graph</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="accuracyTrendLineChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-simple text-success"></i> 2. Monthly Ingestion & Prediction Volume</h5>
+        <span class="badge bg-success-subtle text-success border">Bar Graph</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="predictionVolumeBarChart"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Row 2: System Telemetry (Line) & Classification Performance (Bar) -->
+<div class="row g-4 mb-4">
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-server text-danger"></i> 3. System Hardware Utilization Telemetry</h5>
+        <span class="badge bg-danger-subtle text-danger border">System Line Graph</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="systemTelemetryChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-column text-purple"></i> 4. Classification Metrics (Existing vs Proposed)</h5>
+        <span class="badge bg-purple-subtle text-purple border">Performance Bar</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="classificationMetricsBarChart"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Row 3: Risk Distribution Donut & Crime Type Bar -->
+<div class="row g-4 mb-4">
+  <div class="col-lg-5">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-pie text-warning"></i> 5. Predicted Crime Risk Category Distribution</h5>
+        <span class="badge bg-warning-subtle text-warning border">Donut Chart</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="riskDistributionDonutChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-7">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-bar text-info"></i> 6. Crime Category Volume Distribution</h5>
+        <span class="badge bg-info-subtle text-info border">Category Bar</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="crimeVolumeBarChart"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const months = {{ months | safe }};
+  const accuracyTrend = {{ accuracy_trend | safe }};
+  const predictionCounts = {{ prediction_counts | safe }};
+  const systemCpu = {{ system_cpu | safe }};
+  const systemMem = {{ system_mem | safe }};
+
+  // 1. Accuracy Trend Line Chart
+  new Chart(document.getElementById('accuracyTrendLineChart'), {
+    type: 'line',
+    data: {
+      labels: months,
+      datasets: [{
+        label: 'Proposed Model Accuracy (%)',
+        data: accuracyTrend,
+        borderColor: '#1a56db',
+        backgroundColor: 'rgba(26, 86, 219, 0.1)',
+        fill: true,
+        tension: 0.35,
+        borderWidth: 2.5
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { min: 80, max: 100, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // 2. Prediction Volume Bar Chart
+  new Chart(document.getElementById('predictionVolumeBarChart'), {
+    type: 'bar',
+    data: {
+      labels: months,
+      datasets: [{
+        label: 'Predictions Completed',
+        data: predictionCounts,
+        backgroundColor: '#0e9f6e',
+        borderRadius: 4
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // 3. System Telemetry Line Chart
+  new Chart(document.getElementById('systemTelemetryChart'), {
+    type: 'line',
+    data: {
+      labels: months,
+      datasets: [
+        {
+          label: 'CPU Usage (%)',
+          data: systemCpu,
+          borderColor: '#e02424',
+          borderWidth: 2,
+          tension: 0.3
+        },
+        {
+          label: 'Memory Usage (%)',
+          data: systemMem,
+          borderColor: '#d97706',
+          borderWidth: 2,
+          borderDash: [5, 5],
+          tension: 0.3
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { beginAtZero: true, max: 100, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // 4. Classification Metrics Grouped Bar
+  const perfLabels = {{ perf_labels | safe }};
+  const perfExisting = {{ perf_existing | safe }};
+  const perfProposed = {{ perf_proposed | safe }};
+
+  new Chart(document.getElementById('classificationMetricsBarChart'), {
+    type: 'bar',
+    data: {
+      labels: perfLabels,
+      datasets: [
+        {
+          label: 'Baseline Model',
+          data: perfExisting,
+          backgroundColor: '#94a3b8'
+        },
+        {
+          label: 'Proposed Model',
+          data: perfProposed,
+          backgroundColor: '#7e3af2'
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { min: 70, max: 100, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // 5. Risk Donut Chart
+  const riskLabels = {{ risk_labels | safe }};
+  const riskDist = {{ risk_dist | safe }};
+
+  new Chart(document.getElementById('riskDistributionDonutChart'), {
+    type: 'doughnut',
+    data: {
+      labels: riskLabels,
+      datasets: [{
+        data: riskDist,
+        backgroundColor: ['#0e9f6e', '#d97706', '#e02424']
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { position: 'bottom' } }
+    }
+  });
+
+  // 6. Crime Volume Bar Chart
+  const crimeTypeLabels = {{ crime_type_labels | safe }};
+  const crimeTypeCounts = {{ crime_type_counts | safe }};
+
+  new Chart(document.getElementById('crimeVolumeBarChart'), {
+    type: 'bar',
+    data: {
+      labels: crimeTypeLabels,
+      datasets: [{
+        label: 'Occurrences',
+        data: crimeTypeCounts,
+        backgroundColor: '#06b6d4',
+        borderRadius: 4
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+</script>
+{% endblock %}

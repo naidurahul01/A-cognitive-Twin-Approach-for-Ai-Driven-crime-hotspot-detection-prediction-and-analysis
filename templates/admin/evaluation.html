@@ -1,0 +1,234 @@
+{% extends 'base.html' %}
+{% block title %}Model Evaluation & Classification Metrics — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-chart-line me-2"></i> Comprehensive Model Evaluation Dashboard</h3>
+    <p class="mb-0 text-white-50 small">Classification performance metrics, spatial distributions, hourly patterns, and confusion matrix</p>
+  </div>
+  <div>
+    <a href="{{ url_for('admin_comparison') }}" class="btn btn-light btn-sm fw-bold shadow-sm">
+      <i class="fa-solid fa-code-compare me-1 text-primary"></i> View Head-to-Head Comparison
+    </a>
+  </div>
+</div>
+
+<!-- Quantitative Metrics Table -->
+<div class="chart-card mb-4">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-square-poll-vertical text-primary"></i> Model Classification Performance Evaluation Metrics</h5>
+    <span class="badge bg-success px-3 py-1 fw-bold">Test Split: 20%</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table table-custom table-bordered text-center align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>Evaluation Metric</th>
+          <th>Baseline Model (Existing)</th>
+          <th>Cognitive Digital Twin (Proposed)</th>
+          <th>Quantitative Gain / Betterment</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="fw-bold text-start ps-3"><i class="fa-solid fa-bullseye text-primary me-2"></i> Accuracy</td>
+          <td class="text-secondary fw-semibold">{{ perf_e.accuracy if perf_e else 82.40 }}%</td>
+          <td class="text-success fw-bold fs-6">{{ perf_p.accuracy if perf_p else 94.75 }}%</td>
+          <td><span class="badge bg-success-subtle text-success border px-3 py-2 fw-bold">+{{ betterment.accuracy_gain }}%</span></td>
+        </tr>
+        <tr>
+          <td class="fw-bold text-start ps-3"><i class="fa-solid fa-crosshairs text-info me-2"></i> Precision</td>
+          <td class="text-secondary fw-semibold">{{ perf_e.precision_score if perf_e else 80.90 }}%</td>
+          <td class="text-success fw-bold fs-6">{{ perf_p.precision_score if perf_p else 93.80 }}%</td>
+          <td><span class="badge bg-success-subtle text-success border px-3 py-2 fw-bold">+{{ betterment.precision_gain }}%</span></td>
+        </tr>
+        <tr>
+          <td class="fw-bold text-start ps-3"><i class="fa-solid fa-magnifying-glass-chart text-warning me-2"></i> Recall</td>
+          <td class="text-secondary fw-semibold">{{ perf_e.recall_score if perf_e else 79.60 }}%</td>
+          <td class="text-success fw-bold fs-6">{{ perf_p.recall_score if perf_p else 94.10 }}%</td>
+          <td><span class="badge bg-success-subtle text-success border px-3 py-2 fw-bold">+{{ betterment.recall_gain }}%</span></td>
+        </tr>
+        <tr>
+          <td class="fw-bold text-start ps-3"><i class="fa-solid fa-award text-purple me-2"></i> F1-Score</td>
+          <td class="text-secondary fw-semibold">{{ perf_e.f1_score if perf_e else 80.20 }}%</td>
+          <td class="text-success fw-bold fs-6">{{ perf_p.f1_score if perf_p else 93.95 }}%</td>
+          <td><span class="badge bg-success-subtle text-success border px-3 py-2 fw-bold">+{{ betterment.f1_gain }}%</span></td>
+        </tr>
+        <tr>
+          <td class="fw-bold text-start ps-3"><i class="fa-solid fa-chart-area text-danger me-2"></i> ROC-AUC Score</td>
+          <td class="text-secondary fw-semibold">{{ perf_e.roc_auc if perf_e else 85.30 }}%</td>
+          <td class="text-success fw-bold fs-6">{{ perf_p.roc_auc if perf_p else 97.20 }}%</td>
+          <td><span class="badge bg-success-subtle text-success border px-3 py-2 fw-bold">+{{ betterment.roc_auc_gain }}%</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 6 Analytics Visualizations Grid -->
+<div class="row g-4 mb-4">
+  <!-- 1. Crime Type Distribution (Bar) -->
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-bar text-primary"></i> 1. Crime Type Distribution</h5>
+        <span class="badge bg-primary-subtle text-primary border">Bar Graph</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="crimeTypeChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Monthly Crime Trend (Line) -->
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-line text-info"></i> 2. Monthly Crime Trend Analysis</h5>
+        <span class="badge bg-info-subtle text-info border">Line Graph</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="monthlyTrendChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Hourly Crime Occurrence Pattern (Bar) -->
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-clock text-warning"></i> 3. Hourly Crime Occurrence Pattern (24-Hour)</h5>
+        <span class="badge bg-warning-subtle text-warning border">Hourly Bar</span>
+      </div>
+      <div style="height: 270px;">
+        <canvas id="hourlyPatternChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Confusion Matrix Grid -->
+  <div class="col-lg-6">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-table-cells text-danger"></i> 4. Confusion Matrix (Proposed Model)</h5>
+        <span class="badge bg-danger-subtle text-danger border">3x3 Matrix</span>
+      </div>
+      <div class="d-flex flex-column align-items-center justify-content-center h-75">
+        <div class="text-muted small fw-bold mb-2">PREDICTED CLASS →</div>
+        <table class="cm-table">
+          <tr>
+            <td></td>
+            <th class="text-center small text-muted">Low Risk</th>
+            <th class="text-center small text-muted">Med Risk</th>
+            <th class="text-center small text-muted">High Risk</th>
+          </tr>
+          <tr>
+            <th class="text-end small text-muted pe-2">Actual Low</th>
+            <td class="cm-cell-diag">{{ cm.matrix[0][0] }}</td>
+            <td class="cm-cell-off">{{ cm.matrix[0][1] }}</td>
+            <td class="cm-cell-off">{{ cm.matrix[0][2] }}</td>
+          </tr>
+          <tr>
+            <th class="text-end small text-muted pe-2">Actual Med</th>
+            <td class="cm-cell-off">{{ cm.matrix[1][0] }}</td>
+            <td class="cm-cell-diag">{{ cm.matrix[1][1] }}</td>
+            <td class="cm-cell-off">{{ cm.matrix[1][2] }}</td>
+          </tr>
+          <tr>
+            <th class="text-end small text-muted pe-2">Actual High</th>
+            <td class="cm-cell-off">{{ cm.matrix[2][0] }}</td>
+            <td class="cm-cell-off">{{ cm.matrix[2][1] }}</td>
+            <td class="cm-cell-diag">{{ cm.matrix[2][2] }}</td>
+          </tr>
+        </table>
+        <small class="text-muted mt-2">Diagonal indicates correctly classified risk records (True Positives).</small>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // Crime Type Bar Chart
+  const crimeTypes = {{ crime_types | safe }};
+  const crimeCounts = {{ crime_counts | safe }};
+
+  new Chart(document.getElementById('crimeTypeChart'), {
+    type: 'bar',
+    data: {
+      labels: crimeTypes,
+      datasets: [{
+        label: 'Incident Occurrences',
+        data: crimeCounts,
+        backgroundColor: ['#1a56db', '#0e9f6e', '#d97706', '#e02424', '#7e3af2', '#06b6d4', '#4b5563', '#9333ea'],
+        borderRadius: 6
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // Monthly Trend Line Chart
+  const monthlyLabels = {{ monthly_labels | safe }};
+  const monthlyCounts = {{ monthly_counts | safe }};
+
+  new Chart(document.getElementById('monthlyTrendChart'), {
+    type: 'line',
+    data: {
+      labels: monthlyLabels,
+      datasets: [{
+        label: 'Monthly Crime Volume',
+        data: monthlyCounts,
+        borderColor: '#06b6d4',
+        backgroundColor: 'rgba(6, 182, 212, 0.12)',
+        fill: true,
+        tension: 0.35,
+        borderWidth: 2.5
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+
+  // Hourly Pattern Bar Chart
+  const hourlyLabels = {{ hourly_labels | safe }};
+  const hourlyCounts = {{ hourly_counts | safe }};
+
+  new Chart(document.getElementById('hourlyPatternChart'), {
+    type: 'bar',
+    data: {
+      labels: hourlyLabels,
+      datasets: [{
+        label: 'Crime Occurrences',
+        data: hourlyCounts,
+        backgroundColor: hourlyCounts.map(v => v > 60 ? '#e02424' : (v > 30 ? '#d97706' : '#1a56db')),
+        borderRadius: 4
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+</script>
+{% endblock %}

@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+17.362,78.4709,Fraud,2024-12-27,11:05,Friday,12,Commercial,4,133,Medium Risk,Hyderabad,Charminar Old City
+17.4446,78.4719,Burglary,2024-03-19,19:04,Tuesday,3,Transit,7,80,Medium Risk,Hyderabad,Begumpet
+17.4403,78.4998,Robbery,2024-04-19,04:38,Friday,4,Transit,4,123,High Risk,Hyderabad,Secunderabad Station
+17.367,78.4818,Theft,2024-03-26,12:10,Tuesday,3,Commercial,9,146,High Risk,Hyderabad,Charminar Old City
+17.4255,78.4092,Theft,2024-03-18,13:48,Monday,3,Residential,3,54,Low Risk,Hyderabad,Jubilee Hills
+17.4469,78.3469,Theft,2024-01-17,20:55,Wednesday,1,Industrial,3,101,Medium Risk,Hyderabad,Gachibowli
+17.4176,78.4323,Robbery,2025-01-05,00:17,Sunday,1,Park,6,21,Medium Risk,Hyderabad,Banjara Hills
+17.4294,78.4159,Robbery,2024-02-13,03:54,Tuesday,2,Park,2,80,Medium Risk,Hyderabad,KBR National Park Area
+17.4438,78.3873,Theft,2024-09-03,14:33,Tuesday,9,Commercial,9,158,High Risk,Hyderabad,Madhapur
+17.4101,78.4388,Robbery,2024-11-24,23:01,Sunday,11,Commercial,6,171,High Risk,Hyderabad,Banjara Hills
+17.3751,78.5191,Theft,2024-11-08,20:43,Friday,11,Park,4,23,Low Risk,Hyderabad,Dilsukhnagar
+17.4456,78.5039,Burglary,2024-12-21,22:47,Saturday,12,Transit,5,151,High Risk,Hyderabad,Secunderabad Station
+17.368,78.5248,Robbery,2024-02-08,02:38,Thursday,2,Residential,5,31,Medium Risk,Hyderabad,Dilsukhnagar
+17.4903,78.4019,Burglary,2024-08-09,23:34,Friday,8,Residential,4,59,Medium Risk,Hyderabad,Kukatpally
+17.3665,78.5282,Assault,2024-04-25,22:33,Thursday,4,Residential,2,80,Medium Risk,Hyderabad,Dilsukhnagar
+17.368,78.4731,Assault,2025-01-02,00:14,Thursday,1,Commercial,9,90,High Risk,Hyderabad,Charminar Old City
+17.3965,78.56,Fraud,2024-09-03,19:21,Tuesday,9,Industrial,8,47,Medium Risk,Hyderabad,Uppal
+17.4386,78.3503,Burglary,2024-05-14,00:16,Tuesday,5,Industrial,5,111,Medium Risk,Hyderabad,Gachibowli
+17.4436,78.499,Burglary,2024-11-08,03:52,Friday,11,Transit,7,160,High Risk,Hyderabad,Secunderabad Station
+17.4092,78.4411,Theft,2025-02-09,09:07,Sunday,2,Commercial,8,152,High Risk,Hyderabad,Banjara Hills
+17.4395,78.4617,Theft,2024-07-30,13:59,Tuesday,7,Transit,4,75,Medium Risk,Hyderabad,Begumpet
+17.3593,78.4772,Theft,2024-04-26,16:42,Friday,4,Commercial,10,106,High Risk,Hyderabad,Charminar Old City
+17.4272,78.425,Fraud,2024-09-11,09:49,Wednesday,9,Park,3,85,Medium Risk,Hyderabad,KBR National Park Area
+17.4907,78.36,Theft,2024-04-16,12:49,Tuesday,4,Residential,5,64,Medium Risk,Hyderabad,Miyapur
+17.4513,78.3967,Vandalism,2024-03-19,12:16,Tuesday,3,Commercial,5,177,High Risk,Hyderabad,Madhapur
+17.4898,78.3995,Theft,2024-01-17,17:13,Wednesday,1,Commercial,9,195,High Risk,Hyderabad,Kukatpally
+17.446,78.3929,Theft,2025-02-09,19:06,Sunday,2,Commercial,8,82,Medium Risk,Hyderabad,Madhapur
+17.4391,78.4437,Theft,2025-01-14,14:34,Tuesday,1,Commercial,5,119,Medium Risk,Hyderabad,Ameerpet
+17.4317,78.4218,Burglary,2024-04-05,18:52,Friday,4,Park,5,20,Medium Risk,Hyderabad,KBR National Park Area
+17.4347,78.4422,Theft,2025-01-12,12:00,Sunday,1,Commercial,4,80,Medium Risk,Hyderabad,Ameerpet
+17.4989,78.353,Assault,2024-03-23,22:25,Saturday,3,Park,5,84,High Risk,Hyderabad,Miyapur
+17.4798,78.3976,Robbery,2024-04-14,00:41,Sunday,4,Residential,1,84,Medium Risk,Hyderabad,Kukatpally
+17.4094,78.4421,Robbery,2024-11-17,22:11,Sunday,11,Commercial,4,193,High Risk,Hyderabad,Banjara Hills
+17.437,78.353,Theft,2025-01-02,20:09,Thursday,1,Industrial,7,51,Medium Risk,Hyderabad,Gachibowli
+17.4501,78.3724,Assault,2024-06-08,20:24,Saturday,6,Commercial,7,101,High Risk,Hyderabad,Hitec City
+17.439,78.3518,Theft,2025-01-09,20:15,Thursday,1,Industrial,5,117,Medium Risk,Hyderabad,Gachibowli
+17.4297,78.4155,Theft,2024-11-05,14:02,Tuesday,11,Park,3,77,Medium Risk,Hyderabad,KBR National Park Area
+17.3981,78.4398,Fraud,2024-05-09,19:12,Thursday,5,Transit,7,174,High Risk,Hyderabad,Mehdipatnam
+17.4951,78.3513,Theft,2024-11-10,15:10,Sunday,11,Street,6,96,Medium Risk,Hyderabad,Miyapur
+17.4412,78.4626,Theft,2024-03-20,12:48,Wednesday,3,Transit,8,144,High Risk,Hyderabad,Begumpet
+17.4348,78.402,Burglary,2024-08-11,03:56,Sunday,8,Residential,6,82,Medium Risk,Hyderabad,Jubilee Hills
+17.4285,78.4204,Vandalism,2024-06-07,07:22,Friday,6,Park,4,58,Medium Risk,Hyderabad,KBR National Park Area
+17.418,78.4315,Assault,2024-06-03,18:25,Monday,6,Commercial,9,192,High Risk,Hyderabad,Banjara Hills
+17.3865,78.4353,Robbery,2024-12-23,20:30,Monday,12,Transit,7,148,High Risk,Hyderabad,Mehdipatnam
+17.4965,78.357,Assault,2024-01-16,03:30,Tuesday,1,Residential,5,19,Medium Risk,Hyderabad,Miyapur
+17.3842,78.4471,Fraud,2024-04-14,15:07,Sunday,4,Transit,5,151,High Risk,Hyderabad,Mehdipatnam
+17.3587,78.4768,Theft,2024-03-04,10:56,Monday,3,Commercial,8,148,High Risk,Hyderabad,Charminar Old City
+17.4362,78.4134,Robbery,2024-11-03,03:27,Sunday,11,Residential,1,66,Medium Risk,Hyderabad,Jubilee Hills
+17.3712,78.5176,Theft,2024-03-25,18:41,Monday,3,Street,8,82,Medium Risk,Hyderabad,Dilsukhnagar
+17.4487,78.3803,Theft,2024-02-29,15:52,Thursday,2,Industrial,6,109,Medium Risk,Hyderabad,Hitec City
+17.4345,78.3427,Burglary,2025-01-15,18:20,Wednesday,1,Industrial,4,102,Medium Risk,Hyderabad,Gachibowli
+17.3979,78.5599,Burglary,2024-07-12,19:14,Friday,7,Street,6,128,Medium Risk,Hyderabad,Uppal
+17.4876,78.3993,Assault,2024-11-28,02:14,Thursday,11,Residential,5,89,High Risk,Hyderabad,Kukatpally
+17.4113,78.4409,Robbery,2024-09-24,00:29,Tuesday,9,Residential,4,20,Medium Risk,Hyderabad,Banjara Hills
+17.4386,78.4946,Assault,2024-10-07,04:06,Monday,10,Transit,5,151,High Risk,Hyderabad,Secunderabad Station
+17.3954,78.5637,Assault,2024-09-17,22:26,Tuesday,9,Industrial,7,113,High Risk,Hyderabad,Uppal
+17.4303,78.4506,Vandalism,2024-08-16,02:32,Friday,8,Commercial,10,112,High Risk,Hyderabad,Ameerpet
+17.3554,78.4694,Theft,2024-04-02,16:54,Tuesday,4,Commercial,4,163,Medium Risk,Hyderabad,Charminar Old City
+17.4902,78.3546,Assault,2024-12-10,02:01,Tuesday,12,Residential,6,19,Medium Risk,Hyderabad,Miyapur
+17.4025,78.5656,Robbery,2024-10-28,21:56,Monday,10,Industrial,8,137,High Risk,Hyderabad,Uppal
+17.4388,78.4002,Fraud,2024-03-06,16:29,Wednesday,3,Residential,1,54,Low Risk,Hyderabad,Jubilee Hills
+17.4177,78.423,Robbery,2024-01-08,21:41,Monday,1,Park,2,48,Medium Risk,Hyderabad,KBR National Park Area
+17.4549,78.3942,Assault,2024-01-09,23:03,Tuesday,1,Commercial,7,160,High Risk,Hyderabad,Madhapur
+17.439,78.3765,Fraud,2024-11-28,16:47,Thursday,11,Industrial,5,57,Medium Risk,Hyderabad,Hitec City
+17.4373,78.4663,Vandalism,2024-09-28,07:33,Saturday,9,Transit,10,117,High Risk,Hyderabad,Begumpet
+17.4827,78.4063,Vandalism,2024-04-13,17:03,Saturday,4,Residential,1,72,Low Risk,Hyderabad,Kukatpally
+17.4011,78.5644,Vandalism,2024-01-25,09:11,Thursday,1,Industrial,5,86,Medium Risk,Hyderabad,Uppal
+17.4465,78.5045,Theft,2024-04-06,09:57,Saturday,4,Transit,6,197,High Risk,Hyderabad,Secunderabad Station
+17.3992,78.5632,Homicide,2024-08-17,01:48,Saturday,8,Industrial,5,121,High Risk,Hyderabad,Uppal
+17.3703,78.5176,Vandalism,2024-08-26,21:19,Monday,8,Commercial,4,147,Medium Risk,Hyderabad,Dilsukhnagar
+17.4966,78.3509,Theft,2024-11-16,20:23,Saturday,11,Residential,3,39,Low Risk,Hyderabad,Miyapur
+17.4482,78.3926,Assault,2024-02-12,00:13,Monday,2,Commercial,5,176,High Risk,Hyderabad,Madhapur
+17.3853,78.4477,Theft,2024-03-02,21:14,Saturday,3,Industrial,3,137,Medium Risk,Hyderabad,Mehdipatnam
+17.4389,78.4642,Assault,2024-01-06,23:33,Saturday,1,Residential,1,68,Medium Risk,Hyderabad,Begumpet
+17.365,78.4711,Burglary,2024-05-12,18:50,Sunday,5,Commercial,10,188,High Risk,Hyderabad,Charminar Old City
+17.4794,78.4039,Burglary,2024-10-30,21:08,Wednesday,10,Residential,5,63,Medium Risk,Hyderabad,Kukatpally
+17.3682,78.4721,Homicide,2024-09-15,11:23,Sunday,9,Commercial,7,197,High Risk,Hyderabad,Charminar Old City
+17.442,78.4479,Robbery,2024-03-13,03:53,Wednesday,3,Commercial,9,86,High Risk,Hyderabad,Ameerpet
+17.3546,78.4797,Robbery,2025-02-13,23:39,Thursday,2,Street,3,42,Medium Risk,Hyderabad,Charminar Old City
+17.3675,78.4702,Theft,2025-02-22,10:47,Saturday,2,Transit,7,92,Medium Risk,Hyderabad,Charminar Old City
+17.4917,78.3506,Theft,2025-01-10,21:38,Friday,1,Residential,4,23,Low Risk,Hyderabad,Miyapur
+17.4404,78.4651,Vandalism,2024-11-04,03:43,Monday,11,Transit,5,182,High Risk,Hyderabad,Begumpet
+17.442,78.4693,Theft,2024-02-01,21:24,Thursday,2,Transit,5,157,High Risk,Hyderabad,Begumpet
+17.4305,78.4073,Robbery,2024-08-12,21:24,Monday,8,Residential,4,60,Medium Risk,Hyderabad,Jubilee Hills
+17.4043,78.5553,Assault,2024-03-06,18:15,Wednesday,3,Industrial,4,86,Medium Risk,Hyderabad,Uppal
+17.3988,78.4448,Theft,2024-06-14,16:03,Friday,6,Transit,5,107,Medium Risk,Hyderabad,Mehdipatnam
+17.4335,78.4943,Assault,2024-10-10,00:54,Thursday,10,Transit,4,93,Medium Risk,Hyderabad,Secunderabad Station
+17.4195,78.4161,Assault,2024-02-12,23:26,Monday,2,Park,6,38,Medium Risk,Hyderabad,KBR National Park Area
+17.4439,78.4696,Homicide,2024-07-07,05:21,Sunday,7,Transit,6,104,High Risk,Hyderabad,Begumpet
+17.4092,78.4313,Assault,2024-07-01,01:27,Monday,7,Commercial,8,184,High Risk,Hyderabad,Banjara Hills
+17.4184,78.4131,Robbery,2024-02-17,01:58,Saturday,2,Park,5,40,Medium Risk,Hyderabad,KBR National Park Area
+17.359,78.4715,Assault,2024-06-01,22:21,Saturday,6,Commercial,6,152,High Risk,Hyderabad,Charminar Old City
+17.4496,78.3786,Assault,2025-01-14,01:31,Tuesday,1,Industrial,3,133,High Risk,Hyderabad,Hitec City
+17.4166,78.4377,Assault,2024-04-22,22:59,Monday,4,Commercial,6,109,High Risk,Hyderabad,Banjara Hills
+17.4277,78.4044,Robbery,2024-11-02,20:06,Saturday,11,Residential,5,81,High Risk,Hyderabad,Jubilee Hills
+17.441,78.4925,Theft,2025-01-14,18:09,Tuesday,1,Transit,7,83,Medium Risk,Hyderabad,Secunderabad Station
+17.48,78.407,Theft,2024-01-30,20:08,Tuesday,1,Residential,2,49,Low Risk,Hyderabad,Kukatpally
+17.3722,78.5262,Burglary,2024-08-24,23:54,Saturday,8,Commercial,8,192,High Risk,Hyderabad,Dilsukhnagar
+17.49,78.3928,Burglary,2024-02-13,01:52,Tuesday,2,Residential,5,81,Medium Risk,Hyderabad,Kukatpally
+17.4461,78.5049,Vandalism,2024-12-11,07:08,Wednesday,12,Transit,5,186,High Risk,Hyderabad,Secunderabad Station
+17.4188,78.4385,Burglary,2024-01-11,01:52,Thursday,1,Park,5,43,Medium Risk,Hyderabad,Banjara Hills
+17.4379,78.4518,Burglary,2024-04-04,18:02,Thursday,4,Industrial,6,110,Medium Risk,Hyderabad,Ameerpet
+17.451,78.4651,Theft,2024-11-07,14:01,Thursday,11,Transit,10,79,High Risk,Hyderabad,Begumpet
+17.4093,78.4355,Vandalism,2024-10-04,22:43,Friday,10,Residential,6,48,Medium Risk,Hyderabad,Banjara Hills
+17.3598,78.4809,Burglary,2024-12-20,21:04,Friday,12,Industrial,3,114,Medium Risk,Hyderabad,Charminar Old City
+17.4442,78.4609,Robbery,2024-02-20,03:57,Tuesday,2,Transit,5,147,High Risk,Hyderabad,Begumpet
+17.3683,78.5248,Burglary,2024-04-07,00:42,Sunday,4,Commercial,4,115,Medium Risk,Hyderabad,Dilsukhnagar
+17.3683,78.5239,Robbery,2024-07-26,21:54,Friday,7,Transit,10,180,High Risk,Hyderabad,Dilsukhnagar
+17.4259,78.4112,Assault,2025-01-02,21:33,Thursday,1,Residential,6,65,High Risk,Hyderabad,Jubilee Hills
+17.4468,78.4974,Theft,2024-11-20,14:17,Wednesday,11,Transit,4,105,Medium Risk,Hyderabad,Secunderabad Station
+17.455,78.3893,Theft,2025-02-10,18:26,Monday,2,Commercial,7,133,High Risk,Hyderabad,Madhapur
+17.4325,78.452,Vandalism,2024-12-14,01:47,Saturday,12,Commercial,6,93,Medium Risk,Hyderabad,Ameerpet
+17.4391,78.5052,Drug Offense,2024-09-19,14:32,Thursday,9,Commercial,9,92,High Risk,Hyderabad,Secunderabad Station
+17.433,78.5033,Burglary,2024-04-01,23:49,Monday,4,Street,3,95,Medium Risk,Hyderabad,Secunderabad Station
+17.4466,78.4922,Theft,2024-09-17,16:42,Tuesday,9,Transit,5,199,High Risk,Hyderabad,Secunderabad Station
+17.4298,78.4079,Burglary,2024-05-28,00:31,Tuesday,5,Industrial,5,128,Medium Risk,Hyderabad,Jubilee Hills
+17.3951,78.5651,Homicide,2024-01-24,12:36,Wednesday,1,Industrial,7,115,High Risk,Hyderabad,Uppal
+17.3953,78.5616,Vandalism,2024-04-02,02:06,Tuesday,4,Commercial,10,129,High Risk,Hyderabad,Uppal
+17.3624,78.4682,Burglary,2024-09-11,23:46,Wednesday,9,Commercial,7,88,Medium Risk,Hyderabad,Charminar Old City
+17.4174,78.4154,Assault,2024-02-11,23:26,Sunday,2,Park,4,50,Medium Risk,Hyderabad,KBR National Park Area
+17.4381,78.5057,Theft,2024-01-13,20:02,Saturday,1,Transit,8,101,High Risk,Hyderabad,Secunderabad Station
+17.4394,78.3485,Robbery,2024-10-08,03:23,Tuesday,10,Park,5,28,Medium Risk,Hyderabad,Gachibowli
+17.4184,78.413,Theft,2024-04-08,18:27,Monday,4,Park,4,53,Medium Risk,Hyderabad,KBR National Park Area
+17.4371,78.3702,Theft,2025-01-01,16:08,Wednesday,1,Residential,4,28,Low Risk,Hyderabad,Hitec City
+17.5001,78.3484,Theft,2025-02-13,17:10,Thursday,2,Residential,6,77,Medium Risk,Hyderabad,Miyapur
+17.4175,78.4138,Burglary,2024-06-05,22:32,Wednesday,6,Park,6,62,Medium Risk,Hyderabad,KBR National Park Area
+17.3606,78.4817,Burglary,2024-01-28,03:04,Sunday,1,Commercial,9,95,High Risk,Hyderabad,Charminar Old City
+17.4893,78.4022,Theft,2024-04-11,15:04,Thursday,4,Residential,1,28,Low Risk,Hyderabad,Kukatpally
+17.4473,78.5033,Theft,2024-06-20,17:05,Thursday,6,Residential,2,43,Low Risk,Hyderabad,Secunderabad Station
+17.4839,78.4032,Fraud,2024-01-06,20:47,Saturday,1,Residential,6,61,Medium Risk,Hyderabad,Kukatpally
+17.49,78.3992,Vandalism,2025-02-22,17:11,Saturday,2,Residential,5,18,Low Risk,Hyderabad,Kukatpally
+17.3705,78.5217,Assault,2024-05-20,00:20,Monday,5,Commercial,4,121,High Risk,Hyderabad,Dilsukhnagar
+17.5003,78.3598,Robbery,2024-09-13,18:02,Friday,9,Industrial,7,134,High Risk,Hyderabad,Miyapur
+17.4342,78.3468,Theft,2025-02-09,13:40,Sunday,2,Industrial,5,104,Medium Risk,Hyderabad,Gachibowli
+17.4216,78.4165,Burglary,2024-03-29,04:57,Friday,3,Park,3,81,Medium Risk,Hyderabad,KBR National Park Area
+17.4418,78.3756,Drug Offense,2025-01-07,13:56,Tuesday,1,Industrial,6,45,Medium Risk,Hyderabad,Hitec City
+17.3929,78.4363,Theft,2024-02-07,09:22,Wednesday,2,Transit,6,142,High Risk,Hyderabad,Mehdipatnam
+17.4407,78.3759,Theft,2024-01-16,14:40,Tuesday,1,Park,3,66,Medium Risk,Hyderabad,Hitec City
+17.434,78.4052,Theft,2024-05-22,20:08,Wednesday,5,Residential,3,86,Medium Risk,Hyderabad,Jubilee Hills
+17.427,78.4084,Theft,2024-03-23,21:18,Saturday,3,Industrial,7,41,Medium Risk,Hyderabad,Jubilee Hills
+17.3587,78.4821,Theft,2024-11-10,15:44,Sunday,11,Commercial,8,157,High Risk,Hyderabad,Charminar Old City
+17.4474,78.3756,Theft,2024-01-17,19:11,Wednesday,1,Park,4,71,Medium Risk,Hyderabad,Hitec City
+17.3906,78.437,Theft,2024-03-25,11:19,Monday,3,Transit,4,158,Medium Risk,Hyderabad,Mehdipatnam
+17.4972,78.3593,Theft,2024-03-21,15:51,Thursday,3,Residential,3,23,Low Risk,Hyderabad,Miyapur
+17.4306,78.4225,Assault,2025-01-07,23:19,Tuesday,1,Street,3,78,Medium Risk,Hyderabad,KBR National Park Area
+17.4437,78.3431,Robbery,2024-09-28,02:10,Saturday,9,Industrial,5,51,Medium Risk,Hyderabad,Gachibowli
+17.4189,78.42,Assault,2024-06-13,02:40,Thursday,6,Park,1,27,Medium Risk,Hyderabad,KBR National Park Area
+17.4926,78.3498,Assault,2024-03-24,21:33,Sunday,3,Residential,1,39,Medium Risk,Hyderabad,Miyapur
+17.4368,78.4552,Robbery,2024-12-20,22:13,Friday,12,Commercial,6,115,High Risk,Hyderabad,Ameerpet
+17.4278,78.4126,Robbery,2024-06-09,21:50,Sunday,6,Residential,1,51,Medium Risk,Hyderabad,Jubilee Hills
+17.4448,78.4656,Assault,2024-03-03,00:45,Sunday,3,Transit,9,125,High Risk,Hyderabad,Begumpet
+17.3749,78.5274,Robbery,2024-04-22,20:34,Monday,4,Commercial,9,139,High Risk,Hyderabad,Dilsukhnagar
+17.4266,78.4157,Burglary,2024-02-27,21:02,Tuesday,2,Park,2,67,Low Risk,Hyderabad,KBR National Park Area
+17.4082,78.5567,Theft,2025-01-14,19:44,Tuesday,1,Industrial,8,45,Medium Risk,Hyderabad,Uppal
+17.4155,78.4388,Theft,2024-01-03,11:40,Wednesday,1,Commercial,9,175,High Risk,Hyderabad,Banjara Hills
+17.4446,78.4632,Robbery,2024-09-27,21:35,Friday,9,Transit,10,151,High Risk,Hyderabad,Begumpet
+17.3754,78.521,Fraud,2024-10-07,17:09,Monday,10,Street,7,60,Medium Risk,Hyderabad,Dilsukhnagar
+17.4533,78.3844,Drug Offense,2024-08-21,16:25,Wednesday,8,Residential,3,72,Medium Risk,Hyderabad,Madhapur
+17.433,78.4125,Fraud,2024-02-10,21:08,Saturday,2,Residential,5,74,Medium Risk,Hyderabad,Jubilee Hills
+17.4486,78.3954,Assault,2024-04-19,23:39,Friday,4,Commercial,6,143,High Risk,Hyderabad,Madhapur
+17.4344,78.3561,Theft,2024-12-01,20:41,Sunday,12,Industrial,3,49,Low Risk,Hyderabad,Gachibowli
+17.4293,78.4194,Assault,2024-09-08,20:45,Sunday,9,Residential,6,20,Medium Risk,Hyderabad,KBR National Park Area
+17.4431,78.3699,Robbery,2024-04-16,20:06,Tuesday,4,Industrial,7,90,High Risk,Hyderabad,Hitec City
+17.3699,78.5311,Assault,2024-05-29,00:18,Wednesday,5,Commercial,10,105,High Risk,Hyderabad,Dilsukhnagar
+17.4454,78.3915,Robbery,2024-10-28,18:37,Monday,10,Commercial,7,129,High Risk,Hyderabad,Madhapur
+17.3637,78.5287,Theft,2024-06-12,14:44,Wednesday,6,Commercial,4,102,Medium Risk,Hyderabad,Dilsukhnagar
+17.438,78.3702,Theft,2024-11-06,21:48,Wednesday,11,Residential,3,51,Low Risk,Hyderabad,Hitec City
+17.4432,78.3713,Robbery,2024-11-21,01:14,Thursday,11,Industrial,8,45,High Risk,Hyderabad,Hitec City
+17.4125,78.4339,Theft,2024-01-16,11:53,Tuesday,1,Commercial,10,81,High Risk,Hyderabad,Banjara Hills
+17.4351,78.3562,Robbery,2024-08-16,03:54,Friday,8,Industrial,8,105,High Risk,Hyderabad,Gachibowli
+17.3672,78.4683,Drug Offense,2024-12-10,14:27,Tuesday,12,Commercial,4,90,Medium Risk,Hyderabad,Charminar Old City
+17.4473,78.3801,Theft,2025-02-18,11:31,Tuesday,2,Commercial,5,180,High Risk,Hyderabad,Hitec City
+17.4285,78.4148,Drug Offense,2024-08-02,08:56,Friday,8,Street,6,139,High Risk,Hyderabad,Jubilee Hills
+17.4462,78.3779,Theft,2024-04-08,18:26,Monday,4,Park,2,62,Low Risk,Hyderabad,Hitec City
+17.4359,78.5026,Theft,2024-06-14,15:47,Friday,6,Commercial,6,129,Medium Risk,Hyderabad,Secunderabad Station
+17.4441,78.3786,Robbery,2024-11-10,01:56,Sunday,11,Industrial,7,134,High Risk,Hyderabad,Hitec City
+17.4553,78.3964,Fraud,2024-04-25,19:50,Thursday,4,Street,3,101,Medium Risk,Hyderabad,Madhapur
+17.4913,78.3493,Theft,2024-04-25,09:59,Thursday,4,Industrial,3,40,Low Risk,Hyderabad,Miyapur
+17.4335,78.5011,Theft,2025-01-19,11:57,Sunday,1,Transit,6,95,Medium Risk,Hyderabad,Secunderabad Station
+17.4425,78.3929,Theft,2024-05-18,10:39,Saturday,5,Commercial,9,82,High Risk,Hyderabad,Madhapur
+17.4142,78.438,Theft,2024-10-22,12:06,Tuesday,10,Commercial,6,130,High Risk,Hyderabad,Banjara Hills
+17.4385,78.4702,Burglary,2024-11-15,23:22,Friday,11,Transit,9,119,High Risk,Hyderabad,Begumpet
+17.4475,78.3439,Robbery,2024-03-06,20:40,Wednesday,3,Industrial,3,51,Medium Risk,Hyderabad,Gachibowli
+17.3937,78.4431,Theft,2024-01-25,16:17,Thursday,1,Transit,5,195,High Risk,Hyderabad,Mehdipatnam
+17.4875,78.4015,Robbery,2025-01-22,02:00,Wednesday,1,Residential,1,86,Medium Risk,Hyderabad,Kukatpally
+17.4314,78.414,Theft,2024-05-08,11:25,Wednesday,5,Residential,2,19,Low Risk,Hyderabad,Jubilee Hills
+17.4432,78.4456,Vandalism,2024-08-17,00:02,Saturday,8,Commercial,8,69,Medium Risk,Hyderabad,Ameerpet
+17.447,78.3879,Vandalism,2025-01-01,21:36,Wednesday,1,Residential,2,88,Medium Risk,Hyderabad,Madhapur
+17.4002,78.5609,Robbery,2024-08-11,20:10,Sunday,8,Industrial,7,82,High Risk,Hyderabad,Uppal
+17.4351,78.4537,Drug Offense,2024-01-06,02:08,Saturday,1,Commercial,7,90,Medium Risk,Hyderabad,Ameerpet
+17.4374,78.4102,Theft,2024-09-24,20:22,Tuesday,9,Street,8,114,High Risk,Hyderabad,Jubilee Hills
+17.3615,78.525,Theft,2025-02-09,09:34,Sunday,2,Commercial,9,140,High Risk,Hyderabad,Dilsukhnagar
+17.4491,78.373,Assault,2024-02-28,20:14,Wednesday,2,Industrial,6,53,Medium Risk,Hyderabad,Hitec City
+17.4078,78.5576,Fraud,2024-05-26,21:39,Sunday,5,Industrial,8,82,Medium Risk,Hyderabad,Uppal
+17.4334,78.4521,Assault,2024-09-20,21:04,Friday,9,Commercial,8,181,High Risk,Hyderabad,Ameerpet
+17.3893,78.4398,Robbery,2024-11-11,20:46,Monday,11,Industrial,7,65,High Risk,Hyderabad,Mehdipatnam
+17.4382,78.4509,Theft,2024-03-05,21:43,Tuesday,3,Residential,2,49,Low Risk,Hyderabad,Ameerpet
+17.4456,78.466,Robbery,2024-11-06,03:32,Wednesday,11,Industrial,7,72,High Risk,Hyderabad,Begumpet
+17.3898,78.4454,Theft,2024-08-19,12:03,Monday,8,Transit,10,99,High Risk,Hyderabad,Mehdipatnam
+17.3934,78.4434,Theft,2024-05-10,21:28,Friday,5,Transit,9,169,High Risk,Hyderabad,Mehdipatnam
+17.4391,78.4637,Robbery,2024-12-08,03:21,Sunday,12,Transit,6,96,High Risk,Hyderabad,Begumpet
+17.4248,78.4273,Robbery,2025-02-19,23:27,Wednesday,2,Park,4,78,Medium Risk,Hyderabad,KBR National Park Area
+17.4977,78.3545,Theft,2024-10-11,18:54,Friday,10,Residential,1,53,Low Risk,Hyderabad,Miyapur
+17.4296,78.4269,Assault,2025-02-02,22:48,Sunday,2,Park,5,34,Medium Risk,Hyderabad,KBR National Park Area
+17.4368,78.3505,Theft,2024-12-30,11:10,Monday,12,Industrial,8,96,High Risk,Hyderabad,Gachibowli
+17.4442,78.4629,Drug Offense,2024-09-24,02:03,Tuesday,9,Transit,8,122,High Risk,Hyderabad,Begumpet
+17.4437,78.4646,Assault,2024-11-30,22:44,Saturday,11,Transit,10,149,High Risk,Hyderabad,Begumpet
+17.4922,78.3972,Assault,2025-02-17,03:32,Monday,2,Residential,6,38,Medium Risk,Hyderabad,Kukatpally
+17.479,78.393,Theft,2024-07-04,13:35,Thursday,7,Residential,2,29,Low Risk,Hyderabad,Kukatpally
+17.4355,78.3471,Assault,2024-12-25,22:41,Wednesday,12,Commercial,8,149,High Risk,Hyderabad,Gachibowli
+17.4166,78.4357,Theft,2024-01-16,14:40,Tuesday,1,Park,2,60,Low Risk,Hyderabad,Banjara Hills
+17.4417,78.3883,Robbery,2024-02-05,03:25,Monday,2,Commercial,9,69,High Risk,Hyderabad,Madhapur
+17.4444,78.374,Burglary,2024-01-13,03:18,Saturday,1,Park,4,73,Medium Risk,Hyderabad,Hitec City
+17.3628,78.5223,Robbery,2024-08-15,21:16,Thursday,8,Commercial,5,69,Medium Risk,Hyderabad,Dilsukhnagar
+17.4498,78.3775,Vandalism,2024-04-08,20:32,Monday,4,Residential,4,78,Medium Risk,Hyderabad,Hitec City
+17.4383,78.3539,Vandalism,2024-05-27,02:20,Monday,5,Industrial,4,100,Medium Risk,Hyderabad,Gachibowli
+17.3577,78.474,Theft,2024-11-29,21:55,Friday,11,Commercial,7,127,High Risk,Hyderabad,Charminar Old City
+17.4481,78.3946,Robbery,2024-12-30,03:07,Monday,12,Commercial,9,72,High Risk,Hyderabad,Madhapur
+17.4398,78.4671,Theft,2024-12-30,11:07,Monday,12,Transit,4,143,Medium Risk,Hyderabad,Begumpet
+17.5042,78.3546,Robbery,2024-10-26,01:31,Saturday,10,Residential,4,68,Medium Risk,Hyderabad,Miyapur
+17.3681,78.5291,Assault,2024-01-17,19:11,Wednesday,1,Commercial,4,93,Medium Risk,Hyderabad,Dilsukhnagar
+17.4081,78.5613,Robbery,2024-05-06,18:29,Monday,5,Park,3,49,Medium Risk,Hyderabad,Uppal
+17.4994,78.3609,Drug Offense,2024-12-19,04:28,Thursday,12,Residential,1,27,Low Risk,Hyderabad,Miyapur
+17.4156,78.442,Burglary,2024-07-27,01:47,Saturday,7,Commercial,10,121,High Risk,Hyderabad,Banjara Hills
+17.3984,78.4437,Assault,2024-12-08,21:44,Sunday,12,Transit,4,190,High Risk,Hyderabad,Mehdipatnam
+17.4427,78.4693,Drug Offense,2024-12-14,12:32,Saturday,12,Transit,9,161,High Risk,Hyderabad,Begumpet
+17.3638,78.5286,Vandalism,2024-09-05,06:44,Thursday,9,Commercial,9,200,High Risk,Hyderabad,Dilsukhnagar
+17.3717,78.5294,Vandalism,2024-03-07,05:38,Thursday,3,Commercial,6,166,High Risk,Hyderabad,Dilsukhnagar
+17.5002,78.3605,Robbery,2024-07-26,21:07,Friday,7,Residential,5,64,Medium Risk,Hyderabad,Miyapur
+17.4335,78.4456,Robbery,2024-09-20,02:33,Friday,9,Commercial,6,97,High Risk,Hyderabad,Ameerpet
+17.4856,78.3936,Theft,2024-10-11,09:17,Friday,10,Residential,3,23,Low Risk,Hyderabad,Kukatpally
+17.4406,78.4442,Theft,2024-07-18,15:07,Thursday,7,Commercial,8,80,Medium Risk,Hyderabad,Ameerpet
+17.4332,78.4008,Robbery,2024-11-26,04:41,Tuesday,11,Residential,6,53,Medium Risk,Hyderabad,Jubilee Hills
+17.4332,78.4138,Burglary,2025-01-27,03:53,Monday,1,Residential,2,40,Low Risk,Hyderabad,Jubilee Hills
+17.4374,78.3777,Assault,2024-07-10,04:48,Wednesday,7,Industrial,8,77,High Risk,Hyderabad,Hitec City
+17.45,78.3715,Assault,2024-11-15,20:46,Friday,11,Industrial,4,130,High Risk,Hyderabad,Hitec City
+17.4527,78.3842,Drug Offense,2024-11-14,06:34,Thursday,11,Park,4,22,Low Risk,Hyderabad,Madhapur
+17.3549,78.4805,Fraud,2024-02-03,15:07,Saturday,2,Commercial,10,183,High Risk,Hyderabad,Charminar Old City
+17.4219,78.4352,Theft,2024-06-27,14:06,Thursday,6,Park,1,60,Low Risk,Hyderabad,Banjara Hills
+17.4342,78.4122,Assault,2024-08-27,20:38,Tuesday,8,Residential,4,72,Medium Risk,Hyderabad,Jubilee Hills
+17.4375,78.5019,Theft,2024-05-31,12:22,Friday,5,Park,3,30,Low Risk,Hyderabad,Secunderabad Station
+17.4435,78.3518,Assault,2024-05-26,03:57,Sunday,5,Park,3,35,Medium Risk,Hyderabad,Gachibowli
+17.4218,78.4167,Fraud,2024-04-01,09:04,Monday,4,Park,1,38,Low Risk,Hyderabad,KBR National Park Area
+17.4415,78.4703,Assault,2024-09-26,02:30,Thursday,9,Transit,7,98,High Risk,Hyderabad,Begumpet
+17.4959,78.353,Assault,2024-10-31,02:44,Thursday,10,Residential,4,44,Medium Risk,Hyderabad,Miyapur
+17.4088,78.5603,Drug Offense,2024-08-22,09:21,Thursday,8,Industrial,6,92,Medium Risk,Hyderabad,Uppal
+17.3631,78.4722,Assault,2025-02-22,21:36,Saturday,2,Transit,4,150,High Risk,Hyderabad,Charminar Old City
+17.4311,78.414,Burglary,2024-11-25,01:53,Monday,11,Park,2,64,Low Risk,Hyderabad,KBR National Park Area
+17.4469,78.398,Theft,2024-01-10,09:24,Wednesday,1,Commercial,9,163,High Risk,Hyderabad,Madhapur
+17.4875,78.4065,Theft,2024-10-15,19:35,Tuesday,10,Residential,3,78,Medium Risk,Hyderabad,Kukatpally
+17.4216,78.4144,Assault,2024-08-12,21:37,Monday,8,Commercial,10,165,High Risk,Hyderabad,KBR National Park Area
+17.3738,78.521,Assault,2024-09-12,00:23,Thursday,9,Commercial,9,69,High Risk,Hyderabad,Dilsukhnagar
+17.3848,78.4435,Theft,2024-08-21,10:13,Wednesday,8,Transit,10,79,High Risk,Hyderabad,Mehdipatnam
+17.4247,78.4068,Assault,2024-07-25,22:46,Thursday,7,Transit,6,181,High Risk,Hyderabad,Jubilee Hills
+17.4156,78.4328,Homicide,2024-02-18,19:28,Sunday,2,Commercial,9,88,High Risk,Hyderabad,Banjara Hills
+17.3656,78.5271,Assault,2024-11-11,01:58,Monday,11,Commercial,6,159,High Risk,Hyderabad,Dilsukhnagar
+17.4058,78.5537,Theft,2024-06-20,18:58,Thursday,6,Industrial,7,45,Medium Risk,Hyderabad,Uppal
+17.4476,78.3721,Robbery,2024-12-22,20:58,Sunday,12,Industrial,7,131,High Risk,Hyderabad,Hitec City
+17.4435,78.4736,Theft,2025-01-01,14:55,Wednesday,1,Transit,4,97,Medium Risk,Hyderabad,Begumpet
+17.4324,78.4438,Assault,2024-10-26,19:58,Saturday,10,Commercial,4,103,High Risk,Hyderabad,Ameerpet
+17.4221,78.4198,Robbery,2025-01-26,01:37,Sunday,1,Park,1,48,Medium Risk,Hyderabad,KBR National Park Area
+17.4958,78.3557,Assault,2024-11-25,20:16,Monday,11,Commercial,5,168,High Risk,Hyderabad,Miyapur
+17.4413,78.3457,Fraud,2024-05-02,21:40,Thursday,5,Street,8,129,High Risk,Hyderabad,Gachibowli
+17.4464,78.4922,Robbery,2024-08-20,02:07,Tuesday,8,Transit,5,139,High Risk,Hyderabad,Secunderabad Station
+17.3873,78.4465,Homicide,2025-01-22,13:55,Wednesday,1,Transit,8,178,High Risk,Hyderabad,Mehdipatnam
+17.4089,78.5646,Theft,2024-10-28,09:44,Monday,10,Industrial,5,44,Medium Risk,Hyderabad,Uppal
+17.4417,78.3938,Theft,2024-09-15,19:23,Sunday,9,Street,8,101,High Risk,Hyderabad,Madhapur
+17.3981,78.4397,Burglary,2024-01-23,04:08,Tuesday,1,Industrial,3,127,Medium Risk,Hyderabad,Mehdipatnam
+17.451,78.3963,Assault,2025-02-14,22:15,Friday,2,Commercial,4,90,Medium Risk,Hyderabad,Madhapur
+17.396,78.4359,Robbery,2024-02-22,02:05,Thursday,2,Transit,9,83,High Risk,Hyderabad,Mehdipatnam
+17.3639,78.4723,Theft,2025-01-23,15:16,Thursday,1,Commercial,9,70,High Risk,Hyderabad,Charminar Old City
+17.4392,78.4671,Robbery,2024-05-28,22:40,Tuesday,5,Park,4,47,Medium Risk,Hyderabad,Begumpet
+17.4555,78.3867,Theft,2024-05-08,20:08,Wednesday,5,Commercial,9,184,High Risk,Hyderabad,Madhapur
+17.4432,78.3901,Assault,2024-12-09,00:06,Monday,12,Commercial,7,80,High Risk,Hyderabad,Madhapur
+17.4098,78.4333,Theft,2024-09-22,16:43,Sunday,9,Commercial,8,97,High Risk,Hyderabad,Banjara Hills
+17.4357,78.404,Robbery,2025-01-24,03:56,Friday,1,Residential,4,31,Medium Risk,Hyderabad,Jubilee Hills
+17.4397,78.3506,Theft,2024-11-19,12:31,Tuesday,11,Industrial,4,86,Medium Risk,Hyderabad,Gachibowli
+17.4403,78.3553,Theft,2024-08-30,09:02,Friday,8,Industrial,7,134,High Risk,Hyderabad,Gachibowli
+17.3738,78.5272,Assault,2025-01-28,18:04,Tuesday,1,Commercial,6,66,High Risk,Hyderabad,Dilsukhnagar
+17.4017,78.5622,Homicide,2024-06-23,03:14,Sunday,6,Street,5,139,High Risk,Hyderabad,Uppal
+17.4439,78.4422,Robbery,2024-11-11,22:11,Monday,11,Commercial,8,186,High Risk,Hyderabad,Ameerpet
+17.3997,78.5557,Robbery,2024-11-26,20:57,Tuesday,11,Industrial,4,104,High Risk,Hyderabad,Uppal
+17.4198,78.4382,Vandalism,2024-10-02,20:09,Wednesday,10,Commercial,10,97,High Risk,Hyderabad,Banjara Hills
+17.4451,78.3855,Robbery,2024-02-27,21:04,Tuesday,2,Commercial,10,120,High Risk,Hyderabad,Madhapur
+17.4298,78.4172,Theft,2024-10-28,17:38,Monday,10,Park,3,90,Medium Risk,Hyderabad,KBR National Park Area
+17.4353,78.4513,Theft,2025-02-16,20:25,Sunday,2,Commercial,7,150,High Risk,Hyderabad,Ameerpet
+17.4438,78.3488,Theft,2024-01-22,12:29,Monday,1,Industrial,8,65,Medium Risk,Hyderabad,Gachibowli
+17.4434,78.3778,Burglary,2024-12-08,02:26,Sunday,12,Industrial,6,94,Medium Risk,Hyderabad,Hitec City
+17.402,78.5609,Vandalism,2025-02-23,11:19,Sunday,2,Industrial,6,62,Medium Risk,Hyderabad,Uppal
+17.4873,78.4024,Theft,2024-05-05,10:46,Sunday,5,Residential,3,55,Low Risk,Hyderabad,Kukatpally
+17.3988,78.444,Burglary,2025-01-06,03:15,Monday,1,Transit,9,89,High Risk,Hyderabad,Mehdipatnam
+17.4333,78.4412,Burglary,2025-01-24,02:34,Friday,1,Commercial,7,143,High Risk,Hyderabad,Ameerpet
+17.3631,78.4678,Homicide,2025-02-21,16:43,Friday,2,Commercial,4,164,High Risk,Hyderabad,Charminar Old City
+17.4416,78.3988,Theft,2024-04-02,18:57,Tuesday,4,Commercial,4,124,Medium Risk,Hyderabad,Madhapur
+17.4422,78.375,Burglary,2024-01-22,04:55,Monday,1,Industrial,8,81,Medium Risk,Hyderabad,Hitec City
+17.3728,78.5256,Fraud,2024-09-16,17:22,Monday,9,Industrial,7,61,Medium Risk,Hyderabad,Dilsukhnagar
+17.4539,78.3969,Robbery,2024-01-16,22:53,Tuesday,1,Industrial,3,87,Medium Risk,Hyderabad,Madhapur
+17.4027,78.5554,Robbery,2024-09-09,22:37,Monday,9,Industrial,7,49,High Risk,Hyderabad,Uppal
+17.4033,78.5534,Robbery,2024-06-07,02:30,Friday,6,Industrial,8,62,High Risk,Hyderabad,Uppal
+17.4406,78.4986,Burglary,2025-02-08,21:22,Saturday,2,Transit,5,169,High Risk,Hyderabad,Secunderabad Station
+17.4483,78.3881,Robbery,2024-11-19,02:29,Tuesday,11,Commercial,7,171,High Risk,Hyderabad,Madhapur
+17.4919,78.4012,Theft,2024-04-04,20:09,Thursday,4,Residential,5,16,Low Risk,Hyderabad,Kukatpally
+17.4914,78.403,Theft,2024-10-28,20:08,Monday,10,Residential,3,66,Medium Risk,Hyderabad,Kukatpally
+17.4499,78.4608,Assault,2024-04-01,18:05,Monday,4,Transit,6,196,High Risk,Hyderabad,Begumpet
+17.441,78.4555,Assault,2024-06-07,21:16,Friday,6,Commercial,9,103,High Risk,Hyderabad,Ameerpet
+17.4423,78.4989,Theft,2024-08-02,21:19,Friday,8,Transit,8,122,High Risk,Hyderabad,Secunderabad Station
+17.3745,78.5257,Vandalism,2024-04-01,19:05,Monday,4,Commercial,4,78,Medium Risk,Hyderabad,Dilsukhnagar
+17.4185,78.4372,Theft,2024-03-24,15:27,Sunday,3,Street,3,130,Medium Risk,Hyderabad,Banjara Hills
+17.4803,78.3962,Theft,2024-03-01,13:05,Friday,3,Residential,1,20,Low Risk,Hyderabad,Kukatpally
+17.4474,78.3831,Burglary,2024-03-29,18:24,Friday,3,Industrial,6,126,Medium Risk,Hyderabad,Hitec City
+17.3679,78.524,Fraud,2024-11-25,16:16,Monday,11,Commercial,7,106,Medium Risk,Hyderabad,Dilsukhnagar
+17.445,78.3463,Assault,2024-10-08,22:46,Tuesday,10,Industrial,7,98,High Risk,Hyderabad,Gachibowli
+17.4294,78.416,Drug Offense,2024-07-20,11:31,Saturday,7,Park,1,36,Low Risk,Hyderabad,KBR National Park Area
+17.4197,78.414,Theft,2024-06-09,12:21,Sunday,6,Park,1,87,Low Risk,Hyderabad,KBR National Park Area
+17.3733,78.5215,Robbery,2024-04-08,22:15,Monday,4,Commercial,8,193,High Risk,Hyderabad,Dilsukhnagar
+17.3693,78.5243,Assault,2024-08-28,23:26,Wednesday,8,Commercial,10,72,High Risk,Hyderabad,Dilsukhnagar
+17.3972,78.4421,Robbery,2024-03-19,23:48,Tuesday,3,Transit,6,64,High Risk,Hyderabad,Mehdipatnam
+17.4892,78.3993,Theft,2024-09-27,14:35,Friday,9,Residential,6,49,Medium Risk,Hyderabad,Kukatpally
+17.445,78.4972,Fraud,2024-12-22,20:48,Sunday,12,Transit,8,69,Medium Risk,Hyderabad,Secunderabad Station
+17.4448,78.4642,Drug Offense,2024-04-14,17:22,Sunday,4,Transit,6,60,Medium Risk,Hyderabad,Begumpet
+17.3973,78.4415,Theft,2024-09-17,17:07,Tuesday,9,Transit,6,131,High Risk,Hyderabad,Mehdipatnam
+17.4301,78.4,Fraud,2024-12-21,13:30,Saturday,12,Transit,7,172,High Risk,Hyderabad,Jubilee Hills
+17.3663,78.4694,Theft,2024-06-08,14:30,Saturday,6,Commercial,4,183,High Risk,Hyderabad,Charminar Old City
+17.3981,78.4368,Robbery,2024-04-19,00:45,Friday,4,Transit,8,75,High Risk,Hyderabad,Mehdipatnam
+17.4121,78.4297,Robbery,2024-03-04,19:43,Monday,3,Commercial,6,148,High Risk,Hyderabad,Banjara Hills
+17.4318,78.4031,Theft,2024-10-07,15:59,Monday,10,Street,4,137,Medium Risk,Hyderabad,Jubilee Hills
+17.4553,78.3877,Burglary,2024-12-02,21:21,Monday,12,Commercial,9,166,High Risk,Hyderabad,Madhapur
+17.4326,78.3418,Burglary,2025-02-10,18:52,Monday,2,Industrial,4,96,Medium Risk,Hyderabad,Gachibowli
+17.3591,78.4752,Assault,2024-10-28,00:54,Monday,10,Transit,8,150,High Risk,Hyderabad,Charminar Old City
+17.436,78.3428,Theft,2024-03-07,20:00,Thursday,3,Industrial,4,92,Medium Risk,Hyderabad,Gachibowli
+17.4443,78.3707,Assault,2024-09-11,18:40,Wednesday,9,Industrial,4,73,Medium Risk,Hyderabad,Hitec City
+17.4424,78.3892,Theft,2024-09-22,17:45,Sunday,9,Commercial,6,96,Medium Risk,Hyderabad,Madhapur
+17.4317,78.4266,Theft,2024-03-05,15:12,Tuesday,3,Park,1,85,Low Risk,Hyderabad,KBR National Park Area
+17.4462,78.3963,Drug Offense,2024-11-20,00:28,Wednesday,11,Commercial,8,155,High Risk,Hyderabad,Madhapur
+17.4291,78.4227,Theft,2024-01-30,21:08,Tuesday,1,Park,5,76,Medium Risk,Hyderabad,KBR National Park Area
+17.5009,78.3567,Assault,2024-10-01,21:47,Tuesday,10,Residential,4,84,Medium Risk,Hyderabad,Miyapur
+17.4926,78.3541,Assault,2024-08-10,04:37,Saturday,8,Residential,3,25,Medium Risk,Hyderabad,Miyapur
+17.4481,78.3766,Theft,2024-05-21,14:56,Tuesday,5,Industrial,7,130,High Risk,Hyderabad,Hitec City
+17.4324,78.4118,Drug Offense,2024-03-30,05:31,Saturday,3,Transit,10,155,High Risk,Hyderabad,Jubilee Hills
+17.4381,78.4048,Theft,2024-01-11,10:55,Thursday,1,Park,2,46,Low Risk,Hyderabad,Jubilee Hills
+17.3731,78.5307,Assault,2025-01-09,00:15,Thursday,1,Commercial,10,100,High Risk,Hyderabad,Dilsukhnagar
+17.4502,78.4723,Assault,2024-08-24,20:05,Saturday,8,Transit,9,123,High Risk,Hyderabad,Begumpet
+17.4168,78.4417,Assault,2024-05-20,22:02,Monday,5,Transit,7,123,High Risk,Hyderabad,Banjara Hills
+17.4096,78.437,Burglary,2024-12-12,04:41,Thursday,12,Transit,8,155,High Risk,Hyderabad,Banjara Hills
+17.3757,78.5205,Assault,2024-07-31,03:06,Wednesday,7,Park,4,58,Medium Risk,Hyderabad,Dilsukhnagar
+17.4436,78.4722,Theft,2025-01-22,11:27,Wednesday,1,Transit,4,141,Medium Risk,Hyderabad,Begumpet
+17.4856,78.4053,Theft,2024-11-14,21:26,Thursday,11,Park,1,41,Low Risk,Hyderabad,Kukatpally
+17.4017,78.5651,Robbery,2024-02-08,02:59,Thursday,2,Industrial,6,117,High Risk,Hyderabad,Uppal
+17.4226,78.419,Robbery,2024-08-06,22:09,Tuesday,8,Residential,3,49,Medium Risk,Hyderabad,KBR National Park Area
+17.4374,78.4083,Assault,2024-06-14,19:07,Friday,6,Residential,4,51,Medium Risk,Hyderabad,Jubilee Hills
+17.4444,78.3438,Theft,2024-03-01,20:45,Friday,3,Industrial,6,84,Medium Risk,Hyderabad,Gachibowli
+17.4327,78.5026,Vandalism,2024-03-03,11:21,Sunday,3,Transit,5,112,Medium Risk,Hyderabad,Secunderabad Station
+17.4093,78.4409,Burglary,2024-07-18,00:31,Thursday,7,Industrial,8,60,Medium Risk,Hyderabad,Banjara Hills
+17.4498,78.3727,Assault,2024-01-19,01:33,Friday,1,Industrial,6,70,High Risk,Hyderabad,Hitec City
+17.4443,78.4428,Robbery,2024-12-02,20:14,Monday,12,Commercial,5,123,High Risk,Hyderabad,Ameerpet
+17.4102,78.4323,Robbery,2024-11-29,19:10,Friday,11,Commercial,7,111,High Risk,Hyderabad,Banjara Hills
+17.358,78.4758,Fraud,2024-12-03,19:58,Tuesday,12,Commercial,9,94,High Risk,Hyderabad,Charminar Old City
+17.4367,78.5039,Assault,2024-12-14,23:20,Saturday,12,Residential,1,87,Medium Risk,Hyderabad,Secunderabad Station
+17.4499,78.3839,Fraud,2024-09-12,12:16,Thursday,9,Commercial,10,129,High Risk,Hyderabad,Hitec City
+17.439,78.3737,Drug Offense,2024-07-24,01:00,Wednesday,7,Industrial,6,74,Medium Risk,Hyderabad,Hitec City
+17.4379,78.4112,Assault,2024-08-30,23:22,Friday,8,Residential,3,79,Medium Risk,Hyderabad,Jubilee Hills
+17.4258,78.4197,Theft,2025-02-15,18:26,Saturday,2,Park,3,73,Medium Risk,Hyderabad,KBR National Park Area
+17.3849,78.4418,Theft,2024-06-27,11:50,Thursday,6,Transit,5,186,High Risk,Hyderabad,Mehdipatnam
+17.4308,78.4022,Robbery,2024-07-17,23:05,Wednesday,7,Residential,4,28,Medium Risk,Hyderabad,Jubilee Hills
+17.4937,78.3613,Robbery,2024-10-28,21:40,Monday,10,Residential,6,16,Medium Risk,Hyderabad,Miyapur
+17.4385,78.4931,Vandalism,2025-01-29,19:33,Wednesday,1,Transit,4,173,High Risk,Hyderabad,Secunderabad Station
+17.4364,78.3537,Robbery,2024-07-18,20:54,Thursday,7,Industrial,3,133,High Risk,Hyderabad,Gachibowli
+17.4021,78.5578,Vandalism,2024-11-10,03:37,Sunday,11,Industrial,7,108,Medium Risk,Hyderabad,Uppal
+17.4176,78.44,Burglary,2024-09-14,02:23,Saturday,9,Commercial,7,94,Medium Risk,Hyderabad,Banjara Hills
+17.3663,78.5222,Vandalism,2024-02-13,17:23,Tuesday,2,Commercial,9,65,Medium Risk,Hyderabad,Dilsukhnagar
+17.3686,78.4773,Theft,2024-05-13,12:56,Monday,5,Commercial,9,173,High Risk,Hyderabad,Charminar Old City
+17.4884,78.4046,Burglary,2024-06-06,03:29,Thursday,6,Residential,3,29,Low Risk,Hyderabad,Kukatpally
+17.4804,78.405,Burglary,2024-05-20,21:19,Monday,5,Residential,3,27,Low Risk,Hyderabad,Kukatpally
+17.4852,78.406,Robbery,2024-08-08,00:14,Thursday,8,Residential,4,39,Medium Risk,Hyderabad,Kukatpally
+17.4346,78.4506,Fraud,2025-01-25,21:08,Saturday,1,Park,1,31,Low Risk,Hyderabad,Ameerpet
+17.4366,78.4959,Vandalism,2024-06-20,11:43,Thursday,6,Transit,5,104,Medium Risk,Hyderabad,Secunderabad Station
+17.4281,78.4183,Vandalism,2024-01-27,18:21,Saturday,1,Park,6,85,Medium Risk,Hyderabad,KBR National Park Area
+17.4454,78.3843,Homicide,2025-02-06,18:54,Thursday,2,Residential,6,75,High Risk,Hyderabad,Madhapur
+17.4518,78.4655,Theft,2025-01-25,19:43,Saturday,1,Transit,10,94,High Risk,Hyderabad,Begumpet
+17.4362,78.3535,Burglary,2024-08-19,02:53,Monday,8,Industrial,6,134,High Risk,Hyderabad,Gachibowli
+17.4226,78.4247,Assault,2024-01-23,01:56,Tuesday,1,Residential,2,45,Medium Risk,Hyderabad,KBR National Park Area
+17.4508,78.3798,Robbery,2024-09-28,22:59,Saturday,9,Industrial,4,126,High Risk,Hyderabad,Hitec City
+17.4331,78.4541,Theft,2025-01-05,10:22,Sunday,1,Commercial,10,89,High Risk,Hyderabad,Ameerpet
+17.4468,78.3831,Theft,2024-11-16,13:25,Saturday,11,Industrial,6,118,Medium Risk,Hyderabad,Hitec City
+17.4316,78.4262,Robbery,2025-01-23,19:41,Thursday,1,Park,4,15,Medium Risk,Hyderabad,KBR National Park Area
+17.4809,78.406,Theft,2024-01-22,12:18,Monday,1,Residential,5,50,Medium Risk,Hyderabad,Kukatpally
+17.3602,78.481,Theft,2024-05-12,19:52,Sunday,5,Commercial,6,68,Medium Risk,Hyderabad,Charminar Old City
+17.5029,78.358,Vandalism,2024-03-15,09:17,Friday,3,Residential,5,17,Low Risk,Hyderabad,Miyapur
+17.4498,78.3757,Robbery,2024-05-30,01:44,Thursday,5,Industrial,5,117,High Risk,Hyderabad,Hitec City
+17.4078,78.5535,Theft,2024-01-02,11:10,Tuesday,1,Industrial,6,68,Medium Risk,Hyderabad,Uppal
+17.4879,78.3974,Assault,2024-12-19,20:55,Thursday,12,Residential,4,77,Medium Risk,Hyderabad,Kukatpally
+17.4159,78.44,Theft,2024-07-13,12:22,Saturday,7,Commercial,7,121,High Risk,Hyderabad,Banjara Hills
+17.3648,78.4784,Robbery,2024-07-13,21:30,Saturday,7,Street,4,58,Medium Risk,Hyderabad,Charminar Old City
+17.4117,78.4294,Theft,2024-12-06,13:48,Friday,12,Commercial,6,92,Medium Risk,Hyderabad,Banjara Hills
+17.447,78.3426,Burglary,2024-07-01,20:22,Monday,7,Industrial,4,89,Medium Risk,Hyderabad,Gachibowli
+17.4427,78.459,Assault,2024-04-12,03:10,Friday,4,Transit,5,72,Medium Risk,Hyderabad,Begumpet
+17.3886,78.4394,Assault,2025-01-14,00:42,Tuesday,1,Transit,5,62,Medium Risk,Hyderabad,Mehdipatnam
+17.4365,78.3437,Assault,2025-02-21,03:22,Friday,2,Industrial,7,108,High Risk,Hyderabad,Gachibowli
+17.4267,78.4239,Theft,2024-10-07,09:16,Monday,10,Park,5,22,Medium Risk,Hyderabad,KBR National Park Area
+17.4171,78.4261,Theft,2025-02-24,16:17,Monday,2,Park,3,41,Low Risk,Hyderabad,KBR National Park Area
+17.3919,78.4362,Burglary,2025-01-29,21:29,Wednesday,1,Transit,6,135,High Risk,Hyderabad,Mehdipatnam
+17.4901,78.3536,Burglary,2024-08-19,02:15,Monday,8,Residential,6,90,Medium Risk,Hyderabad,Miyapur
+17.397,78.5588,Theft,2024-09-23,21:23,Monday,9,Industrial,4,45,Medium Risk,Hyderabad,Uppal
+17.4366,78.4127,Theft,2024-01-29,09:30,Monday,1,Residential,4,44,Medium Risk,Hyderabad,Jubilee Hills
+17.3983,78.4402,Robbery,2024-03-29,22:24,Friday,3,Transit,8,175,High Risk,Hyderabad,Mehdipatnam
+17.3907,78.4421,Fraud,2024-01-10,21:02,Wednesday,1,Industrial,6,91,Medium Risk,Hyderabad,Mehdipatnam
+17.3729,78.5286,Theft,2024-03-15,11:50,Friday,3,Commercial,4,108,Medium Risk,Hyderabad,Dilsukhnagar
+17.4464,78.4652,Robbery,2024-02-06,22:38,Tuesday,2,Transit,9,63,High Risk,Hyderabad,Begumpet
+17.4496,78.4658,Theft,2025-02-01,14:37,Saturday,2,Transit,10,90,High Risk,Hyderabad,Begumpet
+17.41,78.4341,Theft,2024-04-25,09:01,Thursday,4,Commercial,8,169,High Risk,Hyderabad,Banjara Hills
+17.4345,78.4937,Theft,2024-05-30,17:21,Thursday,5,Transit,9,110,High Risk,Hyderabad,Secunderabad Station
+17.4411,78.3804,Theft,2024-02-10,10:59,Saturday,2,Park,2,21,Low Risk,Hyderabad,Hitec City
+17.4474,78.3917,Theft,2024-08-03,10:50,Saturday,8,Commercial,7,130,High Risk,Hyderabad,Madhapur
+17.4418,78.4656,Robbery,2024-05-20,18:16,Monday,5,Commercial,10,119,High Risk,Hyderabad,Begumpet
+17.4438,78.4937,Theft,2024-12-28,20:38,Saturday,12,Transit,6,165,High Risk,Hyderabad,Secunderabad Station
+17.4274,78.414,Robbery,2024-01-13,02:00,Saturday,1,Park,4,72,Medium Risk,Hyderabad,KBR National Park Area
+17.4857,78.4042,Theft,2024-05-29,12:37,Wednesday,5,Industrial,5,89,Medium Risk,Hyderabad,Kukatpally
+17.4015,78.5583,Theft,2024-11-29,12:44,Friday,11,Industrial,7,134,High Risk,Hyderabad,Uppal
+17.4216,78.4189,Theft,2024-02-17,18:58,Saturday,2,Commercial,7,115,High Risk,Hyderabad,KBR National Park Area
+17.438,78.4971,Assault,2024-01-24,22:55,Wednesday,1,Transit,5,125,High Risk,Hyderabad,Secunderabad Station
+17.4383,78.4414,Assault,2025-02-19,20:25,Wednesday,2,Commercial,6,154,High Risk,Hyderabad,Ameerpet
+17.4987,78.3566,Burglary,2024-07-27,04:59,Saturday,7,Residential,3,62,Medium Risk,Hyderabad,Miyapur
+17.5027,78.3591,Theft,2024-08-06,15:07,Tuesday,8,Residential,3,88,Medium Risk,Hyderabad,Miyapur
+17.3627,78.529,Robbery,2024-10-28,18:45,Monday,10,Residential,5,42,Medium Risk,Hyderabad,Dilsukhnagar
+17.355,78.4784,Robbery,2025-01-22,02:43,Wednesday,1,Commercial,8,148,High Risk,Hyderabad,Charminar Old City
+17.4429,78.4497,Drug Offense,2024-11-23,09:17,Saturday,11,Commercial,7,151,High Risk,Hyderabad,Ameerpet
+17.4462,78.3525,Assault,2024-06-04,00:01,Tuesday,6,Industrial,4,129,High Risk,Hyderabad,Gachibowli
+17.3728,78.519,Burglary,2024-11-13,19:15,Wednesday,11,Commercial,8,157,High Risk,Hyderabad,Dilsukhnagar
+17.39,78.4398,Theft,2024-06-22,21:11,Saturday,6,Transit,8,142,High Risk,Hyderabad,Mehdipatnam
+17.3892,78.4357,Robbery,2025-01-07,02:56,Tuesday,1,Park,4,82,Medium Risk,Hyderabad,Mehdipatnam
+17.3664,78.5196,Theft,2024-11-03,12:16,Sunday,11,Commercial,8,134,High Risk,Hyderabad,Dilsukhnagar
+17.4448,78.4957,Robbery,2025-02-24,00:37,Monday,2,Park,6,50,Medium Risk,Hyderabad,Secunderabad Station
+17.4974,78.3495,Fraud,2024-10-05,17:38,Saturday,10,Commercial,9,175,High Risk,Hyderabad,Miyapur
+17.3873,78.4372,Vandalism,2024-10-28,09:07,Monday,10,Transit,9,189,High Risk,Hyderabad,Mehdipatnam
+17.4375,78.3471,Theft,2024-12-15,14:05,Sunday,12,Residential,3,40,Low Risk,Hyderabad,Gachibowli
+17.441,78.3824,Drug Offense,2024-03-13,10:37,Wednesday,3,Industrial,3,82,Medium Risk,Hyderabad,Hitec City
+17.4358,78.4928,Theft,2025-01-05,11:51,Sunday,1,Commercial,8,129,High Risk,Hyderabad,Secunderabad Station
+17.5018,78.3523,Theft,2025-01-02,14:02,Thursday,1,Residential,1,78,Low Risk,Hyderabad,Miyapur
+17.4821,78.4006,Theft,2024-01-25,19:52,Thursday,1,Residential,3,29,Low Risk,Hyderabad,Kukatpally
+17.3618,78.4773,Robbery,2024-01-02,00:19,Tuesday,1,Commercial,6,146,High Risk,Hyderabad,Charminar Old City
+17.4452,78.3943,Vandalism,2024-04-27,22:38,Saturday,4,Commercial,8,143,High Risk,Hyderabad,Madhapur
+17.3871,78.4472,Fraud,2024-11-04,10:25,Monday,11,Commercial,9,91,High Risk,Hyderabad,Mehdipatnam
+17.3875,78.4474,Theft,2025-02-16,16:46,Sunday,2,Commercial,10,102,High Risk,Hyderabad,Mehdipatnam
+17.4552,78.3905,Assault,2025-02-03,23:27,Monday,2,Park,5,90,High Risk,Hyderabad,Madhapur
+17.4384,78.4492,Vandalism,2024-11-24,14:14,Sunday,11,Commercial,5,200,High Risk,Hyderabad,Ameerpet
+17.4449,78.4547,Fraud,2025-02-12,12:56,Wednesday,2,Commercial,10,181,High Risk,Hyderabad,Ameerpet
+17.4379,78.407,Fraud,2024-10-13,13:58,Sunday,10,Residential,6,20,Medium Risk,Hyderabad,Jubilee Hills
+17.3625,78.5286,Drug Offense,2024-07-23,02:29,Tuesday,7,Commercial,9,81,High Risk,Hyderabad,Dilsukhnagar
+17.4451,78.3534,Assault,2024-12-12,18:20,Thursday,12,Industrial,8,64,High Risk,Hyderabad,Gachibowli
+17.434,78.5028,Assault,2024-01-08,00:09,Monday,1,Street,8,52,High Risk,Hyderabad,Secunderabad Station
+17.3642,78.479,Assault,2024-11-20,01:23,Wednesday,11,Transit,5,199,High Risk,Hyderabad,Charminar Old City
+17.501,78.3553,Vandalism,2024-08-19,05:45,Monday,8,Residential,4,76,Medium Risk,Hyderabad,Miyapur
+17.412,78.4292,Theft,2024-10-25,18:07,Friday,10,Commercial,10,117,High Risk,Hyderabad,Banjara Hills
+17.4992,78.3495,Fraud,2024-08-14,09:56,Wednesday,8,Residential,5,26,Medium Risk,Hyderabad,Miyapur
+17.363,78.4767,Robbery,2024-06-08,00:59,Saturday,6,Commercial,7,73,High Risk,Hyderabad,Charminar Old City
+17.3697,78.5261,Theft,2024-02-20,12:23,Tuesday,2,Street,4,132,Medium Risk,Hyderabad,Dilsukhnagar
+17.3742,78.5287,Theft,2024-03-20,09:57,Wednesday,3,Commercial,4,140,Medium Risk,Hyderabad,Dilsukhnagar
+17.4379,78.4615,Burglary,2025-01-27,21:32,Monday,1,Transit,9,167,High Risk,Hyderabad,Begumpet
+17.4218,78.4285,Theft,2024-03-17,18:49,Sunday,3,Residential,4,16,Low Risk,Hyderabad,Banjara Hills
+17.3671,78.4779,Burglary,2024-02-04,23:01,Sunday,2,Commercial,4,76,Medium Risk,Hyderabad,Charminar Old City
+17.424,78.4257,Assault,2024-12-28,03:27,Saturday,12,Park,3,22,Medium Risk,Hyderabad,KBR National Park Area
+17.3612,78.4679,Robbery,2024-12-30,18:49,Monday,12,Commercial,10,130,High Risk,Hyderabad,Charminar Old City
+17.4296,78.4191,Burglary,2024-11-17,04:21,Sunday,11,Park,2,85,Medium Risk,Hyderabad,KBR National Park Area
+17.4283,78.4157,Burglary,2024-06-22,21:03,Saturday,6,Park,3,88,Medium Risk,Hyderabad,KBR National Park Area
+17.4114,78.4393,Fraud,2024-12-06,15:08,Friday,12,Commercial,4,150,Medium Risk,Hyderabad,Banjara Hills
+17.4389,78.3475,Theft,2024-08-26,10:40,Monday,8,Commercial,8,70,Medium Risk,Hyderabad,Gachibowli
+17.4405,78.3821,Burglary,2024-12-26,01:31,Thursday,12,Park,4,26,Low Risk,Hyderabad,Hitec City
+17.4855,78.3937,Vandalism,2024-04-24,10:40,Wednesday,4,Residential,6,65,Medium Risk,Hyderabad,Kukatpally
+17.4191,78.4205,Theft,2024-04-21,17:39,Sunday,4,Park,4,16,Low Risk,Hyderabad,KBR National Park Area
+17.4534,78.392,Robbery,2024-09-19,02:22,Thursday,9,Commercial,6,112,High Risk,Hyderabad,Madhapur
+17.4437,78.3972,Burglary,2024-02-03,02:04,Saturday,2,Commercial,10,107,High Risk,Hyderabad,Madhapur
+17.4506,78.3864,Theft,2024-06-20,13:35,Thursday,6,Commercial,4,61,Medium Risk,Hyderabad,Madhapur
+17.4311,78.4239,Homicide,2024-12-27,06:39,Friday,12,Park,5,71,Medium Risk,Hyderabad,KBR National Park Area
+17.4372,78.5051,Theft,2024-03-22,16:56,Friday,3,Transit,5,168,High Risk,Hyderabad,Secunderabad Station
+17.3671,78.532,Assault,2024-04-01,04:11,Monday,4,Commercial,4,146,High Risk,Hyderabad,Dilsukhnagar
+17.4063,78.5605,Assault,2024-03-10,23:24,Sunday,3,Industrial,8,123,High Risk,Hyderabad,Uppal
+17.4376,78.3533,Theft,2024-07-30,10:05,Tuesday,7,Industrial,7,98,Medium Risk,Hyderabad,Gachibowli
+17.3592,78.4779,Assault,2024-12-16,23:29,Monday,12,Commercial,10,168,High Risk,Hyderabad,Charminar Old City
+17.3657,78.4708,Burglary,2024-02-24,22:52,Saturday,2,Residential,3,58,Low Risk,Hyderabad,Charminar Old City
+17.4809,78.393,Theft,2024-12-09,15:27,Monday,12,Street,4,86,Medium Risk,Hyderabad,Kukatpally
+17.4209,78.4239,Theft,2024-10-31,13:43,Thursday,10,Park,4,29,Low Risk,Hyderabad,KBR National Park Area
+17.3909,78.441,Vandalism,2025-01-17,22:19,Friday,1,Transit,6,73,Medium Risk,Hyderabad,Mehdipatnam
+17.3637,78.4704,Theft,2024-10-03,21:27,Thursday,10,Commercial,6,196,High Risk,Hyderabad,Charminar Old City
+17.4441,78.3698,Vandalism,2025-02-17,06:57,Monday,2,Industrial,4,74,Medium Risk,Hyderabad,Hitec City
+17.444,78.4667,Burglary,2025-02-08,01:18,Saturday,2,Transit,5,191,High Risk,Hyderabad,Begumpet
+17.4208,78.4384,Fraud,2024-02-21,14:42,Wednesday,2,Commercial,7,109,Medium Risk,Hyderabad,Banjara Hills
+17.4265,78.408,Burglary,2024-01-20,02:27,Saturday,1,Residential,2,48,Low Risk,Hyderabad,Jubilee Hills
+17.4326,78.4122,Robbery,2025-01-01,02:47,Wednesday,1,Park,5,76,High Risk,Hyderabad,Jubilee Hills
+17.4419,78.4494,Burglary,2024-12-28,18:20,Saturday,12,Commercial,5,101,Medium Risk,Hyderabad,Ameerpet
+17.4385,78.3744,Theft,2024-11-30,16:29,Saturday,11,Street,7,91,Medium Risk,Hyderabad,Hitec City
+17.4896,78.361,Drug Offense,2024-06-25,08:52,Tuesday,6,Residential,5,22,Medium Risk,Hyderabad,Miyapur
+17.4357,78.4039,Theft,2024-10-20,14:47,Sunday,10,Residential,1,18,Low Risk,Hyderabad,Jubilee Hills
+17.4456,78.3709,Burglary,2024-02-12,23:28,Monday,2,Street,6,115,Medium Risk,Hyderabad,Hitec City
+17.443,78.352,Robbery,2024-09-03,02:24,Tuesday,9,Industrial,4,94,Medium Risk,Hyderabad,Gachibowli
+17.4081,78.5595,Robbery,2025-01-09,23:53,Thursday,1,Industrial,5,92,High Risk,Hyderabad,Uppal
+17.3662,78.5305,Robbery,2024-10-24,01:44,Thursday,10,Commercial,10,87,High Risk,Hyderabad,Dilsukhnagar
+17.4888,78.3979,Fraud,2024-01-07,17:25,Sunday,1,Residential,1,58,Low Risk,Hyderabad,Kukatpally
+17.4383,78.4983,Theft,2024-03-18,19:37,Monday,3,Transit,5,138,Medium Risk,Hyderabad,Secunderabad Station
+17.4556,78.3938,Robbery,2024-10-17,23:58,Thursday,10,Commercial,5,194,High Risk,Hyderabad,Madhapur
+17.4438,78.4963,Vandalism,2024-03-16,04:24,Saturday,3,Park,4,33,Low Risk,Hyderabad,Secunderabad Station
+17.3939,78.4351,Theft,2024-01-09,13:22,Tuesday,1,Transit,8,81,Medium Risk,Hyderabad,Mehdipatnam
+17.5002,78.354,Fraud,2024-02-14,10:55,Wednesday,2,Residential,6,18,Medium Risk,Hyderabad,Miyapur
+17.4415,78.3497,Drug Offense,2024-03-05,20:45,Tuesday,3,Industrial,6,71,Medium Risk,Hyderabad,Gachibowli
+17.443,78.4459,Robbery,2024-01-08,02:06,Monday,1,Street,6,107,High Risk,Hyderabad,Ameerpet
+17.4781,78.394,Theft,2024-06-01,19:23,Saturday,6,Residential,3,22,Low Risk,Hyderabad,Kukatpally
+17.5012,78.3614,Robbery,2024-02-26,01:46,Monday,2,Residential,4,83,Medium Risk,Hyderabad,Miyapur
+17.4895,78.4038,Burglary,2024-10-03,22:24,Thursday,10,Transit,5,121,Medium Risk,Hyderabad,Kukatpally
+17.359,78.4719,Burglary,2024-08-19,03:53,Monday,8,Street,3,70,Medium Risk,Hyderabad,Charminar Old City
+17.4467,78.4631,Theft,2024-04-20,18:43,Saturday,4,Transit,10,160,High Risk,Hyderabad,Begumpet
+17.449,78.3886,Burglary,2024-06-14,18:54,Friday,6,Transit,4,87,Medium Risk,Hyderabad,Madhapur
+17.4314,78.4219,Drug Offense,2024-02-20,03:00,Tuesday,2,Park,6,25,Medium Risk,Hyderabad,KBR National Park Area
+17.4314,78.4247,Theft,2024-12-28,21:21,Saturday,12,Park,1,54,Low Risk,Hyderabad,KBR National Park Area
+17.4425,78.4616,Theft,2024-10-25,13:21,Friday,10,Transit,8,125,High Risk,Hyderabad,Begumpet
+17.3572,78.4735,Theft,2024-01-24,17:32,Wednesday,1,Commercial,4,71,Medium Risk,Hyderabad,Charminar Old City
+17.4904,78.356,Theft,2024-04-19,13:57,Friday,4,Residential,3,16,Low Risk,Hyderabad,Miyapur
+17.4084,78.5664,Assault,2024-11-01,22:35,Friday,11,Industrial,3,136,High Risk,Hyderabad,Uppal
+17.4206,78.4184,Theft,2024-05-20,19:40,Monday,5,Park,4,35,Low Risk,Hyderabad,KBR National Park Area
+17.3676,78.4767,Robbery,2024-10-07,04:41,Monday,10,Commercial,7,186,High Risk,Hyderabad,Charminar Old City
+17.4324,78.4135,Burglary,2024-03-29,23:09,Friday,3,Residential,4,39,Low Risk,Hyderabad,Jubilee Hills
+17.4402,78.3813,Robbery,2024-05-26,03:51,Sunday,5,Industrial,7,65,High Risk,Hyderabad,Hitec City
+17.4144,78.4352,Homicide,2025-02-15,08:19,Saturday,2,Commercial,8,196,High Risk,Hyderabad,Banjara Hills
+17.4374,78.4103,Theft,2024-11-06,17:20,Wednesday,11,Residential,1,60,Low Risk,Hyderabad,Jubilee Hills
+17.4248,78.4113,Theft,2024-03-18,14:44,Monday,3,Residential,1,45,Low Risk,Hyderabad,Jubilee Hills
+17.4275,78.4267,Assault,2024-05-06,01:50,Monday,5,Park,3,58,Medium Risk,Hyderabad,KBR National Park Area
+17.4376,78.503,Theft,2024-10-11,15:23,Friday,10,Transit,8,186,High Risk,Hyderabad,Secunderabad Station
+17.4862,78.3953,Burglary,2024-03-05,18:26,Tuesday,3,Residential,3,49,Low Risk,Hyderabad,Kukatpally
+17.4327,78.3443,Theft,2024-11-08,13:37,Friday,11,Residential,4,79,Medium Risk,Hyderabad,Gachibowli
+17.454,78.3963,Burglary,2025-02-09,04:43,Sunday,2,Park,3,23,Low Risk,Hyderabad,Madhapur
+17.3686,78.4715,Theft,2024-11-09,17:52,Saturday,11,Transit,10,167,High Risk,Hyderabad,Charminar Old City
+17.4532,78.3905,Theft,2024-02-27,09:47,Tuesday,2,Commercial,4,104,Medium Risk,Hyderabad,Madhapur
+17.4313,78.4161,Theft,2024-06-22,16:53,Saturday,6,Park,6,15,Medium Risk,Hyderabad,KBR National Park Area
+17.4267,78.4032,Theft,2024-06-17,15:51,Monday,6,Residential,2,84,Medium Risk,Hyderabad,Jubilee Hills
+17.363,78.4796,Assault,2024-03-21,03:23,Thursday,3,Commercial,4,149,High Risk,Hyderabad,Charminar Old City
+17.4361,78.3705,Theft,2025-01-23,13:47,Thursday,1,Industrial,8,56,Medium Risk,Hyderabad,Hitec City
+17.4421,78.3842,Assault,2024-05-05,19:19,Sunday,5,Industrial,7,79,High Risk,Hyderabad,Madhapur
+17.3578,78.4772,Robbery,2024-12-04,20:52,Wednesday,12,Commercial,9,94,High Risk,Hyderabad,Charminar Old City
+17.4371,78.4489,Theft,2024-11-06,10:35,Wednesday,11,Commercial,8,196,High Risk,Hyderabad,Ameerpet
+17.4092,78.5616,Burglary,2024-01-08,04:28,Monday,1,Residential,3,60,Medium Risk,Hyderabad,Uppal
+17.4401,78.4426,Theft,2024-05-25,18:28,Saturday,5,Commercial,10,161,High Risk,Hyderabad,Ameerpet
+17.4049,78.5666,Theft,2024-04-01,15:25,Monday,4,Street,5,123,Medium Risk,Hyderabad,Uppal
+17.4356,78.4069,Theft,2024-07-19,14:59,Friday,7,Residential,3,52,Low Risk,Hyderabad,Jubilee Hills
+17.4369,78.4457,Assault,2024-07-26,20:37,Friday,7,Commercial,10,191,High Risk,Hyderabad,Ameerpet
+17.3951,78.4477,Homicide,2025-01-30,11:27,Thursday,1,Transit,8,150,High Risk,Hyderabad,Mehdipatnam
+17.3975,78.5642,Burglary,2024-05-19,02:40,Sunday,5,Industrial,5,140,Medium Risk,Hyderabad,Uppal
+17.4447,78.4967,Assault,2024-12-30,01:34,Monday,12,Transit,10,130,High Risk,Hyderabad,Secunderabad Station
+17.3994,78.5582,Robbery,2025-01-18,04:48,Saturday,1,Industrial,8,73,High Risk,Hyderabad,Uppal
+17.4445,78.4646,Theft,2025-01-06,13:52,Monday,1,Transit,4,125,Medium Risk,Hyderabad,Begumpet
+17.3973,78.5636,Assault,2024-06-29,20:14,Saturday,6,Industrial,7,68,High Risk,Hyderabad,Uppal
+17.4371,78.4441,Fraud,2024-08-27,18:33,Tuesday,8,Commercial,7,144,High Risk,Hyderabad,Ameerpet
+17.3671,78.4717,Vandalism,2024-07-28,18:35,Sunday,7,Commercial,8,162,High Risk,Hyderabad,Charminar Old City
+17.3675,78.518,Theft,2025-02-21,12:41,Friday,2,Commercial,8,87,Medium Risk,Hyderabad,Dilsukhnagar
+17.3596,78.4747,Theft,2025-02-15,12:06,Saturday,2,Commercial,4,82,Medium Risk,Hyderabad,Charminar Old City
+17.3692,78.5219,Theft,2024-03-07,16:51,Thursday,3,Commercial,5,138,Medium Risk,Hyderabad,Dilsukhnagar
+17.4991,78.3605,Theft,2024-05-08,09:44,Wednesday,5,Residential,2,45,Low Risk,Hyderabad,Miyapur
+17.4386,78.4454,Vandalism,2024-09-27,10:39,Friday,9,Street,3,47,Low Risk,Hyderabad,Ameerpet
+17.4229,78.4268,Robbery,2024-05-10,20:48,Friday,5,Park,6,61,High Risk,Hyderabad,KBR National Park Area
+17.3678,78.4772,Theft,2024-05-23,10:55,Thursday,5,Park,4,53,Medium Risk,Hyderabad,Charminar Old City
+17.3655,78.4752,Burglary,2024-03-31,02:38,Sunday,3,Transit,6,149,High Risk,Hyderabad,Charminar Old City
+17.4279,78.416,Drug Offense,2024-03-20,01:37,Wednesday,3,Transit,9,96,High Risk,Hyderabad,KBR National Park Area
+17.4452,78.3811,Theft,2025-01-15,12:48,Wednesday,1,Industrial,6,119,Medium Risk,Hyderabad,Hitec City
+17.446,78.3515,Homicide,2024-11-03,23:34,Sunday,11,Industrial,8,54,High Risk,Hyderabad,Gachibowli
+17.3947,78.5645,Burglary,2024-11-08,02:12,Friday,11,Commercial,4,118,Medium Risk,Hyderabad,Uppal
+17.442,78.3468,Theft,2025-01-22,11:01,Wednesday,1,Industrial,3,78,Medium Risk,Hyderabad,Gachibowli
+17.4994,78.3542,Theft,2025-01-21,19:01,Tuesday,1,Residential,2,40,Low Risk,Hyderabad,Miyapur
+17.3722,78.5223,Robbery,2024-09-22,02:40,Sunday,9,Commercial,7,144,High Risk,Hyderabad,Dilsukhnagar
+17.4364,78.3753,Assault,2024-07-15,00:01,Monday,7,Industrial,8,102,High Risk,Hyderabad,Hitec City
+17.3956,78.4353,Robbery,2024-02-18,23:24,Sunday,2,Transit,7,77,High Risk,Hyderabad,Mehdipatnam
+17.4346,78.4449,Robbery,2024-09-23,01:22,Monday,9,Commercial,5,183,High Risk,Hyderabad,Ameerpet
+17.434,78.4431,Theft,2024-11-25,20:51,Monday,11,Commercial,5,199,High Risk,Hyderabad,Ameerpet
+17.4161,78.4311,Assault,2024-02-10,20:03,Saturday,2,Industrial,8,73,High Risk,Hyderabad,Banjara Hills
+17.4435,78.3797,Robbery,2024-07-06,19:37,Saturday,7,Street,5,73,Medium Risk,Hyderabad,Hitec City
+17.3842,78.4347,Burglary,2024-09-13,04:54,Friday,9,Industrial,3,77,Medium Risk,Hyderabad,Mehdipatnam
+17.4297,78.4038,Theft,2024-08-06,19:01,Tuesday,8,Street,7,61,Medium Risk,Hyderabad,Jubilee Hills
+17.421,78.416,Assault,2024-11-27,18:11,Wednesday,11,Park,2,43,Medium Risk,Hyderabad,KBR National Park Area
+17.4903,78.3951,Assault,2024-09-17,03:03,Tuesday,9,Residential,6,81,High Risk,Hyderabad,Kukatpally
+17.4554,78.3957,Theft,2024-01-30,19:40,Tuesday,1,Commercial,7,171,High Risk,Hyderabad,Madhapur
+17.4414,78.3942,Theft,2024-09-19,17:16,Thursday,9,Commercial,4,139,Medium Risk,Hyderabad,Madhapur
+17.4194,78.4221,Assault,2024-12-31,01:09,Tuesday,12,Park,6,15,Medium Risk,Hyderabad,KBR National Park Area
+17.4826,78.4038,Theft,2024-01-20,09:31,Saturday,1,Residential,4,88,Medium Risk,Hyderabad,Kukatpally
+17.4216,78.4276,Drug Offense,2024-12-27,16:44,Friday,12,Commercial,9,98,High Risk,Hyderabad,Banjara Hills
+17.4297,78.4,Robbery,2025-02-16,22:17,Sunday,2,Residential,1,65,Medium Risk,Hyderabad,Jubilee Hills
+17.4377,78.4622,Robbery,2024-11-18,03:01,Monday,11,Residential,6,28,Medium Risk,Hyderabad,Begumpet
+17.397,78.4332,Theft,2024-03-10,12:54,Sunday,3,Transit,4,183,High Risk,Hyderabad,Mehdipatnam
+17.4815,78.4022,Homicide,2024-07-24,15:01,Wednesday,7,Residential,2,37,Medium Risk,Hyderabad,Kukatpally
+17.3686,78.4689,Robbery,2024-10-11,01:59,Friday,10,Commercial,6,142,High Risk,Hyderabad,Charminar Old City
+17.4826,78.3948,Theft,2024-09-25,16:00,Wednesday,9,Residential,3,58,Low Risk,Hyderabad,Kukatpally
+17.4406,78.4658,Assault,2024-01-24,23:59,Wednesday,1,Park,2,56,Medium Risk,Hyderabad,Begumpet
+17.3638,78.4818,Burglary,2024-07-02,20:33,Tuesday,7,Commercial,4,151,Medium Risk,Hyderabad,Charminar Old City
+17.4164,78.4387,Theft,2024-03-26,10:57,Tuesday,3,Commercial,6,67,Medium Risk,Hyderabad,Banjara Hills
+17.3857,78.4415,Theft,2025-01-30,15:37,Thursday,1,Transit,7,174,High Risk,Hyderabad,Mehdipatnam
+17.4358,78.4416,Assault,2024-06-20,18:07,Thursday,6,Commercial,7,181,High Risk,Hyderabad,Ameerpet
+17.3761,78.527,Theft,2024-05-09,13:53,Thursday,5,Transit,9,143,High Risk,Hyderabad,Dilsukhnagar
+17.4502,78.3742,Assault,2024-09-28,04:21,Saturday,9,Residential,4,90,Medium Risk,Hyderabad,Hitec City
+17.4296,78.4228,Theft,2024-02-10,19:43,Saturday,2,Park,2,50,Low Risk,Hyderabad,KBR National Park Area
+17.4365,78.4437,Robbery,2024-10-15,21:13,Tuesday,10,Commercial,5,60,Medium Risk,Hyderabad,Ameerpet
+17.4317,78.4543,Theft,2024-05-04,18:17,Saturday,5,Industrial,7,125,High Risk,Hyderabad,Ameerpet
+17.4151,78.4325,Theft,2024-10-23,09:39,Wednesday,10,Commercial,9,188,High Risk,Hyderabad,Banjara Hills
+17.4413,78.4689,Theft,2024-07-31,10:03,Wednesday,7,Transit,6,60,Medium Risk,Hyderabad,Begumpet
+17.4101,78.4408,Theft,2024-10-10,12:01,Thursday,10,Commercial,6,130,High Risk,Hyderabad,Banjara Hills
+17.3579,78.4698,Burglary,2024-01-10,02:04,Wednesday,1,Park,2,86,Medium Risk,Hyderabad,Charminar Old City
+17.4874,78.404,Assault,2024-02-13,00:57,Tuesday,2,Residential,6,84,High Risk,Hyderabad,Kukatpally
+17.4097,78.4328,Robbery,2024-01-21,04:13,Sunday,1,Commercial,10,76,High Risk,Hyderabad,Banjara Hills
+17.3729,78.5277,Drug Offense,2024-04-20,12:28,Saturday,4,Commercial,9,188,High Risk,Hyderabad,Dilsukhnagar
+17.45,78.4731,Theft,2024-06-04,19:07,Tuesday,6,Transit,9,113,High Risk,Hyderabad,Begumpet
+17.4894,78.4033,Robbery,2024-09-08,20:17,Sunday,9,Residential,2,87,Medium Risk,Hyderabad,Kukatpally
+17.4328,78.4,Assault,2024-11-05,18:30,Tuesday,11,Residential,4,66,Medium Risk,Hyderabad,Jubilee Hills
+17.4848,78.4023,Assault,2024-05-13,03:37,Monday,5,Residential,2,65,Medium Risk,Hyderabad,Kukatpally
+17.3968,78.5532,Robbery,2025-01-16,20:32,Thursday,1,Residential,6,53,Medium Risk,Hyderabad,Uppal
+17.4341,78.4932,Fraud,2024-08-26,16:11,Monday,8,Transit,7,180,High Risk,Hyderabad,Secunderabad Station
+17.4859,78.4016,Fraud,2025-01-06,21:17,Monday,1,Residential,6,43,Medium Risk,Hyderabad,Kukatpally
+17.435,78.4063,Theft,2024-06-01,20:56,Saturday,6,Residential,4,81,Medium Risk,Hyderabad,Jubilee Hills
+17.4091,78.4331,Theft,2024-03-15,15:33,Friday,3,Commercial,10,179,High Risk,Hyderabad,Banjara Hills
+17.3969,78.5529,Theft,2025-01-22,10:19,Wednesday,1,Industrial,6,108,Medium Risk,Hyderabad,Uppal
+17.4093,78.5594,Burglary,2024-08-03,23:06,Saturday,8,Industrial,4,116,Medium Risk,Hyderabad,Uppal
+17.4844,78.3935,Drug Offense,2024-02-10,03:33,Saturday,2,Residential,1,73,Low Risk,Hyderabad,Kukatpally
+17.3681,78.4702,Burglary,2024-10-16,04:15,Wednesday,10,Residential,3,68,Medium Risk,Hyderabad,Charminar Old City
+17.4376,78.5019,Theft,2024-04-17,21:45,Wednesday,4,Transit,10,159,High Risk,Hyderabad,Secunderabad Station
+17.4516,78.47,Robbery,2024-04-05,20:44,Friday,4,Transit,7,66,High Risk,Hyderabad,Begumpet
+17.4355,78.3558,Vandalism,2024-05-28,07:30,Tuesday,5,Industrial,4,93,Medium Risk,Hyderabad,Gachibowli
+17.3646,78.5185,Robbery,2024-02-16,18:58,Friday,2,Commercial,5,194,High Risk,Hyderabad,Dilsukhnagar
+17.3975,78.4429,Theft,2024-05-29,10:07,Wednesday,5,Transit,8,169,High Risk,Hyderabad,Mehdipatnam
+17.4916,78.3487,Assault,2024-05-27,04:49,Monday,5,Transit,9,110,High Risk,Hyderabad,Miyapur
+17.4153,78.4379,Theft,2024-04-01,09:51,Monday,4,Commercial,5,104,Medium Risk,Hyderabad,Banjara Hills
+17.4931,78.3533,Burglary,2024-02-20,01:31,Tuesday,2,Commercial,8,181,High Risk,Hyderabad,Miyapur
+17.4304,78.4068,Theft,2024-05-05,21:53,Sunday,5,Residential,1,90,Low Risk,Hyderabad,Jubilee Hills
+17.3956,78.4418,Vandalism,2024-07-06,02:06,Saturday,7,Transit,9,98,High Risk,Hyderabad,Mehdipatnam
+17.4248,78.4163,Assault,2024-10-27,02:36,Sunday,10,Park,2,22,Medium Risk,Hyderabad,KBR National Park Area
+17.3689,78.4805,Theft,2024-03-02,13:24,Saturday,3,Commercial,4,126,Medium Risk,Hyderabad,Charminar Old City
+17.4394,78.4703,Drug Offense,2024-03-06,01:43,Wednesday,3,Street,8,136,High Risk,Hyderabad,Begumpet
+17.4024,78.557,Robbery,2024-02-05,23:09,Monday,2,Transit,10,71,High Risk,Hyderabad,Uppal
+17.4433,78.3847,Theft,2024-03-06,10:34,Wednesday,3,Street,4,44,Medium Risk,Hyderabad,Madhapur
+17.4413,78.3841,Theft,2024-10-05,11:32,Saturday,10,Commercial,5,108,Medium Risk,Hyderabad,Madhapur
+17.4265,78.4019,Burglary,2024-05-24,22:38,Friday,5,Residential,4,63,Medium Risk,Hyderabad,Jubilee Hills
+17.3672,78.4713,Theft,2024-04-12,18:52,Friday,4,Transit,7,141,High Risk,Hyderabad,Charminar Old City
+17.4439,78.3833,Theft,2024-12-31,09:02,Tuesday,12,Industrial,5,59,Medium Risk,Hyderabad,Hitec City
+17.4785,78.4006,Assault,2024-06-27,04:59,Thursday,6,Park,5,60,Medium Risk,Hyderabad,Kukatpally
+17.3639,78.48,Theft,2024-04-11,18:55,Thursday,4,Commercial,10,101,High Risk,Hyderabad,Charminar Old City
+17.4362,78.3433,Theft,2024-04-10,18:52,Wednesday,4,Industrial,7,136,High Risk,Hyderabad,Gachibowli
+17.4519,78.3926,Theft,2024-01-21,11:03,Sunday,1,Residential,6,83,Medium Risk,Hyderabad,Madhapur
+17.4427,78.3544,Burglary,2024-01-20,23:38,Saturday,1,Industrial,3,123,Medium Risk,Hyderabad,Gachibowli
+17.4355,78.448,Theft,2024-02-04,12:29,Sunday,2,Commercial,4,143,Medium Risk,Hyderabad,Ameerpet
+17.4276,78.4228,Burglary,2024-04-19,23:13,Friday,4,Park,2,36,Low Risk,Hyderabad,KBR National Park Area
+17.4273,78.4195,Robbery,2024-05-06,23:08,Monday,5,Park,2,20,Medium Risk,Hyderabad,KBR National Park Area
+17.4881,78.4004,Vandalism,2024-01-23,13:53,Tuesday,1,Residential,1,57,Low Risk,Hyderabad,Kukatpally
+17.4266,78.426,Robbery,2024-07-24,21:08,Wednesday,7,Park,1,53,Medium Risk,Hyderabad,KBR National Park Area
+17.4341,78.5002,Assault,2024-07-18,20:59,Thursday,7,Transit,9,103,High Risk,Hyderabad,Secunderabad Station
+17.357,78.4751,Theft,2024-02-08,21:48,Thursday,2,Commercial,7,67,Medium Risk,Hyderabad,Charminar Old City
+17.4245,78.4052,Assault,2024-05-31,04:34,Friday,5,Street,8,134,High Risk,Hyderabad,Jubilee Hills
+17.3951,78.5598,Robbery,2024-05-30,22:46,Thursday,5,Industrial,7,52,High Risk,Hyderabad,Uppal
+17.4498,78.3864,Vandalism,2024-11-10,06:13,Sunday,11,Commercial,8,128,High Risk,Hyderabad,Madhapur
+17.4822,78.4044,Theft,2025-02-02,10:34,Sunday,2,Residential,2,44,Low Risk,Hyderabad,Kukatpally
+17.4448,78.3901,Assault,2024-03-13,04:52,Wednesday,3,Commercial,9,178,High Risk,Hyderabad,Madhapur
+17.4084,78.5531,Theft,2024-08-28,13:15,Wednesday,8,Industrial,4,125,Medium Risk,Hyderabad,Uppal
+17.4028,78.5658,Theft,2024-03-03,17:40,Sunday,3,Industrial,5,76,Medium Risk,Hyderabad,Uppal
+17.4329,78.5051,Theft,2024-09-18,17:23,Wednesday,9,Park,4,37,Low Risk,Hyderabad,Secunderabad Station
+17.4435,78.4681,Assault,2024-01-03,21:44,Wednesday,1,Industrial,5,69,Medium Risk,Hyderabad,Begumpet
+17.3577,78.4772,Fraud,2025-01-21,21:43,Tuesday,1,Commercial,7,87,Medium Risk,Hyderabad,Charminar Old City
+17.4393,78.4455,Theft,2024-06-17,11:58,Monday,6,Commercial,7,138,High Risk,Hyderabad,Ameerpet
+17.362,78.5254,Assault,2024-05-08,04:42,Wednesday,5,Commercial,8,111,High Risk,Hyderabad,Dilsukhnagar
+17.4436,78.4722,Assault,2024-03-01,19:03,Friday,3,Transit,4,105,High Risk,Hyderabad,Begumpet
+17.4371,78.3435,Theft,2024-04-17,13:01,Wednesday,4,Industrial,3,131,Medium Risk,Hyderabad,Gachibowli
+17.3594,78.4673,Theft,2025-01-02,16:24,Thursday,1,Commercial,8,146,High Risk,Hyderabad,Charminar Old City
+17.3558,78.4748,Burglary,2024-02-22,23:10,Thursday,2,Commercial,9,126,High Risk,Hyderabad,Charminar Old City
+17.4016,78.5528,Theft,2024-05-02,16:49,Thursday,5,Industrial,3,68,Medium Risk,Hyderabad,Uppal
+17.4307,78.4178,Theft,2024-08-08,18:31,Thursday,8,Industrial,4,60,Medium Risk,Hyderabad,KBR National Park Area
+17.4435,78.4691,Theft,2024-09-30,17:53,Monday,9,Park,5,26,Medium Risk,Hyderabad,Begumpet
+17.4333,78.4984,Theft,2024-11-17,13:05,Sunday,11,Commercial,8,161,High Risk,Hyderabad,Secunderabad Station
+17.4509,78.469,Theft,2024-01-31,14:15,Wednesday,1,Transit,7,153,High Risk,Hyderabad,Begumpet
+17.4441,78.4911,Theft,2024-03-13,19:05,Wednesday,3,Transit,5,104,Medium Risk,Hyderabad,Secunderabad Station
+17.4369,78.3466,Theft,2024-12-07,12:58,Saturday,12,Transit,7,96,Medium Risk,Hyderabad,Gachibowli
+17.4994,78.348,Burglary,2024-10-06,04:34,Sunday,10,Residential,4,68,Medium Risk,Hyderabad,Miyapur
+17.4916,78.3968,Burglary,2025-01-29,18:24,Wednesday,1,Residential,3,41,Low Risk,Hyderabad,Kukatpally
+17.4468,78.3549,Robbery,2024-09-18,23:48,Wednesday,9,Industrial,5,60,Medium Risk,Hyderabad,Gachibowli
+17.3669,78.528,Theft,2024-07-14,16:14,Sunday,7,Commercial,6,130,High Risk,Hyderabad,Dilsukhnagar
+17.4458,78.3889,Vandalism,2024-08-12,21:53,Monday,8,Commercial,10,83,High Risk,Hyderabad,Madhapur
+17.4392,78.4059,Theft,2024-06-28,18:39,Friday,6,Transit,7,89,Medium Risk,Hyderabad,Jubilee Hills
+17.4395,78.4503,Robbery,2024-01-21,01:49,Sunday,1,Commercial,4,172,High Risk,Hyderabad,Ameerpet
+17.4394,78.4554,Theft,2025-02-03,18:25,Monday,2,Commercial,7,108,Medium Risk,Hyderabad,Ameerpet
+17.4469,78.502,Assault,2024-09-29,19:33,Sunday,9,Transit,10,83,High Risk,Hyderabad,Secunderabad Station
+17.3659,78.4776,Assault,2024-06-21,23:59,Friday,6,Commercial,9,86,High Risk,Hyderabad,Charminar Old City
+17.4453,78.3953,Robbery,2024-01-07,22:24,Sunday,1,Residential,2,88,Medium Risk,Hyderabad,Madhapur
+17.4321,78.4481,Theft,2024-07-11,14:16,Thursday,7,Commercial,7,143,High Risk,Hyderabad,Ameerpet
+17.3656,78.5287,Theft,2025-02-24,12:53,Monday,2,Commercial,4,78,Medium Risk,Hyderabad,Dilsukhnagar
+17.4459,78.345,Vandalism,2024-09-27,11:01,Friday,9,Park,3,45,Low Risk,Hyderabad,Gachibowli
+17.4443,78.3806,Theft,2024-07-17,16:17,Wednesday,7,Industrial,6,124,Medium Risk,Hyderabad,Hitec City
+17.4483,78.3849,Assault,2024-08-20,18:02,Tuesday,8,Commercial,5,61,Medium Risk,Hyderabad,Madhapur
+17.4358,78.3423,Theft,2024-09-11,10:09,Wednesday,9,Commercial,8,75,Medium Risk,Hyderabad,Gachibowli
+17.4391,78.3442,Assault,2024-06-24,01:00,Monday,6,Industrial,7,61,High Risk,Hyderabad,Gachibowli
+17.4138,78.436,Burglary,2024-06-20,02:18,Thursday,6,Commercial,9,100,High Risk,Hyderabad,Banjara Hills
+17.4015,78.5549,Theft,2024-06-12,19:18,Wednesday,6,Street,6,74,Medium Risk,Hyderabad,Uppal
+17.4474,78.4602,Robbery,2024-10-11,04:07,Friday,10,Park,5,48,Medium Risk,Hyderabad,Begumpet
+17.4494,78.4675,Robbery,2024-07-05,23:15,Friday,7,Park,3,68,Medium Risk,Hyderabad,Begumpet
+17.4449,78.3935,Vandalism,2024-09-08,15:42,Sunday,9,Commercial,6,171,High Risk,Hyderabad,Madhapur
+17.3889,78.436,Fraud,2024-10-16,19:34,Wednesday,10,Transit,8,117,High Risk,Hyderabad,Mehdipatnam
+17.4833,78.4001,Theft,2024-07-27,12:12,Saturday,7,Residential,1,37,Low Risk,Hyderabad,Kukatpally
+17.4434,78.3772,Theft,2024-02-09,19:35,Friday,2,Transit,5,155,High Risk,Hyderabad,Hitec City
+17.4832,78.3948,Drug Offense,2024-10-07,03:20,Monday,10,Residential,6,18,Medium Risk,Hyderabad,Kukatpally
+17.4388,78.4034,Robbery,2024-04-05,03:15,Friday,4,Transit,6,98,High Risk,Hyderabad,Jubilee Hills
+17.4333,78.4944,Robbery,2024-07-13,01:11,Saturday,7,Transit,8,176,High Risk,Hyderabad,Secunderabad Station
+17.4459,78.3773,Theft,2024-11-07,16:35,Thursday,11,Industrial,3,44,Low Risk,Hyderabad,Hitec City
+17.372,78.5202,Theft,2024-01-18,15:10,Thursday,1,Commercial,8,77,Medium Risk,Hyderabad,Dilsukhnagar
+17.4315,78.4244,Theft,2024-03-18,20:17,Monday,3,Park,3,79,Medium Risk,Hyderabad,KBR National Park Area
+17.441,78.3527,Theft,2025-02-09,15:51,Sunday,2,Industrial,6,59,Medium Risk,Hyderabad,Gachibowli
+17.4223,78.4422,Theft,2024-10-06,14:33,Sunday,10,Commercial,7,78,Medium Risk,Hyderabad,Banjara Hills
+17.3931,78.4414,Burglary,2024-04-22,03:59,Monday,4,Transit,5,128,Medium Risk,Hyderabad,Mehdipatnam
+17.4386,78.4645,Robbery,2024-07-26,22:06,Friday,7,Commercial,4,178,High Risk,Hyderabad,Begumpet
+17.4781,78.4001,Theft,2024-07-31,13:27,Wednesday,7,Transit,4,191,High Risk,Hyderabad,Kukatpally
+17.4252,78.4076,Theft,2024-10-29,15:14,Tuesday,10,Residential,3,49,Low Risk,Hyderabad,Jubilee Hills
+17.4185,78.4398,Theft,2024-07-09,14:45,Tuesday,7,Commercial,4,97,Medium Risk,Hyderabad,Banjara Hills
+17.4817,78.394,Assault,2024-10-17,03:50,Thursday,10,Street,3,115,High Risk,Hyderabad,Kukatpally
+17.4466,78.4618,Theft,2024-07-06,09:36,Saturday,7,Transit,10,66,High Risk,Hyderabad,Begumpet
+17.4316,78.4083,Assault,2024-05-31,02:54,Friday,5,Street,8,112,High Risk,Hyderabad,Jubilee Hills
+17.4974,78.3538,Drug Offense,2024-08-14,09:07,Wednesday,8,Residential,5,34,Medium Risk,Hyderabad,Miyapur
+17.4451,78.4609,Burglary,2024-06-11,02:11,Tuesday,6,Transit,4,77,Medium Risk,Hyderabad,Begumpet
+17.4388,78.4044,Theft,2024-02-13,19:51,Tuesday,2,Residential,2,22,Low Risk,Hyderabad,Jubilee Hills
+17.4426,78.3975,Burglary,2024-10-02,02:32,Wednesday,10,Commercial,7,161,High Risk,Hyderabad,Madhapur
+17.4156,78.4286,Theft,2024-09-28,21:42,Saturday,9,Commercial,7,75,Medium Risk,Hyderabad,Banjara Hills
+17.4085,78.4335,Assault,2025-01-28,18:02,Tuesday,1,Commercial,5,99,High Risk,Hyderabad,Banjara Hills
+17.4401,78.4428,Drug Offense,2025-01-31,23:28,Friday,1,Commercial,8,138,High Risk,Hyderabad,Ameerpet
+17.4448,78.3794,Theft,2024-10-29,21:00,Tuesday,10,Industrial,6,79,Medium Risk,Hyderabad,Hitec City
+17.4385,78.4449,Burglary,2024-06-23,23:41,Sunday,6,Commercial,8,132,High Risk,Hyderabad,Ameerpet
+17.4495,78.3835,Assault,2024-09-13,22:08,Friday,9,Industrial,4,102,High Risk,Hyderabad,Hitec City
+17.4348,78.4146,Fraud,2024-06-22,12:17,Saturday,6,Commercial,9,173,High Risk,Hyderabad,Jubilee Hills
+17.4186,78.4408,Burglary,2024-07-03,21:48,Wednesday,7,Commercial,9,190,High Risk,Hyderabad,Banjara Hills
+17.4308,78.4483,Theft,2024-02-22,21:48,Thursday,2,Commercial,7,178,High Risk,Hyderabad,Ameerpet
+17.4372,78.401,Burglary,2025-01-02,02:22,Thursday,1,Residential,3,29,Low Risk,Hyderabad,Jubilee Hills
+17.4111,78.4283,Theft,2024-10-27,20:29,Sunday,10,Commercial,7,188,High Risk,Hyderabad,Banjara Hills
+17.4372,78.4108,Theft,2024-05-16,18:11,Thursday,5,Residential,3,25,Low Risk,Hyderabad,Jubilee Hills
+17.4113,78.438,Assault,2024-03-01,19:49,Friday,3,Commercial,7,137,High Risk,Hyderabad,Banjara Hills
+17.3542,78.4714,Burglary,2024-04-26,18:52,Friday,4,Industrial,8,99,High Risk,Hyderabad,Charminar Old City
+17.4126,78.4337,Theft,2024-12-18,13:44,Wednesday,12,Commercial,5,90,Medium Risk,Hyderabad,Banjara Hills
+17.385,78.4454,Theft,2025-02-22,18:40,Saturday,2,Transit,10,129,High Risk,Hyderabad,Mehdipatnam
+17.4479,78.4604,Assault,2025-01-31,23:03,Friday,1,Transit,5,112,High Risk,Hyderabad,Begumpet
+17.4443,78.4934,Theft,2024-04-18,09:45,Thursday,4,Transit,9,100,High Risk,Hyderabad,Secunderabad Station
+17.435,78.5033,Assault,2024-08-27,03:40,Tuesday,8,Transit,7,108,High Risk,Hyderabad,Secunderabad Station
+17.3668,78.5228,Burglary,2024-02-04,01:25,Sunday,2,Transit,9,124,High Risk,Hyderabad,Dilsukhnagar
+17.4415,78.347,Vandalism,2024-08-22,20:58,Thursday,8,Industrial,8,40,Medium Risk,Hyderabad,Gachibowli
+17.4899,78.3931,Burglary,2024-05-17,19:58,Friday,5,Residential,5,70,Medium Risk,Hyderabad,Kukatpally
+17.4386,78.494,Robbery,2024-02-17,19:45,Saturday,2,Park,6,66,High Risk,Hyderabad,Secunderabad Station
+17.4471,78.4979,Theft,2024-04-19,16:10,Friday,4,Transit,9,124,High Risk,Hyderabad,Secunderabad Station
+17.4349,78.501,Burglary,2024-05-31,22:41,Friday,5,Transit,6,86,Medium Risk,Hyderabad,Secunderabad Station
+17.4109,78.4415,Drug Offense,2024-05-30,10:29,Thursday,5,Transit,5,99,Medium Risk,Hyderabad,Banjara Hills
+17.4346,78.4949,Theft,2024-07-22,13:20,Monday,7,Transit,6,125,Medium Risk,Hyderabad,Secunderabad Station
+17.4193,78.4144,Theft,2024-01-22,20:13,Monday,1,Park,1,54,Low Risk,Hyderabad,KBR National Park Area
+17.3982,78.4361,Assault,2025-02-12,01:40,Wednesday,2,Transit,7,72,High Risk,Hyderabad,Mehdipatnam
+17.4916,78.3555,Theft,2024-04-09,15:25,Tuesday,4,Residential,2,21,Low Risk,Hyderabad,Miyapur
+17.3661,78.478,Robbery,2024-01-10,22:40,Wednesday,1,Industrial,5,87,High Risk,Hyderabad,Charminar Old City
+17.44,78.4733,Theft,2024-07-07,14:16,Sunday,7,Transit,8,106,High Risk,Hyderabad,Begumpet
+17.4365,78.492,Robbery,2025-02-09,00:56,Sunday,2,Transit,5,190,High Risk,Hyderabad,Secunderabad Station
+17.4459,78.3448,Theft,2024-07-15,14:39,Monday,7,Industrial,6,119,Medium Risk,Hyderabad,Gachibowli
+17.3953,78.4356,Fraud,2024-10-12,21:48,Saturday,10,Street,5,68,Medium Risk,Hyderabad,Mehdipatnam
+17.4424,78.3496,Theft,2024-11-08,15:19,Friday,11,Industrial,5,61,Medium Risk,Hyderabad,Gachibowli
+17.4916,78.3937,Vandalism,2024-04-17,03:15,Wednesday,4,Residential,1,21,Low Risk,Hyderabad,Kukatpally
+17.4434,78.3417,Theft,2024-11-16,20:21,Saturday,11,Industrial,4,89,Medium Risk,Hyderabad,Gachibowli
+17.3619,78.5303,Vandalism,2024-08-24,14:34,Saturday,8,Commercial,6,184,High Risk,Hyderabad,Dilsukhnagar
+17.4471,78.3428,Drug Offense,2025-01-31,17:52,Friday,1,Industrial,8,62,Medium Risk,Hyderabad,Gachibowli
+17.4389,78.3421,Theft,2025-02-11,10:13,Tuesday,2,Industrial,8,67,Medium Risk,Hyderabad,Gachibowli
+17.3902,78.4396,Theft,2024-06-18,10:35,Tuesday,6,Transit,6,154,High Risk,Hyderabad,Mehdipatnam
+17.3923,78.4469,Theft,2024-11-25,09:06,Monday,11,Transit,7,82,Medium Risk,Hyderabad,Mehdipatnam
+17.4896,78.399,Burglary,2024-10-06,02:20,Sunday,10,Residential,6,48,Medium Risk,Hyderabad,Kukatpally
+17.4422,78.352,Vandalism,2024-12-12,01:35,Thursday,12,Industrial,8,82,Medium Risk,Hyderabad,Gachibowli
+17.4505,78.3728,Assault,2024-03-15,03:00,Friday,3,Industrial,6,139,High Risk,Hyderabad,Hitec City
+17.4431,78.3774,Theft,2024-12-21,10:30,Saturday,12,Industrial,4,109,Medium Risk,Hyderabad,Hitec City
+17.4992,78.3503,Fraud,2024-01-27,14:28,Saturday,1,Residential,4,64,Medium Risk,Hyderabad,Miyapur
+17.4356,78.451,Burglary,2024-01-11,01:13,Thursday,1,Transit,5,186,High Risk,Hyderabad,Ameerpet
+17.3713,78.5216,Assault,2024-08-01,22:39,Thursday,8,Commercial,6,62,High Risk,Hyderabad,Dilsukhnagar
+17.4002,78.5541,Theft,2024-06-24,09:26,Monday,6,Industrial,6,107,Medium Risk,Hyderabad,Uppal
+17.4087,78.5562,Fraud,2024-12-27,19:37,Friday,12,Industrial,7,97,Medium Risk,Hyderabad,Uppal
+17.4412,78.3938,Assault,2024-05-29,20:37,Wednesday,5,Transit,6,179,High Risk,Hyderabad,Madhapur
+17.4321,78.4103,Burglary,2024-07-01,02:52,Monday,7,Residential,1,32,Low Risk,Hyderabad,Jubilee Hills
+17.4818,78.3956,Drug Offense,2024-04-09,05:41,Tuesday,4,Residential,3,21,Low Risk,Hyderabad,Kukatpally
+17.4443,78.4614,Robbery,2024-05-19,19:23,Sunday,5,Transit,5,140,High Risk,Hyderabad,Begumpet
+17.4419,78.4529,Assault,2024-06-07,03:20,Friday,6,Commercial,7,189,High Risk,Hyderabad,Ameerpet
+17.4389,78.373,Robbery,2024-06-03,00:37,Monday,6,Commercial,8,182,High Risk,Hyderabad,Hitec City
+17.4393,78.4545,Assault,2024-07-15,02:45,Monday,7,Commercial,7,77,High Risk,Hyderabad,Ameerpet
+17.4424,78.3975,Assault,2025-01-26,19:13,Sunday,1,Street,8,48,High Risk,Hyderabad,Madhapur
+17.4351,78.4555,Theft,2025-01-21,13:03,Tuesday,1,Commercial,10,116,High Risk,Hyderabad,Ameerpet
+17.4384,78.3762,Theft,2024-08-28,16:15,Wednesday,8,Industrial,5,68,Medium Risk,Hyderabad,Hitec City
+17.4487,78.3799,Fraud,2024-12-17,11:16,Tuesday,12,Industrial,4,124,Medium Risk,Hyderabad,Hitec City
+17.371,78.5317,Burglary,2024-10-08,22:19,Tuesday,10,Commercial,5,176,High Risk,Hyderabad,Dilsukhnagar
+17.4413,78.4417,Robbery,2024-02-03,00:48,Saturday,2,Commercial,9,132,High Risk,Hyderabad,Ameerpet
+17.4425,78.3542,Fraud,2024-03-26,17:26,Tuesday,3,Industrial,7,88,Medium Risk,Hyderabad,Gachibowli
+17.4197,78.4386,Theft,2024-05-08,13:41,Wednesday,5,Commercial,9,177,High Risk,Hyderabad,Banjara Hills
+17.4395,78.4701,Assault,2024-01-19,02:14,Friday,1,Commercial,4,144,High Risk,Hyderabad,Begumpet
+17.398,78.4368,Assault,2025-01-18,04:15,Saturday,1,Transit,7,85,High Risk,Hyderabad,Mehdipatnam
+17.3918,78.446,Robbery,2024-05-26,23:01,Sunday,5,Transit,5,175,High Risk,Hyderabad,Mehdipatnam
+17.3688,78.5194,Fraud,2025-01-14,20:59,Tuesday,1,Commercial,10,75,High Risk,Hyderabad,Dilsukhnagar
+17.3736,78.5214,Assault,2024-05-17,04:46,Friday,5,Commercial,7,61,High Risk,Hyderabad,Dilsukhnagar
+17.3673,78.4715,Assault,2024-12-29,23:18,Sunday,12,Industrial,7,59,High Risk,Hyderabad,Charminar Old City
+17.416,78.433,Robbery,2024-04-24,03:27,Wednesday,4,Commercial,9,113,High Risk,Hyderabad,Banjara Hills
+17.4443,78.4716,Assault,2024-03-07,01:31,Thursday,3,Transit,5,88,High Risk,Hyderabad,Begumpet
+17.4493,78.3879,Assault,2024-04-02,20:28,Tuesday,4,Industrial,8,136,High Risk,Hyderabad,Madhapur
+17.3687,78.5299,Assault,2024-08-14,03:23,Wednesday,8,Commercial,10,120,High Risk,Hyderabad,Dilsukhnagar
+17.5041,78.3483,Theft,2024-10-31,13:29,Thursday,10,Residential,4,57,Medium Risk,Hyderabad,Miyapur
+17.4471,78.5005,Fraud,2024-08-15,12:55,Thursday,8,Park,4,70,Medium Risk,Hyderabad,Secunderabad Station
+17.4229,78.4418,Theft,2025-01-21,18:20,Tuesday,1,Commercial,6,198,High Risk,Hyderabad,Banjara Hills
+17.4445,78.4724,Theft,2024-10-30,09:59,Wednesday,10,Transit,10,115,High Risk,Hyderabad,Begumpet
+17.448,78.3892,Theft,2024-03-27,16:09,Wednesday,3,Commercial,6,114,Medium Risk,Hyderabad,Madhapur
+17.3651,78.5278,Burglary,2024-11-24,20:17,Sunday,11,Commercial,8,133,High Risk,Hyderabad,Dilsukhnagar
+17.4335,78.444,Theft,2024-01-31,09:56,Wednesday,1,Commercial,10,124,High Risk,Hyderabad,Ameerpet
+17.4279,78.416,Drug Offense,2024-12-30,14:51,Monday,12,Commercial,6,160,High Risk,Hyderabad,KBR National Park Area
+17.4502,78.4683,Theft,2024-12-10,18:43,Tuesday,12,Transit,6,66,Medium Risk,Hyderabad,Begumpet
+17.3976,78.4449,Theft,2024-01-24,16:59,Wednesday,1,Transit,9,162,High Risk,Hyderabad,Mehdipatnam
+17.4368,78.505,Theft,2024-04-06,15:28,Saturday,4,Transit,7,101,Medium Risk,Hyderabad,Secunderabad Station
+17.4342,78.4531,Theft,2024-08-13,11:41,Tuesday,8,Commercial,8,127,High Risk,Hyderabad,Ameerpet
+17.4357,78.503,Assault,2024-11-25,22:17,Monday,11,Transit,8,177,High Risk,Hyderabad,Secunderabad Station
+17.3661,78.5204,Assault,2024-08-16,02:51,Friday,8,Commercial,5,185,High Risk,Hyderabad,Dilsukhnagar
+17.4416,78.4449,Robbery,2024-07-16,03:50,Tuesday,7,Commercial,9,113,High Risk,Hyderabad,Ameerpet
+17.3883,78.4396,Burglary,2024-05-27,03:18,Monday,5,Commercial,4,72,Medium Risk,Hyderabad,Mehdipatnam
+17.4884,78.4038,Theft,2025-02-24,13:44,Monday,2,Residential,3,28,Low Risk,Hyderabad,Kukatpally
+17.4453,78.3522,Burglary,2024-10-06,01:23,Sunday,10,Industrial,3,125,Medium Risk,Hyderabad,Gachibowli
+17.504,78.3553,Theft,2024-05-19,10:49,Sunday,5,Residential,6,19,Medium Risk,Hyderabad,Miyapur
+17.4374,78.4138,Robbery,2024-10-26,00:28,Saturday,10,Residential,3,58,Medium Risk,Hyderabad,Jubilee Hills
+17.3725,78.5302,Robbery,2024-10-08,18:08,Tuesday,10,Commercial,7,153,High Risk,Hyderabad,Dilsukhnagar
+17.4462,78.3848,Vandalism,2024-08-23,22:56,Friday,8,Commercial,6,136,High Risk,Hyderabad,Madhapur
+17.4373,78.4954,Theft,2024-02-06,15:27,Tuesday,2,Transit,6,94,Medium Risk,Hyderabad,Secunderabad Station
+17.4338,78.349,Burglary,2024-12-12,19:39,Thursday,12,Industrial,4,94,Medium Risk,Hyderabad,Gachibowli
+17.4468,78.5005,Robbery,2024-03-19,21:56,Tuesday,3,Park,4,36,Medium Risk,Hyderabad,Secunderabad Station
+17.4444,78.4453,Theft,2024-10-02,19:18,Wednesday,10,Commercial,9,132,High Risk,Hyderabad,Ameerpet
+17.4353,78.5007,Burglary,2024-02-04,02:54,Sunday,2,Transit,5,89,Medium Risk,Hyderabad,Secunderabad Station
+17.4357,78.3501,Theft,2024-08-17,19:59,Saturday,8,Industrial,4,105,Medium Risk,Hyderabad,Gachibowli
+17.5014,78.3587,Fraud,2025-02-06,10:03,Thursday,2,Park,1,56,Low Risk,Hyderabad,Miyapur
+17.3681,78.5302,Theft,2024-07-03,11:50,Wednesday,7,Commercial,8,73,Medium Risk,Hyderabad,Dilsukhnagar
+17.4432,78.3776,Theft,2025-01-22,12:26,Wednesday,1,Industrial,3,76,Medium Risk,Hyderabad,Hitec City
+17.4047,78.5587,Robbery,2024-06-01,22:25,Saturday,6,Industrial,8,87,High Risk,Hyderabad,Uppal
+17.3955,78.5674,Fraud,2024-04-04,15:39,Thursday,4,Industrial,5,139,Medium Risk,Hyderabad,Uppal
+17.4377,78.3426,Assault,2024-03-01,23:45,Friday,3,Industrial,7,89,High Risk,Hyderabad,Gachibowli
+17.418,78.4324,Theft,2024-02-11,11:39,Sunday,2,Street,3,84,Medium Risk,Hyderabad,Banjara Hills
+17.4008,78.5548,Robbery,2024-07-01,19:58,Monday,7,Park,5,41,Medium Risk,Hyderabad,Uppal
+17.4474,78.3497,Theft,2024-11-18,12:21,Monday,11,Street,8,131,High Risk,Hyderabad,Gachibowli
+17.3633,78.4677,Drug Offense,2025-02-24,22:34,Monday,2,Commercial,4,97,Medium Risk,Hyderabad,Charminar Old City
+17.3966,78.5667,Assault,2025-01-13,20:41,Monday,1,Industrial,5,94,High Risk,Hyderabad,Uppal
+17.4548,78.389,Assault,2024-09-20,04:18,Friday,9,Commercial,6,92,High Risk,Hyderabad,Madhapur
+17.4392,78.4031,Theft,2024-09-29,18:26,Sunday,9,Residential,2,23,Low Risk,Hyderabad,Jubilee Hills
+17.4192,78.4214,Burglary,2024-05-15,03:22,Wednesday,5,Residential,5,61,Medium Risk,Hyderabad,KBR National Park Area
+17.432,78.4049,Theft,2024-11-15,20:03,Friday,11,Industrial,3,48,Low Risk,Hyderabad,Jubilee Hills
+17.4809,78.3996,Robbery,2025-02-17,18:03,Monday,2,Residential,2,77,Medium Risk,Hyderabad,Kukatpally
+17.3709,78.5298,Theft,2024-02-23,14:31,Friday,2,Transit,7,134,High Risk,Hyderabad,Dilsukhnagar
+17.3651,78.5321,Drug Offense,2024-05-29,01:11,Wednesday,5,Park,4,88,Medium Risk,Hyderabad,Dilsukhnagar
+17.5013,78.3514,Theft,2024-06-04,16:11,Tuesday,6,Industrial,5,93,Medium Risk,Hyderabad,Miyapur
+17.4387,78.3801,Theft,2024-05-24,19:36,Friday,5,Residential,6,57,Medium Risk,Hyderabad,Hitec City
+17.4417,78.4991,Theft,2024-04-16,16:08,Tuesday,4,Residential,2,30,Low Risk,Hyderabad,Secunderabad Station
+17.3669,78.4779,Theft,2025-02-24,21:52,Monday,2,Commercial,8,160,High Risk,Hyderabad,Charminar Old City
+17.5038,78.3584,Theft,2024-12-06,17:23,Friday,12,Park,2,75,Low Risk,Hyderabad,Miyapur
+17.3577,78.4687,Assault,2024-05-05,23:28,Sunday,5,Commercial,8,83,High Risk,Hyderabad,Charminar Old City
+17.3717,78.5208,Robbery,2024-02-27,02:38,Tuesday,2,Commercial,6,118,High Risk,Hyderabad,Dilsukhnagar
+17.4392,78.3563,Robbery,2024-08-05,20:54,Monday,8,Street,7,89,High Risk,Hyderabad,Gachibowli
+17.4423,78.3753,Theft,2025-02-11,18:21,Tuesday,2,Industrial,7,84,Medium Risk,Hyderabad,Hitec City
+17.3637,78.4774,Robbery,2024-05-10,01:34,Friday,5,Park,6,66,High Risk,Hyderabad,Charminar Old City
+17.5024,78.3526,Drug Offense,2024-10-19,09:06,Saturday,10,Residential,3,85,Medium Risk,Hyderabad,Miyapur
+17.4483,78.3794,Theft,2024-10-21,13:06,Monday,10,Industrial,8,77,Medium Risk,Hyderabad,Hitec City
+17.3917,78.4344,Theft,2024-08-22,12:41,Thursday,8,Transit,8,105,High Risk,Hyderabad,Mehdipatnam
+17.4381,78.4693,Theft,2024-03-26,20:36,Tuesday,3,Transit,10,77,High Risk,Hyderabad,Begumpet
+17.4429,78.3828,Theft,2024-04-24,17:33,Wednesday,4,Industrial,4,115,Medium Risk,Hyderabad,Hitec City
+17.4464,78.3468,Vandalism,2024-03-05,12:25,Tuesday,3,Industrial,7,45,Medium Risk,Hyderabad,Gachibowli
+17.4222,78.43,Burglary,2024-07-12,21:46,Friday,7,Commercial,8,119,High Risk,Hyderabad,Banjara Hills
+17.4443,78.4487,Vandalism,2024-04-26,11:23,Friday,4,Commercial,9,96,High Risk,Hyderabad,Ameerpet
+17.4472,78.3908,Burglary,2024-08-23,23:40,Friday,8,Street,3,101,Medium Risk,Hyderabad,Madhapur
+17.4934,78.3537,Robbery,2025-02-24,01:50,Monday,2,Residential,5,18,Medium Risk,Hyderabad,Miyapur
+17.4441,78.3751,Drug Offense,2024-10-30,22:36,Wednesday,10,Residential,5,16,Low Risk,Hyderabad,Hitec City
+17.4846,78.3999,Theft,2024-10-27,09:35,Sunday,10,Residential,1,88,Low Risk,Hyderabad,Kukatpally
+17.4893,78.3938,Drug Offense,2024-03-28,19:58,Thursday,3,Residential,4,68,Medium Risk,Hyderabad,Kukatpally
+17.3901,78.4412,Robbery,2024-01-17,22:48,Wednesday,1,Transit,7,141,High Risk,Hyderabad,Mehdipatnam
+17.439,78.4959,Assault,2024-06-28,21:08,Friday,6,Street,4,56,Medium Risk,Hyderabad,Secunderabad Station
+17.4946,78.3485,Assault,2024-11-04,18:05,Monday,11,Residential,5,68,Medium Risk,Hyderabad,Miyapur
+17.448,78.4706,Fraud,2024-07-11,16:30,Thursday,7,Transit,9,145,High Risk,Hyderabad,Begumpet
+17.441,78.4428,Assault,2024-05-24,18:29,Friday,5,Commercial,9,193,High Risk,Hyderabad,Ameerpet
+17.4065,78.5669,Drug Offense,2024-10-19,05:40,Saturday,10,Industrial,7,105,Medium Risk,Hyderabad,Uppal
+17.4383,78.4483,Burglary,2024-04-07,02:36,Sunday,4,Commercial,4,163,Medium Risk,Hyderabad,Ameerpet
+17.4453,78.4989,Robbery,2024-06-30,02:47,Sunday,6,Transit,6,61,High Risk,Hyderabad,Secunderabad Station
+17.363,78.4678,Robbery,2025-01-17,03:49,Friday,1,Commercial,6,137,High Risk,Hyderabad,Charminar Old City
+17.4362,78.442,Theft,2024-01-15,20:46,Monday,1,Commercial,8,156,High Risk,Hyderabad,Ameerpet
+17.442,78.3475,Theft,2024-05-18,16:55,Saturday,5,Industrial,7,48,Medium Risk,Hyderabad,Gachibowli
+17.4389,78.4099,Robbery,2024-02-17,19:54,Saturday,2,Residential,6,23,Medium Risk,Hyderabad,Jubilee Hills
+17.3964,78.5664,Vandalism,2024-07-18,11:01,Thursday,7,Industrial,8,107,High Risk,Hyderabad,Uppal
+17.443,78.4488,Theft,2024-04-17,19:45,Wednesday,4,Commercial,6,146,High Risk,Hyderabad,Ameerpet
+17.4215,78.4422,Assault,2025-01-31,03:26,Friday,1,Commercial,9,190,High Risk,Hyderabad,Banjara Hills
+17.447,78.3713,Theft,2025-01-10,13:24,Friday,1,Industrial,8,136,High Risk,Hyderabad,Hitec City
+17.3931,78.4399,Burglary,2025-02-07,20:08,Friday,2,Transit,10,123,High Risk,Hyderabad,Mehdipatnam
+17.4444,78.3563,Homicide,2025-01-05,02:40,Sunday,1,Industrial,3,71,Medium Risk,Hyderabad,Gachibowli
+17.4192,78.4409,Theft,2024-10-24,17:33,Thursday,10,Commercial,5,165,High Risk,Hyderabad,Banjara Hills
+17.4191,78.4341,Assault,2025-01-07,03:25,Tuesday,1,Industrial,5,112,High Risk,Hyderabad,Banjara Hills
+17.3548,78.4804,Fraud,2025-01-19,19:10,Sunday,1,Commercial,7,183,High Risk,Hyderabad,Charminar Old City
+17.4048,78.5592,Theft,2025-01-04,21:27,Saturday,1,Industrial,5,89,Medium Risk,Hyderabad,Uppal
+17.4813,78.3948,Burglary,2024-09-30,18:59,Monday,9,Residential,6,58,Medium Risk,Hyderabad,Kukatpally
+17.3594,78.4794,Assault,2024-01-14,23:42,Sunday,1,Industrial,5,114,High Risk,Hyderabad,Charminar Old City
+17.3659,78.4793,Robbery,2024-03-09,02:55,Saturday,3,Commercial,10,137,High Risk,Hyderabad,Charminar Old City
+17.3713,78.5191,Theft,2024-03-03,15:31,Sunday,3,Street,7,69,Medium Risk,Hyderabad,Dilsukhnagar
+17.4821,78.3959,Fraud,2024-06-24,16:17,Monday,6,Residential,4,64,Medium Risk,Hyderabad,Kukatpally
+17.4375,78.4436,Assault,2024-01-08,21:46,Monday,1,Commercial,8,88,High Risk,Hyderabad,Ameerpet
+17.4419,78.3504,Assault,2024-11-18,03:51,Monday,11,Industrial,6,71,High Risk,Hyderabad,Gachibowli
+17.4925,78.3619,Burglary,2024-03-15,21:54,Friday,3,Street,3,96,Medium Risk,Hyderabad,Miyapur
+17.4087,78.5674,Theft,2024-08-29,14:43,Thursday,8,Commercial,8,117,High Risk,Hyderabad,Uppal
+17.4904,78.3923,Burglary,2024-04-03,20:37,Wednesday,4,Residential,2,17,Low Risk,Hyderabad,Kukatpally
+17.4509,78.373,Fraud,2024-11-15,15:48,Friday,11,Transit,6,119,Medium Risk,Hyderabad,Hitec City
+17.4357,78.3501,Theft,2025-01-29,15:20,Wednesday,1,Industrial,4,98,Medium Risk,Hyderabad,Gachibowli
+17.4472,78.4968,Fraud,2025-01-25,20:56,Saturday,1,Transit,6,107,Medium Risk,Hyderabad,Secunderabad Station
+17.441,78.4639,Theft,2024-01-01,15:25,Monday,1,Transit,7,171,High Risk,Hyderabad,Begumpet
+17.3546,78.4714,Drug Offense,2025-01-25,16:51,Saturday,1,Commercial,9,138,High Risk,Hyderabad,Charminar Old City
+17.4367,78.411,Drug Offense,2024-10-14,22:41,Monday,10,Residential,6,82,Medium Risk,Hyderabad,Jubilee Hills
+17.4362,78.4916,Theft,2024-08-31,10:22,Saturday,8,Park,1,34,Low Risk,Hyderabad,Secunderabad Station
+17.4349,78.3563,Theft,2024-09-06,15:17,Friday,9,Commercial,9,172,High Risk,Hyderabad,Gachibowli
+17.4016,78.5625,Theft,2024-05-26,15:54,Sunday,5,Industrial,5,74,Medium Risk,Hyderabad,Uppal
+17.4831,78.404,Robbery,2025-01-04,00:16,Saturday,1,Residential,6,18,Medium Risk,Hyderabad,Kukatpally
+17.4501,78.4608,Fraud,2024-05-10,18:20,Friday,5,Transit,5,135,Medium Risk,Hyderabad,Begumpet
+17.3698,78.5276,Robbery,2024-05-17,00:37,Friday,5,Commercial,10,102,High Risk,Hyderabad,Dilsukhnagar
+17.4838,78.3922,Robbery,2024-08-16,21:16,Friday,8,Residential,2,75,Medium Risk,Hyderabad,Kukatpally
+17.3564,78.4745,Fraud,2024-03-05,14:11,Tuesday,3,Commercial,5,134,Medium Risk,Hyderabad,Charminar Old City
+17.4152,78.442,Burglary,2024-09-17,01:02,Tuesday,9,Commercial,7,70,Medium Risk,Hyderabad,Banjara Hills
+17.4905,78.3517,Theft,2024-12-19,09:20,Thursday,12,Transit,8,195,High Risk,Hyderabad,Miyapur
+17.438,78.4684,Assault,2024-04-12,21:28,Friday,4,Transit,8,172,High Risk,Hyderabad,Begumpet
+17.3644,78.5271,Theft,2024-09-16,21:06,Monday,9,Commercial,9,90,High Risk,Hyderabad,Dilsukhnagar
+17.3885,78.4439,Theft,2024-01-25,16:50,Thursday,1,Transit,10,144,High Risk,Hyderabad,Mehdipatnam
+17.4425,78.4997,Burglary,2024-11-04,04:11,Monday,11,Transit,9,156,High Risk,Hyderabad,Secunderabad Station
+17.3947,78.5639,Theft,2024-09-26,18:28,Thursday,9,Street,8,118,High Risk,Hyderabad,Uppal
+17.4553,78.3905,Assault,2024-06-10,19:30,Monday,6,Commercial,7,109,High Risk,Hyderabad,Madhapur
+17.4812,78.3973,Theft,2024-03-01,14:19,Friday,3,Residential,3,83,Medium Risk,Hyderabad,Kukatpally
+17.4359,78.3486,Theft,2025-01-19,13:42,Sunday,1,Industrial,7,94,Medium Risk,Hyderabad,Gachibowli
+17.4092,78.4411,Theft,2024-01-26,10:45,Friday,1,Park,2,22,Low Risk,Hyderabad,Banjara Hills
+17.4468,78.3486,Vandalism,2024-03-16,17:19,Saturday,3,Industrial,5,43,Medium Risk,Hyderabad,Gachibowli
+17.3655,78.4674,Drug Offense,2024-01-30,23:18,Tuesday,1,Commercial,8,136,High Risk,Hyderabad,Charminar Old City
+17.4152,78.4282,Theft,2024-10-10,15:47,Thursday,10,Commercial,10,62,High Risk,Hyderabad,Banjara Hills
+17.3634,78.4752,Vandalism,2024-04-10,13:13,Wednesday,4,Commercial,8,191,High Risk,Hyderabad,Charminar Old City
+17.444,78.3715,Theft,2024-05-02,11:48,Thursday,5,Industrial,6,114,Medium Risk,Hyderabad,Hitec City
+17.4247,78.4178,Robbery,2024-12-15,02:44,Sunday,12,Park,2,84,Medium Risk,Hyderabad,KBR National Park Area
+17.394,78.4427,Assault,2024-01-04,03:33,Thursday,1,Street,6,117,High Risk,Hyderabad,Mehdipatnam
+17.3637,78.4778,Theft,2024-11-01,20:31,Friday,11,Commercial,9,102,High Risk,Hyderabad,Charminar Old City
+17.4402,78.3559,Assault,2024-09-29,04:20,Sunday,9,Residential,2,57,Medium Risk,Hyderabad,Gachibowli
+17.364,78.4802,Theft,2024-05-10,21:48,Friday,5,Transit,7,61,Medium Risk,Hyderabad,Charminar Old City
+17.499,78.3588,Vandalism,2024-11-21,19:58,Thursday,11,Residential,1,57,Low Risk,Hyderabad,Miyapur
+17.3929,78.436,Theft,2024-02-14,09:11,Wednesday,2,Transit,10,162,High Risk,Hyderabad,Mehdipatnam
+17.4474,78.3717,Theft,2024-04-15,15:49,Monday,4,Industrial,5,94,Medium Risk,Hyderabad,Hitec City
+17.4463,78.5054,Theft,2024-03-30,14:13,Saturday,3,Transit,5,101,Medium Risk,Hyderabad,Secunderabad Station
+17.4202,78.4392,Burglary,2025-02-04,22:21,Tuesday,2,Industrial,3,136,Medium Risk,Hyderabad,Banjara Hills
+17.4336,78.4427,Theft,2024-07-17,15:01,Wednesday,7,Commercial,4,91,Medium Risk,Hyderabad,Ameerpet
+17.3599,78.4744,Theft,2025-01-26,18:16,Sunday,1,Transit,9,143,High Risk,Hyderabad,Charminar Old City
+17.4018,78.5652,Theft,2024-09-20,10:41,Friday,9,Commercial,8,117,High Risk,Hyderabad,Uppal
+17.402,78.5604,Fraud,2024-06-05,18:34,Wednesday,6,Industrial,8,109,High Risk,Hyderabad,Uppal
+17.3959,78.4423,Robbery,2025-01-28,19:00,Tuesday,1,Transit,10,160,High Risk,Hyderabad,Mehdipatnam
+17.3662,78.5222,Theft,2025-02-07,13:42,Friday,2,Park,6,16,Medium Risk,Hyderabad,Dilsukhnagar
+17.4281,78.4113,Robbery,2024-05-13,00:43,Monday,5,Residential,5,32,Medium Risk,Hyderabad,Jubilee Hills
+17.4265,78.4092,Burglary,2024-08-19,19:52,Monday,8,Transit,8,199,High Risk,Hyderabad,Jubilee Hills
+17.3987,78.5617,Theft,2025-01-17,19:40,Friday,1,Residential,1,82,Low Risk,Hyderabad,Uppal
+17.4488,78.3826,Homicide,2024-11-19,06:35,Tuesday,11,Park,5,62,Medium Risk,Hyderabad,Hitec City
+17.4431,78.4912,Fraud,2024-03-11,17:38,Monday,3,Transit,10,106,High Risk,Hyderabad,Secunderabad Station
+17.4392,78.4512,Theft,2024-03-03,14:56,Sunday,3,Commercial,4,77,Medium Risk,Hyderabad,Ameerpet
+17.4437,78.3429,Burglary,2024-02-28,21:15,Wednesday,2,Industrial,5,136,Medium Risk,Hyderabad,Gachibowli
+17.4423,78.4699,Robbery,2024-04-25,19:36,Thursday,4,Commercial,10,132,High Risk,Hyderabad,Begumpet
+17.4357,78.501,Assault,2024-12-05,00:11,Thursday,12,Transit,9,155,High Risk,Hyderabad,Secunderabad Station
+17.3729,78.5266,Fraud,2024-02-17,16:53,Saturday,2,Commercial,6,152,High Risk,Hyderabad,Dilsukhnagar
+17.4117,78.4323,Fraud,2024-02-28,14:55,Wednesday,2,Commercial,5,66,Medium Risk,Hyderabad,Banjara Hills
+17.4296,78.4138,Theft,2024-12-06,20:41,Friday,12,Industrial,7,120,High Risk,Hyderabad,Jubilee Hills
+17.4904,78.3921,Burglary,2024-11-13,04:30,Wednesday,11,Residential,3,17,Low Risk,Hyderabad,Kukatpally
+17.3918,78.4345,Assault,2024-01-12,22:36,Friday,1,Transit,5,62,Medium Risk,Hyderabad,Mehdipatnam
+17.3737,78.5318,Theft,2024-11-21,15:28,Thursday,11,Commercial,6,189,High Risk,Hyderabad,Dilsukhnagar
+17.4184,78.4173,Burglary,2025-01-26,22:07,Sunday,1,Park,2,79,Low Risk,Hyderabad,KBR National Park Area
+17.4499,78.3845,Theft,2024-03-04,21:00,Monday,3,Industrial,8,76,Medium Risk,Hyderabad,Hitec City
+17.4321,78.4515,Vandalism,2024-11-28,00:41,Thursday,11,Commercial,10,191,High Risk,Hyderabad,Ameerpet
+17.4012,78.5593,Theft,2024-10-05,09:39,Saturday,10,Industrial,8,124,High Risk,Hyderabad,Uppal
+17.4431,78.3478,Assault,2024-07-24,20:49,Wednesday,7,Park,4,76,Medium Risk,Hyderabad,Gachibowli
+17.3619,78.5197,Theft,2024-07-04,10:01,Thursday,7,Commercial,10,61,High Risk,Hyderabad,Dilsukhnagar
+17.4429,78.379,Vandalism,2024-03-14,06:44,Thursday,3,Street,6,51,Medium Risk,Hyderabad,Hitec City
+17.433,78.3501,Robbery,2024-02-09,23:51,Friday,2,Industrial,4,77,Medium Risk,Hyderabad,Gachibowli
+17.4045,78.5592,Burglary,2025-01-12,23:41,Sunday,1,Industrial,5,74,Medium Risk,Hyderabad,Uppal
+17.4373,78.4408,Burglary,2024-11-01,18:19,Friday,11,Commercial,8,158,High Risk,Hyderabad,Ameerpet
+17.373,78.5309,Theft,2024-02-15,18:36,Thursday,2,Commercial,9,163,High Risk,Hyderabad,Dilsukhnagar
+17.4415,78.3789,Burglary,2025-01-14,03:33,Tuesday,1,Industrial,5,134,Medium Risk,Hyderabad,Hitec City
+17.4474,78.3496,Theft,2024-07-27,20:27,Saturday,7,Industrial,6,50,Medium Risk,Hyderabad,Gachibowli
+17.4531,78.3864,Assault,2024-11-02,19:33,Saturday,11,Commercial,7,134,High Risk,Hyderabad,Madhapur
+17.4312,78.4172,Theft,2024-12-04,12:21,Wednesday,12,Industrial,8,119,High Risk,Hyderabad,KBR National Park Area
+17.4205,78.4249,Theft,2024-07-29,13:06,Monday,7,Park,1,16,Low Risk,Hyderabad,KBR National Park Area
+17.3715,78.5192,Theft,2024-12-19,11:43,Thursday,12,Commercial,10,170,High Risk,Hyderabad,Dilsukhnagar
+17.4357,78.4422,Burglary,2024-12-27,18:29,Friday,12,Commercial,4,128,Medium Risk,Hyderabad,Ameerpet
+17.4497,78.3899,Burglary,2025-02-20,04:16,Thursday,2,Commercial,6,127,Medium Risk,Hyderabad,Madhapur
+17.4189,78.4232,Robbery,2024-05-01,20:23,Wednesday,5,Transit,6,84,High Risk,Hyderabad,KBR National Park Area
+17.3741,78.5212,Assault,2024-10-02,00:39,Wednesday,10,Commercial,6,134,High Risk,Hyderabad,Dilsukhnagar
+17.3572,78.4701,Vandalism,2024-06-29,09:41,Saturday,6,Commercial,8,86,Medium Risk,Hyderabad,Charminar Old City
+17.3641,78.5291,Robbery,2024-04-25,18:23,Thursday,4,Commercial,9,103,High Risk,Hyderabad,Dilsukhnagar
+17.3945,78.563,Burglary,2024-02-25,23:29,Sunday,2,Industrial,7,92,Medium Risk,Hyderabad,Uppal
+17.4509,78.3893,Assault,2024-01-28,20:26,Sunday,1,Commercial,5,99,High Risk,Hyderabad,Madhapur
+17.4422,78.4738,Burglary,2024-12-06,19:51,Friday,12,Street,7,138,High Risk,Hyderabad,Begumpet
+17.446,78.3415,Fraud,2024-03-16,09:38,Saturday,3,Industrial,4,102,Medium Risk,Hyderabad,Gachibowli
+17.395,78.4456,Vandalism,2025-02-02,02:20,Sunday,2,Transit,10,184,High Risk,Hyderabad,Mehdipatnam
+17.4522,78.47,Robbery,2024-06-08,00:32,Saturday,6,Industrial,4,118,High Risk,Hyderabad,Begumpet
+17.4328,78.4486,Vandalism,2024-02-12,05:55,Monday,2,Commercial,10,115,High Risk,Hyderabad,Ameerpet
+17.369,78.5264,Burglary,2024-05-02,02:29,Thursday,5,Commercial,5,173,High Risk,Hyderabad,Dilsukhnagar
+17.4435,78.3703,Theft,2024-10-05,18:19,Saturday,10,Industrial,3,108,Medium Risk,Hyderabad,Hitec City
+17.4027,78.5622,Robbery,2025-01-25,03:36,Saturday,1,Industrial,6,90,High Risk,Hyderabad,Uppal
+17.429,78.4155,Assault,2024-07-03,20:07,Wednesday,7,Park,2,41,Medium Risk,Hyderabad,KBR National Park Area
+17.4189,78.4291,Burglary,2024-07-25,18:07,Thursday,7,Commercial,9,172,High Risk,Hyderabad,Banjara Hills
+17.4963,78.3514,Vandalism,2024-07-04,15:15,Thursday,7,Industrial,8,73,Medium Risk,Hyderabad,Miyapur
+17.4939,78.3568,Robbery,2024-09-19,19:07,Thursday,9,Street,7,55,High Risk,Hyderabad,Miyapur
+17.4875,78.4012,Assault,2024-08-09,00:17,Friday,8,Industrial,4,136,High Risk,Hyderabad,Kukatpally
+17.396,78.4369,Assault,2024-11-16,18:12,Saturday,11,Commercial,6,185,High Risk,Hyderabad,Mehdipatnam
+17.4986,78.3553,Assault,2024-07-21,21:37,Sunday,7,Residential,5,34,Medium Risk,Hyderabad,Miyapur
+17.3616,78.5283,Burglary,2024-09-02,03:50,Monday,9,Industrial,3,56,Low Risk,Hyderabad,Dilsukhnagar
+17.4415,78.3766,Burglary,2024-02-08,18:29,Thursday,2,Industrial,8,60,Medium Risk,Hyderabad,Hitec City
+17.4355,78.4922,Burglary,2024-06-16,23:48,Sunday,6,Street,5,63,Medium Risk,Hyderabad,Secunderabad Station
+17.4402,78.5047,Burglary,2024-08-06,02:17,Tuesday,8,Transit,8,169,High Risk,Hyderabad,Secunderabad Station
+17.3688,78.5221,Assault,2024-10-16,03:46,Wednesday,10,Commercial,9,105,High Risk,Hyderabad,Dilsukhnagar

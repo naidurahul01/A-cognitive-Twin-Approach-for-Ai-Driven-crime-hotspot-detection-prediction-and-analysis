@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+18.5154,73.9312,Robbery,2024-05-30,23:15,Thursday,5,Industrial,5,116,High Risk,Pune,Hadapsar
+18.5422,73.8994,Robbery,2025-01-16,20:57,Thursday,1,Commercial,10,74,High Risk,Pune,Koregaon Park
+18.6248,73.807,Burglary,2025-01-08,20:39,Wednesday,1,Street,4,80,Medium Risk,Pune,Pimpri Chinchwad
+18.5362,73.8992,Assault,2024-12-02,21:09,Monday,12,Park,2,83,Medium Risk,Pune,Koregaon Park
+18.6032,73.7706,Theft,2024-01-20,21:00,Saturday,1,Residential,4,20,Low Risk,Pune,Wakad
+18.5095,73.9284,Vandalism,2024-02-29,14:42,Thursday,2,Street,5,71,Medium Risk,Pune,Magarpatta
+18.5551,73.7884,Theft,2024-02-01,20:55,Thursday,2,Industrial,8,129,High Risk,Pune,Baner
+18.4564,73.8731,Assault,2024-12-23,04:06,Monday,12,Commercial,10,198,High Risk,Pune,Katraj
+18.459,73.8644,Drug Offense,2024-03-16,10:02,Saturday,3,Park,2,28,Low Risk,Pune,Katraj
+18.6017,73.7724,Burglary,2024-11-28,21:34,Thursday,11,Park,3,29,Low Risk,Pune,Wakad
+18.5269,73.8379,Burglary,2024-04-16,23:16,Tuesday,4,Transit,6,182,High Risk,Pune,Shivajinagar
+18.6291,73.7956,Theft,2024-08-28,11:18,Wednesday,8,Park,2,37,Low Risk,Pune,Pimpri Chinchwad
+18.5149,73.9314,Theft,2024-04-10,09:13,Wednesday,4,Industrial,5,97,Medium Risk,Pune,Hadapsar
+18.5879,73.7358,Theft,2024-09-26,13:15,Thursday,9,Industrial,4,90,Medium Risk,Pune,Hinjawadi IT Park
+18.5598,73.8134,Theft,2024-04-26,17:31,Friday,4,Residential,1,23,Low Risk,Pune,Aundh
+18.5453,73.9077,Theft,2024-05-12,21:13,Sunday,5,Residential,4,66,Medium Risk,Pune,Kalyani Nagar
+18.5072,73.933,Burglary,2024-10-16,03:42,Wednesday,10,Park,4,22,Low Risk,Pune,Magarpatta
+18.5533,73.8978,Theft,2024-02-19,10:47,Monday,2,Commercial,5,163,High Risk,Pune,Kalyani Nagar
+18.5083,73.9243,Assault,2024-01-18,02:03,Thursday,1,Industrial,3,96,Medium Risk,Pune,Hadapsar
+18.5977,73.742,Theft,2024-06-09,09:41,Sunday,6,Industrial,8,64,Medium Risk,Pune,Hinjawadi IT Park
+18.5666,73.9128,Theft,2024-10-08,11:07,Tuesday,10,Residential,2,20,Low Risk,Pune,Viman Nagar
+18.5062,73.8596,Burglary,2024-07-06,19:16,Saturday,7,Transit,8,155,High Risk,Pune,Swargate
+18.6054,73.763,Assault,2024-04-25,03:42,Thursday,4,Residential,5,26,Medium Risk,Pune,Wakad
+18.5022,73.9211,Theft,2024-05-29,16:05,Wednesday,5,Industrial,5,127,Medium Risk,Pune,Hadapsar
+18.5122,73.8062,Theft,2024-09-04,12:30,Wednesday,9,Residential,1,65,Low Risk,Pune,Kothrud
+18.5079,73.9254,Robbery,2025-01-14,18:51,Tuesday,1,Commercial,6,103,High Risk,Pune,Magarpatta
+18.6288,73.8015,Homicide,2024-03-10,18:50,Sunday,3,Industrial,7,68,High Risk,Pune,Pimpri Chinchwad
+18.5174,73.8711,Theft,2025-02-24,18:01,Monday,2,Commercial,5,74,Medium Risk,Pune,Camp MG Road
+18.5864,73.745,Theft,2024-01-09,16:43,Tuesday,1,Transit,7,118,High Risk,Pune,Hinjawadi IT Park
+18.5389,73.8959,Theft,2024-01-30,12:08,Tuesday,1,Residential,3,43,Low Risk,Pune,Kalyani Nagar
+18.5098,73.9285,Drug Offense,2024-05-01,20:25,Wednesday,5,Industrial,6,103,Medium Risk,Pune,Hadapsar
+18.5131,73.9215,Assault,2024-12-07,18:42,Saturday,12,Park,6,53,Medium Risk,Pune,Hadapsar
+18.53,73.8936,Theft,2024-11-16,18:34,Saturday,11,Commercial,7,161,High Risk,Pune,Koregaon Park
+18.5929,73.7341,Assault,2024-08-29,04:30,Thursday,8,Industrial,3,44,Medium Risk,Pune,Hinjawadi IT Park
+18.5622,73.8097,Assault,2024-01-17,03:52,Wednesday,1,Residential,3,38,Medium Risk,Pune,Aundh
+18.5525,73.8087,Assault,2024-12-04,23:57,Wednesday,12,Residential,2,67,Medium Risk,Pune,Aundh
+18.5079,73.8049,Theft,2025-01-23,09:26,Thursday,1,Residential,2,82,Medium Risk,Pune,Kothrud
+18.5892,73.7428,Fraud,2024-05-28,19:31,Tuesday,5,Industrial,5,98,Medium Risk,Pune,Hinjawadi IT Park
+18.517,73.8827,Assault,2024-04-22,18:56,Monday,4,Commercial,6,141,High Risk,Pune,Camp MG Road
+18.5247,73.8462,Assault,2024-10-02,22:54,Wednesday,10,Transit,9,128,High Risk,Pune,Shivajinagar
+18.5049,73.92,Theft,2025-02-20,11:18,Thursday,2,Industrial,5,53,Medium Risk,Pune,Hadapsar
+18.5448,73.9065,Assault,2024-03-02,00:44,Saturday,3,Commercial,8,111,High Risk,Pune,Kalyani Nagar
+18.563,73.7832,Burglary,2024-01-02,20:47,Tuesday,1,Commercial,7,99,Medium Risk,Pune,Baner
+18.5424,73.9095,Theft,2024-09-05,17:53,Thursday,9,Residential,5,62,Medium Risk,Pune,Kalyani Nagar
+18.5118,73.9255,Assault,2024-01-30,00:53,Tuesday,1,Residential,3,27,Medium Risk,Pune,Magarpatta
+18.5141,73.8824,Assault,2024-06-18,22:57,Tuesday,6,Park,1,85,Medium Risk,Pune,Camp MG Road
+18.591,73.7426,Theft,2024-10-04,15:19,Friday,10,Industrial,4,92,Medium Risk,Pune,Hinjawadi IT Park
+18.6226,73.7962,Robbery,2024-11-18,21:56,Monday,11,Industrial,8,76,High Risk,Pune,Pimpri Chinchwad
+18.5616,73.8042,Theft,2024-05-01,10:40,Wednesday,5,Residential,3,34,Low Risk,Pune,Aundh
+18.5894,73.7439,Burglary,2024-08-26,01:22,Monday,8,Park,6,71,Medium Risk,Pune,Hinjawadi IT Park
+18.5654,73.9149,Fraud,2024-08-29,17:13,Thursday,8,Commercial,5,125,Medium Risk,Pune,Viman Nagar
+18.5147,73.92,Theft,2024-08-26,14:21,Monday,8,Industrial,5,64,Medium Risk,Pune,Hadapsar
+18.5189,73.9258,Theft,2024-05-25,17:34,Saturday,5,Street,6,129,Medium Risk,Pune,Magarpatta
+18.5569,73.8014,Drug Offense,2024-09-04,18:43,Wednesday,9,Residential,2,64,Low Risk,Pune,Aundh
+18.6238,73.8001,Theft,2024-03-16,20:11,Saturday,3,Commercial,5,94,Medium Risk,Pune,Pimpri Chinchwad
+18.5088,73.929,Theft,2024-05-03,14:19,Friday,5,Industrial,3,58,Low Risk,Pune,Magarpatta
+18.6255,73.7932,Drug Offense,2024-10-22,00:32,Tuesday,10,Industrial,8,49,Medium Risk,Pune,Pimpri Chinchwad
+18.5511,73.8039,Burglary,2025-02-20,01:04,Thursday,2,Residential,2,20,Low Risk,Pune,Aundh
+18.5538,73.7883,Assault,2024-02-05,19:13,Monday,2,Industrial,3,70,Medium Risk,Pune,Baner
+18.6233,73.7935,Theft,2024-03-05,16:18,Tuesday,3,Industrial,6,122,Medium Risk,Pune,Pimpri Chinchwad
+18.5029,73.9216,Burglary,2025-01-02,02:04,Thursday,1,Industrial,5,98,Medium Risk,Pune,Hadapsar
+18.4512,73.8636,Theft,2025-02-11,16:59,Tuesday,2,Transit,8,130,High Risk,Pune,Katraj
+18.5932,73.7361,Assault,2024-12-08,02:17,Sunday,12,Industrial,4,116,High Risk,Pune,Hinjawadi IT Park
+18.5448,73.9042,Theft,2025-02-23,13:12,Sunday,2,Commercial,8,88,Medium Risk,Pune,Kalyani Nagar
+18.5146,73.8057,Assault,2024-12-31,18:41,Tuesday,12,Residential,4,87,Medium Risk,Pune,Kothrud
+18.5169,73.9285,Theft,2025-02-15,11:24,Saturday,2,Commercial,4,69,Medium Risk,Pune,Magarpatta
+18.4563,73.8701,Theft,2024-06-03,09:36,Monday,6,Park,3,16,Low Risk,Pune,Katraj
+18.6327,73.8036,Theft,2025-02-06,13:48,Thursday,2,Industrial,3,94,Medium Risk,Pune,Pimpri Chinchwad
+18.5492,73.8962,Burglary,2024-02-23,18:16,Friday,2,Commercial,10,162,High Risk,Pune,Kalyani Nagar
+18.6365,73.7927,Vandalism,2024-10-10,05:59,Thursday,10,Commercial,9,164,High Risk,Pune,Pimpri Chinchwad
+18.599,73.7726,Theft,2024-07-05,12:11,Friday,7,Residential,4,49,Medium Risk,Pune,Wakad
+18.5567,73.7938,Assault,2024-11-15,02:04,Friday,11,Commercial,4,130,High Risk,Pune,Baner
+18.5642,73.7798,Robbery,2024-09-28,18:08,Saturday,9,Commercial,5,105,High Risk,Pune,Baner
+18.6037,73.7703,Vandalism,2024-01-06,09:49,Saturday,1,Residential,3,42,Low Risk,Pune,Wakad
+18.5106,73.9313,Robbery,2024-02-22,23:12,Thursday,2,Industrial,5,106,High Risk,Pune,Hadapsar
+18.589,73.7387,Theft,2025-01-14,19:43,Tuesday,1,Industrial,4,131,Medium Risk,Pune,Hinjawadi IT Park
+18.5909,73.7373,Vandalism,2024-12-14,05:48,Saturday,12,Industrial,8,80,Medium Risk,Pune,Hinjawadi IT Park
+18.5278,73.8495,Burglary,2024-02-03,19:09,Saturday,2,Transit,4,179,High Risk,Pune,Shivajinagar
+18.5523,73.8016,Theft,2024-08-19,17:14,Monday,8,Residential,1,48,Low Risk,Pune,Aundh
+18.6243,73.7926,Fraud,2024-03-07,11:00,Thursday,3,Industrial,4,66,Medium Risk,Pune,Pimpri Chinchwad
+18.5324,73.8906,Theft,2024-02-07,09:31,Wednesday,2,Residential,6,80,Medium Risk,Pune,Koregaon Park
+18.5544,73.8017,Theft,2024-11-13,15:01,Wednesday,11,Residential,4,46,Medium Risk,Pune,Aundh
+18.4517,73.861,Robbery,2024-05-24,01:14,Friday,5,Street,6,109,High Risk,Pune,Katraj
+18.5594,73.7913,Burglary,2024-12-05,19:07,Thursday,12,Industrial,8,47,Medium Risk,Pune,Baner
+18.5257,73.8388,Theft,2024-02-25,20:22,Sunday,2,Transit,10,103,High Risk,Pune,Shivajinagar
+18.5536,73.7831,Robbery,2024-06-09,04:44,Sunday,6,Commercial,9,125,High Risk,Pune,Baner
+18.5523,73.8969,Theft,2024-07-17,18:13,Wednesday,7,Park,3,31,Low Risk,Pune,Kalyani Nagar
+18.5487,73.9038,Burglary,2025-01-29,00:20,Wednesday,1,Commercial,5,138,Medium Risk,Pune,Kalyani Nagar
+18.5995,73.7721,Fraud,2024-09-25,20:30,Wednesday,9,Residential,2,56,Low Risk,Pune,Wakad
+18.5128,73.9302,Theft,2024-04-12,20:04,Friday,4,Industrial,8,71,Medium Risk,Pune,Hadapsar
+18.5403,73.8866,Theft,2025-01-22,10:37,Wednesday,1,Commercial,5,163,High Risk,Pune,Koregaon Park
+18.5639,73.8025,Theft,2024-08-17,09:16,Saturday,8,Residential,6,63,Medium Risk,Pune,Aundh
+18.5885,73.737,Burglary,2024-02-21,23:21,Wednesday,2,Transit,10,196,High Risk,Pune,Hinjawadi IT Park
+18.5639,73.9087,Robbery,2024-05-12,02:35,Sunday,5,Commercial,6,61,High Risk,Pune,Viman Nagar
+18.5144,73.9247,Theft,2025-01-27,11:07,Monday,1,Commercial,6,150,High Risk,Pune,Magarpatta
+18.5399,73.8925,Theft,2024-11-28,19:50,Thursday,11,Commercial,4,100,Medium Risk,Pune,Koregaon Park
+18.5747,73.9175,Fraud,2025-02-19,09:53,Wednesday,2,Commercial,7,87,Medium Risk,Pune,Viman Nagar
+18.506,73.8061,Burglary,2024-01-30,01:06,Tuesday,1,Residential,6,69,Medium Risk,Pune,Kothrud
+18.5624,73.8121,Burglary,2024-07-19,03:17,Friday,7,Residential,1,75,Low Risk,Pune,Aundh
+18.5268,73.8395,Robbery,2024-08-25,01:24,Sunday,8,Transit,7,100,High Risk,Pune,Shivajinagar
+18.5948,73.7644,Fraud,2024-07-02,10:37,Tuesday,7,Residential,4,47,Medium Risk,Pune,Wakad
+18.4584,73.8746,Assault,2024-05-22,04:55,Wednesday,5,Park,6,18,Medium Risk,Pune,Katraj
+18.5207,73.9269,Theft,2024-12-06,11:27,Friday,12,Commercial,10,94,High Risk,Pune,Magarpatta
+18.5018,73.9222,Burglary,2024-08-25,02:09,Sunday,8,Industrial,3,129,Medium Risk,Pune,Hadapsar
+18.623,73.8019,Theft,2024-05-02,21:55,Thursday,5,Industrial,3,41,Low Risk,Pune,Pimpri Chinchwad
+18.5425,73.895,Fraud,2024-11-05,13:13,Tuesday,11,Commercial,7,157,High Risk,Pune,Koregaon Park
+18.6231,73.8058,Robbery,2024-03-03,23:02,Sunday,3,Commercial,9,200,High Risk,Pune,Pimpri Chinchwad
+18.5038,73.9326,Vandalism,2024-04-25,17:22,Thursday,4,Industrial,3,126,Medium Risk,Pune,Hadapsar
+18.5629,73.9131,Drug Offense,2024-06-06,02:12,Thursday,6,Commercial,7,181,High Risk,Pune,Viman Nagar
+18.5094,73.9326,Theft,2025-01-09,15:13,Thursday,1,Commercial,9,173,High Risk,Pune,Magarpatta
+18.5059,73.8087,Theft,2024-04-06,11:49,Saturday,4,Residential,2,51,Low Risk,Pune,Kothrud
+18.6264,73.8011,Burglary,2024-03-19,03:25,Tuesday,3,Commercial,9,100,High Risk,Pune,Pimpri Chinchwad
+18.507,73.8118,Theft,2024-11-10,10:45,Sunday,11,Commercial,8,146,High Risk,Pune,Kothrud
+18.5123,73.9192,Robbery,2024-11-11,21:30,Monday,11,Industrial,4,89,Medium Risk,Pune,Hadapsar
+18.462,73.8744,Fraud,2024-11-12,19:09,Tuesday,11,Residential,6,65,Medium Risk,Pune,Katraj
+18.5131,73.929,Theft,2025-01-26,13:27,Sunday,1,Industrial,4,120,Medium Risk,Pune,Hadapsar
+18.5395,73.9015,Burglary,2025-02-16,00:37,Sunday,2,Commercial,9,95,High Risk,Pune,Koregaon Park
+18.5612,73.8062,Robbery,2024-07-10,23:11,Wednesday,7,Residential,2,31,Medium Risk,Pune,Aundh
+18.4527,73.8664,Theft,2024-04-28,19:49,Sunday,4,Park,1,43,Low Risk,Pune,Katraj
+18.4546,73.8624,Burglary,2024-10-19,20:36,Saturday,10,Park,2,74,Low Risk,Pune,Katraj
+18.5587,73.8107,Theft,2024-06-04,19:28,Tuesday,6,Residential,6,27,Medium Risk,Pune,Aundh
+18.4544,73.8665,Robbery,2024-02-12,00:16,Monday,2,Park,2,40,Medium Risk,Pune,Katraj
+18.5004,73.8617,Fraud,2024-06-03,17:09,Monday,6,Transit,6,145,High Risk,Pune,Swargate
+18.5915,73.7383,Assault,2025-01-31,01:14,Friday,1,Industrial,4,74,Medium Risk,Pune,Hinjawadi IT Park
+18.5721,73.9151,Homicide,2024-07-04,19:58,Thursday,7,Transit,5,182,High Risk,Pune,Viman Nagar
+18.5751,73.9127,Drug Offense,2024-02-05,03:33,Monday,2,Commercial,6,145,High Risk,Pune,Viman Nagar
+18.5143,73.934,Theft,2024-07-28,20:29,Sunday,7,Commercial,9,134,High Risk,Pune,Magarpatta
+18.4624,73.8641,Theft,2024-11-03,21:47,Sunday,11,Park,6,72,Medium Risk,Pune,Katraj
+18.5139,73.8053,Theft,2024-06-03,09:18,Monday,6,Residential,6,88,Medium Risk,Pune,Kothrud
+18.5133,73.9317,Assault,2024-12-31,19:48,Tuesday,12,Industrial,8,94,High Risk,Pune,Hadapsar
+18.5961,73.7737,Assault,2024-08-07,02:49,Wednesday,8,Residential,6,29,Medium Risk,Pune,Wakad
+18.5733,73.9198,Burglary,2024-07-18,20:00,Thursday,7,Commercial,6,60,Medium Risk,Pune,Viman Nagar
+18.5137,73.8762,Assault,2024-01-03,01:07,Wednesday,1,Commercial,4,171,High Risk,Pune,Camp MG Road
+18.5955,73.7351,Theft,2024-01-18,15:17,Thursday,1,Industrial,5,78,Medium Risk,Pune,Hinjawadi IT Park
+18.5913,73.7403,Theft,2024-11-02,13:00,Saturday,11,Residential,4,79,Medium Risk,Pune,Hinjawadi IT Park
+18.5946,73.7463,Theft,2024-01-04,21:07,Thursday,1,Industrial,6,64,Medium Risk,Pune,Hinjawadi IT Park
+18.5411,73.8997,Assault,2024-10-15,18:55,Tuesday,10,Commercial,5,126,High Risk,Pune,Koregaon Park
+18.5702,73.9147,Robbery,2024-08-14,19:37,Wednesday,8,Street,5,40,Medium Risk,Pune,Viman Nagar
+18.6001,73.7684,Drug Offense,2024-08-08,12:47,Thursday,8,Street,8,117,High Risk,Pune,Wakad
+18.5938,73.7698,Theft,2024-05-28,09:06,Tuesday,5,Residential,1,30,Low Risk,Pune,Wakad
+18.5553,73.7794,Theft,2024-08-21,11:50,Wednesday,8,Commercial,7,172,High Risk,Pune,Baner
+18.4618,73.8611,Burglary,2024-04-09,23:00,Tuesday,4,Park,1,51,Low Risk,Pune,Katraj
+18.5723,73.9139,Drug Offense,2024-02-05,13:26,Monday,2,Commercial,9,97,High Risk,Pune,Viman Nagar
+18.5413,73.8962,Burglary,2024-10-19,22:54,Saturday,10,Residential,4,19,Low Risk,Pune,Koregaon Park
+18.556,73.8114,Assault,2024-07-30,18:40,Tuesday,7,Industrial,7,84,High Risk,Pune,Aundh
+18.594,73.7693,Robbery,2024-05-16,04:40,Thursday,5,Residential,3,63,Medium Risk,Pune,Wakad
+18.5859,73.7446,Theft,2024-12-04,13:05,Wednesday,12,Industrial,3,114,Medium Risk,Pune,Hinjawadi IT Park
+18.4532,73.8624,Drug Offense,2024-05-10,13:44,Friday,5,Park,5,84,Medium Risk,Pune,Katraj
+18.5149,73.9291,Homicide,2024-11-18,16:49,Monday,11,Commercial,6,141,High Risk,Pune,Magarpatta
+18.5507,73.8128,Burglary,2024-04-15,22:53,Monday,4,Residential,5,82,Medium Risk,Pune,Aundh
+18.5245,73.8393,Theft,2024-01-21,11:24,Sunday,1,Transit,5,151,High Risk,Pune,Shivajinagar
+18.5591,73.7916,Theft,2024-09-17,21:36,Tuesday,9,Commercial,5,131,Medium Risk,Pune,Baner
+18.5638,73.7805,Assault,2024-01-10,21:29,Wednesday,1,Commercial,4,75,Medium Risk,Pune,Baner
+18.5637,73.8096,Robbery,2024-08-18,00:24,Sunday,8,Transit,8,99,High Risk,Pune,Aundh
+18.501,73.8538,Fraud,2024-11-30,16:39,Saturday,11,Park,2,68,Low Risk,Pune,Swargate
+18.5038,73.9229,Theft,2025-02-21,12:15,Friday,2,Transit,6,67,Medium Risk,Pune,Hadapsar
+18.5293,73.8521,Theft,2024-03-08,12:34,Friday,3,Residential,1,60,Low Risk,Pune,Shivajinagar
+18.565,73.9181,Assault,2024-08-19,01:34,Monday,8,Street,5,119,High Risk,Pune,Viman Nagar
+18.5196,73.8791,Assault,2024-02-05,04:49,Monday,2,Transit,10,129,High Risk,Pune,Camp MG Road
+18.56,73.8119,Theft,2024-12-14,11:00,Saturday,12,Residential,4,88,Medium Risk,Pune,Aundh
+18.5588,73.8024,Drug Offense,2024-10-15,20:04,Tuesday,10,Residential,3,41,Low Risk,Pune,Aundh
+18.5637,73.9071,Theft,2024-09-21,19:24,Saturday,9,Commercial,7,110,High Risk,Pune,Viman Nagar
+18.5038,73.8146,Burglary,2024-10-30,02:15,Wednesday,10,Residential,6,90,Medium Risk,Pune,Kothrud
+18.5294,73.8464,Theft,2024-11-02,11:18,Saturday,11,Transit,6,193,High Risk,Pune,Shivajinagar
+18.5658,73.9069,Burglary,2025-01-13,00:43,Monday,1,Commercial,10,136,High Risk,Pune,Viman Nagar
+18.5518,73.8037,Burglary,2024-08-26,00:13,Monday,8,Industrial,4,139,Medium Risk,Pune,Aundh
+18.5089,73.9298,Theft,2024-05-10,20:16,Friday,5,Industrial,8,125,High Risk,Pune,Hadapsar
+18.5932,73.7686,Theft,2024-09-20,19:41,Friday,9,Residential,1,34,Low Risk,Pune,Wakad
+18.5924,73.7417,Assault,2024-01-15,04:58,Monday,1,Industrial,7,61,High Risk,Pune,Hinjawadi IT Park
+18.5424,73.9032,Burglary,2024-09-27,02:35,Friday,9,Industrial,3,122,Medium Risk,Pune,Kalyani Nagar
+18.6328,73.7969,Homicide,2024-04-28,01:43,Sunday,4,Industrial,4,98,High Risk,Pune,Pimpri Chinchwad
+18.5979,73.7427,Theft,2024-04-25,11:13,Thursday,4,Park,6,16,Medium Risk,Pune,Hinjawadi IT Park
+18.535,73.8402,Burglary,2024-08-26,21:16,Monday,8,Residential,3,24,Low Risk,Pune,Shivajinagar
+18.543,73.8913,Assault,2024-06-20,19:01,Thursday,6,Commercial,6,178,High Risk,Pune,Koregaon Park
+18.5053,73.9315,Robbery,2024-12-08,19:28,Sunday,12,Industrial,3,46,Medium Risk,Pune,Hadapsar
+18.463,73.8746,Robbery,2025-02-02,00:54,Sunday,2,Park,2,25,Medium Risk,Pune,Katraj
+18.5725,73.9174,Robbery,2024-05-08,20:55,Wednesday,5,Street,5,45,Medium Risk,Pune,Viman Nagar
+18.5152,73.9288,Robbery,2024-10-07,02:39,Monday,10,Commercial,6,134,High Risk,Pune,Magarpatta
+18.5037,73.9273,Robbery,2024-10-11,20:08,Friday,10,Transit,9,134,High Risk,Pune,Hadapsar
+18.5018,73.9277,Vandalism,2024-12-12,06:55,Thursday,12,Industrial,5,120,Medium Risk,Pune,Hadapsar
+18.5096,73.8832,Assault,2024-02-03,01:38,Saturday,2,Commercial,9,125,High Risk,Pune,Camp MG Road
+18.5119,73.875,Fraud,2024-11-25,16:28,Monday,11,Commercial,9,160,High Risk,Pune,Camp MG Road
+18.5139,73.9272,Burglary,2024-11-28,03:42,Thursday,11,Residential,5,66,Medium Risk,Pune,Hadapsar
+18.6345,73.8065,Theft,2025-01-01,18:12,Wednesday,1,Industrial,6,100,Medium Risk,Pune,Pimpri Chinchwad
+18.4517,73.8628,Theft,2024-04-20,17:05,Saturday,4,Park,5,65,Medium Risk,Pune,Katraj
+18.5511,73.8971,Fraud,2024-06-05,12:18,Wednesday,6,Commercial,9,75,High Risk,Pune,Kalyani Nagar
+18.5512,73.9027,Theft,2024-12-28,14:29,Saturday,12,Transit,4,115,Medium Risk,Pune,Kalyani Nagar
+18.5515,73.7856,Theft,2024-10-25,21:29,Friday,10,Commercial,5,157,High Risk,Pune,Baner
+18.5093,73.9209,Drug Offense,2024-06-30,20:43,Sunday,6,Transit,4,62,Medium Risk,Pune,Hadapsar
+18.5988,73.7699,Theft,2024-01-15,21:15,Monday,1,Residential,3,27,Low Risk,Pune,Wakad
+18.538,73.8489,Assault,2024-09-19,20:56,Thursday,9,Residential,3,63,Medium Risk,Pune,Shivajinagar
+18.5585,73.7937,Robbery,2024-09-05,21:52,Thursday,9,Commercial,7,180,High Risk,Pune,Baner
+18.5029,73.8019,Theft,2024-03-20,17:17,Wednesday,3,Residential,6,16,Medium Risk,Pune,Kothrud
+18.4531,73.8703,Vandalism,2025-01-20,03:51,Monday,1,Park,1,50,Low Risk,Pune,Katraj
+18.5354,73.8449,Assault,2024-12-23,23:41,Monday,12,Commercial,7,158,High Risk,Pune,Shivajinagar
+18.5105,73.801,Theft,2024-02-12,11:04,Monday,2,Residential,3,63,Medium Risk,Pune,Kothrud
+18.5622,73.7933,Theft,2024-04-17,11:04,Wednesday,4,Commercial,5,119,Medium Risk,Pune,Baner
+18.5118,73.8047,Vandalism,2024-08-30,02:00,Friday,8,Residential,4,17,Low Risk,Pune,Kothrud
+18.5138,73.81,Vandalism,2024-03-09,06:25,Saturday,3,Commercial,7,138,High Risk,Pune,Kothrud
+18.572,73.9137,Assault,2024-04-09,22:18,Tuesday,4,Commercial,7,185,High Risk,Pune,Viman Nagar
+18.543,73.9029,Theft,2024-01-25,16:27,Thursday,1,Commercial,10,181,High Risk,Pune,Kalyani Nagar
+18.5389,73.8397,Burglary,2024-06-02,18:21,Sunday,6,Transit,6,172,High Risk,Pune,Shivajinagar
+18.5125,73.9219,Theft,2025-01-28,16:03,Tuesday,1,Industrial,8,125,High Risk,Pune,Hadapsar
+18.5107,73.8138,Burglary,2024-03-25,20:52,Monday,3,Residential,4,83,Medium Risk,Pune,Kothrud
+18.6346,73.7987,Assault,2024-05-09,04:43,Thursday,5,Industrial,3,136,High Risk,Pune,Pimpri Chinchwad
+18.5557,73.7913,Fraud,2025-01-19,16:24,Sunday,1,Commercial,6,149,High Risk,Pune,Baner
+18.6001,73.7676,Theft,2024-07-25,21:05,Thursday,7,Transit,6,130,High Risk,Pune,Wakad
+18.4508,73.8687,Theft,2024-12-19,15:09,Thursday,12,Park,1,60,Low Risk,Pune,Katraj
+18.5159,73.8778,Theft,2024-09-22,13:29,Sunday,9,Commercial,4,148,Medium Risk,Pune,Camp MG Road
+18.5156,73.929,Robbery,2024-03-20,00:56,Wednesday,3,Industrial,8,68,High Risk,Pune,Magarpatta
+18.5129,73.8727,Fraud,2024-09-10,12:52,Tuesday,9,Commercial,8,127,High Risk,Pune,Camp MG Road
+18.5337,73.8439,Robbery,2024-05-08,18:49,Wednesday,5,Transit,5,152,High Risk,Pune,Shivajinagar
+18.5527,73.9071,Homicide,2024-10-31,18:32,Thursday,10,Commercial,4,198,High Risk,Pune,Kalyani Nagar
+18.5243,73.8396,Vandalism,2024-02-23,13:59,Friday,2,Transit,10,176,High Risk,Pune,Shivajinagar
+18.5079,73.8042,Theft,2025-01-17,13:26,Friday,1,Residential,6,84,Medium Risk,Pune,Kothrud
+18.5157,73.924,Robbery,2024-03-13,20:01,Wednesday,3,Commercial,9,192,High Risk,Pune,Hadapsar
+18.5578,73.7927,Theft,2024-03-04,12:18,Monday,3,Commercial,10,98,High Risk,Pune,Baner
+18.4948,73.8632,Drug Offense,2024-02-02,15:08,Friday,2,Transit,9,61,Medium Risk,Pune,Swargate
+18.5221,73.8714,Theft,2025-01-02,09:37,Thursday,1,Industrial,4,131,Medium Risk,Pune,Camp MG Road
+18.5325,73.8498,Theft,2025-02-09,20:35,Sunday,2,Transit,7,127,High Risk,Pune,Shivajinagar
+18.5973,73.7362,Robbery,2025-01-11,22:06,Saturday,1,Commercial,7,78,High Risk,Pune,Hinjawadi IT Park
+18.4533,73.8702,Robbery,2024-12-04,23:08,Wednesday,12,Park,4,34,Medium Risk,Pune,Katraj
+18.5591,73.7907,Vandalism,2024-10-26,20:01,Saturday,10,Street,5,124,Medium Risk,Pune,Baner
+18.5442,73.9066,Burglary,2025-01-27,19:48,Monday,1,Commercial,4,101,Medium Risk,Pune,Kalyani Nagar
+18.4563,73.8621,Assault,2024-05-17,21:15,Friday,5,Park,4,54,Medium Risk,Pune,Katraj
+18.4581,73.8627,Theft,2024-07-31,18:58,Wednesday,7,Park,3,54,Low Risk,Pune,Katraj
+18.5522,73.8038,Theft,2025-01-26,12:36,Sunday,1,Residential,3,56,Low Risk,Pune,Aundh
+18.5544,73.7839,Assault,2024-04-25,20:01,Thursday,4,Residential,3,72,Medium Risk,Pune,Baner
+18.5664,73.7933,Robbery,2024-01-30,03:01,Tuesday,1,Commercial,5,138,High Risk,Pune,Baner
+18.5046,73.8102,Robbery,2025-02-13,18:09,Thursday,2,Residential,4,46,Medium Risk,Pune,Kothrud
+18.5121,73.8747,Assault,2024-09-11,18:06,Wednesday,9,Commercial,5,113,High Risk,Pune,Camp MG Road
+18.5471,73.9004,Homicide,2024-08-22,20:10,Thursday,8,Commercial,9,135,High Risk,Pune,Kalyani Nagar
+18.5368,73.847,Theft,2024-04-09,21:35,Tuesday,4,Park,5,76,Medium Risk,Pune,Shivajinagar
+18.5006,73.8015,Theft,2024-04-28,20:27,Sunday,4,Industrial,5,53,Medium Risk,Pune,Kothrud
+18.5339,73.8433,Robbery,2025-02-02,20:01,Sunday,2,Transit,7,129,High Risk,Pune,Shivajinagar
+18.5975,73.7649,Theft,2024-11-09,10:39,Saturday,11,Park,2,39,Low Risk,Pune,Wakad
+18.5287,73.8468,Robbery,2024-04-12,02:40,Friday,4,Transit,4,193,High Risk,Pune,Shivajinagar
+18.563,73.8051,Vandalism,2024-07-13,09:38,Saturday,7,Residential,6,86,Medium Risk,Pune,Aundh
+18.5583,73.8019,Burglary,2024-12-19,21:00,Thursday,12,Residential,3,53,Low Risk,Pune,Aundh
+18.6288,73.8027,Burglary,2024-09-24,01:02,Tuesday,9,Industrial,4,71,Medium Risk,Pune,Pimpri Chinchwad
+18.5887,73.7421,Burglary,2025-02-08,01:56,Saturday,2,Industrial,3,101,Medium Risk,Pune,Hinjawadi IT Park
+18.5324,73.8891,Theft,2024-11-20,19:41,Wednesday,11,Commercial,10,61,High Risk,Pune,Koregaon Park
+18.5646,73.9132,Theft,2024-05-22,09:31,Wednesday,5,Commercial,7,128,High Risk,Pune,Viman Nagar
+18.6033,73.7639,Homicide,2024-03-27,00:39,Wednesday,3,Residential,3,52,Medium Risk,Pune,Wakad
+18.5518,73.9083,Theft,2024-10-27,19:40,Sunday,10,Commercial,9,196,High Risk,Pune,Kalyani Nagar
+18.5623,73.9149,Theft,2024-09-21,18:51,Saturday,9,Transit,4,139,Medium Risk,Pune,Viman Nagar
+18.5379,73.9,Theft,2024-07-15,13:59,Monday,7,Street,4,56,Medium Risk,Pune,Koregaon Park
+18.5906,73.7354,Vandalism,2024-04-19,07:03,Friday,4,Residential,1,16,Low Risk,Pune,Hinjawadi IT Park
+18.5254,73.8425,Theft,2024-04-02,11:05,Tuesday,4,Transit,7,160,High Risk,Pune,Shivajinagar
+18.5135,73.8128,Theft,2024-11-02,10:19,Saturday,11,Residential,5,78,Medium Risk,Pune,Kothrud
+18.6305,73.8005,Burglary,2025-02-13,21:38,Thursday,2,Industrial,7,117,High Risk,Pune,Pimpri Chinchwad
+18.5457,73.9053,Robbery,2024-02-01,01:21,Thursday,2,Commercial,5,80,High Risk,Pune,Kalyani Nagar
+18.5923,73.7447,Vandalism,2024-11-30,22:41,Saturday,11,Industrial,5,95,Medium Risk,Pune,Hinjawadi IT Park
+18.454,73.8666,Theft,2024-11-11,14:07,Monday,11,Park,3,81,Medium Risk,Pune,Katraj
+18.5137,73.8732,Fraud,2025-01-30,16:33,Thursday,1,Commercial,8,119,High Risk,Pune,Camp MG Road
+18.4598,73.8685,Drug Offense,2024-12-06,05:15,Friday,12,Park,2,86,Medium Risk,Pune,Katraj
+18.6326,73.7957,Robbery,2024-11-16,21:00,Saturday,11,Industrial,4,41,Medium Risk,Pune,Pimpri Chinchwad
+18.457,73.8731,Assault,2025-01-10,23:46,Friday,1,Park,4,63,Medium Risk,Pune,Katraj
+18.566,73.7855,Robbery,2024-03-12,19:10,Tuesday,3,Commercial,5,199,High Risk,Pune,Baner
+18.5229,73.8792,Fraud,2024-02-20,11:14,Tuesday,2,Commercial,4,197,High Risk,Pune,Camp MG Road
+18.5991,73.7743,Assault,2024-12-25,23:14,Wednesday,12,Residential,2,85,Medium Risk,Pune,Wakad
+18.593,73.7634,Homicide,2024-11-05,13:10,Tuesday,11,Street,5,43,Medium Risk,Pune,Wakad
+18.5951,73.7352,Assault,2024-07-03,20:36,Wednesday,7,Industrial,6,138,High Risk,Pune,Hinjawadi IT Park
+18.5489,73.9034,Burglary,2025-02-05,21:53,Wednesday,2,Commercial,4,130,Medium Risk,Pune,Kalyani Nagar
+18.5035,73.8006,Theft,2024-05-30,19:22,Thursday,5,Residential,2,74,Low Risk,Pune,Kothrud
+18.6008,73.765,Fraud,2024-10-14,11:08,Monday,10,Residential,6,75,Medium Risk,Pune,Wakad
+18.5089,73.8602,Theft,2024-10-05,20:26,Saturday,10,Park,4,34,Low Risk,Pune,Swargate
+18.5601,73.8147,Theft,2025-02-03,21:09,Monday,2,Residential,1,65,Low Risk,Pune,Aundh
+18.6052,73.7753,Theft,2025-02-15,10:06,Saturday,2,Residential,2,87,Medium Risk,Pune,Wakad
+18.5178,73.8787,Theft,2024-05-06,16:55,Monday,5,Commercial,4,176,High Risk,Pune,Camp MG Road
+18.5983,73.7699,Burglary,2024-11-25,23:52,Monday,11,Residential,3,48,Low Risk,Pune,Wakad
+18.5653,73.9145,Burglary,2024-01-30,21:17,Tuesday,1,Industrial,6,90,Medium Risk,Pune,Viman Nagar
+18.4601,73.8736,Theft,2024-11-09,17:38,Saturday,11,Park,4,68,Medium Risk,Pune,Katraj
+18.5607,73.8129,Theft,2024-08-06,19:37,Tuesday,8,Residential,5,74,Medium Risk,Pune,Aundh
+18.5097,73.8125,Robbery,2024-07-31,04:27,Wednesday,7,Residential,4,84,Medium Risk,Pune,Kothrud
+18.5068,73.8569,Theft,2024-07-30,12:17,Tuesday,7,Park,4,15,Low Risk,Pune,Swargate
+18.599,73.7643,Fraud,2024-10-05,15:17,Saturday,10,Residential,6,41,Medium Risk,Pune,Wakad
+18.4546,73.8654,Assault,2024-04-14,23:39,Sunday,4,Street,4,73,Medium Risk,Pune,Katraj
+18.5923,73.7427,Assault,2024-07-06,01:25,Saturday,7,Industrial,5,62,Medium Risk,Pune,Hinjawadi IT Park
+18.504,73.8135,Robbery,2024-01-25,03:02,Thursday,1,Residential,1,37,Medium Risk,Pune,Kothrud
+18.5119,73.8783,Burglary,2024-04-11,22:54,Thursday,4,Commercial,7,159,High Risk,Pune,Camp MG Road
+18.513,73.9226,Vandalism,2025-02-19,02:03,Wednesday,2,Street,6,116,Medium Risk,Pune,Hadapsar
+18.5331,73.8514,Theft,2024-05-29,20:27,Wednesday,5,Transit,10,123,High Risk,Pune,Shivajinagar
+18.5193,73.8826,Burglary,2024-12-27,03:55,Friday,12,Commercial,7,158,High Risk,Pune,Camp MG Road
+18.5238,73.8761,Theft,2024-11-29,17:59,Friday,11,Park,1,42,Low Risk,Pune,Camp MG Road
+18.5559,73.79,Drug Offense,2024-11-20,13:21,Wednesday,11,Park,1,52,Low Risk,Pune,Baner
+18.6299,73.8067,Fraud,2024-09-20,18:32,Friday,9,Street,8,114,High Risk,Pune,Pimpri Chinchwad
+18.5304,73.8426,Assault,2024-02-22,02:40,Thursday,2,Transit,4,163,High Risk,Pune,Shivajinagar
+18.5069,73.9229,Theft,2024-01-27,11:50,Saturday,1,Industrial,3,60,Medium Risk,Pune,Hadapsar
+18.5389,73.8879,Fraud,2024-02-07,18:23,Wednesday,2,Commercial,5,64,Medium Risk,Pune,Koregaon Park
+18.4948,73.8521,Assault,2024-06-01,19:05,Saturday,6,Transit,9,64,High Risk,Pune,Swargate
+18.6006,73.7699,Theft,2024-10-17,15:33,Thursday,10,Residential,2,55,Low Risk,Pune,Wakad
+18.5653,73.91,Fraud,2024-06-09,10:39,Sunday,6,Commercial,8,158,High Risk,Pune,Viman Nagar
+18.5945,73.7446,Robbery,2024-11-25,00:01,Monday,11,Industrial,5,71,Medium Risk,Pune,Hinjawadi IT Park
+18.5095,73.9266,Vandalism,2024-08-18,16:58,Sunday,8,Industrial,8,131,High Risk,Pune,Hadapsar
+18.5595,73.7923,Robbery,2024-08-05,01:59,Monday,8,Commercial,10,106,High Risk,Pune,Baner
+18.5081,73.9314,Robbery,2024-05-26,00:42,Sunday,5,Industrial,8,72,High Risk,Pune,Hadapsar
+18.5034,73.8146,Assault,2024-05-19,02:49,Sunday,5,Residential,5,21,Medium Risk,Pune,Kothrud
+18.5968,73.7342,Assault,2024-02-13,00:58,Tuesday,2,Industrial,6,137,High Risk,Pune,Hinjawadi IT Park
+18.5394,73.9103,Theft,2024-02-18,21:17,Sunday,2,Commercial,5,98,Medium Risk,Pune,Kalyani Nagar
+18.4976,73.8521,Theft,2024-11-25,10:34,Monday,11,Transit,7,93,Medium Risk,Pune,Swargate
+18.5067,73.8048,Robbery,2024-05-03,18:56,Friday,5,Residential,3,67,Medium Risk,Pune,Kothrud
+18.5608,73.8024,Theft,2024-03-24,15:37,Sunday,3,Residential,1,27,Low Risk,Pune,Aundh
+18.6233,73.8014,Robbery,2024-12-19,00:27,Thursday,12,Industrial,6,99,High Risk,Pune,Pimpri Chinchwad
+18.5948,73.7379,Assault,2024-12-10,23:17,Tuesday,12,Industrial,5,58,Medium Risk,Pune,Hinjawadi IT Park
+18.502,73.9203,Burglary,2024-11-18,02:27,Monday,11,Industrial,8,84,Medium Risk,Pune,Hadapsar
+18.5608,73.8012,Burglary,2024-09-18,04:37,Wednesday,9,Park,3,37,Low Risk,Pune,Aundh
+18.5269,73.8485,Burglary,2024-06-27,18:26,Thursday,6,Transit,5,121,Medium Risk,Pune,Shivajinagar
+18.5934,73.7368,Burglary,2024-12-09,19:22,Monday,12,Industrial,8,127,High Risk,Pune,Hinjawadi IT Park
+18.5056,73.9233,Theft,2024-02-23,09:52,Friday,2,Industrial,5,110,Medium Risk,Pune,Hadapsar
+18.5385,73.8471,Theft,2024-01-13,18:38,Saturday,1,Transit,6,99,Medium Risk,Pune,Shivajinagar
+18.5137,73.8036,Theft,2024-06-13,13:20,Thursday,6,Residential,3,87,Medium Risk,Pune,Kothrud
+18.514,73.8044,Assault,2024-12-27,03:19,Friday,12,Park,6,59,High Risk,Pune,Kothrud
+18.5854,73.7426,Assault,2024-09-25,23:38,Wednesday,9,Industrial,4,91,Medium Risk,Pune,Hinjawadi IT Park
+18.5502,73.9107,Homicide,2024-07-24,03:05,Wednesday,7,Residential,5,64,Medium Risk,Pune,Kalyani Nagar
+18.5888,73.7459,Theft,2024-02-21,14:02,Wednesday,2,Industrial,8,112,High Risk,Pune,Hinjawadi IT Park
+18.4627,73.8636,Robbery,2024-01-14,04:52,Sunday,1,Park,2,63,Medium Risk,Pune,Katraj
+18.5208,73.9298,Burglary,2025-02-19,23:15,Wednesday,2,Commercial,4,112,Medium Risk,Pune,Magarpatta
+18.5576,73.8002,Robbery,2024-10-30,21:24,Wednesday,10,Park,3,89,Medium Risk,Pune,Aundh
+18.5307,73.8499,Theft,2024-09-03,18:42,Tuesday,9,Transit,10,170,High Risk,Pune,Shivajinagar
+18.5181,73.9242,Vandalism,2024-07-17,19:41,Wednesday,7,Transit,8,144,High Risk,Pune,Magarpatta
+18.6245,73.7968,Theft,2024-02-21,16:27,Wednesday,2,Commercial,8,183,High Risk,Pune,Pimpri Chinchwad
+18.5177,73.9246,Burglary,2024-03-07,23:49,Thursday,3,Industrial,4,139,Medium Risk,Pune,Magarpatta
+18.5418,73.8965,Theft,2024-01-14,11:00,Sunday,1,Commercial,5,150,High Risk,Pune,Koregaon Park
+18.5892,73.7413,Vandalism,2024-02-13,05:31,Tuesday,2,Industrial,4,105,Medium Risk,Pune,Hinjawadi IT Park
+18.6357,73.8027,Burglary,2024-02-07,01:02,Wednesday,2,Residential,3,73,Medium Risk,Pune,Pimpri Chinchwad
+18.4963,73.8544,Theft,2024-07-07,09:40,Sunday,7,Transit,4,170,High Risk,Pune,Swargate
+18.4616,73.8694,Burglary,2024-12-31,04:51,Tuesday,12,Park,2,82,Medium Risk,Pune,Katraj
+18.5243,73.8464,Theft,2024-04-06,19:46,Saturday,4,Residential,1,79,Low Risk,Pune,Shivajinagar
+18.5344,73.8434,Fraud,2025-01-13,11:12,Monday,1,Industrial,3,54,Low Risk,Pune,Shivajinagar
+18.5944,73.7747,Assault,2024-02-18,01:11,Sunday,2,Residential,3,71,Medium Risk,Pune,Wakad
+18.5966,73.7755,Robbery,2024-06-02,21:29,Sunday,6,Transit,9,161,High Risk,Pune,Wakad
+18.5136,73.8117,Theft,2024-02-18,10:32,Sunday,2,Residential,4,40,Medium Risk,Pune,Kothrud
+18.5652,73.9082,Vandalism,2024-06-10,13:04,Monday,6,Commercial,6,166,High Risk,Pune,Viman Nagar
+18.5435,73.9045,Assault,2024-09-07,22:02,Saturday,9,Commercial,6,112,High Risk,Pune,Kalyani Nagar
+18.5184,73.9308,Assault,2024-03-28,18:30,Thursday,3,Commercial,4,118,High Risk,Pune,Magarpatta
+18.5535,73.8981,Theft,2024-12-26,20:03,Thursday,12,Commercial,8,115,High Risk,Pune,Kalyani Nagar
+18.6043,73.7703,Assault,2024-12-16,21:12,Monday,12,Commercial,9,112,High Risk,Pune,Wakad
+18.5979,73.742,Theft,2024-12-04,11:42,Wednesday,12,Industrial,4,66,Medium Risk,Pune,Hinjawadi IT Park
+18.5129,73.8703,Theft,2024-04-18,15:23,Thursday,4,Commercial,9,109,High Risk,Pune,Camp MG Road
+18.6034,73.7653,Robbery,2024-10-01,22:53,Tuesday,10,Park,2,90,Medium Risk,Pune,Wakad
+18.5132,73.8116,Theft,2025-01-01,14:05,Wednesday,1,Residential,3,34,Low Risk,Pune,Kothrud
+18.5015,73.9266,Theft,2024-10-29,13:03,Tuesday,10,Industrial,6,127,Medium Risk,Pune,Hadapsar
+18.5385,73.8418,Assault,2024-10-16,02:38,Wednesday,10,Transit,5,196,High Risk,Pune,Shivajinagar
+18.5536,73.906,Assault,2024-08-16,02:11,Friday,8,Commercial,10,158,High Risk,Pune,Kalyani Nagar
+18.4612,73.8639,Burglary,2024-11-22,01:42,Friday,11,Park,4,27,Low Risk,Pune,Katraj
+18.5328,73.8993,Assault,2024-04-20,21:10,Saturday,4,Commercial,6,148,High Risk,Pune,Koregaon Park
+18.4595,73.8612,Theft,2024-06-29,13:36,Saturday,6,Park,2,16,Low Risk,Pune,Katraj
+18.6061,73.7655,Theft,2024-10-21,11:02,Monday,10,Residential,3,61,Medium Risk,Pune,Wakad
+18.5079,73.9383,Theft,2025-01-08,12:52,Wednesday,1,Commercial,7,186,High Risk,Pune,Magarpatta
+18.5047,73.8619,Theft,2024-10-02,09:19,Wednesday,10,Transit,10,176,High Risk,Pune,Swargate
+18.5152,73.9259,Theft,2024-10-25,21:26,Friday,10,Industrial,3,94,Medium Risk,Pune,Magarpatta
+18.5369,73.8505,Theft,2024-02-28,18:42,Wednesday,2,Park,4,31,Low Risk,Pune,Shivajinagar
+18.5358,73.8469,Assault,2024-03-25,20:11,Monday,3,Commercial,8,68,High Risk,Pune,Shivajinagar
+18.5184,73.9245,Theft,2024-01-24,13:12,Wednesday,1,Commercial,8,178,High Risk,Pune,Magarpatta
+18.5095,73.9264,Assault,2024-07-17,04:31,Wednesday,7,Commercial,9,126,High Risk,Pune,Magarpatta
+18.5074,73.9248,Homicide,2024-01-28,10:46,Sunday,1,Commercial,6,198,High Risk,Pune,Magarpatta
+18.5058,73.813,Robbery,2024-01-26,20:11,Friday,1,Residential,1,55,Medium Risk,Pune,Kothrud
+18.5069,73.8104,Robbery,2024-02-04,01:39,Sunday,2,Residential,5,51,Medium Risk,Pune,Kothrud
+18.4611,73.8609,Fraud,2024-09-20,09:49,Friday,9,Park,2,68,Low Risk,Pune,Katraj
+18.5653,73.8102,Theft,2024-02-13,14:48,Tuesday,2,Residential,6,62,Medium Risk,Pune,Aundh
+18.5912,73.7356,Theft,2024-08-19,13:31,Monday,8,Industrial,3,91,Medium Risk,Pune,Hinjawadi IT Park
+18.5014,73.8021,Theft,2024-10-27,16:24,Sunday,10,Residential,5,32,Medium Risk,Pune,Kothrud
+18.5987,73.7445,Robbery,2024-04-26,23:14,Friday,4,Industrial,4,123,High Risk,Pune,Hinjawadi IT Park
+18.5622,73.814,Assault,2024-08-24,04:40,Saturday,8,Street,6,104,High Risk,Pune,Aundh
+18.6052,73.772,Burglary,2024-08-14,04:18,Wednesday,8,Street,5,101,Medium Risk,Pune,Wakad
+18.525,73.8478,Robbery,2024-03-14,04:01,Thursday,3,Street,7,106,High Risk,Pune,Shivajinagar
+18.5564,73.7807,Theft,2024-06-26,18:57,Wednesday,6,Commercial,7,134,High Risk,Pune,Baner
+18.5349,73.892,Robbery,2024-06-03,01:41,Monday,6,Commercial,6,154,High Risk,Pune,Koregaon Park
+18.51,73.9185,Theft,2025-01-17,16:31,Friday,1,Industrial,3,77,Medium Risk,Pune,Hadapsar
+18.5198,73.8773,Theft,2024-12-19,20:20,Thursday,12,Commercial,6,76,Medium Risk,Pune,Camp MG Road
+18.4516,73.8653,Fraud,2024-03-20,14:18,Wednesday,3,Park,5,17,Low Risk,Pune,Katraj
+18.5137,73.9261,Assault,2024-01-16,23:53,Tuesday,1,Industrial,6,54,Medium Risk,Pune,Hadapsar
+18.538,73.8453,Theft,2024-05-17,13:29,Friday,5,Park,1,70,Low Risk,Pune,Shivajinagar
+18.6324,73.8041,Vandalism,2024-12-04,23:03,Wednesday,12,Industrial,5,130,Medium Risk,Pune,Pimpri Chinchwad
+18.5628,73.8084,Theft,2024-11-18,18:31,Monday,11,Residential,3,52,Low Risk,Pune,Aundh
+18.5565,73.8144,Fraud,2024-06-24,15:45,Monday,6,Transit,4,153,Medium Risk,Pune,Aundh
+18.5046,73.9287,Homicide,2024-11-07,05:23,Thursday,11,Industrial,5,137,High Risk,Pune,Hadapsar
+18.559,73.7806,Drug Offense,2024-07-26,05:03,Friday,7,Commercial,8,184,High Risk,Pune,Baner
+18.5736,73.9211,Theft,2025-01-22,21:40,Wednesday,1,Commercial,6,190,High Risk,Pune,Viman Nagar
+18.5037,73.8642,Assault,2024-10-14,18:03,Monday,10,Transit,4,79,Medium Risk,Pune,Swargate
+18.4977,73.854,Assault,2024-06-02,23:07,Sunday,6,Transit,10,171,High Risk,Pune,Swargate
+18.5203,73.9362,Theft,2024-02-25,20:01,Sunday,2,Commercial,4,143,Medium Risk,Pune,Magarpatta
+18.5534,73.8086,Assault,2024-03-15,20:37,Friday,3,Residential,5,76,High Risk,Pune,Aundh
+18.4641,73.8735,Robbery,2024-01-06,00:50,Saturday,1,Park,3,71,Medium Risk,Pune,Katraj
+18.5454,73.8994,Robbery,2024-06-04,01:54,Tuesday,6,Commercial,7,194,High Risk,Pune,Kalyani Nagar
+18.5989,73.7706,Drug Offense,2024-11-30,12:46,Saturday,11,Commercial,6,115,Medium Risk,Pune,Wakad
+18.5385,73.8446,Theft,2024-09-28,14:07,Saturday,9,Residential,5,19,Low Risk,Pune,Shivajinagar
+18.5022,73.8585,Robbery,2024-01-17,20:08,Wednesday,1,Transit,7,176,High Risk,Pune,Swargate
+18.6329,73.8046,Robbery,2024-11-24,18:08,Sunday,11,Industrial,5,135,High Risk,Pune,Pimpri Chinchwad
+18.5516,73.8113,Burglary,2024-05-20,23:18,Monday,5,Commercial,5,130,Medium Risk,Pune,Aundh
+18.5565,73.7838,Theft,2024-12-27,20:03,Friday,12,Commercial,9,170,High Risk,Pune,Baner
+18.5028,73.8594,Assault,2024-10-25,21:48,Friday,10,Transit,6,118,High Risk,Pune,Swargate
+18.5014,73.8152,Theft,2024-12-15,15:38,Sunday,12,Residential,4,27,Low Risk,Pune,Kothrud
+18.5897,73.7462,Theft,2025-02-18,19:43,Tuesday,2,Industrial,5,124,Medium Risk,Pune,Hinjawadi IT Park
+18.507,73.8098,Homicide,2025-02-16,21:51,Sunday,2,Residential,1,18,Low Risk,Pune,Kothrud
+18.4955,73.8647,Theft,2024-02-04,21:12,Sunday,2,Transit,7,68,Medium Risk,Pune,Swargate
+18.5522,73.8066,Theft,2024-04-07,11:25,Sunday,4,Residential,4,82,Medium Risk,Pune,Aundh
+18.5301,73.8456,Robbery,2024-05-11,00:02,Saturday,5,Transit,7,101,High Risk,Pune,Shivajinagar
+18.457,73.8621,Robbery,2024-10-27,00:11,Sunday,10,Park,3,87,Medium Risk,Pune,Katraj
+18.5038,73.8528,Theft,2024-03-21,18:30,Thursday,3,Street,7,92,Medium Risk,Pune,Swargate
+18.539,73.8935,Burglary,2024-09-08,19:01,Sunday,9,Commercial,9,111,High Risk,Pune,Koregaon Park
+18.5614,73.9126,Fraud,2024-06-01,09:39,Saturday,6,Commercial,7,176,High Risk,Pune,Viman Nagar
+18.5289,73.8418,Theft,2024-09-24,09:47,Tuesday,9,Transit,10,81,High Risk,Pune,Shivajinagar
+18.605,73.7709,Homicide,2025-02-09,20:45,Sunday,2,Residential,2,45,Medium Risk,Pune,Wakad
+18.4587,73.8658,Homicide,2024-08-26,18:44,Monday,8,Park,5,60,Medium Risk,Pune,Katraj
+18.5729,73.9082,Theft,2024-03-20,14:31,Wednesday,3,Commercial,7,199,High Risk,Pune,Viman Nagar
+18.5754,73.9217,Robbery,2025-02-09,20:32,Sunday,2,Commercial,4,83,Medium Risk,Pune,Viman Nagar
+18.5116,73.8827,Assault,2024-12-18,21:33,Wednesday,12,Commercial,9,199,High Risk,Pune,Camp MG Road
+18.591,73.742,Drug Offense,2024-12-13,17:37,Friday,12,Industrial,5,115,Medium Risk,Pune,Hinjawadi IT Park
+18.6366,73.7925,Drug Offense,2024-04-04,06:23,Thursday,4,Commercial,5,78,Medium Risk,Pune,Pimpri Chinchwad
+18.5166,73.9348,Burglary,2024-02-04,04:32,Sunday,2,Street,6,75,Medium Risk,Pune,Magarpatta
+18.5197,73.9284,Theft,2024-12-13,15:58,Friday,12,Commercial,8,84,Medium Risk,Pune,Magarpatta
+18.5605,73.9145,Burglary,2024-08-03,04:46,Saturday,8,Commercial,4,112,Medium Risk,Pune,Viman Nagar
+18.5187,73.8839,Assault,2025-02-11,04:13,Tuesday,2,Park,5,49,Medium Risk,Pune,Camp MG Road
+18.5583,73.8088,Robbery,2024-10-06,23:04,Sunday,10,Residential,3,24,Medium Risk,Pune,Aundh
+18.5638,73.8064,Assault,2024-04-15,00:05,Monday,4,Transit,7,81,High Risk,Pune,Aundh
+18.5383,73.8889,Theft,2024-12-04,21:25,Wednesday,12,Commercial,8,96,High Risk,Pune,Koregaon Park
+18.5573,73.8085,Assault,2024-04-22,22:00,Monday,4,Residential,4,47,Medium Risk,Pune,Aundh
+18.5113,73.806,Assault,2024-11-13,21:50,Wednesday,11,Residential,4,75,Medium Risk,Pune,Kothrud
+18.5888,73.7414,Theft,2024-03-11,13:26,Monday,3,Industrial,8,66,Medium Risk,Pune,Hinjawadi IT Park
+18.4579,73.8608,Theft,2024-06-04,21:22,Tuesday,6,Park,4,48,Medium Risk,Pune,Katraj
+18.5554,73.7862,Assault,2024-08-21,20:34,Wednesday,8,Commercial,5,88,High Risk,Pune,Baner
+18.5014,73.8137,Assault,2024-11-27,20:41,Wednesday,11,Residential,2,32,Medium Risk,Pune,Kothrud
+18.4571,73.8644,Robbery,2024-07-26,18:50,Friday,7,Park,6,37,Medium Risk,Pune,Katraj
+18.4558,73.8635,Theft,2025-01-20,16:27,Monday,1,Park,4,72,Medium Risk,Pune,Katraj
+18.6362,73.8019,Robbery,2024-05-08,00:42,Wednesday,5,Industrial,7,122,High Risk,Pune,Pimpri Chinchwad
+18.5405,73.9083,Burglary,2024-11-27,22:51,Wednesday,11,Commercial,4,177,High Risk,Pune,Kalyani Nagar
+18.4947,73.8581,Vandalism,2024-05-10,12:40,Friday,5,Transit,4,195,High Risk,Pune,Swargate
+18.4553,73.8644,Assault,2024-10-17,18:49,Thursday,10,Park,2,40,Medium Risk,Pune,Katraj
+18.5188,73.873,Theft,2024-10-05,11:10,Saturday,10,Commercial,6,80,Medium Risk,Pune,Camp MG Road
+18.5529,73.9107,Theft,2024-02-28,14:49,Wednesday,2,Commercial,5,95,Medium Risk,Pune,Kalyani Nagar
+18.5178,73.8842,Assault,2024-07-31,04:54,Wednesday,7,Commercial,7,99,High Risk,Pune,Camp MG Road
+18.4595,73.864,Theft,2024-10-09,10:37,Wednesday,10,Park,6,38,Medium Risk,Pune,Katraj
+18.5291,73.8993,Assault,2025-02-06,22:41,Thursday,2,Commercial,9,157,High Risk,Pune,Koregaon Park
+18.5389,73.9038,Drug Offense,2024-07-24,06:35,Wednesday,7,Commercial,8,102,High Risk,Pune,Kalyani Nagar
+18.5029,73.8613,Theft,2024-10-19,11:36,Saturday,10,Transit,7,111,High Risk,Pune,Swargate
+18.5634,73.9134,Burglary,2025-02-17,02:27,Monday,2,Commercial,6,192,High Risk,Pune,Viman Nagar
+18.6036,73.7621,Vandalism,2024-11-18,06:28,Monday,11,Residential,5,90,Medium Risk,Pune,Wakad
+18.5093,73.9245,Robbery,2024-12-20,18:27,Friday,12,Commercial,8,137,High Risk,Pune,Magarpatta
+18.5961,73.7434,Burglary,2024-03-02,18:17,Saturday,3,Industrial,3,57,Low Risk,Pune,Hinjawadi IT Park
+18.5431,73.8911,Assault,2024-12-01,19:44,Sunday,12,Transit,4,147,High Risk,Pune,Koregaon Park
+18.6228,73.8048,Theft,2024-03-18,16:44,Monday,3,Park,3,43,Low Risk,Pune,Pimpri Chinchwad
+18.5498,73.9007,Burglary,2024-05-31,02:34,Friday,5,Residential,4,69,Medium Risk,Pune,Kalyani Nagar
+18.5489,73.8974,Theft,2024-12-29,18:17,Sunday,12,Street,6,138,High Risk,Pune,Kalyani Nagar
+18.5235,73.8735,Assault,2025-01-10,00:55,Friday,1,Commercial,6,190,High Risk,Pune,Camp MG Road
+18.5155,73.9288,Robbery,2024-01-02,19:20,Tuesday,1,Industrial,7,53,High Risk,Pune,Hadapsar
+18.4547,73.8712,Theft,2025-01-16,11:27,Thursday,1,Transit,8,73,Medium Risk,Pune,Katraj
+18.538,73.8476,Assault,2024-07-31,04:52,Wednesday,7,Transit,10,62,High Risk,Pune,Shivajinagar
+18.5871,73.7328,Fraud,2024-08-22,12:14,Thursday,8,Industrial,7,108,Medium Risk,Pune,Hinjawadi IT Park
+18.5091,73.9375,Assault,2024-01-18,22:02,Thursday,1,Transit,7,155,High Risk,Pune,Magarpatta
+18.5122,73.926,Burglary,2024-07-09,19:01,Tuesday,7,Commercial,9,163,High Risk,Pune,Magarpatta
+18.5071,73.9385,Robbery,2024-12-08,20:26,Sunday,12,Commercial,6,150,High Risk,Pune,Magarpatta
+18.5273,73.8447,Theft,2024-12-06,14:46,Friday,12,Transit,4,171,High Risk,Pune,Shivajinagar
+18.5147,73.8094,Theft,2024-12-19,12:11,Thursday,12,Industrial,3,69,Medium Risk,Pune,Kothrud
+18.5032,73.8547,Theft,2024-01-13,15:39,Saturday,1,Transit,5,86,Medium Risk,Pune,Swargate
+18.518,73.9339,Theft,2024-10-22,17:13,Tuesday,10,Commercial,5,86,Medium Risk,Pune,Magarpatta
+18.5004,73.8115,Assault,2024-03-15,02:42,Friday,3,Residential,4,76,Medium Risk,Pune,Kothrud
+18.6345,73.8058,Homicide,2025-01-30,15:28,Thursday,1,Transit,8,194,High Risk,Pune,Pimpri Chinchwad
+18.5098,73.8711,Homicide,2024-07-08,14:55,Monday,7,Commercial,9,199,High Risk,Pune,Camp MG Road
+18.5006,73.8626,Robbery,2025-01-03,20:46,Friday,1,Transit,6,147,High Risk,Pune,Swargate
+18.5921,73.7642,Theft,2024-01-16,09:18,Tuesday,1,Residential,4,69,Medium Risk,Pune,Wakad
+18.4541,73.8729,Burglary,2024-12-11,22:38,Wednesday,12,Park,6,73,Medium Risk,Pune,Katraj
+18.5658,73.7806,Theft,2024-01-15,20:44,Monday,1,Park,4,37,Low Risk,Pune,Baner
+18.513,73.9381,Robbery,2024-04-23,18:22,Tuesday,4,Commercial,5,157,High Risk,Pune,Magarpatta
+18.5022,73.8582,Burglary,2024-12-28,21:03,Saturday,12,Transit,8,126,High Risk,Pune,Swargate
+18.5135,73.93,Fraud,2024-02-14,19:01,Wednesday,2,Commercial,10,130,High Risk,Pune,Magarpatta
+18.5218,73.873,Homicide,2024-11-28,00:02,Thursday,11,Commercial,9,95,High Risk,Pune,Camp MG Road
+18.5476,73.8982,Vandalism,2024-06-26,22:36,Wednesday,6,Commercial,4,156,Medium Risk,Pune,Kalyani Nagar
+18.531,73.848,Robbery,2024-11-29,21:38,Friday,11,Street,4,135,High Risk,Pune,Shivajinagar
+18.5035,73.9318,Assault,2024-08-08,22:54,Thursday,8,Industrial,8,52,High Risk,Pune,Hadapsar
+18.5734,73.9099,Vandalism,2024-02-16,08:22,Friday,2,Commercial,6,121,Medium Risk,Pune,Viman Nagar
+18.6349,73.8038,Robbery,2024-04-18,20:43,Thursday,4,Industrial,7,82,High Risk,Pune,Pimpri Chinchwad
+18.5931,73.7349,Theft,2024-01-02,10:16,Tuesday,1,Industrial,7,78,Medium Risk,Pune,Hinjawadi IT Park
+18.5316,73.8907,Vandalism,2025-02-04,15:58,Tuesday,2,Commercial,5,199,High Risk,Pune,Koregaon Park
+18.6293,73.8064,Theft,2024-11-07,17:37,Thursday,11,Street,6,130,High Risk,Pune,Pimpri Chinchwad
+18.5087,73.9212,Burglary,2024-12-29,22:09,Sunday,12,Industrial,6,40,Medium Risk,Pune,Hadapsar
+18.5095,73.8798,Vandalism,2024-10-26,16:19,Saturday,10,Commercial,4,139,Medium Risk,Pune,Camp MG Road
+18.5234,73.8812,Robbery,2024-01-17,04:14,Wednesday,1,Commercial,6,140,High Risk,Pune,Camp MG Road
+18.5142,73.9192,Theft,2024-01-04,12:34,Thursday,1,Industrial,8,120,High Risk,Pune,Hadapsar
+18.551,73.8026,Theft,2024-08-27,16:11,Tuesday,8,Transit,5,142,Medium Risk,Pune,Aundh
+18.5977,73.7326,Theft,2024-09-08,10:39,Sunday,9,Industrial,8,120,High Risk,Pune,Hinjawadi IT Park
+18.5125,73.8725,Theft,2024-01-15,12:09,Monday,1,Commercial,5,196,High Risk,Pune,Camp MG Road
+18.6232,73.8033,Homicide,2024-01-06,14:12,Saturday,1,Industrial,7,52,High Risk,Pune,Pimpri Chinchwad
+18.5068,73.8084,Theft,2024-07-23,18:27,Tuesday,7,Residential,2,54,Low Risk,Pune,Kothrud
+18.5651,73.9132,Drug Offense,2024-10-03,22:57,Thursday,10,Park,1,26,Low Risk,Pune,Viman Nagar
+18.5052,73.8106,Assault,2024-05-14,23:53,Tuesday,5,Residential,1,73,Medium Risk,Pune,Kothrud
+18.627,73.793,Theft,2024-09-21,20:04,Saturday,9,Industrial,3,123,Medium Risk,Pune,Pimpri Chinchwad
+18.5519,73.7901,Theft,2024-07-13,18:31,Saturday,7,Commercial,8,122,High Risk,Pune,Baner
+18.4997,73.8543,Drug Offense,2024-10-11,03:33,Friday,10,Transit,7,127,High Risk,Pune,Swargate
+18.5609,73.9196,Robbery,2025-02-13,03:22,Thursday,2,Commercial,6,151,High Risk,Pune,Viman Nagar
+18.586,73.7352,Vandalism,2024-06-24,19:39,Monday,6,Industrial,4,85,Medium Risk,Pune,Hinjawadi IT Park
+18.5977,73.7745,Theft,2024-12-19,15:21,Thursday,12,Residential,1,34,Low Risk,Pune,Wakad
+18.6338,73.8034,Vandalism,2024-07-04,16:54,Thursday,7,Industrial,7,107,Medium Risk,Pune,Pimpri Chinchwad
+18.5202,73.8761,Fraud,2024-07-20,19:58,Saturday,7,Industrial,7,57,Medium Risk,Pune,Camp MG Road
+18.5122,73.8151,Theft,2024-01-05,15:24,Friday,1,Park,5,55,Medium Risk,Pune,Kothrud
+18.5936,73.7651,Theft,2024-06-24,11:22,Monday,6,Residential,6,24,Medium Risk,Pune,Wakad
+18.5524,73.8995,Robbery,2024-01-15,19:18,Monday,1,Commercial,9,104,High Risk,Pune,Kalyani Nagar
+18.4965,73.8531,Assault,2024-02-17,02:38,Saturday,2,Transit,9,164,High Risk,Pune,Swargate
+18.5883,73.7346,Assault,2024-05-27,23:03,Monday,5,Residential,1,68,Medium Risk,Pune,Hinjawadi IT Park
+18.5189,73.9275,Fraud,2024-06-03,15:59,Monday,6,Commercial,9,77,High Risk,Pune,Magarpatta
+18.5304,73.8947,Burglary,2025-02-09,20:57,Sunday,2,Residential,1,20,Low Risk,Pune,Koregaon Park
+18.6321,73.8016,Burglary,2024-08-08,19:22,Thursday,8,Industrial,5,119,Medium Risk,Pune,Pimpri Chinchwad
+18.5124,73.9309,Assault,2024-03-26,02:50,Tuesday,3,Commercial,7,99,High Risk,Pune,Magarpatta
+18.5557,73.7808,Assault,2024-06-09,02:53,Sunday,6,Residential,1,21,Low Risk,Pune,Baner
+18.5869,73.7352,Theft,2025-01-26,13:12,Sunday,1,Park,5,70,Medium Risk,Pune,Hinjawadi IT Park
+18.5419,73.8989,Drug Offense,2024-04-11,03:47,Thursday,4,Commercial,10,87,High Risk,Pune,Kalyani Nagar
+18.6266,73.803,Homicide,2024-03-24,14:58,Sunday,3,Industrial,5,80,High Risk,Pune,Pimpri Chinchwad
+18.6237,73.7961,Vandalism,2024-05-25,04:39,Saturday,5,Street,8,83,Medium Risk,Pune,Pimpri Chinchwad
+18.536,73.85,Theft,2024-04-14,13:04,Sunday,4,Transit,8,83,Medium Risk,Pune,Shivajinagar
+18.5389,73.895,Theft,2024-07-13,20:53,Saturday,7,Commercial,4,87,Medium Risk,Pune,Koregaon Park
+18.5548,73.7893,Assault,2024-06-09,03:18,Sunday,6,Commercial,6,141,High Risk,Pune,Baner
+18.5983,73.7358,Robbery,2025-01-11,18:25,Saturday,1,Industrial,6,95,High Risk,Pune,Hinjawadi IT Park
+18.5402,73.9061,Drug Offense,2024-10-13,09:09,Sunday,10,Commercial,4,105,Medium Risk,Pune,Kalyani Nagar
+18.57,73.9089,Drug Offense,2024-11-06,01:54,Wednesday,11,Commercial,5,121,Medium Risk,Pune,Viman Nagar
+18.5027,73.8566,Robbery,2024-02-06,04:13,Tuesday,2,Transit,9,197,High Risk,Pune,Swargate
+18.5072,73.8642,Fraud,2024-04-16,13:07,Tuesday,4,Transit,8,120,High Risk,Pune,Swargate
+18.5125,73.8046,Theft,2024-09-14,09:08,Saturday,9,Residential,6,57,Medium Risk,Pune,Kothrud
+18.5224,73.8698,Theft,2024-03-04,17:52,Monday,3,Commercial,6,103,Medium Risk,Pune,Camp MG Road
+18.6056,73.775,Burglary,2025-02-19,19:12,Wednesday,2,Residential,6,26,Medium Risk,Pune,Wakad
+18.513,73.8789,Homicide,2024-05-05,00:15,Sunday,5,Street,8,119,High Risk,Pune,Camp MG Road
+18.57,73.9153,Theft,2024-01-06,18:39,Saturday,1,Street,6,131,High Risk,Pune,Viman Nagar
+18.5113,73.929,Assault,2024-06-12,21:10,Wednesday,6,Park,6,34,Medium Risk,Pune,Magarpatta
+18.5016,73.8589,Theft,2024-02-14,13:20,Wednesday,2,Transit,7,162,High Risk,Pune,Swargate
+18.5158,73.9208,Fraud,2024-08-27,10:46,Tuesday,8,Industrial,8,100,High Risk,Pune,Hadapsar
+18.5901,73.7367,Homicide,2024-03-31,16:01,Sunday,3,Industrial,7,65,High Risk,Pune,Hinjawadi IT Park
+18.5106,73.9256,Theft,2024-09-14,13:39,Saturday,9,Commercial,8,93,High Risk,Pune,Magarpatta
+18.6362,73.7924,Burglary,2024-07-23,00:07,Tuesday,7,Residential,4,62,Medium Risk,Pune,Pimpri Chinchwad
+18.5067,73.9317,Assault,2025-01-20,21:25,Monday,1,Industrial,3,49,Medium Risk,Pune,Magarpatta
+18.6336,73.7943,Theft,2025-01-20,09:49,Monday,1,Industrial,5,90,Medium Risk,Pune,Pimpri Chinchwad
+18.5634,73.8142,Theft,2024-01-11,17:02,Thursday,1,Residential,6,83,Medium Risk,Pune,Aundh
+18.5888,73.7419,Burglary,2024-10-11,01:23,Friday,10,Transit,5,149,Medium Risk,Pune,Hinjawadi IT Park
+18.512,73.8145,Assault,2025-02-06,00:20,Thursday,2,Residential,6,66,High Risk,Pune,Kothrud
+18.5641,73.9149,Burglary,2025-02-24,22:32,Monday,2,Commercial,10,93,High Risk,Pune,Viman Nagar
+18.5356,73.8491,Fraud,2024-05-19,17:52,Sunday,5,Transit,10,114,High Risk,Pune,Shivajinagar
+18.5674,73.9103,Drug Offense,2024-10-06,00:01,Sunday,10,Transit,4,85,Medium Risk,Pune,Viman Nagar
+18.5553,73.7912,Robbery,2025-02-04,01:23,Tuesday,2,Commercial,9,157,High Risk,Pune,Baner
+18.4557,73.861,Assault,2024-10-28,19:46,Monday,10,Park,3,72,Medium Risk,Pune,Katraj
+18.5994,73.7732,Assault,2024-08-27,21:29,Tuesday,8,Residential,1,21,Low Risk,Pune,Wakad
+18.5568,73.8039,Theft,2024-07-17,21:02,Wednesday,7,Residential,4,21,Low Risk,Pune,Aundh
+18.5847,73.7376,Theft,2024-03-12,15:46,Tuesday,3,Industrial,6,88,Medium Risk,Pune,Hinjawadi IT Park
+18.5408,73.8896,Assault,2024-01-10,18:06,Wednesday,1,Street,8,59,High Risk,Pune,Koregaon Park
+18.5085,73.8588,Robbery,2024-07-15,00:06,Monday,7,Residential,6,89,High Risk,Pune,Swargate
+18.5134,73.9386,Robbery,2025-01-02,22:42,Thursday,1,Commercial,10,129,High Risk,Pune,Magarpatta
+18.5618,73.8001,Theft,2024-12-04,11:05,Wednesday,12,Residential,1,70,Low Risk,Pune,Aundh
+18.4547,73.8611,Burglary,2024-06-10,20:20,Monday,6,Park,5,88,Medium Risk,Pune,Katraj
+18.5414,73.8935,Robbery,2024-12-03,21:51,Tuesday,12,Commercial,9,194,High Risk,Pune,Koregaon Park
+18.5368,73.8927,Assault,2024-07-16,22:21,Tuesday,7,Commercial,10,151,High Risk,Pune,Koregaon Park
+18.5011,73.8028,Vandalism,2024-09-11,16:11,Wednesday,9,Residential,3,90,Medium Risk,Pune,Kothrud
+18.5088,73.8555,Theft,2025-01-26,12:27,Sunday,1,Transit,10,133,High Risk,Pune,Swargate
+18.5146,73.9343,Theft,2024-12-16,10:41,Monday,12,Commercial,9,96,High Risk,Pune,Magarpatta
+18.5671,73.9097,Theft,2024-03-25,19:21,Monday,3,Commercial,5,169,High Risk,Pune,Viman Nagar
+18.51,73.8702,Burglary,2024-05-01,01:50,Wednesday,5,Commercial,5,148,Medium Risk,Pune,Camp MG Road
+18.5955,73.7391,Theft,2024-01-27,19:07,Saturday,1,Industrial,8,75,Medium Risk,Pune,Hinjawadi IT Park
+18.567,73.9138,Robbery,2024-04-09,01:30,Tuesday,4,Commercial,7,113,High Risk,Pune,Viman Nagar
+18.5314,73.8987,Theft,2024-12-09,18:08,Monday,12,Residential,1,32,Low Risk,Pune,Koregaon Park
+18.5104,73.929,Theft,2024-08-22,19:26,Thursday,8,Industrial,7,72,Medium Risk,Pune,Hadapsar
+18.5137,73.9254,Robbery,2024-06-23,21:23,Sunday,6,Commercial,4,191,High Risk,Pune,Magarpatta
+18.513,73.8735,Theft,2024-03-03,19:55,Sunday,3,Commercial,10,98,High Risk,Pune,Camp MG Road
+18.4997,73.8629,Theft,2024-05-05,20:41,Sunday,5,Transit,6,144,High Risk,Pune,Swargate
+18.5199,73.8747,Robbery,2024-08-22,20:26,Thursday,8,Commercial,4,141,High Risk,Pune,Camp MG Road
+18.5347,73.8427,Theft,2024-12-30,11:22,Monday,12,Transit,7,91,Medium Risk,Pune,Shivajinagar
+18.5863,73.7445,Burglary,2024-09-17,01:45,Tuesday,9,Transit,6,124,Medium Risk,Pune,Hinjawadi IT Park
+18.5119,73.9244,Vandalism,2024-03-02,15:16,Saturday,3,Industrial,6,62,Medium Risk,Pune,Hadapsar
+18.6242,73.807,Theft,2024-05-28,15:26,Tuesday,5,Industrial,3,61,Medium Risk,Pune,Pimpri Chinchwad
+18.5693,73.9079,Burglary,2024-02-17,03:28,Saturday,2,Commercial,4,114,Medium Risk,Pune,Viman Nagar
+18.532,73.895,Theft,2024-02-08,19:07,Thursday,2,Commercial,6,107,Medium Risk,Pune,Koregaon Park
+18.5505,73.9013,Drug Offense,2024-02-24,04:42,Saturday,2,Commercial,6,174,High Risk,Pune,Kalyani Nagar
+18.5972,73.7363,Burglary,2024-07-23,02:37,Tuesday,7,Industrial,3,96,Medium Risk,Pune,Hinjawadi IT Park
+18.598,73.7677,Fraud,2024-06-18,19:06,Tuesday,6,Street,4,67,Medium Risk,Pune,Wakad
+18.5629,73.8034,Robbery,2025-01-17,18:23,Friday,1,Residential,1,45,Medium Risk,Pune,Aundh
+18.5137,73.9218,Theft,2024-06-08,17:45,Saturday,6,Industrial,7,100,Medium Risk,Pune,Hadapsar
+18.5533,73.9014,Burglary,2024-07-05,21:13,Friday,7,Street,6,112,Medium Risk,Pune,Kalyani Nagar
+18.5657,73.9102,Theft,2025-01-25,20:25,Saturday,1,Commercial,9,140,High Risk,Pune,Viman Nagar
+18.5105,73.9246,Robbery,2024-06-09,21:33,Sunday,6,Commercial,6,128,High Risk,Pune,Magarpatta
+18.5986,73.7705,Assault,2025-02-19,04:03,Wednesday,2,Residential,6,21,Medium Risk,Pune,Wakad
+18.5109,73.9313,Robbery,2024-09-25,22:38,Wednesday,9,Commercial,4,133,High Risk,Pune,Magarpatta
+18.5606,73.9218,Burglary,2025-02-10,02:24,Monday,2,Commercial,4,96,Medium Risk,Pune,Viman Nagar
+18.5139,73.8764,Fraud,2024-04-18,11:47,Thursday,4,Commercial,4,62,Medium Risk,Pune,Camp MG Road
+18.5395,73.8877,Theft,2024-02-15,19:04,Thursday,2,Commercial,5,149,Medium Risk,Pune,Koregaon Park
+18.6345,73.7955,Robbery,2025-02-17,00:19,Monday,2,Transit,4,122,High Risk,Pune,Pimpri Chinchwad
+18.5465,73.9005,Theft,2024-11-29,16:24,Friday,11,Commercial,8,193,High Risk,Pune,Kalyani Nagar
+18.589,73.7401,Theft,2024-03-25,15:40,Monday,3,Industrial,3,127,Medium Risk,Pune,Hinjawadi IT Park
+18.5372,73.8929,Theft,2024-02-27,21:42,Tuesday,2,Commercial,9,149,High Risk,Pune,Koregaon Park
+18.4519,73.8631,Burglary,2024-04-09,04:49,Tuesday,4,Park,3,17,Low Risk,Pune,Katraj
+18.6297,73.8066,Fraud,2025-01-19,19:37,Sunday,1,Street,4,128,Medium Risk,Pune,Pimpri Chinchwad
+18.5546,73.8075,Assault,2024-10-28,21:07,Monday,10,Transit,10,110,High Risk,Pune,Aundh
+18.5371,73.8463,Vandalism,2025-01-30,04:18,Thursday,1,Transit,7,125,High Risk,Pune,Shivajinagar
+18.5863,73.7437,Theft,2024-08-01,12:59,Thursday,8,Industrial,7,135,High Risk,Pune,Hinjawadi IT Park
+18.5627,73.7802,Robbery,2024-11-27,23:39,Wednesday,11,Commercial,6,75,High Risk,Pune,Baner
+18.5371,73.8899,Assault,2024-06-10,03:35,Monday,6,Commercial,6,192,High Risk,Pune,Koregaon Park
+18.5037,73.8008,Theft,2024-09-23,21:23,Monday,9,Park,2,36,Low Risk,Pune,Kothrud
+18.5344,73.8463,Robbery,2024-08-03,00:38,Saturday,8,Transit,6,199,High Risk,Pune,Shivajinagar
+18.6031,73.7746,Drug Offense,2024-12-13,19:42,Friday,12,Residential,3,83,Medium Risk,Pune,Wakad
+18.5955,73.7392,Assault,2025-02-06,01:47,Thursday,2,Industrial,3,116,High Risk,Pune,Hinjawadi IT Park
+18.5654,73.7918,Assault,2024-06-09,22:53,Sunday,6,Industrial,6,134,High Risk,Pune,Baner
+18.5105,73.9247,Robbery,2024-06-27,23:00,Thursday,6,Commercial,6,74,High Risk,Pune,Magarpatta
+18.459,73.8632,Burglary,2024-06-30,20:46,Sunday,6,Park,4,61,Medium Risk,Pune,Katraj
+18.5078,73.8516,Burglary,2024-06-22,18:05,Saturday,6,Residential,1,63,Low Risk,Pune,Swargate
+18.5459,73.8994,Theft,2024-01-04,12:06,Thursday,1,Commercial,10,166,High Risk,Pune,Kalyani Nagar
+18.5925,73.77,Theft,2024-11-07,15:26,Thursday,11,Residential,5,79,Medium Risk,Pune,Wakad
+18.5553,73.8019,Theft,2024-02-22,20:13,Thursday,2,Residential,1,54,Low Risk,Pune,Aundh
+18.4582,73.8632,Burglary,2024-04-05,20:59,Friday,4,Park,6,78,Medium Risk,Pune,Katraj
+18.5522,73.7855,Fraud,2024-07-17,13:17,Wednesday,7,Commercial,4,72,Medium Risk,Pune,Baner
+18.4614,73.8656,Vandalism,2024-05-16,21:15,Thursday,5,Park,2,63,Low Risk,Pune,Katraj
+18.5204,73.8776,Robbery,2024-06-05,18:01,Wednesday,6,Commercial,4,114,High Risk,Pune,Camp MG Road
+18.4977,73.8556,Drug Offense,2024-06-27,00:58,Thursday,6,Transit,6,198,High Risk,Pune,Swargate
+18.53,73.8404,Robbery,2025-02-01,04:44,Saturday,2,Transit,9,73,High Risk,Pune,Shivajinagar
+18.5144,73.9293,Assault,2024-03-14,00:40,Thursday,3,Commercial,8,70,High Risk,Pune,Magarpatta
+18.5618,73.7803,Theft,2024-10-18,11:14,Friday,10,Commercial,8,117,High Risk,Pune,Baner
+18.5638,73.7831,Burglary,2024-11-21,18:34,Thursday,11,Residential,3,35,Low Risk,Pune,Baner
+18.552,73.9041,Assault,2024-02-28,23:43,Wednesday,2,Commercial,9,193,High Risk,Pune,Kalyani Nagar
+18.5553,73.8016,Robbery,2024-09-24,00:35,Tuesday,9,Residential,1,70,Medium Risk,Pune,Aundh
+18.5211,73.8762,Assault,2024-04-16,19:14,Tuesday,4,Commercial,8,117,High Risk,Pune,Camp MG Road
+18.5463,73.8968,Burglary,2024-09-29,23:27,Sunday,9,Commercial,8,93,High Risk,Pune,Kalyani Nagar
+18.5975,73.7623,Theft,2024-09-12,16:16,Thursday,9,Industrial,5,43,Medium Risk,Pune,Wakad
+18.5683,73.9179,Drug Offense,2025-01-19,06:28,Sunday,1,Commercial,9,92,High Risk,Pune,Viman Nagar
+18.5163,73.9319,Theft,2025-02-20,16:01,Thursday,2,Industrial,7,68,Medium Risk,Pune,Hadapsar
+18.5101,73.8754,Fraud,2024-06-02,12:58,Sunday,6,Park,4,26,Low Risk,Pune,Camp MG Road
+18.5449,73.9034,Theft,2024-12-13,17:59,Friday,12,Commercial,8,121,High Risk,Pune,Kalyani Nagar
+18.5055,73.9276,Theft,2024-02-18,20:07,Sunday,2,Industrial,3,98,Medium Risk,Pune,Hadapsar
+18.5926,73.7379,Theft,2024-08-01,18:01,Thursday,8,Park,2,53,Low Risk,Pune,Hinjawadi IT Park
+18.4528,73.8719,Fraud,2024-04-21,13:45,Sunday,4,Commercial,8,155,High Risk,Pune,Katraj
+18.5105,73.8012,Burglary,2024-01-03,18:28,Wednesday,1,Residential,1,75,Low Risk,Pune,Kothrud
+18.5862,73.7391,Homicide,2024-06-24,14:44,Monday,6,Industrial,7,131,High Risk,Pune,Hinjawadi IT Park
+18.6304,73.7965,Assault,2024-02-20,04:07,Tuesday,2,Industrial,8,60,High Risk,Pune,Pimpri Chinchwad
+18.5321,73.897,Theft,2024-08-17,10:12,Saturday,8,Commercial,4,103,Medium Risk,Pune,Koregaon Park
+18.5188,73.9341,Theft,2024-07-22,09:11,Monday,7,Commercial,7,96,Medium Risk,Pune,Magarpatta
+18.5579,73.7838,Assault,2024-01-02,18:12,Tuesday,1,Commercial,6,137,High Risk,Pune,Baner
+18.504,73.8091,Burglary,2025-02-09,18:14,Sunday,2,Residential,6,74,Medium Risk,Pune,Kothrud
+18.5276,73.8462,Burglary,2025-01-26,03:24,Sunday,1,Transit,6,166,High Risk,Pune,Shivajinagar
+18.5351,73.8384,Theft,2024-11-24,14:32,Sunday,11,Residential,3,40,Low Risk,Pune,Shivajinagar
+18.5641,73.79,Robbery,2024-02-26,20:00,Monday,2,Commercial,8,62,High Risk,Pune,Baner
+18.5658,73.9164,Assault,2024-04-15,03:05,Monday,4,Commercial,8,133,High Risk,Pune,Viman Nagar
+18.5334,73.895,Robbery,2024-08-11,03:22,Sunday,8,Transit,4,135,High Risk,Pune,Koregaon Park
+18.6304,73.7989,Theft,2024-09-02,11:05,Monday,9,Industrial,5,42,Medium Risk,Pune,Pimpri Chinchwad
+18.6329,73.803,Assault,2025-01-05,23:22,Sunday,1,Industrial,3,43,Medium Risk,Pune,Pimpri Chinchwad
+18.6008,73.7746,Theft,2025-01-30,11:22,Thursday,1,Residential,3,51,Low Risk,Pune,Wakad
+18.5361,73.8477,Theft,2024-06-20,10:27,Thursday,6,Transit,8,154,High Risk,Pune,Shivajinagar
+18.5144,73.931,Theft,2024-02-17,15:47,Saturday,2,Industrial,7,44,Medium Risk,Pune,Hadapsar
+18.554,73.8116,Theft,2024-11-26,15:39,Tuesday,11,Commercial,4,117,Medium Risk,Pune,Aundh
+18.5543,73.8033,Assault,2024-10-08,22:10,Tuesday,10,Residential,4,56,Medium Risk,Pune,Aundh
+18.5361,73.8517,Theft,2024-03-10,10:00,Sunday,3,Commercial,7,176,High Risk,Pune,Shivajinagar
+18.5928,73.7459,Burglary,2024-10-31,19:04,Thursday,10,Industrial,4,89,Medium Risk,Pune,Hinjawadi IT Park
+18.4629,73.8678,Burglary,2024-10-11,18:02,Friday,10,Park,5,65,Medium Risk,Pune,Katraj
+18.596,73.7401,Burglary,2024-09-15,18:13,Sunday,9,Industrial,7,42,Medium Risk,Pune,Hinjawadi IT Park
+18.5167,73.8764,Theft,2024-08-12,13:35,Monday,8,Commercial,7,187,High Risk,Pune,Camp MG Road
+18.4576,73.8709,Vandalism,2024-12-30,19:06,Monday,12,Park,2,25,Low Risk,Pune,Katraj
+18.5612,73.7822,Burglary,2024-10-16,22:23,Wednesday,10,Commercial,6,74,Medium Risk,Pune,Baner
+18.5102,73.8818,Theft,2024-03-09,10:33,Saturday,3,Commercial,6,130,High Risk,Pune,Camp MG Road
+18.5389,73.8923,Burglary,2024-12-09,20:25,Monday,12,Commercial,6,132,High Risk,Pune,Koregaon Park
+18.5356,73.8882,Theft,2024-10-31,20:30,Thursday,10,Street,5,80,Medium Risk,Pune,Koregaon Park
+18.5277,73.8502,Theft,2024-01-23,19:27,Tuesday,1,Transit,4,183,High Risk,Pune,Shivajinagar
+18.5257,73.8496,Theft,2024-08-01,16:05,Thursday,8,Transit,8,133,High Risk,Pune,Shivajinagar
+18.5359,73.9015,Drug Offense,2024-10-13,12:37,Sunday,10,Commercial,10,89,High Risk,Pune,Koregaon Park
+18.5613,73.7938,Burglary,2024-12-04,03:51,Wednesday,12,Residential,6,76,Medium Risk,Pune,Baner
+18.5904,73.7384,Theft,2024-03-01,13:58,Friday,3,Industrial,5,63,Medium Risk,Pune,Hinjawadi IT Park
+18.5646,73.9198,Assault,2024-06-15,18:59,Saturday,6,Transit,10,198,High Risk,Pune,Viman Nagar
+18.5563,73.7834,Theft,2024-09-19,17:54,Thursday,9,Commercial,8,94,High Risk,Pune,Baner
+18.4634,73.8689,Theft,2024-02-13,16:04,Tuesday,2,Residential,2,47,Low Risk,Pune,Katraj
+18.5976,73.7439,Robbery,2024-04-28,01:45,Sunday,4,Industrial,7,95,High Risk,Pune,Hinjawadi IT Park
+18.5425,73.8909,Theft,2024-03-16,16:40,Saturday,3,Commercial,4,153,Medium Risk,Pune,Koregaon Park
+18.6287,73.798,Theft,2024-04-29,14:35,Monday,4,Industrial,6,81,Medium Risk,Pune,Pimpri Chinchwad
+18.4547,73.8697,Theft,2024-06-01,12:24,Saturday,6,Park,3,61,Medium Risk,Pune,Katraj
+18.562,73.8075,Robbery,2024-05-09,04:01,Thursday,5,Residential,1,60,Medium Risk,Pune,Aundh
+18.5979,73.7341,Theft,2025-01-28,16:36,Tuesday,1,Industrial,4,125,Medium Risk,Pune,Hinjawadi IT Park
+18.5171,73.9311,Robbery,2024-03-21,23:20,Thursday,3,Transit,10,131,High Risk,Pune,Magarpatta
+18.5561,73.7797,Burglary,2024-11-18,00:33,Monday,11,Commercial,5,171,High Risk,Pune,Baner
+18.5105,73.9276,Assault,2024-10-06,20:24,Sunday,10,Commercial,6,193,High Risk,Pune,Magarpatta
+18.5092,73.8521,Robbery,2025-01-01,20:56,Wednesday,1,Transit,10,116,High Risk,Pune,Swargate
+18.5368,73.8965,Theft,2024-01-30,19:17,Tuesday,1,Commercial,7,78,Medium Risk,Pune,Koregaon Park
+18.5071,73.9187,Drug Offense,2024-10-15,15:46,Tuesday,10,Industrial,8,107,High Risk,Pune,Hadapsar
+18.5465,73.9108,Burglary,2024-05-24,02:14,Friday,5,Transit,10,166,High Risk,Pune,Kalyani Nagar
+18.5272,73.8464,Vandalism,2024-04-14,15:55,Sunday,4,Transit,7,168,High Risk,Pune,Shivajinagar
+18.5125,73.8753,Theft,2025-02-09,17:24,Sunday,2,Industrial,6,44,Medium Risk,Pune,Camp MG Road
+18.5222,73.8805,Drug Offense,2024-02-05,07:09,Monday,2,Commercial,9,190,High Risk,Pune,Camp MG Road
+18.504,73.8095,Homicide,2024-08-06,17:21,Tuesday,8,Residential,4,45,Medium Risk,Pune,Kothrud
+18.6026,73.7688,Robbery,2024-07-12,01:45,Friday,7,Commercial,4,124,High Risk,Pune,Wakad
+18.5741,73.9122,Theft,2024-05-27,21:36,Monday,5,Commercial,5,76,Medium Risk,Pune,Viman Nagar
+18.5085,73.8133,Fraud,2024-02-24,17:53,Saturday,2,Residential,3,59,Low Risk,Pune,Kothrud
+18.5628,73.9083,Theft,2024-07-13,18:25,Saturday,7,Commercial,9,66,Medium Risk,Pune,Viman Nagar
+18.5642,73.8055,Theft,2024-05-16,13:51,Thursday,5,Street,3,50,Low Risk,Pune,Aundh
+18.5087,73.9265,Theft,2025-01-16,11:39,Thursday,1,Commercial,8,68,Medium Risk,Pune,Hadapsar
+18.5664,73.7846,Theft,2024-03-14,10:05,Thursday,3,Street,8,113,High Risk,Pune,Baner
+18.5541,73.8107,Vandalism,2024-03-13,06:35,Wednesday,3,Residential,4,37,Low Risk,Pune,Aundh
+18.509,73.9187,Homicide,2024-02-10,04:30,Saturday,2,Industrial,8,129,High Risk,Pune,Hadapsar
+18.5872,73.7324,Fraud,2025-02-23,10:06,Sunday,2,Industrial,5,101,Medium Risk,Pune,Hinjawadi IT Park
+18.4593,73.8743,Robbery,2025-02-24,23:21,Monday,2,Park,4,32,Medium Risk,Pune,Katraj
+18.5441,73.8973,Vandalism,2024-03-29,07:11,Friday,3,Commercial,9,123,High Risk,Pune,Kalyani Nagar
+18.518,73.8746,Robbery,2024-05-22,22:09,Wednesday,5,Commercial,9,188,High Risk,Pune,Camp MG Road
+18.5126,73.9184,Robbery,2024-08-12,19:52,Monday,8,Transit,7,150,High Risk,Pune,Hadapsar
+18.5626,73.7881,Fraud,2024-06-14,13:41,Friday,6,Commercial,8,185,High Risk,Pune,Baner
+18.6018,73.7693,Assault,2024-11-12,23:06,Tuesday,11,Transit,8,170,High Risk,Pune,Wakad
+18.5135,73.9265,Theft,2024-03-23,18:51,Saturday,3,Commercial,4,129,Medium Risk,Pune,Magarpatta
+18.5542,73.7838,Theft,2024-03-31,18:32,Sunday,3,Commercial,5,171,High Risk,Pune,Baner
+18.5327,73.8939,Vandalism,2024-12-22,17:23,Sunday,12,Commercial,4,104,Medium Risk,Pune,Koregaon Park
+18.5512,73.8069,Theft,2024-10-31,10:23,Thursday,10,Commercial,4,134,Medium Risk,Pune,Aundh
+18.555,73.7861,Robbery,2024-01-08,02:05,Monday,1,Commercial,4,141,High Risk,Pune,Baner
+18.5621,73.7871,Theft,2024-04-04,19:30,Thursday,4,Commercial,10,141,High Risk,Pune,Baner
+18.5383,73.846,Theft,2025-01-22,10:49,Wednesday,1,Transit,8,82,Medium Risk,Pune,Shivajinagar
+18.511,73.8141,Theft,2025-02-06,15:02,Thursday,2,Residential,5,62,Medium Risk,Pune,Kothrud
+18.5341,73.9002,Theft,2025-01-17,15:28,Friday,1,Residential,2,60,Low Risk,Pune,Koregaon Park
+18.5282,73.8484,Robbery,2025-01-24,03:18,Friday,1,Transit,9,65,High Risk,Pune,Shivajinagar
+18.5056,73.9321,Theft,2024-08-25,13:23,Sunday,8,Industrial,4,89,Medium Risk,Pune,Hadapsar
+18.4983,73.8533,Theft,2024-04-06,20:36,Saturday,4,Transit,7,99,Medium Risk,Pune,Swargate
+18.5739,73.9076,Theft,2024-08-30,14:59,Friday,8,Industrial,6,60,Medium Risk,Pune,Viman Nagar
+18.5149,73.8812,Assault,2024-11-11,01:50,Monday,11,Commercial,8,78,High Risk,Pune,Camp MG Road
+18.4944,73.8586,Burglary,2024-08-06,23:01,Tuesday,8,Park,5,35,Medium Risk,Pune,Swargate
+18.5171,73.9307,Theft,2024-10-31,20:59,Thursday,10,Street,6,101,Medium Risk,Pune,Magarpatta
+18.5536,73.9073,Theft,2024-05-31,15:23,Friday,5,Residential,2,53,Low Risk,Pune,Kalyani Nagar
+18.5076,73.9329,Theft,2024-03-24,09:44,Sunday,3,Industrial,7,76,Medium Risk,Pune,Hadapsar
+18.5248,73.8458,Burglary,2024-03-25,22:07,Monday,3,Transit,8,180,High Risk,Pune,Shivajinagar
+18.5205,73.8771,Homicide,2024-11-29,12:31,Friday,11,Commercial,9,181,High Risk,Pune,Camp MG Road
+18.4969,73.8579,Theft,2024-09-09,18:53,Monday,9,Transit,5,61,Medium Risk,Pune,Swargate
+18.5112,73.8021,Theft,2024-05-18,15:29,Saturday,5,Residential,2,50,Low Risk,Pune,Kothrud
+18.4524,73.873,Assault,2025-01-05,04:26,Sunday,1,Park,3,64,Medium Risk,Pune,Katraj
+18.569,73.9079,Robbery,2024-11-05,19:30,Tuesday,11,Commercial,9,184,High Risk,Pune,Viman Nagar
+18.5647,73.7896,Theft,2024-06-14,16:08,Friday,6,Commercial,7,84,Medium Risk,Pune,Baner
+18.5119,73.9239,Theft,2024-08-19,20:07,Monday,8,Commercial,8,70,Medium Risk,Pune,Hadapsar
+18.5164,73.8806,Theft,2024-05-04,18:59,Saturday,5,Commercial,10,72,High Risk,Pune,Camp MG Road
+18.5624,73.9171,Vandalism,2024-01-12,22:11,Friday,1,Commercial,6,152,High Risk,Pune,Viman Nagar
+18.556,73.7851,Burglary,2024-08-02,19:32,Friday,8,Park,2,31,Low Risk,Pune,Baner
+18.551,73.9002,Theft,2025-01-07,09:49,Tuesday,1,Commercial,9,61,Medium Risk,Pune,Kalyani Nagar
+18.5613,73.7906,Assault,2024-01-19,00:49,Friday,1,Commercial,10,175,High Risk,Pune,Baner
+18.5074,73.9317,Assault,2024-03-01,23:55,Friday,3,Industrial,8,100,High Risk,Pune,Magarpatta
+18.6352,73.8058,Theft,2024-11-30,12:21,Saturday,11,Industrial,4,52,Medium Risk,Pune,Pimpri Chinchwad
+18.5378,73.8453,Theft,2024-11-23,20:50,Saturday,11,Street,4,66,Medium Risk,Pune,Shivajinagar
+18.5955,73.7615,Theft,2024-10-16,11:55,Wednesday,10,Residential,6,69,Medium Risk,Pune,Wakad
+18.6024,73.7732,Theft,2025-01-02,15:40,Thursday,1,Residential,6,43,Medium Risk,Pune,Wakad
+18.5521,73.8147,Vandalism,2024-08-03,13:03,Saturday,8,Residential,1,39,Low Risk,Pune,Aundh
+18.5356,73.8984,Assault,2024-08-22,20:12,Thursday,8,Commercial,4,83,Medium Risk,Pune,Koregaon Park
+18.4627,73.8608,Theft,2024-04-13,18:30,Saturday,4,Park,2,90,Medium Risk,Pune,Katraj
+18.597,73.7337,Theft,2024-05-18,15:45,Saturday,5,Industrial,7,72,Medium Risk,Pune,Hinjawadi IT Park
+18.5116,73.9316,Vandalism,2024-06-30,05:07,Sunday,6,Commercial,10,102,High Risk,Pune,Magarpatta
+18.5432,73.9037,Assault,2025-02-11,02:48,Tuesday,2,Street,3,74,Medium Risk,Pune,Kalyani Nagar
+18.5028,73.9295,Theft,2024-09-30,14:38,Monday,9,Street,5,128,Medium Risk,Pune,Hadapsar
+18.503,73.8127,Theft,2024-08-05,09:45,Monday,8,Residential,6,17,Medium Risk,Pune,Kothrud
+18.5341,73.8912,Robbery,2025-02-03,19:43,Monday,2,Commercial,9,139,High Risk,Pune,Koregaon Park
+18.5065,73.809,Robbery,2024-04-15,18:17,Monday,4,Residential,3,81,Medium Risk,Pune,Kothrud
+18.5625,73.7855,Theft,2024-07-01,16:24,Monday,7,Street,6,66,Medium Risk,Pune,Baner
+18.5842,73.7346,Theft,2024-06-04,19:38,Tuesday,6,Industrial,3,108,Medium Risk,Pune,Hinjawadi IT Park
+18.5647,73.7842,Drug Offense,2024-04-05,18:30,Friday,4,Commercial,8,148,High Risk,Pune,Baner
+18.5175,73.9302,Vandalism,2024-04-24,04:01,Wednesday,4,Street,8,87,Medium Risk,Pune,Magarpatta
+18.5322,73.8395,Robbery,2024-08-28,20:58,Wednesday,8,Transit,4,102,High Risk,Pune,Shivajinagar
+18.4504,73.8701,Drug Offense,2024-09-26,09:00,Thursday,9,Park,6,62,Medium Risk,Pune,Katraj
+18.5375,73.8893,Vandalism,2024-11-11,22:08,Monday,11,Commercial,10,150,High Risk,Pune,Koregaon Park
+18.5053,73.8578,Theft,2024-12-04,11:58,Wednesday,12,Transit,10,133,High Risk,Pune,Swargate
+18.5383,73.9011,Assault,2024-03-11,00:21,Monday,3,Residential,2,54,Medium Risk,Pune,Koregaon Park
+18.5122,73.9249,Theft,2024-01-24,12:17,Wednesday,1,Industrial,5,79,Medium Risk,Pune,Hadapsar
+18.5571,73.781,Theft,2024-11-16,15:18,Saturday,11,Commercial,4,62,Medium Risk,Pune,Baner
+18.5443,73.8964,Robbery,2024-05-13,23:44,Monday,5,Park,2,54,Medium Risk,Pune,Kalyani Nagar
+18.5337,73.8948,Theft,2024-11-27,21:57,Wednesday,11,Street,6,124,Medium Risk,Pune,Koregaon Park
+18.5484,73.9056,Assault,2024-06-07,01:58,Friday,6,Street,5,70,Medium Risk,Pune,Kalyani Nagar
+18.4991,73.8559,Theft,2024-09-08,21:48,Sunday,9,Transit,5,173,High Risk,Pune,Swargate
+18.531,73.8451,Theft,2024-11-04,14:22,Monday,11,Transit,8,113,High Risk,Pune,Shivajinagar
+18.5511,73.8982,Fraud,2024-05-17,17:08,Friday,5,Commercial,7,141,High Risk,Pune,Kalyani Nagar
+18.4598,73.8638,Theft,2025-01-26,12:15,Sunday,1,Park,1,31,Low Risk,Pune,Katraj
+18.5593,73.8077,Theft,2024-10-28,18:34,Monday,10,Residential,4,35,Low Risk,Pune,Aundh
+18.5637,73.7822,Burglary,2025-02-19,21:32,Wednesday,2,Commercial,4,87,Medium Risk,Pune,Baner
+18.5662,73.7834,Theft,2024-05-04,10:32,Saturday,5,Commercial,7,199,High Risk,Pune,Baner
+18.5446,73.9058,Robbery,2024-05-22,20:04,Wednesday,5,Commercial,9,78,High Risk,Pune,Kalyani Nagar
+18.5671,73.9189,Theft,2024-06-27,12:53,Thursday,6,Commercial,7,128,High Risk,Pune,Viman Nagar
+18.5327,73.8997,Assault,2024-06-27,18:16,Thursday,6,Commercial,6,148,High Risk,Pune,Koregaon Park
+18.5305,73.8406,Theft,2024-12-27,19:59,Friday,12,Industrial,3,96,Medium Risk,Pune,Shivajinagar
+18.5085,73.8556,Theft,2024-06-23,11:17,Sunday,6,Transit,7,104,Medium Risk,Pune,Swargate
+18.5161,73.8723,Fraud,2024-08-13,20:47,Tuesday,8,Residential,4,54,Medium Risk,Pune,Camp MG Road
+18.5217,73.8796,Robbery,2024-07-14,21:22,Sunday,7,Industrial,4,72,Medium Risk,Pune,Camp MG Road
+18.4585,73.8687,Robbery,2024-02-16,18:54,Friday,2,Park,4,24,Medium Risk,Pune,Katraj
+18.5053,73.8032,Theft,2024-03-27,20:20,Wednesday,3,Park,3,17,Low Risk,Pune,Kothrud
+18.5369,73.8869,Robbery,2024-10-19,20:59,Saturday,10,Commercial,8,79,High Risk,Pune,Koregaon Park
+18.6297,73.8071,Theft,2025-01-22,15:55,Wednesday,1,Industrial,6,135,High Risk,Pune,Pimpri Chinchwad
+18.5371,73.8373,Robbery,2024-05-16,19:41,Thursday,5,Transit,10,157,High Risk,Pune,Shivajinagar
+18.4966,73.8544,Robbery,2024-11-05,02:02,Tuesday,11,Transit,10,123,High Risk,Pune,Swargate
+18.5549,73.7833,Assault,2025-02-22,01:01,Saturday,2,Commercial,7,127,High Risk,Pune,Baner
+18.4545,73.8662,Burglary,2025-01-16,21:23,Thursday,1,Park,2,56,Low Risk,Pune,Katraj
+18.6318,73.8028,Theft,2024-11-27,17:21,Wednesday,11,Industrial,4,46,Medium Risk,Pune,Pimpri Chinchwad
+18.6372,73.7988,Assault,2024-12-22,02:13,Sunday,12,Park,1,48,Medium Risk,Pune,Pimpri Chinchwad
+18.5276,73.8476,Assault,2024-08-19,03:54,Monday,8,Street,7,136,High Risk,Pune,Shivajinagar
+18.5323,73.846,Drug Offense,2024-05-20,00:21,Monday,5,Transit,8,92,High Risk,Pune,Shivajinagar
+18.5879,73.7329,Assault,2024-07-21,04:39,Sunday,7,Industrial,3,119,High Risk,Pune,Hinjawadi IT Park
+18.5721,73.914,Theft,2025-02-15,11:49,Saturday,2,Industrial,4,80,Medium Risk,Pune,Viman Nagar
+18.5614,73.9171,Fraud,2024-01-30,15:54,Tuesday,1,Park,5,24,Medium Risk,Pune,Viman Nagar
+18.5596,73.812,Theft,2024-01-25,11:03,Thursday,1,Residential,5,73,Medium Risk,Pune,Aundh
+18.5464,73.9047,Fraud,2025-02-05,18:42,Wednesday,2,Commercial,4,172,High Risk,Pune,Kalyani Nagar
+18.5278,73.8497,Burglary,2025-01-31,03:39,Friday,1,Industrial,7,68,Medium Risk,Pune,Shivajinagar
+18.5171,73.924,Fraud,2025-01-17,18:11,Friday,1,Commercial,4,165,Medium Risk,Pune,Magarpatta
+18.5117,73.9215,Robbery,2024-03-07,00:20,Thursday,3,Industrial,7,73,High Risk,Pune,Hadapsar
+18.5344,73.8403,Theft,2024-03-18,12:02,Monday,3,Transit,4,119,Medium Risk,Pune,Shivajinagar
+18.5331,73.8921,Theft,2024-11-07,09:18,Thursday,11,Street,4,104,Medium Risk,Pune,Koregaon Park
+18.5144,73.9292,Robbery,2024-08-21,04:22,Wednesday,8,Commercial,8,83,High Risk,Pune,Magarpatta
+18.5056,73.8573,Theft,2024-04-14,12:09,Sunday,4,Transit,4,192,High Risk,Pune,Swargate
+18.4542,73.8687,Robbery,2024-11-15,21:53,Friday,11,Park,4,26,Medium Risk,Pune,Katraj
+18.5214,73.8835,Burglary,2024-12-10,02:11,Tuesday,12,Commercial,6,76,Medium Risk,Pune,Camp MG Road
+18.497,73.86,Burglary,2024-04-16,19:32,Tuesday,4,Transit,7,95,Medium Risk,Pune,Swargate
+18.5189,73.9325,Burglary,2024-11-21,22:14,Thursday,11,Commercial,8,105,High Risk,Pune,Magarpatta
+18.5025,73.8587,Theft,2024-03-08,13:01,Friday,3,Transit,6,62,Medium Risk,Pune,Swargate
+18.5479,73.9082,Assault,2025-01-08,22:05,Wednesday,1,Transit,7,131,High Risk,Pune,Kalyani Nagar
+18.53,73.8992,Theft,2025-01-19,21:01,Sunday,1,Commercial,9,128,High Risk,Pune,Koregaon Park
+18.5509,73.8029,Assault,2024-07-13,04:05,Saturday,7,Transit,9,177,High Risk,Pune,Aundh
+18.5376,73.8423,Burglary,2024-08-27,20:05,Tuesday,8,Street,4,78,Medium Risk,Pune,Shivajinagar
+18.5343,73.9006,Theft,2024-05-04,12:51,Saturday,5,Commercial,5,176,High Risk,Pune,Koregaon Park
+18.5426,73.9013,Burglary,2024-08-23,19:14,Friday,8,Commercial,7,166,High Risk,Pune,Kalyani Nagar
+18.6265,73.8041,Robbery,2024-07-17,03:21,Wednesday,7,Industrial,8,58,High Risk,Pune,Pimpri Chinchwad
+18.5617,73.8112,Robbery,2024-11-14,21:09,Thursday,11,Residential,1,90,Medium Risk,Pune,Aundh
+18.5694,73.9088,Theft,2024-07-14,11:23,Sunday,7,Commercial,8,188,High Risk,Pune,Viman Nagar
+18.5088,73.9252,Theft,2024-12-31,15:09,Tuesday,12,Industrial,3,111,Medium Risk,Pune,Hadapsar
+18.5032,73.9215,Theft,2025-02-02,19:09,Sunday,2,Industrial,8,66,Medium Risk,Pune,Hadapsar
+18.5626,73.7894,Burglary,2024-09-18,23:12,Wednesday,9,Commercial,10,106,High Risk,Pune,Baner
+18.5358,73.8918,Robbery,2025-01-05,01:12,Sunday,1,Residential,4,60,Medium Risk,Pune,Koregaon Park
+18.5122,73.9228,Theft,2024-10-02,15:50,Wednesday,10,Industrial,4,92,Medium Risk,Pune,Hadapsar
+18.6327,73.7931,Vandalism,2024-09-24,07:00,Tuesday,9,Street,5,68,Medium Risk,Pune,Pimpri Chinchwad
+18.5464,73.8979,Drug Offense,2025-01-18,08:35,Saturday,1,Commercial,4,78,Medium Risk,Pune,Kalyani Nagar
+18.6036,73.7744,Assault,2025-01-18,03:21,Saturday,1,Residential,4,67,Medium Risk,Pune,Wakad
+18.5739,73.9079,Theft,2024-07-24,18:44,Wednesday,7,Commercial,6,198,High Risk,Pune,Viman Nagar
+18.566,73.7797,Assault,2024-08-21,01:37,Wednesday,8,Street,7,112,High Risk,Pune,Baner
+18.5461,73.8995,Theft,2024-04-23,14:02,Tuesday,4,Street,4,46,Medium Risk,Pune,Kalyani Nagar
+18.5265,73.8486,Assault,2024-10-17,02:23,Thursday,10,Transit,6,147,High Risk,Pune,Shivajinagar
+18.569,73.9129,Vandalism,2024-02-06,18:04,Tuesday,2,Commercial,4,150,Medium Risk,Pune,Viman Nagar
+18.5612,73.9191,Drug Offense,2024-10-28,04:46,Monday,10,Park,5,80,Medium Risk,Pune,Viman Nagar
+18.5356,73.8985,Robbery,2024-12-17,18:25,Tuesday,12,Park,1,74,Medium Risk,Pune,Koregaon Park
+18.5087,73.8637,Burglary,2024-03-20,00:32,Wednesday,3,Residential,1,84,Low Risk,Pune,Swargate
+18.5657,73.7902,Assault,2025-02-01,04:55,Saturday,2,Park,1,63,Medium Risk,Pune,Baner
+18.5474,73.9048,Theft,2024-04-19,14:20,Friday,4,Park,3,79,Medium Risk,Pune,Kalyani Nagar
+18.5156,73.9267,Robbery,2024-01-12,22:09,Friday,1,Commercial,9,165,High Risk,Pune,Magarpatta
+18.5487,73.8978,Robbery,2024-10-28,04:32,Monday,10,Commercial,7,158,High Risk,Pune,Kalyani Nagar
+18.5082,73.8048,Robbery,2024-03-25,23:18,Monday,3,Park,6,16,Medium Risk,Pune,Kothrud
+18.4956,73.8552,Assault,2024-08-23,20:14,Friday,8,Commercial,5,113,High Risk,Pune,Swargate
+18.5164,73.9381,Theft,2025-02-02,17:53,Sunday,2,Commercial,8,105,High Risk,Pune,Magarpatta
+18.521,73.8793,Homicide,2025-02-11,06:45,Tuesday,2,Commercial,10,103,High Risk,Pune,Camp MG Road
+18.5886,73.7403,Vandalism,2024-06-07,03:20,Friday,6,Industrial,7,67,Medium Risk,Pune,Hinjawadi IT Park
+18.4646,73.8739,Theft,2024-09-26,11:32,Thursday,9,Park,3,44,Low Risk,Pune,Katraj
+18.5303,73.8924,Theft,2025-02-04,11:11,Tuesday,2,Commercial,5,179,High Risk,Pune,Koregaon Park
+18.5159,73.9246,Assault,2024-07-01,03:18,Monday,7,Industrial,4,100,High Risk,Pune,Hadapsar
+18.5021,73.8518,Assault,2024-08-05,21:47,Monday,8,Transit,4,191,High Risk,Pune,Swargate
+18.5627,73.9148,Theft,2024-10-16,20:14,Wednesday,10,Residential,5,37,Medium Risk,Pune,Viman Nagar
+18.453,73.8702,Burglary,2024-07-05,02:47,Friday,7,Park,4,50,Medium Risk,Pune,Katraj
+18.5636,73.8083,Burglary,2024-04-19,22:13,Friday,4,Residential,6,82,Medium Risk,Pune,Aundh
+18.594,73.7707,Assault,2024-08-22,01:27,Thursday,8,Residential,4,20,Medium Risk,Pune,Wakad
+18.5398,73.8957,Assault,2024-12-08,04:00,Sunday,12,Commercial,10,138,High Risk,Pune,Koregaon Park
+18.5013,73.8562,Drug Offense,2025-01-07,14:01,Tuesday,1,Transit,5,86,Medium Risk,Pune,Swargate
+18.591,73.7316,Burglary,2024-08-18,00:19,Sunday,8,Park,6,80,Medium Risk,Pune,Hinjawadi IT Park
+18.5514,73.8029,Assault,2024-02-16,00:45,Friday,2,Residential,5,19,Medium Risk,Pune,Aundh
+18.5018,73.8122,Theft,2024-08-30,16:22,Friday,8,Street,7,56,Medium Risk,Pune,Kothrud
+18.552,73.8074,Theft,2025-02-25,11:42,Tuesday,2,Residential,6,48,Medium Risk,Pune,Aundh
+18.5407,73.8997,Robbery,2025-02-13,20:25,Thursday,2,Commercial,9,182,High Risk,Pune,Koregaon Park
+18.4952,73.8591,Assault,2024-08-28,04:51,Wednesday,8,Transit,4,172,High Risk,Pune,Swargate
+18.5141,73.9204,Robbery,2024-11-25,04:35,Monday,11,Industrial,4,59,Medium Risk,Pune,Hadapsar
+18.5536,73.8116,Theft,2024-12-11,18:53,Wednesday,12,Residential,1,83,Low Risk,Pune,Aundh
+18.5886,73.7389,Theft,2024-12-11,18:55,Wednesday,12,Industrial,8,112,High Risk,Pune,Hinjawadi IT Park
+18.592,73.7373,Theft,2024-02-08,18:54,Thursday,2,Industrial,7,104,Medium Risk,Pune,Hinjawadi IT Park
+18.5569,73.7868,Assault,2024-09-01,03:27,Sunday,9,Commercial,8,83,High Risk,Pune,Baner
+18.5373,73.891,Vandalism,2024-05-13,03:21,Monday,5,Commercial,6,62,Medium Risk,Pune,Koregaon Park
+18.5933,73.7697,Theft,2024-01-23,21:25,Tuesday,1,Residential,1,73,Low Risk,Pune,Wakad
+18.5133,73.9253,Vandalism,2024-05-21,08:25,Tuesday,5,Commercial,8,131,High Risk,Pune,Magarpatta
+18.5153,73.8729,Theft,2025-01-25,10:40,Saturday,1,Commercial,9,118,High Risk,Pune,Camp MG Road
+18.5136,73.9193,Vandalism,2024-02-22,14:52,Thursday,2,Industrial,6,92,Medium Risk,Pune,Hadapsar
+18.5868,73.7395,Theft,2024-11-21,15:16,Thursday,11,Industrial,8,95,High Risk,Pune,Hinjawadi IT Park
+18.499,73.8513,Assault,2024-05-11,03:16,Saturday,5,Transit,10,159,High Risk,Pune,Swargate
+18.6261,73.7997,Assault,2025-02-21,02:13,Friday,2,Transit,7,181,High Risk,Pune,Pimpri Chinchwad
+18.5963,73.7743,Assault,2024-04-30,01:00,Tuesday,4,Commercial,5,171,High Risk,Pune,Wakad
+18.5628,73.9119,Fraud,2024-05-01,14:21,Wednesday,5,Commercial,4,110,Medium Risk,Pune,Viman Nagar
+18.5371,73.8372,Assault,2024-07-11,02:27,Thursday,7,Transit,9,110,High Risk,Pune,Shivajinagar
+18.5517,73.813,Theft,2025-01-18,12:28,Saturday,1,Residential,3,53,Low Risk,Pune,Aundh
+18.4592,73.8628,Assault,2024-02-15,19:54,Thursday,2,Street,4,132,High Risk,Pune,Katraj
+18.5118,73.8715,Assault,2025-01-27,19:13,Monday,1,Commercial,8,127,High Risk,Pune,Camp MG Road
+18.5118,73.8773,Burglary,2024-02-27,04:57,Tuesday,2,Commercial,4,98,Medium Risk,Pune,Camp MG Road
+18.4561,73.8723,Theft,2024-11-29,20:05,Friday,11,Park,2,61,Low Risk,Pune,Katraj
+18.5616,73.8106,Theft,2024-04-11,15:09,Thursday,4,Residential,5,87,Medium Risk,Pune,Aundh
+18.5334,73.8894,Burglary,2024-10-01,18:48,Tuesday,10,Commercial,5,181,High Risk,Pune,Koregaon Park
+18.5173,73.9304,Theft,2024-02-05,17:07,Monday,2,Commercial,5,67,Medium Risk,Pune,Magarpatta
+18.5398,73.8901,Assault,2024-08-13,18:39,Tuesday,8,Commercial,10,152,High Risk,Pune,Koregaon Park
+18.5433,73.8934,Burglary,2024-03-17,18:49,Sunday,3,Transit,7,72,Medium Risk,Pune,Koregaon Park
+18.593,73.7436,Homicide,2024-01-01,10:28,Monday,1,Industrial,3,89,Medium Risk,Pune,Hinjawadi IT Park
+18.5053,73.8614,Assault,2025-01-30,18:01,Thursday,1,Industrial,4,106,High Risk,Pune,Swargate
+18.5163,73.8803,Robbery,2024-02-23,01:31,Friday,2,Commercial,10,60,High Risk,Pune,Camp MG Road
+18.5621,73.8101,Burglary,2024-12-02,23:23,Monday,12,Residential,3,43,Low Risk,Pune,Aundh
+18.5577,73.7915,Robbery,2024-04-05,22:50,Friday,4,Commercial,9,139,High Risk,Pune,Baner
+18.462,73.8691,Assault,2025-01-13,21:53,Monday,1,Park,4,77,Medium Risk,Pune,Katraj
+18.551,73.9044,Robbery,2024-10-10,03:00,Thursday,10,Commercial,4,194,High Risk,Pune,Kalyani Nagar
+18.6049,73.7663,Drug Offense,2025-01-14,20:14,Tuesday,1,Residential,5,16,Low Risk,Pune,Wakad
+18.5082,73.9275,Fraud,2024-03-05,11:30,Tuesday,3,Industrial,4,113,Medium Risk,Pune,Magarpatta
+18.5978,73.7741,Assault,2024-01-25,22:52,Thursday,1,Residential,2,53,Medium Risk,Pune,Wakad
+18.5041,73.933,Burglary,2024-08-10,03:50,Saturday,8,Industrial,6,137,High Risk,Pune,Hadapsar
+18.5124,73.8062,Drug Offense,2024-07-06,16:24,Saturday,7,Residential,1,20,Low Risk,Pune,Kothrud
+18.5102,73.8095,Burglary,2024-12-12,22:11,Thursday,12,Residential,6,60,Medium Risk,Pune,Kothrud
+18.5455,73.8999,Assault,2025-01-07,00:31,Tuesday,1,Commercial,6,100,High Risk,Pune,Kalyani Nagar
+18.5991,73.7691,Theft,2024-04-23,14:25,Tuesday,4,Residential,6,44,Medium Risk,Pune,Wakad
+18.5536,73.7938,Theft,2024-12-08,09:06,Sunday,12,Park,1,50,Low Risk,Pune,Baner
+18.5093,73.8829,Assault,2024-01-05,00:56,Friday,1,Commercial,8,187,High Risk,Pune,Camp MG Road
+18.5207,73.9367,Assault,2024-01-12,21:01,Friday,1,Commercial,10,178,High Risk,Pune,Magarpatta
+18.5181,73.9316,Theft,2024-10-05,18:22,Saturday,10,Commercial,8,163,High Risk,Pune,Magarpatta
+18.5553,73.8048,Assault,2024-06-02,03:05,Sunday,6,Residential,2,87,Medium Risk,Pune,Aundh
+18.5398,73.8976,Fraud,2024-11-03,12:15,Sunday,11,Park,1,15,Low Risk,Pune,Koregaon Park
+18.5296,73.8447,Robbery,2024-05-08,20:40,Wednesday,5,Transit,5,67,Medium Risk,Pune,Shivajinagar
+18.5989,73.7694,Theft,2024-11-27,20:27,Wednesday,11,Residential,1,43,Low Risk,Pune,Wakad
+18.5114,73.8746,Theft,2024-01-29,20:48,Monday,1,Commercial,7,129,High Risk,Pune,Camp MG Road
+18.5077,73.8599,Fraud,2024-02-07,20:18,Wednesday,2,Transit,6,114,Medium Risk,Pune,Swargate
+18.5203,73.8811,Theft,2024-01-29,15:01,Monday,1,Park,2,82,Medium Risk,Pune,Camp MG Road
+18.517,73.8798,Theft,2024-10-25,11:19,Friday,10,Commercial,4,145,Medium Risk,Pune,Camp MG Road
+18.4527,73.8612,Theft,2024-05-08,17:04,Wednesday,5,Park,1,72,Low Risk,Pune,Katraj
+18.5236,73.8752,Theft,2024-10-10,14:24,Thursday,10,Commercial,5,169,High Risk,Pune,Camp MG Road
+18.5412,73.898,Theft,2024-03-09,14:44,Saturday,3,Commercial,8,190,High Risk,Pune,Koregaon Park
+18.453,73.8702,Fraud,2024-06-07,12:16,Friday,6,Park,5,86,Medium Risk,Pune,Katraj
+18.5406,73.9045,Fraud,2024-06-06,14:35,Thursday,6,Street,7,100,Medium Risk,Pune,Kalyani Nagar
+18.567,73.92,Homicide,2024-08-25,14:55,Sunday,8,Commercial,4,86,Medium Risk,Pune,Viman Nagar
+18.5011,73.8096,Burglary,2024-03-26,18:18,Tuesday,3,Residential,6,70,Medium Risk,Pune,Kothrud
+18.5018,73.8022,Theft,2024-02-06,09:02,Tuesday,2,Residential,1,67,Low Risk,Pune,Kothrud
+18.5208,73.9379,Theft,2024-03-06,11:43,Wednesday,3,Commercial,9,95,High Risk,Pune,Magarpatta
+18.5842,73.7402,Theft,2024-04-08,12:16,Monday,4,Industrial,8,125,High Risk,Pune,Hinjawadi IT Park
+18.5618,73.8047,Assault,2025-02-22,22:14,Saturday,2,Residential,3,50,Medium Risk,Pune,Aundh
+18.5228,73.8831,Drug Offense,2024-09-23,06:29,Monday,9,Transit,5,70,Medium Risk,Pune,Camp MG Road
+18.5307,73.8969,Theft,2024-01-14,17:16,Sunday,1,Commercial,5,144,Medium Risk,Pune,Koregaon Park
+18.503,73.9192,Theft,2024-10-12,10:20,Saturday,10,Industrial,8,42,Medium Risk,Pune,Hadapsar
+18.5154,73.8742,Theft,2024-07-01,11:34,Monday,7,Commercial,4,62,Medium Risk,Pune,Camp MG Road
+18.5135,73.9307,Assault,2024-12-16,22:59,Monday,12,Street,3,50,Medium Risk,Pune,Magarpatta
+18.5085,73.8032,Theft,2024-06-25,21:31,Tuesday,6,Residential,6,47,Medium Risk,Pune,Kothrud
+18.5314,73.8865,Theft,2024-10-31,10:55,Thursday,10,Commercial,7,102,Medium Risk,Pune,Koregaon Park
+18.5432,73.9005,Drug Offense,2024-07-21,03:39,Sunday,7,Commercial,7,87,Medium Risk,Pune,Koregaon Park
+18.5644,73.9085,Assault,2024-05-23,18:54,Thursday,5,Residential,4,47,Medium Risk,Pune,Viman Nagar
+18.6236,73.8037,Assault,2025-02-14,01:35,Friday,2,Industrial,4,71,Medium Risk,Pune,Pimpri Chinchwad
+18.5365,73.8991,Theft,2024-02-06,16:58,Tuesday,2,Commercial,7,103,Medium Risk,Pune,Koregaon Park
+18.5055,73.8655,Robbery,2024-02-13,20:17,Tuesday,2,Transit,10,158,High Risk,Pune,Swargate
+18.5364,73.887,Theft,2024-03-18,18:12,Monday,3,Commercial,7,63,Medium Risk,Pune,Koregaon Park
+18.5341,73.8461,Burglary,2024-10-01,19:22,Tuesday,10,Park,5,46,Medium Risk,Pune,Shivajinagar
+18.5013,73.8522,Burglary,2024-06-02,21:35,Sunday,6,Transit,5,90,Medium Risk,Pune,Swargate
+18.5915,73.7739,Burglary,2024-01-04,21:36,Thursday,1,Residential,3,72,Medium Risk,Pune,Wakad
+18.5173,73.883,Vandalism,2025-01-20,23:41,Monday,1,Industrial,6,93,Medium Risk,Pune,Camp MG Road
+18.5379,73.8944,Assault,2024-02-29,03:20,Thursday,2,Commercial,7,197,High Risk,Pune,Koregaon Park
+18.5912,73.7409,Vandalism,2024-06-17,15:44,Monday,6,Industrial,8,77,Medium Risk,Pune,Hinjawadi IT Park
+18.593,73.7401,Burglary,2024-04-09,23:17,Tuesday,4,Industrial,4,51,Medium Risk,Pune,Hinjawadi IT Park
+18.4589,73.864,Drug Offense,2024-01-12,17:11,Friday,1,Park,4,79,Medium Risk,Pune,Katraj
+18.5962,73.743,Drug Offense,2024-12-25,19:24,Wednesday,12,Industrial,7,136,High Risk,Pune,Hinjawadi IT Park
+18.5273,73.8425,Drug Offense,2024-03-28,06:42,Thursday,3,Transit,8,129,High Risk,Pune,Shivajinagar
+18.5585,73.8018,Theft,2024-04-18,10:22,Thursday,4,Residential,6,85,Medium Risk,Pune,Aundh
+18.5169,73.875,Fraud,2024-08-17,19:20,Saturday,8,Industrial,8,45,Medium Risk,Pune,Camp MG Road
+18.5015,73.9213,Assault,2024-08-05,03:24,Monday,8,Industrial,5,73,Medium Risk,Pune,Hadapsar
+18.516,73.9206,Theft,2024-09-21,20:36,Saturday,9,Industrial,6,66,Medium Risk,Pune,Hadapsar
+18.4977,73.8567,Theft,2024-12-25,19:26,Wednesday,12,Park,6,65,Medium Risk,Pune,Swargate
+18.559,73.7902,Robbery,2024-06-07,20:34,Friday,6,Commercial,8,64,High Risk,Pune,Baner
+18.5514,73.8074,Theft,2024-10-30,19:25,Wednesday,10,Residential,2,38,Low Risk,Pune,Aundh
+18.5082,73.9382,Assault,2024-10-01,19:08,Tuesday,10,Commercial,6,80,High Risk,Pune,Magarpatta
+18.5489,73.8992,Vandalism,2024-08-13,02:39,Tuesday,8,Commercial,8,127,High Risk,Pune,Kalyani Nagar
+18.5562,73.8005,Theft,2024-07-12,15:17,Friday,7,Street,3,96,Medium Risk,Pune,Aundh
+18.457,73.8732,Fraud,2024-06-26,11:28,Wednesday,6,Park,1,63,Low Risk,Pune,Katraj
+18.6022,73.7704,Burglary,2025-01-17,00:39,Friday,1,Residential,3,45,Low Risk,Pune,Wakad
+18.5104,73.9285,Theft,2024-07-05,17:38,Friday,7,Commercial,8,190,High Risk,Pune,Magarpatta
+18.5656,73.9076,Burglary,2024-02-28,00:03,Wednesday,2,Commercial,5,160,High Risk,Pune,Viman Nagar
+18.454,73.8696,Theft,2024-05-18,17:51,Saturday,5,Park,6,48,Medium Risk,Pune,Katraj
+18.5316,73.8519,Vandalism,2024-07-21,07:27,Sunday,7,Commercial,8,192,High Risk,Pune,Shivajinagar
+18.4569,73.8703,Robbery,2024-02-11,19:20,Sunday,2,Commercial,4,145,High Risk,Pune,Katraj
+18.5564,73.7908,Theft,2024-01-20,15:21,Saturday,1,Transit,6,172,High Risk,Pune,Baner
+18.5613,73.7802,Assault,2024-03-07,01:32,Thursday,3,Commercial,6,91,High Risk,Pune,Baner
+18.5654,73.7832,Theft,2024-08-02,17:47,Friday,8,Commercial,10,199,High Risk,Pune,Baner
+18.4588,73.8656,Drug Offense,2024-10-11,19:46,Friday,10,Park,3,57,Low Risk,Pune,Katraj
+18.5704,73.9145,Theft,2024-02-09,21:57,Friday,2,Commercial,6,126,Medium Risk,Pune,Viman Nagar
+18.5007,73.8096,Assault,2024-06-21,00:43,Friday,6,Residential,2,90,Medium Risk,Pune,Kothrud
+18.5096,73.8758,Robbery,2024-05-23,23:56,Thursday,5,Commercial,4,143,High Risk,Pune,Camp MG Road
+18.5187,73.9381,Burglary,2024-09-12,18:25,Thursday,9,Commercial,5,170,High Risk,Pune,Magarpatta
+18.5195,73.8773,Burglary,2024-09-07,20:04,Saturday,9,Commercial,4,153,Medium Risk,Pune,Camp MG Road
+18.5388,73.8392,Assault,2024-06-27,21:38,Thursday,6,Transit,5,122,High Risk,Pune,Shivajinagar
+18.5908,73.7371,Homicide,2024-08-22,05:56,Thursday,8,Industrial,3,114,Medium Risk,Pune,Hinjawadi IT Park
+18.5665,73.918,Theft,2024-09-05,09:25,Thursday,9,Industrial,8,126,High Risk,Pune,Viman Nagar
+18.5037,73.9191,Burglary,2024-02-28,02:41,Wednesday,2,Industrial,3,80,Medium Risk,Pune,Hadapsar
+18.5264,73.8391,Assault,2024-10-02,19:01,Wednesday,10,Park,5,78,High Risk,Pune,Shivajinagar
+18.5109,73.8844,Theft,2024-09-08,20:25,Sunday,9,Commercial,8,177,High Risk,Pune,Camp MG Road
+18.5712,73.9131,Theft,2024-05-12,15:54,Sunday,5,Commercial,4,118,Medium Risk,Pune,Viman Nagar
+18.6008,73.7641,Theft,2024-10-02,20:34,Wednesday,10,Residential,2,82,Medium Risk,Pune,Wakad
+18.5189,73.883,Assault,2024-07-15,00:22,Monday,7,Commercial,9,139,High Risk,Pune,Camp MG Road
+18.4979,73.8613,Theft,2025-01-21,15:04,Tuesday,1,Transit,10,78,High Risk,Pune,Swargate
+18.5015,73.8539,Theft,2024-02-12,13:52,Monday,2,Transit,9,135,High Risk,Pune,Swargate
+18.5038,73.922,Theft,2024-12-30,17:54,Monday,12,Industrial,3,140,Medium Risk,Pune,Hadapsar
+18.5605,73.9126,Robbery,2024-04-30,03:47,Tuesday,4,Commercial,6,140,High Risk,Pune,Viman Nagar
+18.6251,73.798,Burglary,2024-12-19,22:50,Thursday,12,Industrial,4,109,Medium Risk,Pune,Pimpri Chinchwad
+18.6256,73.7975,Assault,2025-01-26,02:10,Sunday,1,Industrial,8,43,High Risk,Pune,Pimpri Chinchwad
+18.5117,73.8722,Robbery,2024-11-03,19:47,Sunday,11,Commercial,9,184,High Risk,Pune,Camp MG Road
+18.5348,73.8435,Theft,2024-09-04,11:14,Wednesday,9,Transit,5,156,High Risk,Pune,Shivajinagar
+18.4512,73.8699,Assault,2024-10-29,02:10,Tuesday,10,Park,4,71,Medium Risk,Pune,Katraj
+18.5717,73.914,Theft,2025-01-21,14:58,Tuesday,1,Commercial,5,180,High Risk,Pune,Viman Nagar
+18.5597,73.7849,Vandalism,2024-05-27,19:47,Monday,5,Commercial,9,67,Medium Risk,Pune,Baner
+18.5346,73.8442,Theft,2024-09-14,12:56,Saturday,9,Transit,7,77,Medium Risk,Pune,Shivajinagar
+18.5843,73.7444,Theft,2024-06-25,13:14,Tuesday,6,Industrial,8,126,High Risk,Pune,Hinjawadi IT Park
+18.5599,73.8136,Theft,2024-02-16,14:50,Friday,2,Residential,5,49,Medium Risk,Pune,Aundh
+18.5561,73.7843,Theft,2025-02-14,17:14,Friday,2,Commercial,9,66,Medium Risk,Pune,Baner
+18.575,73.919,Assault,2024-06-28,21:34,Friday,6,Commercial,9,193,High Risk,Pune,Viman Nagar
+18.5048,73.9192,Theft,2024-03-17,09:22,Sunday,3,Industrial,4,48,Medium Risk,Pune,Hadapsar
+18.5447,73.9001,Burglary,2024-04-07,22:37,Sunday,4,Commercial,7,89,Medium Risk,Pune,Kalyani Nagar
+18.5095,73.935,Theft,2024-10-13,10:52,Sunday,10,Commercial,7,155,High Risk,Pune,Magarpatta
+18.5392,73.9087,Theft,2024-02-06,12:29,Tuesday,2,Commercial,5,147,Medium Risk,Pune,Kalyani Nagar
+18.5239,73.8725,Drug Offense,2024-09-07,00:29,Saturday,9,Commercial,4,70,Medium Risk,Pune,Camp MG Road
+18.5151,73.9316,Burglary,2025-01-10,00:51,Friday,1,Park,1,71,Low Risk,Pune,Magarpatta
+18.5162,73.9193,Theft,2024-03-22,14:47,Friday,3,Park,1,16,Low Risk,Pune,Hadapsar
+18.5078,73.8024,Burglary,2024-10-08,20:21,Tuesday,10,Transit,9,158,High Risk,Pune,Kothrud
+18.5993,73.7683,Robbery,2025-01-29,04:39,Wednesday,1,Residential,3,51,Medium Risk,Pune,Wakad
+18.5176,73.8828,Drug Offense,2024-07-14,00:49,Sunday,7,Commercial,4,132,Medium Risk,Pune,Camp MG Road
+18.5003,73.8546,Assault,2025-02-25,00:02,Tuesday,2,Residential,3,88,Medium Risk,Pune,Swargate
+18.5288,73.8937,Theft,2024-05-24,18:53,Friday,5,Park,4,19,Low Risk,Pune,Koregaon Park
+18.6334,73.8004,Fraud,2025-01-01,21:02,Wednesday,1,Residential,1,60,Low Risk,Pune,Pimpri Chinchwad
+18.5939,73.7713,Theft,2024-11-30,13:26,Saturday,11,Residential,3,44,Low Risk,Pune,Wakad
+18.5718,73.914,Assault,2024-06-29,19:30,Saturday,6,Commercial,7,174,High Risk,Pune,Viman Nagar
+18.5085,73.9291,Theft,2024-01-21,14:08,Sunday,1,Industrial,7,56,Medium Risk,Pune,Hadapsar

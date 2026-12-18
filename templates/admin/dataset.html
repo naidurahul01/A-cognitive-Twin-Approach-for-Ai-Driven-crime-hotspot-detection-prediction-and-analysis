@@ -1,0 +1,107 @@
+{% extends 'base.html' %}
+{% block title %}Spatial Crime Datasets — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-database me-2"></i> Spatial Crime Dataset Management</h3>
+    <p class="mb-0 text-white-50 small">Upload raw historical CSV logs, inspect attributes, validate coordinate distributions</p>
+  </div>
+  <div>
+    <a href="{{ url_for('download_sample_csv') }}" class="btn btn-light btn-sm fw-semibold shadow-sm">
+      <i class="fa-solid fa-download me-1"></i> Download Sample CSV
+    </a>
+  </div>
+</div>
+
+<div class="row g-4 mb-4">
+  <!-- Upload Card -->
+  <div class="col-lg-5">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-cloud-arrow-up text-primary"></i> Upload Crime Dataset</h5>
+      </div>
+      <form method="POST" action="{{ url_for('admin_dataset') }}" enctype="multipart/form-data">
+        <div class="mb-3">
+          <label class="form-label small fw-bold">Dataset Name / Identifier</label>
+          <input type="text" name="dataset_name" class="form-control" placeholder="e.g. Bangalore Crime Grid 2024" required>
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label small fw-bold">Select Crime Records CSV</label>
+          <input type="file" name="dataset" class="form-control" accept=".csv" required>
+          <small class="text-muted">Columns: latitude, longitude, crime_type, date, time, location_category...</small>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold" style="background: #1a56db;">
+          <i class="fa-solid fa-upload me-1"></i> Ingest & Validate Dataset
+        </button>
+      </form>
+
+      <div class="p-3 bg-light rounded-3 mt-4 small border">
+        <div class="fw-bold text-dark mb-1"><i class="fa-solid fa-circle-info text-primary me-1"></i> Expected CSV Schema:</div>
+        <code>latitude, longitude, crime_type, date, time, location_category, crime_frequency, historical_crime_count</code>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ingested Dataset Overview Card -->
+  <div class="col-lg-7">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-circle-check text-success"></i> Active Ingested Dataset Details</h5>
+        <span class="badge bg-success-subtle text-success border">Validated</span>
+      </div>
+
+      {% if ds %}
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-md-3">
+            <div class="p-3 bg-light rounded-3 text-center border">
+              <div class="text-muted small">Total Records</div>
+              <div class="fs-4 fw-bold text-primary">{{ ds.total_records }}</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3 bg-light rounded-3 text-center border">
+              <div class="text-muted small">Features Count</div>
+              <div class="fs-4 fw-bold text-dark">{{ ds.num_features }}</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3 bg-light rounded-3 text-center border">
+              <div class="text-muted small">Missing Values</div>
+              <div class="fs-4 fw-bold text-warning">{{ ds.missing_count }}</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="p-3 bg-light rounded-3 text-center border">
+              <div class="text-muted small">Duplicate Rows</div>
+              <div class="fs-4 fw-bold text-danger">{{ ds.duplicate_count }}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <h6 class="fw-bold text-dark mb-2">Detected Column Names / Attributes:</h6>
+          <div class="d-flex flex-wrap gap-1">
+            {% for col in col_list %}
+              <span class="badge bg-primary-subtle text-primary border px-2 py-1">{{ col }}</span>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="d-flex gap-2 mt-4">
+          <a href="{{ url_for('admin_preprocessing') }}" class="btn btn-sm btn-outline-primary fw-semibold">
+            <i class="fa-solid fa-arrow-right me-1"></i> Proceed to Preprocessing
+          </a>
+        </div>
+      {% else %}
+        <div class="text-center py-5 text-muted">
+          <i class="fa-solid fa-folder-open fs-2 mb-2 text-secondary"></i>
+          <p>No dataset currently loaded. Please upload a CSV above.</p>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

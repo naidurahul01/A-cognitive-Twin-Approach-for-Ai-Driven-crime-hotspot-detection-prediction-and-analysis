@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block title %}All Prediction Ingestions — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-list-check me-2"></i> All User Crime Prediction Logs</h3>
+    <p class="mb-0 text-white-50 small">Historical log of all datasets processed through the Cognitive Digital Twin AI pipeline</p>
+  </div>
+</div>
+
+<div class="chart-card">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-clock-rotate-left text-primary"></i> Processed Prediction History ({{ preds|length }})</h5>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table table-custom table-hover">
+      <thead>
+        <tr>
+          <th>#ID</th>
+          <th>Analyst User</th>
+          <th>Ingested File</th>
+          <th>Records Processed</th>
+          <th>Execution Date</th>
+          <th>View Visualizations</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% if preds %}
+          {% for p in preds %}
+            <tr>
+              <td class="fw-bold text-muted">#PRED-{{ p.id }}</td>
+              <td>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="rounded-circle bg-primary-subtle text-primary d-flex align-items-center justify-content-center fw-bold" style="width: 28px; height: 28px; font-size: 0.75rem;">
+                    {{ p.user.username[0]|upper }}
+                  </div>
+                  <span class="fw-bold text-dark">{{ p.user.username }}</span>
+                </div>
+              </td>
+              <td><code>{{ p.filename }}</code></td>
+              <td><span class="badge bg-light text-dark border">{{ p.total_records }} rows</span></td>
+              <td class="text-muted small">{{ p.created_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+              <td>
+                <a href="{{ url_for('user_result', pred_id=p.id) }}" class="btn btn-sm btn-primary fw-semibold" style="background: #1a56db;">
+                  <i class="fa-solid fa-chart-pie me-1"></i> View 10 Charts
+                </a>
+              </td>
+              <td>
+                <form method="POST" action="{{ url_for('admin_delete_prediction', pred_id=p.id) }}" onsubmit="return confirm('Delete this prediction record?');" style="display:inline;">
+                  <button type="submit" class="btn btn-sm btn-outline-danger">
+                    <i class="fa-solid fa-trash-can"></i>
+                  </button>
+                </form>
+              </td>
+            </tr>
+          {% endfor %}
+        {% else %}
+          <tr>
+            <td colspan="7" class="text-center py-5 text-muted">
+              <i class="fa-solid fa-box-open fs-2 mb-2 text-secondary"></i>
+              <p>No prediction records available yet.</p>
+            </td>
+          </tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

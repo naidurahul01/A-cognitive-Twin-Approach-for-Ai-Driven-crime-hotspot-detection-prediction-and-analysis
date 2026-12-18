@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+28.5691,77.2378,Robbery,2024-10-25,03:52,Friday,10,Commercial,10,66,High Risk,Delhi,Lajpat Nagar
+28.6329,77.2797,Burglary,2024-01-02,21:09,Tuesday,1,Street,4,58,Medium Risk,Delhi,Laxmi Nagar
+28.5692,77.2422,Theft,2024-12-27,10:19,Friday,12,Commercial,8,93,High Risk,Delhi,Lajpat Nagar
+28.5776,77.044,Assault,2024-10-11,00:35,Friday,10,Residential,3,72,Medium Risk,Delhi,Dwarka Sector 10
+28.5489,77.2015,Burglary,2024-06-21,19:15,Friday,6,Park,4,49,Medium Risk,Delhi,Hauz Khas
+28.5504,77.2021,Theft,2024-03-10,15:15,Sunday,3,Park,3,60,Medium Risk,Delhi,Hauz Khas
+28.673,77.2228,Drug Offense,2024-03-19,01:12,Tuesday,3,Transit,8,165,High Risk,Delhi,Kashmere Gate
+28.5301,77.1577,Burglary,2024-06-30,00:45,Sunday,6,Residential,1,34,Low Risk,Delhi,Vasant Kunj
+28.5321,77.146,Theft,2024-06-15,19:26,Saturday,6,Residential,6,39,Medium Risk,Delhi,Vasant Kunj
+28.5174,77.2072,Theft,2024-02-16,11:51,Friday,2,Transit,6,116,Medium Risk,Delhi,Saket
+28.653,77.3193,Robbery,2024-03-19,18:30,Tuesday,3,Street,3,122,High Risk,Delhi,Anand Vihar
+28.5296,77.159,Theft,2024-05-07,10:01,Tuesday,5,Residential,6,59,Medium Risk,Delhi,Vasant Kunj
+28.5277,77.1581,Fraud,2024-03-23,20:14,Saturday,3,Residential,3,41,Low Risk,Delhi,Vasant Kunj
+28.5332,77.2778,Assault,2024-03-24,00:38,Sunday,3,Transit,5,68,Medium Risk,Delhi,Okhla Industrial Area
+28.6969,77.1457,Assault,2025-01-17,04:13,Friday,1,Residential,6,45,Medium Risk,Delhi,Pitampura
+28.5327,77.1514,Theft,2024-12-08,15:44,Sunday,12,Residential,5,19,Low Risk,Delhi,Vasant Kunj
+28.6673,77.225,Theft,2024-10-06,14:08,Sunday,10,Transit,5,112,Medium Risk,Delhi,Kashmere Gate
+28.5772,77.0535,Theft,2024-03-31,21:49,Sunday,3,Residential,3,68,Medium Risk,Delhi,Dwarka Sector 10
+28.7236,77.1241,Robbery,2024-11-28,21:47,Thursday,11,Residential,4,82,Medium Risk,Delhi,Rohini Sector 7
+28.6331,77.274,Theft,2024-01-15,14:05,Monday,1,Commercial,7,69,Medium Risk,Delhi,Laxmi Nagar
+28.6504,77.1963,Theft,2025-02-07,18:04,Friday,2,Commercial,8,115,High Risk,Delhi,Karol Bagh
+28.5731,77.2505,Assault,2024-10-11,00:36,Friday,10,Residential,1,73,Medium Risk,Delhi,Lajpat Nagar
+28.5683,77.2406,Homicide,2024-10-03,14:15,Thursday,10,Commercial,6,108,High Risk,Delhi,Lajpat Nagar
+28.5514,77.196,Theft,2024-12-12,13:03,Thursday,12,Park,5,23,Medium Risk,Delhi,Hauz Khas
+28.7005,77.1342,Assault,2024-10-10,19:43,Thursday,10,Residential,4,68,Medium Risk,Delhi,Pitampura
+28.6302,77.2756,Burglary,2024-06-28,19:23,Friday,6,Commercial,6,131,High Risk,Delhi,Laxmi Nagar
+28.6443,77.2262,Burglary,2024-02-03,00:42,Saturday,2,Commercial,4,159,Medium Risk,Delhi,Chandni Chowk
+28.6928,77.1362,Fraud,2024-11-21,10:55,Thursday,11,Residential,5,69,Medium Risk,Delhi,Pitampura
+28.6322,77.2797,Theft,2024-03-14,12:27,Thursday,3,Transit,8,195,High Risk,Delhi,Laxmi Nagar
+28.6473,77.195,Robbery,2024-10-07,03:00,Monday,10,Commercial,7,190,High Risk,Delhi,Karol Bagh
+28.5875,77.0495,Assault,2025-02-08,01:32,Saturday,2,Residential,2,49,Medium Risk,Delhi,Dwarka Sector 10
+28.5614,77.2436,Theft,2024-09-23,16:37,Monday,9,Commercial,9,62,Medium Risk,Delhi,Lajpat Nagar
+28.5326,77.1538,Burglary,2025-02-08,00:22,Saturday,2,Commercial,9,86,High Risk,Delhi,Vasant Kunj
+28.672,77.2306,Assault,2024-08-28,21:45,Wednesday,8,Transit,5,69,Medium Risk,Delhi,Kashmere Gate
+28.6511,77.2372,Fraud,2024-09-17,15:05,Tuesday,9,Industrial,4,108,Medium Risk,Delhi,Chandni Chowk
+28.702,77.1347,Theft,2024-04-07,15:45,Sunday,4,Residential,6,73,Medium Risk,Delhi,Pitampura
+28.5395,77.2722,Homicide,2024-03-22,05:40,Friday,3,Industrial,3,134,High Risk,Delhi,Okhla Industrial Area
+28.6443,77.2244,Theft,2024-11-26,19:08,Tuesday,11,Commercial,9,146,High Risk,Delhi,Chandni Chowk
+28.6566,77.1852,Robbery,2024-10-03,23:22,Thursday,10,Commercial,8,166,High Risk,Delhi,Karol Bagh
+28.7039,77.1429,Assault,2024-12-21,02:59,Saturday,12,Residential,3,21,Medium Risk,Delhi,Pitampura
+28.6249,77.2747,Assault,2024-11-15,19:21,Friday,11,Commercial,10,144,High Risk,Delhi,Laxmi Nagar
+28.5242,77.1503,Robbery,2025-01-18,02:10,Saturday,1,Industrial,5,135,High Risk,Delhi,Vasant Kunj
+28.6249,77.2721,Theft,2024-08-19,13:10,Monday,8,Street,6,53,Medium Risk,Delhi,Laxmi Nagar
+28.5283,77.1475,Vandalism,2024-07-31,11:38,Wednesday,7,Residential,2,48,Low Risk,Delhi,Vasant Kunj
+28.6619,77.2242,Burglary,2024-11-27,00:42,Wednesday,11,Transit,10,120,High Risk,Delhi,Kashmere Gate
+28.5208,77.2065,Drug Offense,2024-12-20,04:57,Friday,12,Commercial,6,200,High Risk,Delhi,Saket
+28.5247,77.2126,Theft,2024-05-29,21:07,Wednesday,5,Industrial,3,73,Medium Risk,Delhi,Saket
+28.544,77.202,Theft,2024-03-11,16:25,Monday,3,Park,4,44,Medium Risk,Delhi,Hauz Khas
+28.6518,77.1882,Robbery,2024-12-02,23:01,Monday,12,Commercial,5,117,High Risk,Delhi,Karol Bagh
+28.5693,77.2468,Robbery,2024-03-01,20:47,Friday,3,Commercial,6,104,High Risk,Delhi,Lajpat Nagar
+28.5395,77.2779,Assault,2024-02-06,20:27,Tuesday,2,Industrial,8,80,High Risk,Delhi,Okhla Industrial Area
+28.5227,77.1583,Theft,2024-09-20,10:44,Friday,9,Residential,6,43,Medium Risk,Delhi,Vasant Kunj
+28.7028,77.144,Fraud,2025-02-14,19:22,Friday,2,Residential,6,72,Medium Risk,Delhi,Pitampura
+28.6521,77.3105,Theft,2024-01-30,09:03,Tuesday,1,Transit,6,84,Medium Risk,Delhi,Anand Vihar
+28.526,77.1464,Theft,2024-05-18,15:33,Saturday,5,Park,3,90,Medium Risk,Delhi,Vasant Kunj
+28.6203,77.0918,Theft,2024-05-30,20:16,Thursday,5,Residential,1,64,Low Risk,Delhi,Janakpuri
+28.6511,77.1859,Burglary,2025-01-09,20:06,Thursday,1,Commercial,6,63,Medium Risk,Delhi,Karol Bagh
+28.5567,77.2039,Assault,2024-09-22,23:28,Sunday,9,Park,2,33,Medium Risk,Delhi,Hauz Khas
+28.6495,77.322,Theft,2024-02-19,16:13,Monday,2,Transit,5,189,High Risk,Delhi,Anand Vihar
+28.6493,77.3228,Burglary,2025-02-17,01:36,Monday,2,Transit,6,80,Medium Risk,Delhi,Anand Vihar
+28.6374,77.2182,Theft,2024-07-02,17:59,Tuesday,7,Commercial,9,106,High Risk,Delhi,Connaught Place
+28.6575,77.1907,Drug Offense,2024-01-14,12:18,Sunday,1,Commercial,4,105,Medium Risk,Delhi,Karol Bagh
+28.5656,77.2493,Theft,2024-08-23,21:28,Friday,8,Commercial,6,162,High Risk,Delhi,Lajpat Nagar
+28.6266,77.0895,Assault,2024-05-18,22:49,Saturday,5,Residential,4,90,Medium Risk,Delhi,Janakpuri
+28.654,77.1917,Theft,2024-02-02,17:32,Friday,2,Commercial,4,139,Medium Risk,Delhi,Karol Bagh
+28.5223,77.2057,Theft,2024-08-01,13:11,Thursday,8,Residential,5,34,Medium Risk,Delhi,Saket
+28.6243,77.2209,Theft,2024-06-12,20:05,Wednesday,6,Commercial,6,132,High Risk,Delhi,Connaught Place
+28.6686,77.2231,Theft,2024-06-08,15:07,Saturday,6,Transit,6,84,Medium Risk,Delhi,Kashmere Gate
+28.5532,77.2061,Theft,2025-01-21,09:21,Tuesday,1,Park,3,72,Medium Risk,Delhi,Hauz Khas
+28.5722,77.246,Burglary,2024-04-10,00:42,Wednesday,4,Commercial,6,106,Medium Risk,Delhi,Lajpat Nagar
+28.5321,77.266,Theft,2024-08-11,13:55,Sunday,8,Industrial,7,133,High Risk,Delhi,Okhla Industrial Area
+28.5238,77.2139,Theft,2024-11-22,09:35,Friday,11,Street,8,104,High Risk,Delhi,Saket
+28.5744,77.2505,Robbery,2024-01-04,22:45,Thursday,1,Commercial,4,80,Medium Risk,Delhi,Lajpat Nagar
+28.6541,77.1948,Assault,2024-08-22,21:51,Thursday,8,Commercial,5,69,Medium Risk,Delhi,Karol Bagh
+28.6309,77.2228,Assault,2024-12-27,18:52,Friday,12,Commercial,5,116,High Risk,Delhi,Connaught Place
+28.5172,77.2091,Robbery,2024-11-10,21:14,Sunday,11,Commercial,6,131,High Risk,Delhi,Saket
+28.6236,77.2724,Assault,2024-02-06,20:30,Tuesday,2,Commercial,7,67,High Risk,Delhi,Laxmi Nagar
+28.5529,77.2037,Theft,2024-04-18,17:59,Thursday,4,Park,4,74,Medium Risk,Delhi,Hauz Khas
+28.581,77.0573,Burglary,2024-04-09,20:53,Tuesday,4,Commercial,4,167,Medium Risk,Delhi,Dwarka Sector 10
+28.6453,77.1855,Assault,2025-01-14,23:25,Tuesday,1,Industrial,4,139,High Risk,Delhi,Karol Bagh
+28.6193,77.0809,Theft,2024-07-23,18:38,Tuesday,7,Residential,1,69,Low Risk,Delhi,Janakpuri
+28.5526,77.2066,Homicide,2024-11-19,02:00,Tuesday,11,Park,5,50,Medium Risk,Delhi,Hauz Khas
+28.6507,77.3218,Robbery,2024-01-10,23:12,Wednesday,1,Transit,10,161,High Risk,Delhi,Anand Vihar
+28.6291,77.2747,Drug Offense,2025-02-02,18:42,Sunday,2,Commercial,4,81,Medium Risk,Delhi,Laxmi Nagar
+28.6279,77.2231,Fraud,2024-06-30,20:29,Sunday,6,Park,1,15,Low Risk,Delhi,Connaught Place
+28.6617,77.2238,Vandalism,2024-12-10,15:32,Tuesday,12,Street,7,126,High Risk,Delhi,Kashmere Gate
+28.5281,77.2027,Robbery,2024-02-04,18:31,Sunday,2,Commercial,7,78,High Risk,Delhi,Saket
+28.6538,77.3106,Burglary,2024-09-04,21:29,Wednesday,9,Transit,6,168,High Risk,Delhi,Anand Vihar
+28.6228,77.081,Burglary,2024-06-28,02:01,Friday,6,Residential,5,40,Medium Risk,Delhi,Janakpuri
+28.5241,77.2027,Theft,2024-12-20,11:48,Friday,12,Commercial,8,153,High Risk,Delhi,Saket
+28.5254,77.2029,Assault,2024-01-27,04:41,Saturday,1,Commercial,9,64,High Risk,Delhi,Saket
+28.527,77.1588,Theft,2024-12-28,16:49,Saturday,12,Residential,4,52,Medium Risk,Delhi,Vasant Kunj
+28.692,77.1394,Homicide,2024-05-03,10:29,Friday,5,Residential,3,32,Medium Risk,Delhi,Pitampura
+28.7194,77.1167,Theft,2024-03-18,16:35,Monday,3,Residential,4,83,Medium Risk,Delhi,Rohini Sector 7
+28.5418,77.2667,Theft,2024-11-28,20:11,Thursday,11,Industrial,3,80,Medium Risk,Delhi,Okhla Industrial Area
+28.6242,77.2734,Burglary,2025-01-12,19:25,Sunday,1,Commercial,9,178,High Risk,Delhi,Laxmi Nagar
+28.6274,77.0887,Theft,2024-02-23,10:01,Friday,2,Residential,3,18,Low Risk,Delhi,Janakpuri
+28.5173,77.2095,Vandalism,2024-04-10,08:39,Wednesday,4,Commercial,5,139,Medium Risk,Delhi,Saket
+28.5323,77.2801,Assault,2024-05-03,21:45,Friday,5,Industrial,8,60,High Risk,Delhi,Okhla Industrial Area
+28.6534,77.1973,Burglary,2024-11-14,19:53,Thursday,11,Street,6,115,Medium Risk,Delhi,Karol Bagh
+28.5268,77.2096,Vandalism,2024-06-11,16:57,Tuesday,6,Commercial,6,64,Medium Risk,Delhi,Saket
+28.6561,77.2363,Burglary,2024-07-19,21:57,Friday,7,Commercial,10,126,High Risk,Delhi,Chandni Chowk
+28.7025,77.1355,Burglary,2024-12-27,00:03,Friday,12,Industrial,6,59,Medium Risk,Delhi,Pitampura
+28.6562,77.1913,Burglary,2024-02-24,00:33,Saturday,2,Commercial,8,73,Medium Risk,Delhi,Karol Bagh
+28.5302,77.2033,Drug Offense,2024-04-21,22:21,Sunday,4,Commercial,9,163,High Risk,Delhi,Saket
+28.5222,77.1993,Theft,2024-03-11,21:56,Monday,3,Commercial,6,116,Medium Risk,Delhi,Saket
+28.578,77.053,Theft,2024-02-16,10:48,Friday,2,Residential,3,83,Medium Risk,Delhi,Dwarka Sector 10
+28.5632,77.2469,Theft,2024-05-01,16:12,Wednesday,5,Commercial,5,82,Medium Risk,Delhi,Lajpat Nagar
+28.6513,77.3149,Drug Offense,2024-09-04,11:13,Wednesday,9,Transit,4,73,Medium Risk,Delhi,Anand Vihar
+28.625,77.094,Burglary,2024-01-02,02:43,Tuesday,1,Residential,6,77,Medium Risk,Delhi,Janakpuri
+28.6564,77.1945,Drug Offense,2024-04-25,16:06,Thursday,4,Commercial,5,68,Medium Risk,Delhi,Karol Bagh
+28.5476,77.2075,Assault,2024-11-13,03:07,Wednesday,11,Park,5,77,High Risk,Delhi,Hauz Khas
+28.7226,77.1139,Theft,2024-01-24,18:50,Wednesday,1,Residential,4,65,Medium Risk,Delhi,Rohini Sector 7
+28.5797,77.0457,Robbery,2024-03-31,18:03,Sunday,3,Transit,6,83,High Risk,Delhi,Dwarka Sector 10
+28.6945,77.1338,Theft,2024-07-21,13:49,Sunday,7,Residential,3,40,Low Risk,Delhi,Pitampura
+28.5815,77.049,Theft,2024-10-28,13:43,Monday,10,Residential,1,71,Low Risk,Delhi,Dwarka Sector 10
+28.651,77.3203,Theft,2024-01-20,11:51,Saturday,1,Transit,9,128,High Risk,Delhi,Anand Vihar
+28.5881,77.0564,Theft,2024-03-12,11:35,Tuesday,3,Residential,5,65,Medium Risk,Delhi,Dwarka Sector 10
+28.6574,77.1927,Theft,2024-11-30,19:44,Saturday,11,Commercial,4,192,High Risk,Delhi,Karol Bagh
+28.5804,77.0432,Theft,2025-02-11,13:46,Tuesday,2,Residential,1,80,Low Risk,Delhi,Dwarka Sector 10
+28.5676,77.2449,Vandalism,2025-02-04,05:52,Tuesday,2,Commercial,10,127,High Risk,Delhi,Lajpat Nagar
+28.6504,77.1843,Assault,2024-01-11,18:08,Thursday,1,Commercial,7,88,High Risk,Delhi,Karol Bagh
+28.5536,77.1943,Theft,2024-06-27,14:13,Thursday,6,Park,4,25,Low Risk,Delhi,Hauz Khas
+28.578,77.0448,Theft,2024-06-08,10:16,Saturday,6,Residential,6,54,Medium Risk,Delhi,Dwarka Sector 10
+28.6253,77.2222,Theft,2024-12-31,10:19,Tuesday,12,Residential,2,43,Low Risk,Delhi,Connaught Place
+28.6258,77.2745,Assault,2024-09-29,01:36,Sunday,9,Commercial,8,91,High Risk,Delhi,Laxmi Nagar
+28.6647,77.2259,Burglary,2024-08-08,04:36,Thursday,8,Transit,5,177,High Risk,Delhi,Kashmere Gate
+28.6986,77.1365,Theft,2024-06-13,17:33,Thursday,6,Residential,4,61,Medium Risk,Delhi,Pitampura
+28.6441,77.2362,Theft,2024-04-04,20:25,Thursday,4,Commercial,8,168,High Risk,Delhi,Chandni Chowk
+28.5274,77.147,Burglary,2024-10-23,19:26,Wednesday,10,Residential,6,50,Medium Risk,Delhi,Vasant Kunj
+28.6674,77.2221,Theft,2024-09-26,12:44,Thursday,9,Transit,6,133,High Risk,Delhi,Kashmere Gate
+28.6152,77.0905,Vandalism,2024-08-30,17:49,Friday,8,Residential,5,64,Medium Risk,Delhi,Janakpuri
+28.5423,77.2706,Theft,2024-02-21,18:27,Wednesday,2,Transit,9,190,High Risk,Delhi,Okhla Industrial Area
+28.7175,77.1192,Theft,2024-03-19,19:02,Tuesday,3,Residential,5,43,Medium Risk,Delhi,Rohini Sector 7
+28.5292,77.2057,Assault,2024-11-15,20:55,Friday,11,Commercial,5,174,High Risk,Delhi,Saket
+28.5778,77.0531,Burglary,2024-06-03,00:48,Monday,6,Residential,1,54,Low Risk,Delhi,Dwarka Sector 10
+28.5897,77.0557,Theft,2024-04-02,19:58,Tuesday,4,Transit,7,169,High Risk,Delhi,Dwarka Sector 10
+28.5313,77.1484,Fraud,2024-03-10,19:14,Sunday,3,Residential,1,28,Low Risk,Delhi,Vasant Kunj
+28.5879,77.0458,Theft,2024-10-06,12:44,Sunday,10,Transit,4,137,Medium Risk,Delhi,Dwarka Sector 10
+28.587,77.0567,Robbery,2024-05-07,04:43,Tuesday,5,Residential,3,61,Medium Risk,Delhi,Dwarka Sector 10
+28.5626,77.2468,Theft,2024-09-27,13:37,Friday,9,Commercial,4,115,Medium Risk,Delhi,Lajpat Nagar
+28.5419,77.1939,Burglary,2024-07-22,21:35,Monday,7,Transit,6,135,High Risk,Delhi,Hauz Khas
+28.6395,77.3203,Theft,2024-02-01,16:44,Thursday,2,Park,6,47,Medium Risk,Delhi,Anand Vihar
+28.7008,77.1453,Burglary,2025-02-11,18:51,Tuesday,2,Residential,2,69,Low Risk,Delhi,Pitampura
+28.6219,77.0855,Theft,2024-12-10,14:03,Tuesday,12,Residential,1,43,Low Risk,Delhi,Janakpuri
+28.6238,77.2236,Fraud,2024-10-29,18:34,Tuesday,10,Commercial,10,114,High Risk,Delhi,Connaught Place
+28.6172,77.0875,Robbery,2024-01-12,04:16,Friday,1,Residential,5,68,Medium Risk,Delhi,Janakpuri
+28.5874,77.0554,Theft,2025-01-02,12:56,Thursday,1,Transit,5,92,Medium Risk,Delhi,Dwarka Sector 10
+28.6685,77.23,Theft,2024-09-23,12:56,Monday,9,Transit,8,95,High Risk,Delhi,Kashmere Gate
+28.6333,77.2772,Theft,2024-08-28,21:05,Wednesday,8,Commercial,5,60,Medium Risk,Delhi,Laxmi Nagar
+28.7049,77.1342,Assault,2024-07-29,22:08,Monday,7,Park,1,55,Medium Risk,Delhi,Pitampura
+28.5697,77.2464,Fraud,2024-06-07,21:28,Friday,6,Commercial,10,106,High Risk,Delhi,Lajpat Nagar
+28.6683,77.234,Theft,2024-09-13,17:47,Friday,9,Transit,6,66,Medium Risk,Delhi,Kashmere Gate
+28.623,77.0847,Robbery,2024-03-06,20:24,Wednesday,3,Street,6,127,High Risk,Delhi,Janakpuri
+28.528,77.1538,Vandalism,2024-08-24,21:40,Saturday,8,Residential,3,15,Low Risk,Delhi,Vasant Kunj
+28.6683,77.2333,Theft,2024-10-24,16:47,Thursday,10,Transit,5,196,High Risk,Delhi,Kashmere Gate
+28.6605,77.234,Theft,2024-08-07,12:37,Wednesday,8,Transit,8,197,High Risk,Delhi,Kashmere Gate
+28.5379,77.271,Burglary,2024-03-16,00:30,Saturday,3,Industrial,8,136,High Risk,Delhi,Okhla Industrial Area
+28.6445,77.1958,Fraud,2024-10-26,19:27,Saturday,10,Commercial,9,60,Medium Risk,Delhi,Karol Bagh
+28.6524,77.1971,Robbery,2025-01-14,00:13,Tuesday,1,Commercial,10,174,High Risk,Delhi,Karol Bagh
+28.5522,77.1973,Assault,2024-07-05,01:12,Friday,7,Commercial,7,138,High Risk,Delhi,Hauz Khas
+28.5534,77.205,Theft,2024-10-22,10:49,Tuesday,10,Park,1,23,Low Risk,Delhi,Hauz Khas
+28.6257,77.2729,Robbery,2024-05-22,21:10,Wednesday,5,Commercial,8,103,High Risk,Delhi,Laxmi Nagar
+28.6215,77.0854,Robbery,2024-09-24,22:55,Tuesday,9,Park,5,76,High Risk,Delhi,Janakpuri
+28.7046,77.1338,Burglary,2024-03-25,01:33,Monday,3,Residential,5,85,Medium Risk,Delhi,Pitampura
+28.7046,77.1311,Assault,2024-01-07,00:39,Sunday,1,Residential,6,42,Medium Risk,Delhi,Pitampura
+28.6547,77.2231,Theft,2024-01-27,13:27,Saturday,1,Commercial,6,118,Medium Risk,Delhi,Chandni Chowk
+28.6271,77.0896,Theft,2024-04-01,13:34,Monday,4,Commercial,9,192,High Risk,Delhi,Janakpuri
+28.5751,77.0486,Theft,2025-01-13,10:38,Monday,1,Residential,1,74,Low Risk,Delhi,Dwarka Sector 10
+28.6258,77.275,Theft,2024-06-18,18:05,Tuesday,6,Commercial,4,131,Medium Risk,Delhi,Laxmi Nagar
+28.6443,77.3112,Burglary,2024-08-21,23:14,Wednesday,8,Transit,7,169,High Risk,Delhi,Anand Vihar
+28.6442,77.2278,Theft,2025-01-20,15:03,Monday,1,Commercial,8,180,High Risk,Delhi,Chandni Chowk
+28.539,77.2664,Burglary,2024-11-11,00:08,Monday,11,Industrial,7,100,Medium Risk,Delhi,Okhla Industrial Area
+28.6746,77.2248,Theft,2024-06-27,09:16,Thursday,6,Transit,10,162,High Risk,Delhi,Kashmere Gate
+28.6285,77.0841,Theft,2024-08-05,14:11,Monday,8,Residential,4,70,Medium Risk,Delhi,Janakpuri
+28.6928,77.1395,Theft,2024-05-10,15:00,Friday,5,Residential,5,37,Medium Risk,Delhi,Pitampura
+28.7007,77.1434,Assault,2024-07-08,19:42,Monday,7,Transit,4,161,High Risk,Delhi,Pitampura
+28.6734,77.2235,Assault,2024-06-12,23:27,Wednesday,6,Transit,7,108,High Risk,Delhi,Kashmere Gate
+28.6265,77.2148,Theft,2024-10-26,12:13,Saturday,10,Commercial,5,177,High Risk,Delhi,Connaught Place
+28.5768,77.0457,Assault,2024-01-20,18:04,Saturday,1,Residential,4,23,Medium Risk,Delhi,Dwarka Sector 10
+28.568,77.2407,Drug Offense,2024-09-07,03:41,Saturday,9,Commercial,8,121,High Risk,Delhi,Lajpat Nagar
+28.6639,77.2331,Theft,2024-12-16,09:52,Monday,12,Street,8,48,Medium Risk,Delhi,Kashmere Gate
+28.6665,77.2283,Burglary,2024-12-06,19:15,Friday,12,Transit,7,131,High Risk,Delhi,Kashmere Gate
+28.6447,77.1932,Drug Offense,2024-06-30,11:39,Sunday,6,Commercial,9,69,Medium Risk,Delhi,Karol Bagh
+28.5314,77.2141,Burglary,2024-01-02,22:19,Tuesday,1,Commercial,10,81,High Risk,Delhi,Saket
+28.5806,77.0559,Fraud,2025-01-03,13:04,Friday,1,Park,4,59,Medium Risk,Delhi,Dwarka Sector 10
+28.6957,77.1353,Drug Offense,2024-02-25,15:45,Sunday,2,Residential,4,65,Medium Risk,Delhi,Pitampura
+28.6317,77.2125,Assault,2024-05-21,20:38,Tuesday,5,Industrial,8,75,High Risk,Delhi,Connaught Place
+28.6505,77.3118,Theft,2024-01-15,16:21,Monday,1,Transit,6,150,High Risk,Delhi,Anand Vihar
+28.6995,77.1347,Theft,2024-08-27,14:12,Tuesday,8,Residential,3,55,Low Risk,Delhi,Pitampura
+28.698,77.1459,Theft,2024-05-29,20:09,Wednesday,5,Residential,2,55,Low Risk,Delhi,Pitampura
+28.6562,77.2354,Robbery,2025-02-09,23:19,Sunday,2,Commercial,5,155,High Risk,Delhi,Chandni Chowk
+28.632,77.2234,Theft,2024-01-23,19:42,Tuesday,1,Street,6,75,Medium Risk,Delhi,Connaught Place
+28.5198,77.2035,Vandalism,2024-03-22,06:57,Friday,3,Commercial,6,84,Medium Risk,Delhi,Saket
+28.5405,77.2807,Theft,2024-06-28,10:56,Friday,6,Industrial,6,121,Medium Risk,Delhi,Okhla Industrial Area
+28.6456,77.2329,Assault,2024-10-04,04:25,Friday,10,Commercial,9,71,High Risk,Delhi,Chandni Chowk
+28.6273,77.0838,Burglary,2024-07-12,01:27,Friday,7,Commercial,7,71,Medium Risk,Delhi,Janakpuri
+28.697,77.1379,Theft,2024-07-02,13:45,Tuesday,7,Residential,3,27,Low Risk,Delhi,Pitampura
+28.6489,77.3192,Burglary,2025-02-11,19:24,Tuesday,2,Transit,10,105,High Risk,Delhi,Anand Vihar
+28.6292,77.2182,Drug Offense,2024-06-13,20:01,Thursday,6,Commercial,4,187,High Risk,Delhi,Connaught Place
+28.6227,77.0839,Assault,2024-05-02,01:18,Thursday,5,Residential,3,58,Medium Risk,Delhi,Janakpuri
+28.5222,77.2018,Drug Offense,2025-01-23,22:14,Thursday,1,Residential,3,82,Medium Risk,Delhi,Saket
+28.5746,77.24,Burglary,2025-01-31,04:19,Friday,1,Commercial,5,115,Medium Risk,Delhi,Lajpat Nagar
+28.6508,77.317,Assault,2024-07-24,20:57,Wednesday,7,Residential,1,15,Low Risk,Delhi,Anand Vihar
+28.6274,77.0879,Theft,2024-11-07,18:13,Thursday,11,Industrial,8,64,Medium Risk,Delhi,Janakpuri
+28.6982,77.1442,Assault,2024-04-27,19:27,Saturday,4,Residential,5,49,Medium Risk,Delhi,Pitampura
+28.6532,77.2302,Robbery,2024-12-08,04:50,Sunday,12,Commercial,8,104,High Risk,Delhi,Chandni Chowk
+28.5802,77.0575,Theft,2024-06-06,11:44,Thursday,6,Residential,3,49,Low Risk,Delhi,Dwarka Sector 10
+28.5283,77.1585,Assault,2024-07-23,20:03,Tuesday,7,Residential,1,33,Medium Risk,Delhi,Vasant Kunj
+28.6563,77.1889,Assault,2024-05-04,19:16,Saturday,5,Commercial,8,190,High Risk,Delhi,Karol Bagh
+28.6535,77.1837,Theft,2024-05-30,19:40,Thursday,5,Commercial,5,196,High Risk,Delhi,Karol Bagh
+28.5274,77.2072,Fraud,2024-04-18,16:41,Thursday,4,Commercial,7,82,Medium Risk,Delhi,Saket
+28.5436,77.1985,Assault,2024-02-18,21:31,Sunday,2,Street,4,50,Medium Risk,Delhi,Hauz Khas
+28.6518,77.3228,Theft,2025-01-28,11:24,Tuesday,1,Transit,4,84,Medium Risk,Delhi,Anand Vihar
+28.6971,77.1435,Robbery,2024-09-21,20:55,Saturday,9,Residential,4,73,Medium Risk,Delhi,Pitampura
+28.7097,77.1201,Drug Offense,2024-10-15,04:28,Tuesday,10,Residential,5,90,Medium Risk,Delhi,Rohini Sector 7
+28.6495,77.3179,Robbery,2025-01-13,18:46,Monday,1,Transit,9,83,High Risk,Delhi,Anand Vihar
+28.5803,77.0478,Assault,2024-12-28,20:50,Saturday,12,Residential,2,43,Medium Risk,Delhi,Dwarka Sector 10
+28.6465,77.187,Theft,2024-07-22,18:00,Monday,7,Commercial,6,142,High Risk,Delhi,Karol Bagh
+28.6924,77.1447,Burglary,2024-12-27,21:52,Friday,12,Industrial,4,99,Medium Risk,Delhi,Pitampura
+28.5272,77.1572,Assault,2024-07-28,18:03,Sunday,7,Park,2,58,Medium Risk,Delhi,Vasant Kunj
+28.5673,77.2495,Assault,2024-05-03,00:54,Friday,5,Commercial,4,90,Medium Risk,Delhi,Lajpat Nagar
+28.5642,77.2464,Fraud,2024-06-10,09:55,Monday,6,Park,3,41,Low Risk,Delhi,Lajpat Nagar
+28.7146,77.1152,Burglary,2024-07-08,01:30,Monday,7,Residential,5,20,Medium Risk,Delhi,Rohini Sector 7
+28.635,77.2234,Assault,2024-04-26,21:11,Friday,4,Commercial,4,101,High Risk,Delhi,Connaught Place
+28.705,77.1368,Theft,2024-11-03,12:49,Sunday,11,Residential,5,30,Medium Risk,Delhi,Pitampura
+28.6548,77.23,Theft,2024-06-08,18:48,Saturday,6,Street,8,103,High Risk,Delhi,Chandni Chowk
+28.7056,77.1397,Assault,2024-12-15,23:38,Sunday,12,Street,7,94,High Risk,Delhi,Pitampura
+28.6531,77.2318,Robbery,2024-04-03,03:03,Wednesday,4,Commercial,6,109,High Risk,Delhi,Chandni Chowk
+28.5868,77.0445,Drug Offense,2024-03-13,03:11,Wednesday,3,Residential,2,20,Low Risk,Delhi,Dwarka Sector 10
+28.5715,77.236,Theft,2024-05-18,10:51,Saturday,5,Commercial,7,147,High Risk,Delhi,Lajpat Nagar
+28.5301,77.1523,Theft,2024-11-04,12:35,Monday,11,Residential,5,35,Medium Risk,Delhi,Vasant Kunj
+28.6712,77.2307,Theft,2024-11-06,13:22,Wednesday,11,Transit,8,150,High Risk,Delhi,Kashmere Gate
+28.6318,77.2741,Assault,2024-10-10,22:23,Thursday,10,Commercial,5,94,High Risk,Delhi,Laxmi Nagar
+28.523,77.1461,Burglary,2024-12-04,22:08,Wednesday,12,Residential,6,52,Medium Risk,Delhi,Vasant Kunj
+28.572,77.2442,Homicide,2024-11-18,19:44,Monday,11,Park,1,88,Medium Risk,Delhi,Lajpat Nagar
+28.6419,77.3187,Theft,2024-11-12,11:26,Tuesday,11,Transit,8,68,Medium Risk,Delhi,Anand Vihar
+28.5295,77.272,Assault,2025-01-23,00:00,Thursday,1,Industrial,4,86,Medium Risk,Delhi,Okhla Industrial Area
+28.5826,77.0457,Theft,2024-11-26,21:25,Tuesday,11,Industrial,7,105,Medium Risk,Delhi,Dwarka Sector 10
+28.5347,77.2741,Burglary,2024-11-26,01:02,Tuesday,11,Residential,1,71,Low Risk,Delhi,Okhla Industrial Area
+28.5424,77.1939,Vandalism,2024-02-16,13:11,Friday,2,Park,3,45,Low Risk,Delhi,Hauz Khas
+28.6411,77.312,Robbery,2024-08-14,19:11,Wednesday,8,Transit,6,96,High Risk,Delhi,Anand Vihar
+28.5405,77.2768,Burglary,2024-11-23,04:42,Saturday,11,Industrial,4,45,Medium Risk,Delhi,Okhla Industrial Area
+28.6926,77.1314,Theft,2024-05-20,09:24,Monday,5,Residential,3,41,Low Risk,Delhi,Pitampura
+28.5817,77.0533,Theft,2024-03-05,19:08,Tuesday,3,Residential,5,40,Medium Risk,Delhi,Dwarka Sector 10
+28.6217,77.0849,Theft,2024-09-01,16:34,Sunday,9,Residential,4,65,Medium Risk,Delhi,Janakpuri
+28.5777,77.0453,Vandalism,2024-12-05,09:37,Thursday,12,Residential,1,32,Low Risk,Delhi,Dwarka Sector 10
+28.7177,77.122,Assault,2024-11-25,04:50,Monday,11,Residential,5,41,Medium Risk,Delhi,Rohini Sector 7
+28.5324,77.1492,Fraud,2024-10-24,14:53,Thursday,10,Residential,5,55,Medium Risk,Delhi,Vasant Kunj
+28.65,77.2267,Assault,2024-11-16,01:37,Saturday,11,Commercial,9,70,High Risk,Delhi,Chandni Chowk
+28.5336,77.1488,Burglary,2024-02-02,23:41,Friday,2,Residential,1,62,Low Risk,Delhi,Vasant Kunj
+28.5876,77.053,Theft,2024-05-09,10:18,Thursday,5,Residential,5,89,Medium Risk,Delhi,Dwarka Sector 10
+28.5435,77.1997,Vandalism,2024-05-07,04:06,Tuesday,5,Park,4,84,Medium Risk,Delhi,Hauz Khas
+28.6606,77.2317,Assault,2024-09-17,01:04,Tuesday,9,Transit,9,192,High Risk,Delhi,Kashmere Gate
+28.7093,77.1093,Fraud,2025-01-04,17:32,Saturday,1,Residential,4,54,Medium Risk,Delhi,Rohini Sector 7
+28.6705,77.2243,Robbery,2024-01-09,21:29,Tuesday,1,Transit,6,94,High Risk,Delhi,Kashmere Gate
+28.5458,77.2074,Theft,2024-06-07,16:50,Friday,6,Park,5,60,Medium Risk,Delhi,Hauz Khas
+28.6677,77.2297,Fraud,2024-12-01,19:48,Sunday,12,Street,5,68,Medium Risk,Delhi,Kashmere Gate
+28.5395,77.2761,Burglary,2024-01-24,22:40,Wednesday,1,Industrial,7,94,Medium Risk,Delhi,Okhla Industrial Area
+28.6243,77.2136,Burglary,2024-02-23,23:45,Friday,2,Commercial,6,117,Medium Risk,Delhi,Connaught Place
+28.7236,77.1208,Vandalism,2024-09-15,17:35,Sunday,9,Transit,9,171,High Risk,Delhi,Rohini Sector 7
+28.6278,77.2783,Assault,2024-04-14,04:12,Sunday,4,Commercial,8,105,High Risk,Delhi,Laxmi Nagar
+28.6531,77.319,Assault,2024-07-14,01:03,Sunday,7,Transit,4,60,Medium Risk,Delhi,Anand Vihar
+28.6147,77.0865,Drug Offense,2024-03-04,22:36,Monday,3,Park,3,19,Low Risk,Delhi,Janakpuri
+28.6378,77.2845,Vandalism,2024-03-23,00:26,Saturday,3,Commercial,9,64,Medium Risk,Delhi,Laxmi Nagar
+28.5378,77.2788,Theft,2024-05-17,19:46,Friday,5,Commercial,6,117,Medium Risk,Delhi,Okhla Industrial Area
+28.6481,77.1936,Vandalism,2024-06-11,17:49,Tuesday,6,Transit,9,142,High Risk,Delhi,Karol Bagh
+28.5661,77.2448,Assault,2024-10-27,00:08,Sunday,10,Commercial,5,103,High Risk,Delhi,Lajpat Nagar
+28.629,77.2769,Assault,2025-02-12,20:25,Wednesday,2,Commercial,4,142,High Risk,Delhi,Laxmi Nagar
+28.5624,77.2481,Assault,2024-05-16,22:30,Thursday,5,Commercial,6,97,High Risk,Delhi,Lajpat Nagar
+28.6324,77.2824,Assault,2025-01-23,02:49,Thursday,1,Commercial,8,101,High Risk,Delhi,Laxmi Nagar
+28.5312,77.1993,Theft,2024-11-02,13:07,Saturday,11,Industrial,6,117,Medium Risk,Delhi,Saket
+28.5296,77.1589,Theft,2024-10-23,11:56,Wednesday,10,Residential,6,53,Medium Risk,Delhi,Vasant Kunj
+28.5719,77.2409,Vandalism,2025-01-11,09:57,Saturday,1,Commercial,4,93,Medium Risk,Delhi,Lajpat Nagar
+28.6275,77.0878,Vandalism,2024-06-12,18:39,Wednesday,6,Transit,7,160,High Risk,Delhi,Janakpuri
+28.5807,77.0575,Assault,2024-02-08,04:47,Thursday,2,Residential,3,63,Medium Risk,Delhi,Dwarka Sector 10
+28.6495,77.315,Drug Offense,2024-04-27,20:00,Saturday,4,Transit,5,138,Medium Risk,Delhi,Anand Vihar
+28.6579,77.1927,Vandalism,2024-05-13,20:12,Monday,5,Transit,9,124,High Risk,Delhi,Karol Bagh
+28.5184,77.2042,Theft,2024-01-01,13:04,Monday,1,Commercial,10,130,High Risk,Delhi,Saket
+28.5487,77.2033,Burglary,2024-06-09,01:18,Sunday,6,Park,6,83,Medium Risk,Delhi,Hauz Khas
+28.5295,77.151,Theft,2024-02-09,16:46,Friday,2,Residential,4,79,Medium Risk,Delhi,Vasant Kunj
+28.6438,77.3127,Fraud,2024-07-22,19:52,Monday,7,Transit,9,140,High Risk,Delhi,Anand Vihar
+28.6174,77.0897,Fraud,2024-11-01,11:55,Friday,11,Residential,5,28,Medium Risk,Delhi,Janakpuri
+28.5341,77.2791,Theft,2024-09-26,18:36,Thursday,9,Industrial,7,98,Medium Risk,Delhi,Okhla Industrial Area
+28.5893,77.0476,Robbery,2024-05-30,02:03,Thursday,5,Residential,2,69,Medium Risk,Delhi,Dwarka Sector 10
+28.589,77.0496,Burglary,2024-03-10,19:29,Sunday,3,Residential,4,40,Medium Risk,Delhi,Dwarka Sector 10
+28.5255,77.1501,Fraud,2024-04-30,12:32,Tuesday,4,Street,7,71,Medium Risk,Delhi,Vasant Kunj
+28.7,77.1445,Assault,2024-09-15,22:54,Sunday,9,Residential,6,37,Medium Risk,Delhi,Pitampura
+28.5344,77.2663,Theft,2024-03-21,19:15,Thursday,3,Industrial,6,54,Medium Risk,Delhi,Okhla Industrial Area
+28.6443,77.3208,Theft,2025-01-24,14:18,Friday,1,Commercial,4,155,Medium Risk,Delhi,Anand Vihar
+28.6471,77.2364,Burglary,2024-01-10,22:11,Wednesday,1,Commercial,9,95,High Risk,Delhi,Chandni Chowk
+28.652,77.2334,Theft,2024-01-04,19:22,Thursday,1,Commercial,8,199,High Risk,Delhi,Chandni Chowk
+28.5335,77.2732,Theft,2024-07-01,21:49,Monday,7,Transit,5,113,Medium Risk,Delhi,Okhla Industrial Area
+28.5732,77.2436,Fraud,2024-06-28,14:40,Friday,6,Transit,4,93,Medium Risk,Delhi,Lajpat Nagar
+28.7015,77.1363,Robbery,2024-03-08,20:36,Friday,3,Residential,6,66,High Risk,Delhi,Pitampura
+28.5296,77.2668,Assault,2024-05-23,03:30,Thursday,5,Industrial,8,49,High Risk,Delhi,Okhla Industrial Area
+28.6464,77.2251,Theft,2024-10-12,13:32,Saturday,10,Park,6,89,Medium Risk,Delhi,Chandni Chowk
+28.6917,77.1382,Burglary,2024-07-11,18:24,Thursday,7,Industrial,8,63,Medium Risk,Delhi,Pitampura
+28.6274,77.223,Vandalism,2024-02-29,02:27,Thursday,2,Commercial,8,161,High Risk,Delhi,Connaught Place
+28.6707,77.2311,Theft,2024-05-21,12:39,Tuesday,5,Transit,5,146,Medium Risk,Delhi,Kashmere Gate
+28.6291,77.0946,Burglary,2025-02-09,18:43,Sunday,2,Transit,4,153,Medium Risk,Delhi,Janakpuri
+28.5171,77.2033,Assault,2024-09-23,01:47,Monday,9,Commercial,8,164,High Risk,Delhi,Saket
+28.531,77.2007,Theft,2024-02-13,10:15,Tuesday,2,Commercial,9,132,High Risk,Delhi,Saket
+28.5861,77.0489,Theft,2024-07-22,18:04,Monday,7,Commercial,7,122,High Risk,Delhi,Dwarka Sector 10
+28.5722,77.2481,Robbery,2024-10-11,02:11,Friday,10,Commercial,6,159,High Risk,Delhi,Lajpat Nagar
+28.6979,77.139,Theft,2024-06-05,19:00,Wednesday,6,Residential,3,84,Medium Risk,Delhi,Pitampura
+28.5734,77.2411,Robbery,2024-01-25,02:22,Thursday,1,Transit,4,194,High Risk,Delhi,Lajpat Nagar
+28.5315,77.1606,Assault,2024-11-30,20:17,Saturday,11,Residential,4,65,Medium Risk,Delhi,Vasant Kunj
+28.7213,77.1174,Theft,2024-12-18,21:17,Wednesday,12,Street,7,55,Medium Risk,Delhi,Rohini Sector 7
+28.6494,77.2299,Robbery,2024-04-27,19:10,Saturday,4,Residential,3,65,Medium Risk,Delhi,Chandni Chowk
+28.5628,77.2366,Theft,2024-07-21,11:57,Sunday,7,Commercial,7,120,High Risk,Delhi,Lajpat Nagar
+28.5194,77.2092,Fraud,2024-09-29,16:27,Sunday,9,Commercial,6,84,Medium Risk,Delhi,Saket
+28.6254,77.2153,Drug Offense,2024-07-15,11:57,Monday,7,Street,7,109,Medium Risk,Delhi,Connaught Place
+28.6287,77.2147,Theft,2024-10-26,11:15,Saturday,10,Street,4,108,Medium Risk,Delhi,Connaught Place
+28.6266,77.2203,Assault,2024-07-23,19:22,Tuesday,7,Commercial,5,167,High Risk,Delhi,Connaught Place
+28.6536,77.3148,Drug Offense,2025-02-13,21:05,Thursday,2,Residential,5,56,Medium Risk,Delhi,Anand Vihar
+28.6233,77.0888,Assault,2024-09-20,23:45,Friday,9,Residential,6,31,Medium Risk,Delhi,Janakpuri
+28.6537,77.3224,Assault,2024-12-26,19:40,Thursday,12,Transit,8,125,High Risk,Delhi,Anand Vihar
+28.6357,77.2758,Theft,2024-07-10,12:26,Wednesday,7,Commercial,5,139,Medium Risk,Delhi,Laxmi Nagar
+28.5264,77.1605,Robbery,2025-01-19,03:39,Sunday,1,Residential,3,63,Medium Risk,Delhi,Vasant Kunj
+28.536,77.1547,Theft,2024-04-04,10:20,Thursday,4,Residential,4,72,Medium Risk,Delhi,Vasant Kunj
+28.7011,77.1327,Assault,2024-09-21,22:58,Saturday,9,Industrial,8,107,High Risk,Delhi,Pitampura
+28.6485,77.1893,Burglary,2024-04-17,01:21,Wednesday,4,Commercial,7,199,High Risk,Delhi,Karol Bagh
+28.5249,77.1557,Burglary,2024-03-22,18:10,Friday,3,Residential,2,54,Low Risk,Delhi,Vasant Kunj
+28.7093,77.1112,Burglary,2024-03-23,23:37,Saturday,3,Residential,2,75,Low Risk,Delhi,Rohini Sector 7
+28.6504,77.3123,Theft,2024-09-06,14:35,Friday,9,Transit,10,97,High Risk,Delhi,Anand Vihar
+28.6242,77.0883,Burglary,2024-05-17,04:26,Friday,5,Residential,5,61,Medium Risk,Delhi,Janakpuri
+28.6235,77.0884,Robbery,2024-08-09,20:39,Friday,8,Residential,3,87,Medium Risk,Delhi,Janakpuri
+28.6265,77.2111,Theft,2024-03-27,11:26,Wednesday,3,Commercial,7,92,Medium Risk,Delhi,Connaught Place
+28.5315,77.2679,Robbery,2024-03-07,18:32,Thursday,3,Industrial,4,57,Medium Risk,Delhi,Okhla Industrial Area
+28.6968,77.1388,Burglary,2024-12-13,01:37,Friday,12,Residential,2,65,Low Risk,Delhi,Pitampura
+28.5631,77.2448,Theft,2024-07-27,13:50,Saturday,7,Commercial,6,200,High Risk,Delhi,Lajpat Nagar
+28.694,77.1457,Robbery,2024-04-19,00:07,Friday,4,Residential,3,38,Medium Risk,Delhi,Pitampura
+28.6185,77.0917,Robbery,2024-11-21,20:55,Thursday,11,Residential,4,86,Medium Risk,Delhi,Janakpuri
+28.5422,77.276,Robbery,2024-02-01,20:44,Thursday,2,Industrial,7,66,High Risk,Delhi,Okhla Industrial Area
+28.5235,77.1479,Burglary,2024-03-30,01:27,Saturday,3,Park,2,58,Low Risk,Delhi,Vasant Kunj
+28.7208,77.1166,Theft,2025-02-12,12:44,Wednesday,2,Street,7,104,Medium Risk,Delhi,Rohini Sector 7
+28.6239,77.0834,Theft,2024-11-28,18:43,Thursday,11,Residential,3,67,Medium Risk,Delhi,Janakpuri
+28.625,77.2154,Theft,2024-09-25,16:08,Wednesday,9,Commercial,9,129,High Risk,Delhi,Connaught Place
+28.6452,77.2365,Robbery,2024-03-20,19:56,Wednesday,3,Commercial,5,92,High Risk,Delhi,Chandni Chowk
+28.584,77.0504,Theft,2025-01-30,10:27,Thursday,1,Residential,6,65,Medium Risk,Delhi,Dwarka Sector 10
+28.5286,77.1497,Burglary,2024-12-14,21:09,Saturday,12,Residential,6,35,Medium Risk,Delhi,Vasant Kunj
+28.5783,77.0501,Theft,2024-12-23,17:15,Monday,12,Residential,3,43,Low Risk,Delhi,Dwarka Sector 10
+28.533,77.2793,Theft,2024-06-23,21:48,Sunday,6,Industrial,4,125,Medium Risk,Delhi,Okhla Industrial Area
+28.6692,77.2293,Theft,2024-01-30,17:13,Tuesday,1,Transit,5,104,Medium Risk,Delhi,Kashmere Gate
+28.5439,77.2074,Theft,2024-01-22,21:50,Monday,1,Park,5,73,Medium Risk,Delhi,Hauz Khas
+28.6499,77.1939,Assault,2025-02-01,18:43,Saturday,2,Street,3,94,Medium Risk,Delhi,Karol Bagh
+28.5265,77.213,Theft,2024-07-15,14:03,Monday,7,Commercial,6,85,Medium Risk,Delhi,Saket
+28.6448,77.2275,Theft,2024-09-29,20:19,Sunday,9,Commercial,4,154,Medium Risk,Delhi,Chandni Chowk
+28.5181,77.2037,Assault,2025-02-07,22:06,Friday,2,Industrial,3,99,Medium Risk,Delhi,Saket
+28.586,77.0524,Theft,2024-12-11,14:50,Wednesday,12,Residential,4,55,Medium Risk,Delhi,Dwarka Sector 10
+28.522,77.1517,Robbery,2025-02-25,20:53,Tuesday,2,Residential,1,66,Medium Risk,Delhi,Vasant Kunj
+28.6252,77.2823,Assault,2024-03-24,22:10,Sunday,3,Commercial,5,71,Medium Risk,Delhi,Laxmi Nagar
+28.6629,77.2337,Vandalism,2024-07-29,06:13,Monday,7,Transit,6,168,High Risk,Delhi,Kashmere Gate
+28.531,77.1586,Assault,2024-07-14,03:10,Sunday,7,Residential,3,84,Medium Risk,Delhi,Vasant Kunj
+28.6279,77.0878,Theft,2024-05-18,16:13,Saturday,5,Residential,3,83,Medium Risk,Delhi,Janakpuri
+28.5546,77.2076,Assault,2024-03-10,01:37,Sunday,3,Park,3,22,Medium Risk,Delhi,Hauz Khas
+28.6237,77.0871,Robbery,2024-05-05,04:22,Sunday,5,Residential,2,71,Medium Risk,Delhi,Janakpuri
+28.6352,77.2247,Theft,2024-09-22,13:39,Sunday,9,Commercial,9,151,High Risk,Delhi,Connaught Place
+28.6553,77.1839,Theft,2024-12-24,21:11,Tuesday,12,Residential,5,86,Medium Risk,Delhi,Karol Bagh
+28.623,77.2233,Theft,2024-08-14,16:16,Wednesday,8,Industrial,3,124,Medium Risk,Delhi,Connaught Place
+28.7054,77.1346,Drug Offense,2024-05-04,18:20,Saturday,5,Residential,5,71,Medium Risk,Delhi,Pitampura
+28.6923,77.1421,Burglary,2024-04-04,23:04,Thursday,4,Transit,8,165,High Risk,Delhi,Pitampura
+28.65,77.3214,Theft,2024-04-22,14:11,Monday,4,Transit,8,148,High Risk,Delhi,Anand Vihar
+28.7114,77.1185,Drug Offense,2024-04-09,23:08,Tuesday,4,Residential,4,47,Medium Risk,Delhi,Rohini Sector 7
+28.5198,77.2076,Theft,2024-10-29,11:58,Tuesday,10,Commercial,5,60,Medium Risk,Delhi,Saket
+28.647,77.3233,Vandalism,2024-03-30,07:43,Saturday,3,Transit,10,139,High Risk,Delhi,Anand Vihar
+28.5477,77.1952,Fraud,2024-08-26,12:57,Monday,8,Park,5,32,Medium Risk,Delhi,Hauz Khas
+28.5781,77.0574,Fraud,2024-02-29,21:43,Thursday,2,Residential,5,40,Medium Risk,Delhi,Dwarka Sector 10
+28.6207,77.0815,Robbery,2024-09-04,22:46,Wednesday,9,Commercial,8,197,High Risk,Delhi,Janakpuri
+28.7104,77.1197,Fraud,2024-09-17,11:29,Tuesday,9,Residential,2,72,Low Risk,Delhi,Rohini Sector 7
+28.6488,77.2327,Theft,2024-01-11,15:25,Thursday,1,Commercial,9,151,High Risk,Delhi,Chandni Chowk
+28.6371,77.2736,Burglary,2025-01-31,03:45,Friday,1,Commercial,5,92,Medium Risk,Delhi,Laxmi Nagar
+28.5433,77.1973,Theft,2025-01-20,19:41,Monday,1,Park,6,31,Medium Risk,Delhi,Hauz Khas
+28.6329,77.2143,Burglary,2024-10-01,04:33,Tuesday,10,Park,6,46,Medium Risk,Delhi,Connaught Place
+28.5289,77.1523,Theft,2024-04-10,11:00,Wednesday,4,Residential,4,53,Medium Risk,Delhi,Vasant Kunj
+28.5245,77.2038,Robbery,2025-01-09,03:40,Thursday,1,Commercial,6,172,High Risk,Delhi,Saket
+28.6158,77.0942,Theft,2024-10-29,19:30,Tuesday,10,Residential,1,21,Low Risk,Delhi,Janakpuri
+28.6439,77.1937,Fraud,2024-09-22,11:33,Sunday,9,Commercial,7,101,Medium Risk,Delhi,Karol Bagh
+28.6523,77.1925,Fraud,2024-04-22,17:55,Monday,4,Commercial,4,80,Medium Risk,Delhi,Karol Bagh
+28.5556,77.2021,Assault,2024-03-15,21:05,Friday,3,Transit,10,147,High Risk,Delhi,Hauz Khas
+28.631,77.2737,Theft,2024-08-10,12:02,Saturday,8,Commercial,9,176,High Risk,Delhi,Laxmi Nagar
+28.6378,77.2207,Fraud,2024-05-16,21:15,Thursday,5,Commercial,4,111,Medium Risk,Delhi,Connaught Place
+28.5405,77.2763,Theft,2024-02-26,18:52,Monday,2,Industrial,4,116,Medium Risk,Delhi,Okhla Industrial Area
+28.6502,77.3187,Vandalism,2024-10-12,12:54,Saturday,10,Transit,9,192,High Risk,Delhi,Anand Vihar
+28.5745,77.2499,Burglary,2024-10-28,23:51,Monday,10,Commercial,7,130,High Risk,Delhi,Lajpat Nagar
+28.6568,77.2337,Assault,2024-09-10,22:41,Tuesday,9,Commercial,8,106,High Risk,Delhi,Chandni Chowk
+28.6449,77.2375,Assault,2024-08-04,01:43,Sunday,8,Transit,5,137,High Risk,Delhi,Chandni Chowk
+28.5791,77.0545,Robbery,2024-02-15,18:26,Thursday,2,Street,4,93,Medium Risk,Delhi,Dwarka Sector 10
+28.5287,77.1577,Vandalism,2024-04-01,13:27,Monday,4,Residential,2,24,Low Risk,Delhi,Vasant Kunj
+28.5419,77.2782,Assault,2024-04-05,23:02,Friday,4,Industrial,7,66,High Risk,Delhi,Okhla Industrial Area
+28.5361,77.1544,Theft,2024-04-19,14:39,Friday,4,Residential,2,18,Low Risk,Delhi,Vasant Kunj
+28.5179,77.2021,Theft,2025-02-11,15:31,Tuesday,2,Commercial,8,131,High Risk,Delhi,Saket
+28.5428,77.1962,Vandalism,2024-10-14,07:29,Monday,10,Park,4,70,Medium Risk,Delhi,Hauz Khas
+28.6701,77.2271,Theft,2025-02-05,13:05,Wednesday,2,Transit,10,195,High Risk,Delhi,Kashmere Gate
+28.6483,77.2278,Theft,2024-02-01,19:03,Thursday,2,Residential,1,85,Low Risk,Delhi,Chandni Chowk
+28.5316,77.2757,Theft,2024-08-22,12:30,Thursday,8,Industrial,3,130,Medium Risk,Delhi,Okhla Industrial Area
+28.5556,77.2041,Theft,2024-12-15,20:50,Sunday,12,Commercial,8,60,Medium Risk,Delhi,Hauz Khas
+28.5482,77.1997,Robbery,2025-02-11,21:53,Tuesday,2,Residential,2,86,Medium Risk,Delhi,Hauz Khas
+28.6247,77.2139,Theft,2024-04-03,18:29,Wednesday,4,Commercial,6,133,High Risk,Delhi,Connaught Place
+28.6628,77.2348,Robbery,2024-11-19,01:12,Tuesday,11,Transit,6,78,High Risk,Delhi,Kashmere Gate
+28.6494,77.3177,Drug Offense,2024-07-14,02:16,Sunday,7,Transit,10,121,High Risk,Delhi,Anand Vihar
+28.6504,77.2323,Burglary,2024-10-28,21:06,Monday,10,Commercial,7,185,High Risk,Delhi,Chandni Chowk
+28.6225,77.0919,Theft,2024-12-12,12:23,Thursday,12,Residential,4,90,Medium Risk,Delhi,Janakpuri
+28.6261,77.2793,Assault,2024-06-08,22:27,Saturday,6,Commercial,4,78,Medium Risk,Delhi,Laxmi Nagar
+28.6526,77.1915,Theft,2025-02-20,17:45,Thursday,2,Commercial,4,72,Medium Risk,Delhi,Karol Bagh
+28.5723,77.2504,Drug Offense,2024-05-11,14:54,Saturday,5,Street,4,82,Medium Risk,Delhi,Lajpat Nagar
+28.6951,77.145,Robbery,2024-12-04,02:11,Wednesday,12,Residential,2,46,Medium Risk,Delhi,Pitampura
+28.6324,77.2791,Fraud,2024-01-26,09:09,Friday,1,Commercial,4,167,Medium Risk,Delhi,Laxmi Nagar
+28.6254,77.0806,Assault,2024-08-08,04:16,Thursday,8,Residential,5,63,Medium Risk,Delhi,Janakpuri
+28.5268,77.2039,Robbery,2024-08-21,23:29,Wednesday,8,Commercial,7,108,High Risk,Delhi,Saket
+28.6183,77.0948,Vandalism,2024-05-03,10:36,Friday,5,Industrial,8,86,Medium Risk,Delhi,Janakpuri
+28.6542,77.3131,Fraud,2024-04-20,20:50,Saturday,4,Transit,8,193,High Risk,Delhi,Anand Vihar
+28.6506,77.1905,Burglary,2024-08-12,18:01,Monday,8,Commercial,8,183,High Risk,Delhi,Karol Bagh
+28.632,77.2794,Fraud,2024-01-09,10:11,Tuesday,1,Commercial,4,197,High Risk,Delhi,Laxmi Nagar
+28.5608,77.243,Robbery,2024-09-29,01:03,Sunday,9,Commercial,8,131,High Risk,Delhi,Lajpat Nagar
+28.5178,77.2058,Theft,2024-07-03,12:00,Wednesday,7,Commercial,9,142,High Risk,Delhi,Saket
+28.521,77.2013,Robbery,2024-01-09,00:37,Tuesday,1,Commercial,7,103,High Risk,Delhi,Saket
+28.6944,77.1447,Assault,2024-11-01,18:13,Friday,11,Residential,6,49,Medium Risk,Delhi,Pitampura
+28.5297,77.2764,Theft,2024-09-05,09:34,Thursday,9,Industrial,7,64,Medium Risk,Delhi,Okhla Industrial Area
+28.6284,77.2163,Theft,2024-01-19,13:41,Friday,1,Commercial,5,124,Medium Risk,Delhi,Connaught Place
+28.6244,77.092,Robbery,2024-09-23,00:25,Monday,9,Residential,3,54,Medium Risk,Delhi,Janakpuri
+28.5285,77.2786,Fraud,2025-02-03,20:38,Monday,2,Industrial,6,74,Medium Risk,Delhi,Okhla Industrial Area
+28.6459,77.3204,Theft,2024-12-04,16:21,Wednesday,12,Transit,8,102,High Risk,Delhi,Anand Vihar
+28.713,77.1124,Fraud,2024-08-31,10:45,Saturday,8,Residential,5,26,Medium Risk,Delhi,Rohini Sector 7
+28.6374,77.2771,Assault,2024-07-27,20:26,Saturday,7,Commercial,8,154,High Risk,Delhi,Laxmi Nagar
+28.6973,77.1324,Theft,2024-10-25,10:59,Friday,10,Transit,6,125,Medium Risk,Delhi,Pitampura
+28.6273,77.0818,Burglary,2024-11-18,04:46,Monday,11,Residential,1,35,Low Risk,Delhi,Janakpuri
+28.6408,77.3194,Theft,2025-02-13,13:47,Thursday,2,Transit,9,119,High Risk,Delhi,Anand Vihar
+28.65,77.3086,Theft,2025-02-01,13:09,Saturday,2,Residential,5,17,Low Risk,Delhi,Anand Vihar
+28.7028,77.1408,Theft,2024-09-11,09:14,Wednesday,9,Residential,6,73,Medium Risk,Delhi,Pitampura
+28.6738,77.2243,Robbery,2024-06-25,19:16,Tuesday,6,Transit,6,158,High Risk,Delhi,Kashmere Gate
+28.6321,77.2242,Fraud,2024-09-12,09:23,Thursday,9,Commercial,9,79,High Risk,Delhi,Connaught Place
+28.5238,77.2016,Theft,2024-05-25,14:59,Saturday,5,Commercial,9,98,High Risk,Delhi,Saket
+28.6953,77.1346,Robbery,2024-05-25,20:50,Saturday,5,Residential,4,84,Medium Risk,Delhi,Pitampura
+28.6575,77.2282,Burglary,2024-03-02,22:35,Saturday,3,Commercial,10,180,High Risk,Delhi,Chandni Chowk
+28.5832,77.0454,Theft,2024-11-11,21:23,Monday,11,Park,1,40,Low Risk,Delhi,Dwarka Sector 10
+28.6252,77.0804,Robbery,2025-02-23,20:01,Sunday,2,Residential,4,35,Medium Risk,Delhi,Janakpuri
+28.7113,77.1097,Theft,2025-02-15,09:23,Saturday,2,Residential,6,44,Medium Risk,Delhi,Rohini Sector 7
+28.6422,77.3112,Assault,2024-08-01,01:37,Thursday,8,Commercial,7,189,High Risk,Delhi,Anand Vihar
+28.6451,77.1857,Assault,2024-04-15,03:12,Monday,4,Residential,4,48,Medium Risk,Delhi,Karol Bagh
+28.6516,77.3206,Robbery,2024-10-20,01:13,Sunday,10,Industrial,6,123,High Risk,Delhi,Anand Vihar
+28.7146,77.1158,Theft,2024-08-02,17:07,Friday,8,Residential,4,20,Low Risk,Delhi,Rohini Sector 7
+28.6485,77.2322,Theft,2024-01-08,09:37,Monday,1,Commercial,6,103,Medium Risk,Delhi,Chandni Chowk
+28.7203,77.1101,Burglary,2024-05-10,00:32,Friday,5,Residential,4,51,Medium Risk,Delhi,Rohini Sector 7
+28.5314,77.2098,Theft,2024-06-17,19:20,Monday,6,Commercial,7,155,High Risk,Delhi,Saket
+28.5198,77.2065,Assault,2025-02-20,23:41,Thursday,2,Commercial,6,105,High Risk,Delhi,Saket
+28.5271,77.1544,Drug Offense,2024-02-07,19:24,Wednesday,2,Residential,3,42,Low Risk,Delhi,Vasant Kunj
+28.6405,77.3229,Theft,2024-08-05,09:32,Monday,8,Transit,6,111,Medium Risk,Delhi,Anand Vihar
+28.5888,77.0568,Homicide,2024-05-22,19:15,Wednesday,5,Residential,2,35,Medium Risk,Delhi,Dwarka Sector 10
+28.6702,77.2305,Assault,2024-09-27,03:20,Friday,9,Transit,8,75,High Risk,Delhi,Kashmere Gate
+28.5337,77.1517,Robbery,2024-01-19,00:23,Friday,1,Residential,5,83,High Risk,Delhi,Vasant Kunj
+28.5211,77.2067,Assault,2024-05-06,00:56,Monday,5,Commercial,6,63,High Risk,Delhi,Saket
+28.6465,77.1909,Drug Offense,2024-02-04,18:53,Sunday,2,Street,7,45,Medium Risk,Delhi,Karol Bagh
+28.5338,77.279,Theft,2024-01-17,15:42,Wednesday,1,Industrial,8,123,High Risk,Delhi,Okhla Industrial Area
+28.7047,77.1372,Theft,2024-01-22,09:19,Monday,1,Residential,4,31,Low Risk,Delhi,Pitampura
+28.6436,77.3165,Vandalism,2024-04-03,01:46,Wednesday,4,Residential,1,24,Low Risk,Delhi,Anand Vihar
+28.5405,77.2796,Robbery,2024-05-05,22:49,Sunday,5,Industrial,3,90,Medium Risk,Delhi,Okhla Industrial Area
+28.6318,77.2217,Drug Offense,2024-01-09,02:44,Tuesday,1,Commercial,6,159,High Risk,Delhi,Connaught Place
+28.637,77.2208,Vandalism,2025-02-02,05:20,Sunday,2,Residential,4,54,Medium Risk,Delhi,Connaught Place
+28.5336,77.151,Robbery,2024-09-02,21:28,Monday,9,Residential,2,72,Medium Risk,Delhi,Vasant Kunj
+28.5284,77.2103,Theft,2024-08-03,20:54,Saturday,8,Industrial,4,126,Medium Risk,Delhi,Saket
+28.6275,77.2705,Burglary,2024-08-07,19:01,Wednesday,8,Street,8,117,High Risk,Delhi,Laxmi Nagar
+28.5756,77.0519,Vandalism,2024-09-13,03:27,Friday,9,Residential,5,43,Medium Risk,Delhi,Dwarka Sector 10
+28.6238,77.0821,Drug Offense,2024-11-08,12:54,Friday,11,Residential,5,37,Medium Risk,Delhi,Janakpuri
+28.5708,77.2456,Theft,2024-09-01,17:51,Sunday,9,Residential,2,59,Low Risk,Delhi,Lajpat Nagar
+28.6446,77.2271,Theft,2024-11-24,13:14,Sunday,11,Commercial,5,159,High Risk,Delhi,Chandni Chowk
+28.7149,77.1216,Robbery,2024-07-19,03:47,Friday,7,Park,2,59,Medium Risk,Delhi,Rohini Sector 7
+28.6468,77.3116,Assault,2025-01-30,03:04,Thursday,1,Transit,4,81,Medium Risk,Delhi,Anand Vihar
+28.654,77.3199,Burglary,2024-04-15,03:13,Monday,4,Transit,4,194,High Risk,Delhi,Anand Vihar
+28.7057,77.1356,Assault,2024-07-22,19:48,Monday,7,Residential,2,87,Medium Risk,Delhi,Pitampura
+28.6533,77.3206,Theft,2024-09-30,14:55,Monday,9,Transit,7,83,Medium Risk,Delhi,Anand Vihar
+28.6244,77.0869,Theft,2024-09-04,21:14,Wednesday,9,Commercial,5,174,High Risk,Delhi,Janakpuri
+28.524,77.1995,Assault,2024-05-31,23:57,Friday,5,Commercial,7,107,High Risk,Delhi,Saket
+28.6928,77.1388,Theft,2024-04-03,21:27,Wednesday,4,Residential,5,44,Medium Risk,Delhi,Pitampura
+28.649,77.1836,Assault,2024-08-24,20:10,Saturday,8,Residential,5,87,High Risk,Delhi,Karol Bagh
+28.5349,77.159,Theft,2024-12-21,19:57,Saturday,12,Residential,4,68,Medium Risk,Delhi,Vasant Kunj
+28.5726,77.2465,Theft,2024-12-10,12:46,Tuesday,12,Commercial,8,152,High Risk,Delhi,Lajpat Nagar
+28.5835,77.0459,Assault,2024-06-09,18:01,Sunday,6,Residential,3,65,Medium Risk,Delhi,Dwarka Sector 10
+28.6353,77.2103,Robbery,2024-09-04,21:32,Wednesday,9,Commercial,9,193,High Risk,Delhi,Connaught Place
+28.5316,77.2783,Fraud,2024-02-14,13:03,Wednesday,2,Industrial,4,100,Medium Risk,Delhi,Okhla Industrial Area
+28.6364,77.2829,Theft,2024-09-26,15:40,Thursday,9,Commercial,4,104,Medium Risk,Delhi,Laxmi Nagar
+28.7157,77.119,Vandalism,2024-05-07,17:34,Tuesday,5,Residential,2,63,Low Risk,Delhi,Rohini Sector 7
+28.5222,77.1995,Theft,2024-06-23,13:17,Sunday,6,Commercial,6,72,Medium Risk,Delhi,Saket
+28.6343,77.2168,Theft,2025-01-31,19:27,Friday,1,Commercial,4,94,Medium Risk,Delhi,Connaught Place
+28.6703,77.2288,Theft,2024-09-14,13:12,Saturday,9,Transit,8,106,High Risk,Delhi,Kashmere Gate
+28.5225,77.2033,Theft,2024-10-04,17:20,Friday,10,Commercial,4,106,Medium Risk,Delhi,Saket
+28.6649,77.236,Assault,2024-04-11,22:35,Thursday,4,Transit,5,111,High Risk,Delhi,Kashmere Gate
+28.7134,77.1189,Burglary,2024-08-18,20:52,Sunday,8,Residential,5,56,Medium Risk,Delhi,Rohini Sector 7
+28.6155,77.0869,Theft,2025-01-02,17:32,Thursday,1,Residential,1,30,Low Risk,Delhi,Janakpuri
+28.5717,77.2461,Burglary,2024-01-10,23:43,Wednesday,1,Commercial,7,109,Medium Risk,Delhi,Lajpat Nagar
+28.6526,77.3196,Theft,2024-09-23,15:51,Monday,9,Industrial,7,131,High Risk,Delhi,Anand Vihar
+28.6729,77.2301,Vandalism,2024-03-06,14:05,Wednesday,3,Transit,6,167,High Risk,Delhi,Kashmere Gate
+28.6362,77.2733,Assault,2024-12-15,02:16,Sunday,12,Commercial,6,81,High Risk,Delhi,Laxmi Nagar
+28.6946,77.1408,Assault,2024-04-03,23:19,Wednesday,4,Residential,5,70,Medium Risk,Delhi,Pitampura
+28.5184,77.2022,Assault,2024-11-26,23:06,Tuesday,11,Commercial,4,180,High Risk,Delhi,Saket
+28.6668,77.231,Homicide,2024-08-04,04:54,Sunday,8,Transit,5,163,High Risk,Delhi,Kashmere Gate
+28.6604,77.2235,Theft,2024-09-24,14:14,Tuesday,9,Transit,8,180,High Risk,Delhi,Kashmere Gate
+28.6211,77.0874,Burglary,2024-09-27,02:11,Friday,9,Residential,2,20,Low Risk,Delhi,Janakpuri
+28.5542,77.1938,Robbery,2024-05-04,00:13,Saturday,5,Residential,6,60,High Risk,Delhi,Hauz Khas
+28.6927,77.1351,Theft,2024-12-18,09:52,Wednesday,12,Residential,5,71,Medium Risk,Delhi,Pitampura
+28.7133,77.1205,Vandalism,2025-01-12,13:57,Sunday,1,Residential,1,84,Low Risk,Delhi,Rohini Sector 7
+28.5224,77.2131,Theft,2024-09-03,15:41,Tuesday,9,Commercial,4,132,Medium Risk,Delhi,Saket
+28.6353,77.2124,Theft,2024-06-13,20:31,Thursday,6,Commercial,9,76,High Risk,Delhi,Connaught Place
+28.5257,77.2059,Theft,2024-05-14,14:49,Tuesday,5,Commercial,9,133,High Risk,Delhi,Saket
+28.6548,77.2282,Drug Offense,2025-02-19,18:47,Wednesday,2,Commercial,10,90,High Risk,Delhi,Chandni Chowk
+28.6749,77.2339,Assault,2024-12-19,18:19,Thursday,12,Transit,5,106,High Risk,Delhi,Kashmere Gate
+28.6482,77.2324,Robbery,2024-05-23,23:37,Thursday,5,Residential,2,23,Medium Risk,Delhi,Chandni Chowk
+28.655,77.2255,Theft,2024-07-18,14:45,Thursday,7,Park,3,24,Low Risk,Delhi,Chandni Chowk
+28.6424,77.3185,Burglary,2024-11-23,21:16,Saturday,11,Park,6,45,Medium Risk,Delhi,Anand Vihar
+28.5242,77.2036,Theft,2024-02-27,15:57,Tuesday,2,Commercial,4,73,Medium Risk,Delhi,Saket
+28.6473,77.1886,Burglary,2024-05-30,22:00,Thursday,5,Commercial,5,137,Medium Risk,Delhi,Karol Bagh
+28.6577,77.2315,Fraud,2024-06-13,15:48,Thursday,6,Park,4,75,Medium Risk,Delhi,Chandni Chowk
+28.6461,77.2241,Theft,2024-05-07,12:13,Tuesday,5,Commercial,6,62,Medium Risk,Delhi,Chandni Chowk
+28.6721,77.2345,Robbery,2024-05-17,02:05,Friday,5,Industrial,8,79,High Risk,Delhi,Kashmere Gate
+28.5363,77.2713,Assault,2025-01-06,20:27,Monday,1,Industrial,3,94,Medium Risk,Delhi,Okhla Industrial Area
+28.6494,77.1962,Vandalism,2024-11-29,11:12,Friday,11,Residential,6,47,Medium Risk,Delhi,Karol Bagh
+28.5782,77.0527,Theft,2024-07-03,12:42,Wednesday,7,Park,2,71,Low Risk,Delhi,Dwarka Sector 10
+28.5255,77.2056,Drug Offense,2025-01-13,00:27,Monday,1,Commercial,6,108,Medium Risk,Delhi,Saket
+28.6695,77.2308,Fraud,2024-12-21,19:16,Saturday,12,Transit,8,70,Medium Risk,Delhi,Kashmere Gate
+28.5298,77.2042,Robbery,2024-12-25,20:49,Wednesday,12,Commercial,10,138,High Risk,Delhi,Saket
+28.619,77.0905,Theft,2025-02-24,12:28,Monday,2,Residential,5,42,Medium Risk,Delhi,Janakpuri
+28.7103,77.1101,Robbery,2024-08-16,01:08,Friday,8,Residential,4,87,Medium Risk,Delhi,Rohini Sector 7
+28.6471,77.1974,Robbery,2024-05-26,01:04,Sunday,5,Commercial,4,104,High Risk,Delhi,Karol Bagh
+28.6282,77.2149,Fraud,2024-02-09,16:47,Friday,2,Street,3,102,Medium Risk,Delhi,Connaught Place
+28.625,77.2189,Vandalism,2024-06-01,20:06,Saturday,6,Park,6,51,Medium Risk,Delhi,Connaught Place
+28.6327,77.2753,Vandalism,2025-01-13,21:34,Monday,1,Commercial,4,65,Medium Risk,Delhi,Laxmi Nagar
+28.5567,77.2058,Burglary,2024-03-07,22:54,Thursday,3,Street,6,138,High Risk,Delhi,Hauz Khas
+28.5468,77.1956,Theft,2024-04-10,16:40,Wednesday,4,Park,1,25,Low Risk,Delhi,Hauz Khas
+28.7183,77.1196,Robbery,2024-07-02,00:33,Tuesday,7,Residential,2,55,Medium Risk,Delhi,Rohini Sector 7
+28.5855,77.0428,Theft,2024-03-25,15:47,Monday,3,Residential,5,53,Medium Risk,Delhi,Dwarka Sector 10
+28.7154,77.1234,Robbery,2024-07-05,04:15,Friday,7,Residential,4,67,Medium Risk,Delhi,Rohini Sector 7
+28.657,77.1907,Burglary,2024-10-21,19:30,Monday,10,Commercial,5,88,Medium Risk,Delhi,Karol Bagh
+28.6271,77.2843,Assault,2024-06-05,23:54,Wednesday,6,Commercial,7,69,High Risk,Delhi,Laxmi Nagar
+28.5556,77.1986,Homicide,2024-07-31,04:49,Wednesday,7,Park,1,74,Medium Risk,Delhi,Hauz Khas
+28.5258,77.1477,Theft,2024-03-20,15:22,Wednesday,3,Street,6,72,Medium Risk,Delhi,Vasant Kunj
+28.5221,77.2137,Vandalism,2024-06-15,08:10,Saturday,6,Commercial,8,100,High Risk,Delhi,Saket
+28.6161,77.0807,Fraud,2024-03-26,09:38,Tuesday,3,Residential,2,32,Low Risk,Delhi,Janakpuri
+28.5854,77.0543,Assault,2024-10-09,21:39,Wednesday,10,Residential,4,62,Medium Risk,Delhi,Dwarka Sector 10
+28.5726,77.2423,Robbery,2024-11-12,20:48,Tuesday,11,Commercial,9,73,High Risk,Delhi,Lajpat Nagar
+28.588,77.057,Vandalism,2024-08-22,20:37,Thursday,8,Residential,3,19,Low Risk,Delhi,Dwarka Sector 10
+28.5747,77.2479,Vandalism,2024-09-14,18:23,Saturday,9,Industrial,3,117,Medium Risk,Delhi,Lajpat Nagar
+28.7178,77.1095,Theft,2024-08-30,10:01,Friday,8,Industrial,5,80,Medium Risk,Delhi,Rohini Sector 7
+28.5835,77.051,Theft,2024-02-14,12:07,Wednesday,2,Street,7,79,Medium Risk,Delhi,Dwarka Sector 10
+28.6986,77.1341,Theft,2024-08-17,16:56,Saturday,8,Park,5,51,Medium Risk,Delhi,Pitampura
+28.6649,77.2241,Assault,2024-03-17,21:40,Sunday,3,Transit,10,192,High Risk,Delhi,Kashmere Gate
+28.658,77.227,Theft,2024-08-09,19:40,Friday,8,Commercial,8,60,Medium Risk,Delhi,Chandni Chowk
+28.5727,77.2465,Theft,2024-05-29,12:33,Wednesday,5,Commercial,4,179,High Risk,Delhi,Lajpat Nagar
+28.6342,77.2813,Fraud,2024-04-29,11:43,Monday,4,Commercial,6,64,Medium Risk,Delhi,Laxmi Nagar
+28.6735,77.2225,Assault,2024-11-15,02:58,Friday,11,Transit,4,93,Medium Risk,Delhi,Kashmere Gate
+28.6246,77.087,Burglary,2024-09-22,04:40,Sunday,9,Residential,2,65,Low Risk,Delhi,Janakpuri
+28.6454,77.2366,Robbery,2024-05-08,21:21,Wednesday,5,Commercial,8,83,High Risk,Delhi,Chandni Chowk
+28.5279,77.1604,Assault,2024-10-24,00:45,Thursday,10,Residential,4,71,Medium Risk,Delhi,Vasant Kunj
+28.6416,77.3217,Burglary,2024-01-02,00:24,Tuesday,1,Transit,5,93,Medium Risk,Delhi,Anand Vihar
+28.5413,77.2804,Theft,2024-08-02,11:53,Friday,8,Commercial,5,164,High Risk,Delhi,Okhla Industrial Area
+28.6512,77.3218,Burglary,2024-04-19,23:34,Friday,4,Transit,4,115,Medium Risk,Delhi,Anand Vihar
+28.7098,77.1119,Fraud,2024-03-07,09:40,Thursday,3,Residential,4,42,Medium Risk,Delhi,Rohini Sector 7
+28.5742,77.24,Theft,2024-11-26,19:33,Tuesday,11,Commercial,4,177,High Risk,Delhi,Lajpat Nagar
+28.7111,77.1214,Theft,2024-09-29,10:29,Sunday,9,Residential,5,65,Medium Risk,Delhi,Rohini Sector 7
+28.6948,77.138,Fraud,2024-07-06,09:09,Saturday,7,Park,3,72,Medium Risk,Delhi,Pitampura
+28.5453,77.1949,Theft,2024-03-17,12:28,Sunday,3,Park,6,58,Medium Risk,Delhi,Hauz Khas
+28.6636,77.2255,Vandalism,2024-11-29,17:29,Friday,11,Transit,6,64,Medium Risk,Delhi,Kashmere Gate
+28.6239,77.2806,Burglary,2024-12-25,22:55,Wednesday,12,Commercial,4,77,Medium Risk,Delhi,Laxmi Nagar
+28.6489,77.2239,Theft,2024-03-03,12:31,Sunday,3,Street,3,55,Low Risk,Delhi,Chandni Chowk
+28.5833,77.0545,Burglary,2024-04-09,22:14,Tuesday,4,Residential,6,67,Medium Risk,Delhi,Dwarka Sector 10
+28.6293,77.0932,Theft,2024-06-14,15:26,Friday,6,Transit,8,95,High Risk,Delhi,Janakpuri
+28.7182,77.122,Drug Offense,2025-02-10,14:05,Monday,2,Residential,1,47,Low Risk,Delhi,Rohini Sector 7
+28.556,77.2006,Robbery,2025-01-14,18:06,Tuesday,1,Park,2,45,Medium Risk,Delhi,Hauz Khas
+28.635,77.2141,Theft,2024-04-13,12:40,Saturday,4,Commercial,5,144,Medium Risk,Delhi,Connaught Place
+28.5324,77.1578,Vandalism,2025-01-10,11:03,Friday,1,Residential,5,36,Medium Risk,Delhi,Vasant Kunj
+28.5857,77.056,Drug Offense,2024-02-02,05:50,Friday,2,Residential,6,39,Medium Risk,Delhi,Dwarka Sector 10
+28.5657,77.2395,Drug Offense,2024-06-15,20:02,Saturday,6,Commercial,4,186,High Risk,Delhi,Lajpat Nagar
+28.6263,77.224,Burglary,2024-08-14,18:16,Wednesday,8,Park,1,31,Low Risk,Delhi,Connaught Place
+28.5342,77.2767,Theft,2024-11-07,16:52,Thursday,11,Industrial,4,132,Medium Risk,Delhi,Okhla Industrial Area
+28.5187,77.2013,Assault,2025-01-24,20:51,Friday,1,Commercial,4,160,High Risk,Delhi,Saket
+28.6433,77.3156,Theft,2024-01-06,13:14,Saturday,1,Transit,6,112,Medium Risk,Delhi,Anand Vihar
+28.5232,77.2135,Theft,2024-09-26,12:04,Thursday,9,Commercial,10,76,High Risk,Delhi,Saket
+28.5636,77.2379,Vandalism,2024-12-23,10:03,Monday,12,Commercial,10,82,High Risk,Delhi,Lajpat Nagar
+28.5421,77.2731,Vandalism,2024-09-15,18:45,Sunday,9,Industrial,3,40,Low Risk,Delhi,Okhla Industrial Area
+28.653,77.193,Vandalism,2024-08-12,09:49,Monday,8,Commercial,4,64,Medium Risk,Delhi,Karol Bagh
+28.6227,77.0825,Vandalism,2024-04-08,13:46,Monday,4,Residential,5,47,Medium Risk,Delhi,Janakpuri
+28.6703,77.2228,Assault,2024-09-03,00:23,Tuesday,9,Transit,9,168,High Risk,Delhi,Kashmere Gate
+28.5775,77.0458,Assault,2024-04-27,03:34,Saturday,4,Residential,1,70,Medium Risk,Delhi,Dwarka Sector 10
+28.6718,77.2291,Robbery,2024-07-12,22:00,Friday,7,Park,2,72,Medium Risk,Delhi,Kashmere Gate
+28.6334,77.272,Assault,2025-01-07,20:42,Tuesday,1,Commercial,9,198,High Risk,Delhi,Laxmi Nagar
+28.5338,77.2712,Burglary,2024-12-09,18:51,Monday,12,Industrial,5,95,Medium Risk,Delhi,Okhla Industrial Area
+28.6245,77.2839,Drug Offense,2024-08-28,18:25,Wednesday,8,Commercial,4,196,High Risk,Delhi,Laxmi Nagar
+28.7002,77.1352,Drug Offense,2024-02-22,05:09,Thursday,2,Park,2,27,Low Risk,Delhi,Pitampura
+28.721,77.1201,Theft,2024-09-16,12:19,Monday,9,Street,6,119,Medium Risk,Delhi,Rohini Sector 7
+28.5404,77.2769,Theft,2024-03-07,21:03,Thursday,3,Industrial,8,60,Medium Risk,Delhi,Okhla Industrial Area
+28.5565,77.2032,Burglary,2024-01-02,20:14,Tuesday,1,Park,2,66,Low Risk,Delhi,Hauz Khas
+28.6979,77.1433,Theft,2024-04-24,10:51,Wednesday,4,Commercial,8,100,High Risk,Delhi,Pitampura
+28.6696,77.2321,Vandalism,2024-05-04,18:37,Saturday,5,Transit,9,169,High Risk,Delhi,Kashmere Gate
+28.6329,77.2829,Assault,2024-03-15,02:07,Friday,3,Park,3,72,Medium Risk,Delhi,Laxmi Nagar
+28.6447,77.3117,Burglary,2024-07-09,21:46,Tuesday,7,Industrial,5,119,Medium Risk,Delhi,Anand Vihar
+28.5287,77.2138,Theft,2024-08-30,10:09,Friday,8,Commercial,7,126,High Risk,Delhi,Saket
+28.6397,77.3157,Robbery,2025-02-18,02:23,Tuesday,2,Transit,8,194,High Risk,Delhi,Anand Vihar
+28.6285,77.2252,Robbery,2024-08-30,02:51,Friday,8,Commercial,10,151,High Risk,Delhi,Connaught Place
+28.5271,77.1577,Theft,2024-07-30,16:26,Tuesday,7,Residential,4,50,Medium Risk,Delhi,Vasant Kunj
+28.6322,77.2235,Theft,2024-03-07,21:11,Thursday,3,Transit,4,79,Medium Risk,Delhi,Connaught Place
+28.6448,77.1891,Assault,2024-11-22,03:59,Friday,11,Commercial,7,140,High Risk,Delhi,Karol Bagh
+28.7225,77.1234,Robbery,2024-03-04,22:36,Monday,3,Residential,3,20,Medium Risk,Delhi,Rohini Sector 7
+28.5501,77.2042,Assault,2024-04-18,02:03,Thursday,4,Commercial,10,120,High Risk,Delhi,Hauz Khas
+28.6497,77.3088,Robbery,2024-04-27,04:46,Saturday,4,Transit,4,96,High Risk,Delhi,Anand Vihar
+28.5321,77.2727,Assault,2024-01-01,22:52,Monday,1,Industrial,7,82,High Risk,Delhi,Okhla Industrial Area
+28.6723,77.2231,Robbery,2024-06-22,20:41,Saturday,6,Transit,5,61,Medium Risk,Delhi,Kashmere Gate
+28.5223,77.2076,Assault,2024-04-09,01:55,Tuesday,4,Commercial,9,117,High Risk,Delhi,Saket
+28.6398,77.3137,Burglary,2024-04-14,19:58,Sunday,4,Street,7,118,High Risk,Delhi,Anand Vihar
+28.6364,77.2823,Homicide,2024-12-13,10:43,Friday,12,Commercial,4,181,High Risk,Delhi,Laxmi Nagar
+28.5879,77.0554,Assault,2024-12-10,23:10,Tuesday,12,Residential,3,48,Medium Risk,Delhi,Dwarka Sector 10
+28.6938,77.1416,Vandalism,2024-08-30,10:35,Friday,8,Residential,2,45,Low Risk,Delhi,Pitampura
+28.6738,77.2323,Theft,2024-12-02,15:42,Monday,12,Transit,4,74,Medium Risk,Delhi,Kashmere Gate
+28.5328,77.1541,Theft,2024-06-04,18:08,Tuesday,6,Street,4,104,Medium Risk,Delhi,Vasant Kunj
+28.6651,77.223,Fraud,2024-11-04,21:31,Monday,11,Transit,8,145,High Risk,Delhi,Kashmere Gate
+28.6579,77.1851,Burglary,2024-08-21,19:02,Wednesday,8,Park,2,25,Low Risk,Delhi,Karol Bagh
+28.5458,77.1991,Theft,2025-01-18,12:51,Saturday,1,Park,2,44,Low Risk,Delhi,Hauz Khas
+28.6282,77.2148,Theft,2024-10-23,10:27,Wednesday,10,Industrial,5,62,Medium Risk,Delhi,Connaught Place
+28.6467,77.2377,Assault,2024-07-31,04:50,Wednesday,7,Commercial,9,192,High Risk,Delhi,Chandni Chowk
+28.5284,77.2735,Robbery,2025-02-01,19:05,Saturday,2,Industrial,6,112,High Risk,Delhi,Okhla Industrial Area
+28.6241,77.2211,Vandalism,2024-04-12,21:56,Friday,4,Commercial,6,151,High Risk,Delhi,Connaught Place
+28.6263,77.2123,Robbery,2024-06-25,01:25,Tuesday,6,Commercial,9,87,High Risk,Delhi,Connaught Place
+28.652,77.3131,Theft,2024-09-01,09:02,Sunday,9,Street,5,76,Medium Risk,Delhi,Anand Vihar
+28.6482,77.1904,Assault,2025-01-11,21:26,Saturday,1,Transit,10,184,High Risk,Delhi,Karol Bagh
+28.5807,77.0489,Theft,2024-11-04,10:16,Monday,11,Residential,6,69,Medium Risk,Delhi,Dwarka Sector 10
+28.6367,77.272,Assault,2024-11-10,00:48,Sunday,11,Commercial,8,124,High Risk,Delhi,Laxmi Nagar
+28.6377,77.2163,Theft,2024-07-13,14:21,Saturday,7,Commercial,9,134,High Risk,Delhi,Connaught Place
+28.5303,77.2743,Theft,2024-02-07,14:49,Wednesday,2,Industrial,6,77,Medium Risk,Delhi,Okhla Industrial Area
+28.6535,77.3128,Theft,2024-06-27,13:02,Thursday,6,Transit,6,129,Medium Risk,Delhi,Anand Vihar
+28.6924,77.137,Theft,2024-10-23,09:50,Wednesday,10,Park,5,27,Medium Risk,Delhi,Pitampura
+28.538,77.2704,Theft,2024-03-06,17:02,Wednesday,3,Industrial,4,116,Medium Risk,Delhi,Okhla Industrial Area
+28.5737,77.2372,Drug Offense,2024-06-03,14:22,Monday,6,Commercial,6,86,Medium Risk,Delhi,Lajpat Nagar
+28.5885,77.045,Robbery,2024-03-09,21:33,Saturday,3,Street,3,138,High Risk,Delhi,Dwarka Sector 10
+28.5358,77.1481,Theft,2025-01-07,13:22,Tuesday,1,Residential,2,90,Medium Risk,Delhi,Vasant Kunj
+28.721,77.1234,Burglary,2025-01-03,21:44,Friday,1,Residential,4,72,Medium Risk,Delhi,Rohini Sector 7
+28.527,77.1572,Vandalism,2024-03-30,01:07,Saturday,3,Residential,2,63,Low Risk,Delhi,Vasant Kunj
+28.6521,77.1849,Theft,2024-02-14,20:07,Wednesday,2,Industrial,7,76,Medium Risk,Delhi,Karol Bagh
+28.5502,77.1934,Robbery,2024-05-27,03:44,Monday,5,Residential,6,88,High Risk,Delhi,Hauz Khas
+28.6917,77.1329,Robbery,2024-04-17,22:36,Wednesday,4,Residential,4,51,Medium Risk,Delhi,Pitampura
+28.5604,77.2401,Theft,2024-04-25,13:22,Thursday,4,Commercial,8,145,High Risk,Delhi,Lajpat Nagar
+28.6958,77.1355,Burglary,2024-08-27,04:27,Tuesday,8,Residential,4,18,Low Risk,Delhi,Pitampura
+28.6995,77.1373,Burglary,2024-10-15,23:13,Tuesday,10,Residential,6,25,Medium Risk,Delhi,Pitampura
+28.6559,77.1881,Theft,2024-12-26,18:33,Thursday,12,Commercial,8,191,High Risk,Delhi,Karol Bagh
+28.6192,77.0932,Burglary,2025-01-19,03:25,Sunday,1,Commercial,8,72,Medium Risk,Delhi,Janakpuri
+28.6572,77.1885,Fraud,2024-02-13,16:40,Tuesday,2,Commercial,8,63,Medium Risk,Delhi,Karol Bagh
+28.5242,77.2103,Assault,2025-02-04,22:40,Tuesday,2,Transit,9,124,High Risk,Delhi,Saket
+28.6487,77.3202,Robbery,2024-02-02,23:27,Friday,2,Transit,8,88,High Risk,Delhi,Anand Vihar
+28.6435,77.3127,Drug Offense,2025-02-09,08:26,Sunday,2,Industrial,7,84,Medium Risk,Delhi,Anand Vihar
+28.6495,77.309,Theft,2024-11-25,17:57,Monday,11,Transit,8,147,High Risk,Delhi,Anand Vihar
+28.5324,77.1604,Theft,2024-07-05,15:19,Friday,7,Residential,2,18,Low Risk,Delhi,Vasant Kunj
+28.5314,77.1578,Vandalism,2024-10-31,12:13,Thursday,10,Residential,2,64,Low Risk,Delhi,Vasant Kunj
+28.5187,77.2015,Robbery,2024-05-31,02:52,Friday,5,Commercial,10,140,High Risk,Delhi,Saket
+28.5769,77.0498,Assault,2024-12-16,03:01,Monday,12,Residential,4,38,Medium Risk,Delhi,Dwarka Sector 10
+28.5516,77.197,Theft,2025-02-20,18:21,Thursday,2,Park,6,65,Medium Risk,Delhi,Hauz Khas
+28.6267,77.2147,Theft,2024-09-03,14:19,Tuesday,9,Commercial,6,191,High Risk,Delhi,Connaught Place
+28.6346,77.2104,Assault,2024-02-23,04:51,Friday,2,Park,2,51,Medium Risk,Delhi,Connaught Place
+28.5319,77.2773,Theft,2024-08-15,10:17,Thursday,8,Park,4,32,Low Risk,Delhi,Okhla Industrial Area
+28.7125,77.1134,Theft,2024-10-27,19:17,Sunday,10,Residential,1,50,Low Risk,Delhi,Rohini Sector 7
+28.6335,77.2758,Theft,2024-05-05,17:31,Sunday,5,Commercial,6,121,Medium Risk,Delhi,Laxmi Nagar
+28.6686,77.2317,Theft,2024-06-24,21:44,Monday,6,Transit,6,176,High Risk,Delhi,Kashmere Gate
+28.6278,77.0874,Fraud,2024-09-13,15:44,Friday,9,Commercial,10,198,High Risk,Delhi,Janakpuri
+28.6932,77.1407,Vandalism,2024-03-18,07:00,Monday,3,Street,4,122,Medium Risk,Delhi,Pitampura
+28.6331,77.2717,Burglary,2024-08-06,22:24,Tuesday,8,Park,2,28,Low Risk,Delhi,Laxmi Nagar
+28.5524,77.2,Assault,2024-05-31,21:21,Friday,5,Park,1,83,Medium Risk,Delhi,Hauz Khas
+28.5301,77.207,Burglary,2024-11-04,23:17,Monday,11,Commercial,6,77,Medium Risk,Delhi,Saket
+28.574,77.2436,Theft,2024-11-29,19:17,Friday,11,Residential,6,49,Medium Risk,Delhi,Lajpat Nagar
+28.6744,77.2337,Fraud,2024-11-16,13:22,Saturday,11,Transit,4,195,High Risk,Delhi,Kashmere Gate
+28.5332,77.1523,Theft,2024-11-08,20:34,Friday,11,Residential,5,60,Medium Risk,Delhi,Vasant Kunj
+28.6574,77.2365,Theft,2024-05-03,21:46,Friday,5,Street,7,89,Medium Risk,Delhi,Chandni Chowk
+28.6241,77.0864,Theft,2024-02-29,17:11,Thursday,2,Residential,2,87,Medium Risk,Delhi,Janakpuri
+28.5284,77.152,Theft,2024-11-20,20:32,Wednesday,11,Residential,4,24,Low Risk,Delhi,Vasant Kunj
+28.7193,77.1187,Vandalism,2024-11-04,10:54,Monday,11,Residential,1,33,Low Risk,Delhi,Rohini Sector 7
+28.6145,77.0925,Drug Offense,2024-12-08,07:35,Sunday,12,Residential,6,63,Medium Risk,Delhi,Janakpuri
+28.5262,77.1494,Assault,2024-05-28,20:51,Tuesday,5,Park,5,34,Medium Risk,Delhi,Vasant Kunj
+28.5827,77.0512,Burglary,2024-06-02,04:04,Sunday,6,Transit,9,110,High Risk,Delhi,Dwarka Sector 10
+28.631,77.2834,Assault,2024-04-15,18:00,Monday,4,Commercial,6,154,High Risk,Delhi,Laxmi Nagar
+28.5504,77.1992,Burglary,2024-01-10,22:59,Wednesday,1,Residential,1,56,Low Risk,Delhi,Hauz Khas
+28.6173,77.0813,Theft,2024-06-26,15:21,Wednesday,6,Residential,1,21,Low Risk,Delhi,Janakpuri
+28.5705,77.2428,Burglary,2024-11-08,21:59,Friday,11,Transit,5,64,Medium Risk,Delhi,Lajpat Nagar
+28.7041,77.1414,Theft,2024-12-07,17:42,Saturday,12,Residential,1,25,Low Risk,Delhi,Pitampura
+28.5306,77.1544,Vandalism,2024-11-09,13:39,Saturday,11,Residential,6,52,Medium Risk,Delhi,Vasant Kunj
+28.5518,77.1964,Theft,2024-01-04,14:03,Thursday,1,Park,6,48,Medium Risk,Delhi,Hauz Khas
+28.6531,77.3221,Theft,2024-03-19,20:28,Tuesday,3,Transit,4,125,Medium Risk,Delhi,Anand Vihar
+28.7109,77.1093,Homicide,2024-02-04,04:05,Sunday,2,Residential,2,75,Medium Risk,Delhi,Rohini Sector 7
+28.5798,77.0538,Vandalism,2024-06-27,22:02,Thursday,6,Residential,1,60,Low Risk,Delhi,Dwarka Sector 10
+28.6467,77.1891,Robbery,2024-05-19,02:50,Sunday,5,Commercial,5,135,High Risk,Delhi,Karol Bagh
+28.5371,77.2788,Drug Offense,2025-01-22,18:55,Wednesday,1,Industrial,4,127,Medium Risk,Delhi,Okhla Industrial Area
+28.6215,77.0838,Vandalism,2024-04-26,04:16,Friday,4,Residential,3,80,Medium Risk,Delhi,Janakpuri
+28.6273,77.0912,Theft,2024-08-01,20:49,Thursday,8,Residential,4,37,Low Risk,Delhi,Janakpuri
+28.6744,77.2286,Theft,2024-03-24,19:24,Sunday,3,Park,2,52,Low Risk,Delhi,Kashmere Gate
+28.657,77.2332,Theft,2024-10-01,11:58,Tuesday,10,Commercial,10,146,High Risk,Delhi,Chandni Chowk
+28.5404,77.2667,Assault,2024-02-15,01:01,Thursday,2,Industrial,3,59,Medium Risk,Delhi,Okhla Industrial Area
+28.7043,77.139,Fraud,2024-01-24,13:50,Wednesday,1,Residential,6,76,Medium Risk,Delhi,Pitampura
+28.5357,77.1484,Assault,2025-01-01,00:25,Wednesday,1,Residential,4,85,Medium Risk,Delhi,Vasant Kunj
+28.5282,77.2672,Theft,2024-10-25,09:34,Friday,10,Industrial,5,84,Medium Risk,Delhi,Okhla Industrial Area
+28.6251,77.0874,Vandalism,2024-07-08,23:30,Monday,7,Street,5,58,Medium Risk,Delhi,Janakpuri
+28.649,77.3147,Fraud,2024-10-09,16:57,Wednesday,10,Transit,6,185,High Risk,Delhi,Anand Vihar
+28.6278,77.2844,Robbery,2024-10-25,21:09,Friday,10,Commercial,8,104,High Risk,Delhi,Laxmi Nagar
+28.6249,77.2168,Burglary,2024-12-27,04:40,Friday,12,Transit,4,91,Medium Risk,Delhi,Connaught Place
+28.5891,77.0506,Robbery,2024-06-08,22:30,Saturday,6,Park,6,19,Medium Risk,Delhi,Dwarka Sector 10
+28.5235,77.1523,Vandalism,2024-02-16,06:40,Friday,2,Residential,3,41,Low Risk,Delhi,Vasant Kunj
+28.556,77.1973,Burglary,2024-09-22,04:10,Sunday,9,Park,3,82,Medium Risk,Delhi,Hauz Khas
+28.6978,77.1422,Burglary,2024-07-16,00:21,Tuesday,7,Industrial,4,96,Medium Risk,Delhi,Pitampura
+28.6193,77.0816,Burglary,2024-04-24,02:27,Wednesday,4,Residential,1,75,Low Risk,Delhi,Janakpuri
+28.6339,77.2762,Fraud,2025-02-01,18:22,Saturday,2,Commercial,7,163,High Risk,Delhi,Laxmi Nagar
+28.6426,77.3206,Theft,2024-12-13,18:14,Friday,12,Park,1,83,Low Risk,Delhi,Anand Vihar
+28.6446,77.1846,Vandalism,2024-04-08,04:57,Monday,4,Commercial,9,145,High Risk,Delhi,Karol Bagh
+28.6173,77.0832,Theft,2025-01-11,21:44,Saturday,1,Residential,5,61,Medium Risk,Delhi,Janakpuri
+28.6239,77.0811,Robbery,2024-04-05,23:47,Friday,4,Residential,6,28,Medium Risk,Delhi,Janakpuri
+28.5252,77.1545,Theft,2024-12-18,16:56,Wednesday,12,Residential,2,85,Medium Risk,Delhi,Vasant Kunj
+28.7037,77.1311,Fraud,2024-11-24,11:51,Sunday,11,Residential,1,25,Low Risk,Delhi,Pitampura
+28.6333,77.2184,Assault,2024-05-26,19:20,Sunday,5,Street,7,82,High Risk,Delhi,Connaught Place
+28.655,77.2279,Robbery,2024-05-25,20:00,Saturday,5,Commercial,4,94,Medium Risk,Delhi,Chandni Chowk
+28.5301,77.2774,Vandalism,2024-06-28,12:58,Friday,6,Commercial,7,163,High Risk,Delhi,Okhla Industrial Area
+28.5844,77.0481,Theft,2024-05-18,13:24,Saturday,5,Residential,4,24,Low Risk,Delhi,Dwarka Sector 10
+28.6352,77.2133,Theft,2025-02-25,16:05,Tuesday,2,Commercial,5,157,High Risk,Delhi,Connaught Place
+28.5547,77.203,Theft,2024-11-02,16:32,Saturday,11,Industrial,7,88,Medium Risk,Delhi,Hauz Khas
+28.5235,77.2071,Drug Offense,2024-05-14,07:49,Tuesday,5,Commercial,7,172,High Risk,Delhi,Saket
+28.6286,77.0953,Robbery,2025-02-14,20:37,Friday,2,Industrial,3,63,Medium Risk,Delhi,Janakpuri
+28.6533,77.1962,Drug Offense,2024-04-06,05:16,Saturday,4,Transit,9,197,High Risk,Delhi,Karol Bagh
+28.574,77.244,Burglary,2024-01-18,18:37,Thursday,1,Commercial,9,119,High Risk,Delhi,Lajpat Nagar
+28.6487,77.3126,Theft,2024-08-02,16:38,Friday,8,Transit,6,77,Medium Risk,Delhi,Anand Vihar
+28.6221,77.0889,Robbery,2024-03-25,01:33,Monday,3,Residential,5,20,Medium Risk,Delhi,Janakpuri
+28.6484,77.1956,Theft,2024-04-27,10:18,Saturday,4,Park,1,61,Low Risk,Delhi,Karol Bagh
+28.6364,77.2718,Robbery,2024-02-20,22:18,Tuesday,2,Industrial,7,100,High Risk,Delhi,Laxmi Nagar
+28.7229,77.1165,Burglary,2024-03-07,20:14,Thursday,3,Residential,4,70,Medium Risk,Delhi,Rohini Sector 7
+28.5398,77.2728,Theft,2024-12-19,15:50,Thursday,12,Industrial,7,72,Medium Risk,Delhi,Okhla Industrial Area
+28.7176,77.1115,Homicide,2024-05-13,23:55,Monday,5,Residential,6,50,Medium Risk,Delhi,Rohini Sector 7
+28.631,77.2111,Burglary,2025-02-19,04:07,Wednesday,2,Residential,3,59,Low Risk,Delhi,Connaught Place
+28.5686,77.2455,Homicide,2024-01-19,08:16,Friday,1,Commercial,5,159,High Risk,Delhi,Lajpat Nagar
+28.631,77.2724,Theft,2024-03-25,21:49,Monday,3,Commercial,6,75,Medium Risk,Delhi,Laxmi Nagar
+28.6936,77.1413,Robbery,2025-01-05,21:04,Sunday,1,Street,7,121,High Risk,Delhi,Pitampura
+28.5304,77.2687,Vandalism,2025-02-18,17:23,Tuesday,2,Industrial,5,116,Medium Risk,Delhi,Okhla Industrial Area
+28.6973,77.1367,Burglary,2024-02-20,00:37,Tuesday,2,Street,6,98,Medium Risk,Delhi,Pitampura
+28.5428,77.2676,Theft,2024-06-09,09:15,Sunday,6,Commercial,8,82,Medium Risk,Delhi,Okhla Industrial Area
+28.7052,77.1371,Burglary,2024-08-15,23:10,Thursday,8,Residential,6,39,Medium Risk,Delhi,Pitampura
+28.5773,77.052,Theft,2024-06-08,12:13,Saturday,6,Residential,6,36,Medium Risk,Delhi,Dwarka Sector 10
+28.7155,77.117,Robbery,2025-02-20,19:06,Thursday,2,Residential,6,76,High Risk,Delhi,Rohini Sector 7
+28.5367,77.2747,Theft,2024-06-07,09:05,Friday,6,Industrial,6,93,Medium Risk,Delhi,Okhla Industrial Area
+28.518,77.2057,Assault,2024-06-28,02:34,Friday,6,Commercial,8,96,High Risk,Delhi,Saket
+28.6444,77.2317,Robbery,2024-05-02,21:36,Thursday,5,Street,8,93,High Risk,Delhi,Chandni Chowk
+28.5876,77.057,Theft,2024-04-20,12:34,Saturday,4,Park,2,29,Low Risk,Delhi,Dwarka Sector 10
+28.6976,77.1314,Assault,2024-04-30,22:45,Tuesday,4,Transit,8,182,High Risk,Delhi,Pitampura
+28.5483,77.1996,Assault,2025-01-13,01:59,Monday,1,Industrial,5,120,High Risk,Delhi,Hauz Khas
+28.645,77.1982,Assault,2024-04-15,19:25,Monday,4,Commercial,8,194,High Risk,Delhi,Karol Bagh
+28.6326,77.2156,Robbery,2024-12-30,20:59,Monday,12,Commercial,7,96,High Risk,Delhi,Connaught Place
+28.5799,77.0484,Theft,2024-05-02,19:14,Thursday,5,Residential,1,29,Low Risk,Delhi,Dwarka Sector 10
+28.644,77.2274,Fraud,2024-09-22,12:48,Sunday,9,Commercial,7,187,High Risk,Delhi,Chandni Chowk
+28.5839,77.0568,Theft,2024-08-20,10:57,Tuesday,8,Transit,9,121,High Risk,Delhi,Dwarka Sector 10
+28.5514,77.2005,Theft,2024-05-05,12:33,Sunday,5,Park,1,64,Low Risk,Delhi,Hauz Khas
+28.522,77.2052,Robbery,2024-05-17,01:37,Friday,5,Commercial,5,149,High Risk,Delhi,Saket
+28.6373,77.2817,Theft,2024-10-07,18:03,Monday,10,Commercial,4,125,Medium Risk,Delhi,Laxmi Nagar
+28.6463,77.1904,Theft,2024-02-04,19:25,Sunday,2,Commercial,10,187,High Risk,Delhi,Karol Bagh
+28.7189,77.116,Assault,2024-08-13,04:36,Tuesday,8,Industrial,8,109,High Risk,Delhi,Rohini Sector 7
+28.6201,77.0861,Theft,2024-09-04,15:32,Wednesday,9,Residential,1,23,Low Risk,Delhi,Janakpuri
+28.6952,77.1374,Theft,2024-02-15,20:42,Thursday,2,Commercial,10,195,High Risk,Delhi,Pitampura
+28.624,77.2248,Robbery,2024-10-31,00:27,Thursday,10,Residential,3,76,Medium Risk,Delhi,Connaught Place
+28.5353,77.149,Theft,2024-12-05,17:25,Thursday,12,Transit,7,98,Medium Risk,Delhi,Vasant Kunj
+28.6182,77.093,Theft,2024-06-08,10:08,Saturday,6,Transit,6,62,Medium Risk,Delhi,Janakpuri
+28.6539,77.2342,Theft,2025-02-20,13:24,Thursday,2,Commercial,8,125,High Risk,Delhi,Chandni Chowk
+28.6333,77.2155,Theft,2025-01-10,18:35,Friday,1,Commercial,10,76,High Risk,Delhi,Connaught Place
+28.5264,77.2113,Burglary,2024-06-23,21:49,Sunday,6,Commercial,6,98,Medium Risk,Delhi,Saket
+28.6717,77.2358,Theft,2024-12-06,14:35,Friday,12,Transit,10,98,High Risk,Delhi,Kashmere Gate
+28.6232,77.2162,Fraud,2024-10-19,21:52,Saturday,10,Commercial,4,115,Medium Risk,Delhi,Connaught Place
+28.6667,77.2311,Theft,2025-02-03,13:29,Monday,2,Park,4,32,Low Risk,Delhi,Kashmere Gate
+28.7225,77.1168,Robbery,2025-01-20,21:54,Monday,1,Street,7,138,High Risk,Delhi,Rohini Sector 7
+28.6527,77.1975,Vandalism,2024-04-27,18:52,Saturday,4,Residential,4,70,Medium Risk,Delhi,Karol Bagh
+28.631,77.2804,Assault,2024-02-13,03:50,Tuesday,2,Commercial,4,107,High Risk,Delhi,Laxmi Nagar
+28.6519,77.3173,Robbery,2024-08-15,02:27,Thursday,8,Street,6,112,High Risk,Delhi,Anand Vihar
+28.6373,77.2756,Fraud,2025-01-03,20:08,Friday,1,Street,8,139,High Risk,Delhi,Laxmi Nagar
+28.584,77.0551,Theft,2024-06-16,10:31,Sunday,6,Residential,6,87,Medium Risk,Delhi,Dwarka Sector 10
+28.5882,77.0526,Theft,2024-09-29,21:15,Sunday,9,Residential,5,24,Medium Risk,Delhi,Dwarka Sector 10
+28.6606,77.2251,Theft,2024-05-25,14:33,Saturday,5,Commercial,4,199,High Risk,Delhi,Kashmere Gate
+28.6352,77.2198,Assault,2024-05-22,22:53,Wednesday,5,Commercial,7,80,High Risk,Delhi,Connaught Place
+28.6235,77.0875,Theft,2024-10-17,16:32,Thursday,10,Residential,1,88,Low Risk,Delhi,Janakpuri
+28.636,77.2171,Vandalism,2024-11-29,21:58,Friday,11,Commercial,8,156,High Risk,Delhi,Connaught Place
+28.6291,77.2223,Fraud,2024-02-07,13:00,Wednesday,2,Industrial,3,87,Medium Risk,Delhi,Connaught Place
+28.6322,77.2176,Homicide,2025-02-04,11:11,Tuesday,2,Commercial,6,86,High Risk,Delhi,Connaught Place
+28.5606,77.2379,Theft,2024-02-02,21:56,Friday,2,Commercial,4,161,Medium Risk,Delhi,Lajpat Nagar
+28.62,77.083,Assault,2025-02-20,22:28,Thursday,2,Residential,2,57,Medium Risk,Delhi,Janakpuri
+28.6671,77.2218,Theft,2024-06-30,10:12,Sunday,6,Transit,10,86,High Risk,Delhi,Kashmere Gate
+28.7156,77.1195,Drug Offense,2024-06-11,11:16,Tuesday,6,Residential,3,77,Medium Risk,Delhi,Rohini Sector 7
+28.717,77.1195,Burglary,2025-02-03,22:23,Monday,2,Residential,5,87,Medium Risk,Delhi,Rohini Sector 7
+28.5692,77.243,Robbery,2024-12-22,20:27,Sunday,12,Commercial,4,156,High Risk,Delhi,Lajpat Nagar
+28.6457,77.2244,Vandalism,2024-01-18,15:44,Thursday,1,Commercial,7,82,Medium Risk,Delhi,Chandni Chowk
+28.5275,77.2129,Theft,2025-01-23,13:01,Thursday,1,Commercial,8,75,Medium Risk,Delhi,Saket
+28.5297,77.1523,Robbery,2025-02-25,19:32,Tuesday,2,Residential,4,19,Medium Risk,Delhi,Vasant Kunj
+28.6401,77.3175,Burglary,2024-12-29,22:11,Sunday,12,Transit,6,89,Medium Risk,Delhi,Anand Vihar
+28.5441,77.1977,Robbery,2024-04-16,00:21,Tuesday,4,Street,4,108,High Risk,Delhi,Hauz Khas
+28.6987,77.1362,Theft,2025-02-24,21:01,Monday,2,Residential,4,75,Medium Risk,Delhi,Pitampura
+28.6646,77.2312,Theft,2024-11-15,09:31,Friday,11,Transit,8,136,High Risk,Delhi,Kashmere Gate
+28.7096,77.1137,Vandalism,2024-06-08,04:29,Saturday,6,Residential,5,20,Medium Risk,Delhi,Rohini Sector 7
+28.6212,77.088,Theft,2024-07-03,09:51,Wednesday,7,Residential,4,64,Medium Risk,Delhi,Janakpuri
+28.5298,77.2096,Robbery,2024-11-27,22:28,Wednesday,11,Park,4,88,Medium Risk,Delhi,Saket
+28.6613,77.2221,Theft,2024-07-20,13:06,Saturday,7,Residential,5,16,Low Risk,Delhi,Kashmere Gate
+28.6268,77.0843,Theft,2024-08-04,11:49,Sunday,8,Residential,5,77,Medium Risk,Delhi,Janakpuri
+28.6439,77.2281,Fraud,2024-08-31,19:15,Saturday,8,Commercial,9,191,High Risk,Delhi,Chandni Chowk
+28.5355,77.279,Robbery,2024-01-23,21:24,Tuesday,1,Industrial,5,80,High Risk,Delhi,Okhla Industrial Area
+28.7191,77.1125,Theft,2024-01-01,17:51,Monday,1,Street,8,83,Medium Risk,Delhi,Rohini Sector 7
+28.5258,77.1608,Robbery,2024-12-24,04:06,Tuesday,12,Residential,5,69,Medium Risk,Delhi,Vasant Kunj
+28.5238,77.2097,Robbery,2024-07-17,22:46,Wednesday,7,Commercial,10,161,High Risk,Delhi,Saket
+28.5698,77.242,Assault,2024-01-30,00:49,Tuesday,1,Commercial,4,143,High Risk,Delhi,Lajpat Nagar
+28.721,77.1139,Burglary,2024-02-25,02:50,Sunday,2,Residential,5,36,Medium Risk,Delhi,Rohini Sector 7
+28.5488,77.2033,Theft,2024-01-21,18:56,Sunday,1,Park,6,37,Medium Risk,Delhi,Hauz Khas
+28.5292,77.2039,Robbery,2024-06-25,18:39,Tuesday,6,Commercial,6,63,High Risk,Delhi,Saket
+28.5656,77.2416,Assault,2024-11-23,03:05,Saturday,11,Commercial,10,115,High Risk,Delhi,Lajpat Nagar
+28.6481,77.1979,Assault,2024-08-03,21:53,Saturday,8,Commercial,9,124,High Risk,Delhi,Karol Bagh
+28.6524,77.1879,Burglary,2024-12-18,21:11,Wednesday,12,Street,4,122,Medium Risk,Delhi,Karol Bagh
+28.7027,77.131,Burglary,2024-09-12,02:04,Thursday,9,Residential,5,42,Medium Risk,Delhi,Pitampura
+28.6238,77.2147,Burglary,2024-06-01,04:17,Saturday,6,Commercial,6,156,High Risk,Delhi,Connaught Place
+28.5291,77.2025,Theft,2024-10-10,18:09,Thursday,10,Commercial,5,165,High Risk,Delhi,Saket
+28.694,77.1395,Robbery,2024-11-15,23:33,Friday,11,Residential,5,75,High Risk,Delhi,Pitampura
+28.6239,77.0898,Burglary,2024-09-11,01:03,Wednesday,9,Residential,2,75,Low Risk,Delhi,Janakpuri
+28.6336,77.2726,Robbery,2024-10-07,19:48,Monday,10,Commercial,4,168,High Risk,Delhi,Laxmi Nagar
+28.6267,77.2164,Theft,2025-02-03,13:20,Monday,2,Commercial,7,80,Medium Risk,Delhi,Connaught Place
+28.529,77.2103,Assault,2024-12-17,20:00,Tuesday,12,Residential,2,49,Medium Risk,Delhi,Saket
+28.5824,77.0427,Assault,2024-02-11,22:44,Sunday,2,Residential,1,60,Medium Risk,Delhi,Dwarka Sector 10
+28.6545,77.1931,Theft,2025-01-01,18:35,Wednesday,1,Commercial,5,94,Medium Risk,Delhi,Karol Bagh
+28.5406,77.276,Theft,2024-11-15,09:52,Friday,11,Industrial,7,91,Medium Risk,Delhi,Okhla Industrial Area
+28.6501,77.3177,Robbery,2024-02-16,02:48,Friday,2,Transit,10,161,High Risk,Delhi,Anand Vihar
+28.6339,77.284,Theft,2024-06-14,16:58,Friday,6,Street,6,68,Medium Risk,Delhi,Laxmi Nagar
+28.5309,77.1508,Robbery,2024-09-04,22:09,Wednesday,9,Residential,6,66,High Risk,Delhi,Vasant Kunj
+28.6479,77.237,Vandalism,2024-03-05,17:19,Tuesday,3,Commercial,5,199,High Risk,Delhi,Chandni Chowk
+28.6334,77.2769,Burglary,2025-01-18,01:58,Saturday,1,Industrial,3,46,Low Risk,Delhi,Laxmi Nagar
+28.6354,77.2729,Burglary,2024-11-13,19:41,Wednesday,11,Commercial,7,152,High Risk,Delhi,Laxmi Nagar
+28.634,77.2173,Robbery,2025-01-18,19:36,Saturday,1,Commercial,4,60,Medium Risk,Delhi,Connaught Place
+28.7151,77.1116,Assault,2024-08-02,00:00,Friday,8,Commercial,8,106,High Risk,Delhi,Rohini Sector 7
+28.5348,77.1606,Assault,2024-04-11,21:19,Thursday,4,Residential,6,38,Medium Risk,Delhi,Vasant Kunj
+28.5268,77.201,Theft,2024-01-15,16:55,Monday,1,Commercial,8,89,Medium Risk,Delhi,Saket
+28.7031,77.1394,Fraud,2024-08-19,19:57,Monday,8,Residential,4,34,Low Risk,Delhi,Pitampura
+28.6312,77.2116,Assault,2024-02-25,00:49,Sunday,2,Commercial,5,190,High Risk,Delhi,Connaught Place
+28.6647,77.2352,Fraud,2025-02-14,12:35,Friday,2,Transit,7,190,High Risk,Delhi,Kashmere Gate
+28.5231,77.2101,Drug Offense,2024-07-23,13:19,Tuesday,7,Commercial,4,185,High Risk,Delhi,Saket
+28.6357,77.2129,Assault,2024-07-19,22:16,Friday,7,Residential,3,82,Medium Risk,Delhi,Connaught Place
+28.6478,77.2268,Vandalism,2024-04-14,23:39,Sunday,4,Commercial,5,107,Medium Risk,Delhi,Chandni Chowk
+28.7004,77.137,Theft,2024-10-12,21:28,Saturday,10,Industrial,5,77,Medium Risk,Delhi,Pitampura
+28.5302,77.1506,Burglary,2024-12-13,18:18,Friday,12,Transit,4,177,High Risk,Delhi,Vasant Kunj
+28.6367,77.2803,Robbery,2024-06-26,22:29,Wednesday,6,Commercial,10,66,High Risk,Delhi,Laxmi Nagar
+28.7018,77.1398,Burglary,2025-01-28,23:58,Tuesday,1,Residential,3,69,Medium Risk,Delhi,Pitampura
+28.634,77.2716,Robbery,2024-07-13,21:57,Saturday,7,Street,7,98,High Risk,Delhi,Laxmi Nagar
+28.6469,77.1847,Assault,2024-03-21,00:48,Thursday,3,Commercial,7,184,High Risk,Delhi,Karol Bagh
+28.5207,77.2103,Theft,2024-03-09,17:18,Saturday,3,Residential,4,57,Medium Risk,Delhi,Saket
+28.6344,77.2182,Vandalism,2024-08-11,17:09,Sunday,8,Commercial,4,73,Medium Risk,Delhi,Connaught Place
+28.714,77.1224,Theft,2024-04-30,14:48,Tuesday,4,Residential,2,25,Low Risk,Delhi,Rohini Sector 7
+28.635,77.2143,Theft,2025-02-09,21:07,Sunday,2,Transit,5,188,High Risk,Delhi,Connaught Place
+28.544,77.1964,Theft,2024-12-20,13:56,Friday,12,Street,7,124,High Risk,Delhi,Hauz Khas
+28.6323,77.2184,Assault,2024-09-28,00:41,Saturday,9,Commercial,9,127,High Risk,Delhi,Connaught Place
+28.5603,77.2454,Theft,2024-05-18,18:14,Saturday,5,Commercial,6,187,High Risk,Delhi,Lajpat Nagar
+28.6457,77.1888,Theft,2025-01-18,17:24,Saturday,1,Commercial,8,76,Medium Risk,Delhi,Karol Bagh
+28.5318,77.1563,Robbery,2025-01-14,20:45,Tuesday,1,Transit,5,117,High Risk,Delhi,Vasant Kunj
+28.6259,77.2139,Fraud,2024-05-04,09:12,Saturday,5,Street,4,120,Medium Risk,Delhi,Connaught Place
+28.5827,77.0562,Robbery,2024-10-20,19:10,Sunday,10,Transit,4,166,High Risk,Delhi,Dwarka Sector 10
+28.6351,77.2821,Robbery,2025-01-22,23:09,Wednesday,1,Commercial,10,160,High Risk,Delhi,Laxmi Nagar
+28.7169,77.1238,Homicide,2024-09-29,18:39,Sunday,9,Residential,6,88,High Risk,Delhi,Rohini Sector 7
+28.6602,77.2341,Robbery,2024-04-07,03:49,Sunday,4,Transit,6,140,High Risk,Delhi,Kashmere Gate
+28.7045,77.1412,Homicide,2024-06-12,05:29,Wednesday,6,Residential,4,86,Medium Risk,Delhi,Pitampura
+28.5429,77.276,Assault,2024-04-05,18:04,Friday,4,Industrial,8,108,High Risk,Delhi,Okhla Industrial Area
+28.554,77.1944,Theft,2024-09-02,16:51,Monday,9,Park,4,44,Medium Risk,Delhi,Hauz Khas
+28.6199,77.0821,Burglary,2024-05-27,22:55,Monday,5,Residential,4,46,Medium Risk,Delhi,Janakpuri
+28.5318,77.2698,Robbery,2024-03-21,22:48,Thursday,3,Industrial,8,53,High Risk,Delhi,Okhla Industrial Area
+28.6321,77.2761,Theft,2024-11-20,15:37,Wednesday,11,Commercial,10,128,High Risk,Delhi,Laxmi Nagar
+28.623,77.0911,Assault,2024-07-04,01:01,Thursday,7,Residential,6,33,Medium Risk,Delhi,Janakpuri
+28.7231,77.1218,Burglary,2024-01-01,18:27,Monday,1,Residential,3,58,Low Risk,Delhi,Rohini Sector 7
+28.5845,77.0449,Theft,2025-02-18,19:16,Tuesday,2,Commercial,7,129,High Risk,Delhi,Dwarka Sector 10
+28.5464,77.2012,Homicide,2024-03-15,19:45,Friday,3,Park,3,66,Medium Risk,Delhi,Hauz Khas
+28.6927,77.1415,Robbery,2025-02-12,20:30,Wednesday,2,Residential,3,81,Medium Risk,Delhi,Pitampura
+28.6532,77.318,Vandalism,2025-02-04,10:52,Tuesday,2,Transit,9,134,High Risk,Delhi,Anand Vihar
+28.6485,77.2288,Vandalism,2024-07-22,12:21,Monday,7,Commercial,4,88,Medium Risk,Delhi,Chandni Chowk
+28.7153,77.1106,Theft,2024-12-23,19:31,Monday,12,Transit,10,127,High Risk,Delhi,Rohini Sector 7
+28.647,77.3174,Theft,2024-08-24,17:58,Saturday,8,Transit,6,175,High Risk,Delhi,Anand Vihar
+28.6219,77.0841,Theft,2024-03-17,19:54,Sunday,3,Residential,5,26,Medium Risk,Delhi,Janakpuri
+28.7194,77.1175,Theft,2024-11-24,09:40,Sunday,11,Residential,1,80,Low Risk,Delhi,Rohini Sector 7
+28.6944,77.1424,Assault,2025-02-20,03:37,Thursday,2,Commercial,5,86,High Risk,Delhi,Pitampura
+28.537,77.2725,Robbery,2024-06-13,21:32,Thursday,6,Industrial,5,94,High Risk,Delhi,Okhla Industrial Area
+28.553,77.1983,Burglary,2025-02-10,23:54,Monday,2,Park,1,58,Low Risk,Delhi,Hauz Khas
+28.568,77.2375,Homicide,2024-11-26,13:26,Tuesday,11,Commercial,10,72,High Risk,Delhi,Lajpat Nagar
+28.5702,77.2476,Theft,2024-06-19,15:50,Wednesday,6,Street,4,85,Medium Risk,Delhi,Lajpat Nagar
+28.5292,77.1499,Theft,2024-02-20,15:29,Tuesday,2,Street,4,69,Medium Risk,Delhi,Vasant Kunj
+28.6361,77.278,Theft,2024-03-14,15:05,Thursday,3,Commercial,9,142,High Risk,Delhi,Laxmi Nagar
+28.5443,77.2065,Assault,2024-07-12,18:09,Friday,7,Park,2,47,Medium Risk,Delhi,Hauz Khas
+28.554,77.1974,Theft,2025-01-19,18:03,Sunday,1,Park,2,81,Medium Risk,Delhi,Hauz Khas
+28.5821,77.0454,Assault,2024-09-23,21:56,Monday,9,Residential,6,56,High Risk,Delhi,Dwarka Sector 10
+28.5704,77.2465,Theft,2025-01-04,21:32,Saturday,1,Commercial,10,140,High Risk,Delhi,Lajpat Nagar
+28.6299,77.2245,Theft,2024-06-13,12:35,Thursday,6,Park,1,36,Low Risk,Delhi,Connaught Place
+28.6432,77.2303,Assault,2025-01-01,01:56,Wednesday,1,Industrial,8,57,High Risk,Delhi,Chandni Chowk
+28.5245,77.1606,Burglary,2024-12-15,04:44,Sunday,12,Commercial,9,117,High Risk,Delhi,Vasant Kunj
+28.5481,77.2008,Theft,2024-10-10,13:58,Thursday,10,Industrial,4,40,Medium Risk,Delhi,Hauz Khas
+28.6647,77.2273,Assault,2024-03-25,03:54,Monday,3,Transit,9,105,High Risk,Delhi,Kashmere Gate
+28.5294,77.1601,Assault,2024-02-13,01:29,Tuesday,2,Residential,6,52,Medium Risk,Delhi,Vasant Kunj
+28.566,77.2375,Theft,2024-05-21,14:13,Tuesday,5,Street,3,83,Medium Risk,Delhi,Lajpat Nagar
+28.7225,77.1108,Burglary,2024-01-30,20:55,Tuesday,1,Industrial,8,115,High Risk,Delhi,Rohini Sector 7
+28.7224,77.1203,Theft,2024-06-17,19:22,Monday,6,Residential,4,86,Medium Risk,Delhi,Rohini Sector 7
+28.6256,77.2232,Theft,2025-01-25,21:54,Saturday,1,Commercial,5,130,Medium Risk,Delhi,Connaught Place
+28.6217,77.0895,Assault,2025-02-24,02:33,Monday,2,Street,6,86,High Risk,Delhi,Janakpuri
+28.6469,77.2355,Fraud,2024-03-25,21:11,Monday,3,Commercial,8,77,Medium Risk,Delhi,Chandni Chowk
+28.6549,77.1915,Theft,2024-03-16,10:12,Saturday,3,Commercial,6,77,Medium Risk,Delhi,Karol Bagh
+28.6511,77.3191,Assault,2024-12-23,23:42,Monday,12,Street,8,127,High Risk,Delhi,Anand Vihar
+28.5314,77.1998,Theft,2024-06-16,13:57,Sunday,6,Commercial,7,83,Medium Risk,Delhi,Saket
+28.5509,77.2075,Assault,2024-08-08,19:14,Thursday,8,Park,4,38,Medium Risk,Delhi,Hauz Khas
+28.581,77.0557,Theft,2024-05-04,14:23,Saturday,5,Residential,3,23,Low Risk,Delhi,Dwarka Sector 10
+28.583,77.0499,Vandalism,2025-02-23,02:12,Sunday,2,Residential,3,73,Medium Risk,Delhi,Dwarka Sector 10
+28.6258,77.2845,Vandalism,2024-09-05,15:59,Thursday,9,Commercial,8,76,Medium Risk,Delhi,Laxmi Nagar
+28.6168,77.088,Theft,2024-09-15,20:37,Sunday,9,Residential,4,90,Medium Risk,Delhi,Janakpuri
+28.6696,77.2271,Theft,2024-02-15,12:24,Thursday,2,Transit,6,176,High Risk,Delhi,Kashmere Gate
+28.6256,77.2139,Theft,2024-08-12,12:51,Monday,8,Commercial,5,84,Medium Risk,Delhi,Connaught Place
+28.6674,77.2244,Homicide,2024-02-10,05:45,Saturday,2,Transit,4,87,Medium Risk,Delhi,Kashmere Gate
+28.5489,77.194,Assault,2024-03-24,03:00,Sunday,3,Park,6,49,Medium Risk,Delhi,Hauz Khas
+28.6473,77.3176,Drug Offense,2024-08-25,02:17,Sunday,8,Park,2,66,Low Risk,Delhi,Anand Vihar
+28.7106,77.1199,Theft,2024-10-11,17:07,Friday,10,Transit,6,169,High Risk,Delhi,Rohini Sector 7
+28.662,77.2301,Theft,2024-02-01,20:15,Thursday,2,Residential,6,41,Medium Risk,Delhi,Kashmere Gate
+28.5267,77.158,Robbery,2024-08-20,23:46,Tuesday,8,Residential,5,50,Medium Risk,Delhi,Vasant Kunj
+28.5476,77.2059,Theft,2024-04-06,18:16,Saturday,4,Park,2,81,Medium Risk,Delhi,Hauz Khas
+28.6452,77.2286,Theft,2024-10-26,11:52,Saturday,10,Commercial,8,146,High Risk,Delhi,Chandni Chowk
+28.6536,77.3156,Theft,2024-05-23,20:04,Thursday,5,Transit,5,185,High Risk,Delhi,Anand Vihar
+28.6445,77.1905,Assault,2024-04-24,00:43,Wednesday,4,Commercial,5,118,High Risk,Delhi,Karol Bagh
+28.6476,77.1977,Theft,2024-10-25,20:29,Friday,10,Commercial,8,188,High Risk,Delhi,Karol Bagh
+28.6447,77.3235,Burglary,2025-01-25,01:07,Saturday,1,Transit,5,174,High Risk,Delhi,Anand Vihar
+28.7154,77.1233,Drug Offense,2024-09-25,02:29,Wednesday,9,Residential,3,32,Low Risk,Delhi,Rohini Sector 7
+28.674,77.2268,Fraud,2024-04-17,15:05,Wednesday,4,Street,6,119,Medium Risk,Delhi,Kashmere Gate
+28.7225,77.1093,Theft,2024-03-30,16:02,Saturday,3,Residential,3,90,Medium Risk,Delhi,Rohini Sector 7
+28.6692,77.2278,Drug Offense,2024-10-23,03:56,Wednesday,10,Transit,8,173,High Risk,Delhi,Kashmere Gate
+28.7157,77.1199,Robbery,2024-05-24,20:38,Friday,5,Residential,5,34,Medium Risk,Delhi,Rohini Sector 7
+28.6301,77.223,Theft,2024-01-01,17:12,Monday,1,Street,3,84,Medium Risk,Delhi,Connaught Place
+28.5836,77.0444,Theft,2024-08-13,15:40,Tuesday,8,Residential,4,20,Low Risk,Delhi,Dwarka Sector 10
+28.6517,77.1957,Robbery,2024-02-27,02:55,Tuesday,2,Commercial,4,109,High Risk,Delhi,Karol Bagh
+28.6532,77.196,Assault,2024-03-22,01:47,Friday,3,Commercial,8,167,High Risk,Delhi,Karol Bagh
+28.6543,77.315,Homicide,2024-11-23,15:31,Saturday,11,Residential,4,86,Medium Risk,Delhi,Anand Vihar
+28.5615,77.2362,Theft,2024-08-30,12:11,Friday,8,Commercial,8,120,High Risk,Delhi,Lajpat Nagar
+28.5724,77.2426,Vandalism,2024-03-04,22:10,Monday,3,Commercial,8,168,High Risk,Delhi,Lajpat Nagar
+28.5537,77.1952,Burglary,2024-07-16,22:08,Tuesday,7,Commercial,9,125,High Risk,Delhi,Hauz Khas
+28.6473,77.194,Burglary,2024-01-09,20:57,Tuesday,1,Commercial,5,105,Medium Risk,Delhi,Karol Bagh
+28.6282,77.0928,Assault,2024-02-21,00:25,Wednesday,2,Residential,4,79,Medium Risk,Delhi,Janakpuri
+28.6949,77.142,Theft,2024-08-08,17:09,Thursday,8,Residential,1,17,Low Risk,Delhi,Pitampura
+28.5251,77.1592,Assault,2024-01-19,19:12,Friday,1,Transit,7,195,High Risk,Delhi,Vasant Kunj
+28.6621,77.2292,Vandalism,2024-04-14,09:26,Sunday,4,Transit,10,111,High Risk,Delhi,Kashmere Gate
+28.578,77.0486,Theft,2024-10-28,12:40,Monday,10,Street,8,51,Medium Risk,Delhi,Dwarka Sector 10
+28.6258,77.2844,Assault,2025-02-18,01:20,Tuesday,2,Commercial,5,110,High Risk,Delhi,Laxmi Nagar
+28.5755,77.0536,Theft,2024-09-13,10:31,Friday,9,Residential,1,89,Low Risk,Delhi,Dwarka Sector 10
+28.7239,77.1171,Assault,2024-05-04,20:41,Saturday,5,Residential,5,33,Medium Risk,Delhi,Rohini Sector 7
+28.6289,77.0805,Assault,2024-07-11,04:51,Thursday,7,Residential,1,23,Low Risk,Delhi,Janakpuri
+28.6508,77.184,Robbery,2024-05-09,23:01,Thursday,5,Commercial,8,118,High Risk,Delhi,Karol Bagh
+28.6605,77.2312,Robbery,2024-09-03,18:23,Tuesday,9,Street,5,45,Medium Risk,Delhi,Kashmere Gate
+28.5523,77.2064,Theft,2025-02-22,18:06,Saturday,2,Park,4,70,Medium Risk,Delhi,Hauz Khas
+28.5406,77.2726,Assault,2024-11-25,02:49,Monday,11,Industrial,5,137,High Risk,Delhi,Okhla Industrial Area
+28.6455,77.1839,Theft,2024-02-05,12:00,Monday,2,Street,6,58,Medium Risk,Delhi,Karol Bagh
+28.7123,77.1097,Theft,2024-11-03,15:30,Sunday,11,Residential,6,36,Medium Risk,Delhi,Rohini Sector 7
+28.6933,77.1388,Theft,2024-05-24,18:20,Friday,5,Residential,5,85,Medium Risk,Delhi,Pitampura
+28.7193,77.1226,Robbery,2024-09-09,21:51,Monday,9,Residential,6,34,Medium Risk,Delhi,Rohini Sector 7
+28.7138,77.1113,Theft,2025-01-16,19:32,Thursday,1,Residential,6,46,Medium Risk,Delhi,Rohini Sector 7
+28.6485,77.2332,Theft,2024-10-29,16:22,Tuesday,10,Park,4,73,Medium Risk,Delhi,Chandni Chowk
+28.6298,77.2201,Theft,2024-07-17,12:42,Wednesday,7,Street,7,114,High Risk,Delhi,Connaught Place
+28.5721,77.239,Theft,2024-10-20,17:52,Sunday,10,Commercial,4,183,High Risk,Delhi,Lajpat Nagar
+28.6945,77.1393,Vandalism,2024-08-11,18:45,Sunday,8,Residential,5,42,Medium Risk,Delhi,Pitampura
+28.6936,77.1345,Drug Offense,2024-10-14,02:23,Monday,10,Residential,2,45,Low Risk,Delhi,Pitampura
+28.5417,77.2752,Burglary,2024-04-08,01:28,Monday,4,Transit,9,90,High Risk,Delhi,Okhla Industrial Area
+28.6397,77.3166,Burglary,2024-05-15,02:24,Wednesday,5,Transit,4,179,High Risk,Delhi,Anand Vihar
+28.5274,77.2043,Theft,2024-01-18,15:24,Thursday,1,Commercial,9,185,High Risk,Delhi,Saket
+28.6189,77.0868,Theft,2024-07-20,14:33,Saturday,7,Residential,4,15,Low Risk,Delhi,Janakpuri
+28.7147,77.1226,Theft,2024-05-02,19:28,Thursday,5,Residential,1,25,Low Risk,Delhi,Rohini Sector 7
+28.7106,77.1191,Robbery,2024-04-26,03:10,Friday,4,Residential,5,75,High Risk,Delhi,Rohini Sector 7
+28.6364,77.2149,Burglary,2024-12-16,19:08,Monday,12,Commercial,4,125,Medium Risk,Delhi,Connaught Place
+28.6437,77.3179,Theft,2024-11-07,21:35,Thursday,11,Transit,9,159,High Risk,Delhi,Anand Vihar
+28.5337,77.1533,Theft,2025-01-04,09:08,Saturday,1,Residential,2,30,Low Risk,Delhi,Vasant Kunj
+28.5333,77.1538,Theft,2024-06-21,17:01,Friday,6,Residential,1,44,Low Risk,Delhi,Vasant Kunj
+28.7174,77.1153,Fraud,2025-02-08,21:27,Saturday,2,Residential,1,24,Low Risk,Delhi,Rohini Sector 7
+28.6564,77.1871,Theft,2024-07-27,17:36,Saturday,7,Commercial,9,138,High Risk,Delhi,Karol Bagh
+28.7214,77.1159,Assault,2024-06-30,01:24,Sunday,6,Residential,6,50,Medium Risk,Delhi,Rohini Sector 7
+28.5434,77.1962,Fraud,2024-05-05,11:37,Sunday,5,Park,3,77,Medium Risk,Delhi,Hauz Khas
+28.5182,77.2062,Robbery,2025-01-10,04:36,Friday,1,Commercial,7,148,High Risk,Delhi,Saket
+28.6918,77.1441,Assault,2024-02-20,22:14,Tuesday,2,Residential,5,63,Medium Risk,Delhi,Pitampura
+28.699,77.1378,Burglary,2024-12-15,01:31,Sunday,12,Residential,5,90,Medium Risk,Delhi,Pitampura
+28.6473,77.3219,Fraud,2025-02-20,21:45,Thursday,2,Transit,10,82,High Risk,Delhi,Anand Vihar
+28.5658,77.243,Assault,2024-06-03,02:52,Monday,6,Commercial,8,78,High Risk,Delhi,Lajpat Nagar
+28.53,77.272,Robbery,2024-07-21,02:48,Sunday,7,Residential,1,52,Medium Risk,Delhi,Okhla Industrial Area
+28.5872,77.0535,Drug Offense,2025-01-04,13:19,Saturday,1,Residential,1,58,Low Risk,Delhi,Dwarka Sector 10
+28.5781,77.0517,Theft,2025-01-20,09:48,Monday,1,Residential,2,82,Medium Risk,Delhi,Dwarka Sector 10
+28.6462,77.1868,Theft,2024-12-16,16:22,Monday,12,Commercial,7,62,Medium Risk,Delhi,Karol Bagh
+28.52,77.2044,Assault,2024-11-20,22:02,Wednesday,11,Transit,7,183,High Risk,Delhi,Saket
+28.566,77.2449,Theft,2024-12-02,20:27,Monday,12,Commercial,5,76,Medium Risk,Delhi,Lajpat Nagar
+28.6433,77.2352,Theft,2024-09-25,20:06,Wednesday,9,Commercial,9,145,High Risk,Delhi,Chandni Chowk
+28.5303,77.2711,Assault,2024-12-25,21:27,Wednesday,12,Park,4,53,Medium Risk,Delhi,Okhla Industrial Area
+28.6502,77.3095,Assault,2024-12-10,23:29,Tuesday,12,Transit,9,176,High Risk,Delhi,Anand Vihar
+28.5523,77.1984,Theft,2025-02-19,14:37,Wednesday,2,Transit,8,73,Medium Risk,Delhi,Hauz Khas
+28.6966,77.1363,Assault,2024-05-06,04:57,Monday,5,Residential,3,58,Medium Risk,Delhi,Pitampura
+28.5797,77.0567,Assault,2024-06-17,01:44,Monday,6,Residential,1,87,Medium Risk,Delhi,Dwarka Sector 10
+28.6501,77.184,Theft,2024-07-13,09:10,Saturday,7,Commercial,5,88,Medium Risk,Delhi,Karol Bagh
+28.5398,77.2757,Theft,2024-09-03,14:42,Tuesday,9,Residential,3,86,Medium Risk,Delhi,Okhla Industrial Area
+28.6328,77.2845,Theft,2025-01-24,17:43,Friday,1,Residential,1,62,Low Risk,Delhi,Laxmi Nagar
+28.5344,77.1567,Robbery,2024-05-28,02:20,Tuesday,5,Residential,4,55,Medium Risk,Delhi,Vasant Kunj
+28.5228,77.2015,Theft,2024-04-25,15:11,Thursday,4,Commercial,5,153,High Risk,Delhi,Saket
+28.5788,77.0477,Homicide,2024-11-09,07:21,Saturday,11,Residential,4,25,Medium Risk,Delhi,Dwarka Sector 10
+28.6605,77.2235,Robbery,2024-05-19,02:54,Sunday,5,Transit,4,80,Medium Risk,Delhi,Kashmere Gate
+28.6519,77.3099,Theft,2024-12-15,21:37,Sunday,12,Transit,5,96,Medium Risk,Delhi,Anand Vihar
+28.7121,77.1199,Burglary,2024-01-31,02:55,Wednesday,1,Residential,6,90,Medium Risk,Delhi,Rohini Sector 7
+28.6637,77.222,Assault,2025-01-25,20:50,Saturday,1,Transit,8,153,High Risk,Delhi,Kashmere Gate
+28.5335,77.2679,Burglary,2024-07-04,22:11,Thursday,7,Industrial,4,137,Medium Risk,Delhi,Okhla Industrial Area
+28.7107,77.1122,Theft,2024-11-11,12:18,Monday,11,Residential,4,83,Medium Risk,Delhi,Rohini Sector 7
+28.6372,77.2221,Burglary,2024-12-24,03:21,Tuesday,12,Commercial,5,124,Medium Risk,Delhi,Connaught Place
+28.6231,77.2202,Burglary,2024-05-26,04:30,Sunday,5,Commercial,10,106,High Risk,Delhi,Connaught Place
+28.6215,77.0866,Burglary,2024-04-04,18:02,Thursday,4,Residential,6,31,Medium Risk,Delhi,Janakpuri
+28.7101,77.1138,Assault,2024-06-01,01:49,Saturday,6,Industrial,8,61,High Risk,Delhi,Rohini Sector 7

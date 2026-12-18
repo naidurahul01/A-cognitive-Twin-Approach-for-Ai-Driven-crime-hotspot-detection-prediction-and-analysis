@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+{% block title %}AI & System Settings – Admin – Recycle AI{% endblock %}
+{% block content %}
+<div class="layout-wrapper">
+  {% include 'admin/_sidebar.html' %}
+  <div class="main-content">
+    <div class="page-header">
+      <h1><i class="bi bi-gear-fill me-2 text-pink"></i>AI & System Settings</h1>
+      <p>Configure OpenAI Vision API key and computer vision classification engine</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-8">
+        <div class="card shadow-sm">
+          <div class="card-header bg-grad-pink text-white">
+            <i class="bi bi-robot me-2"></i>OpenAI Vision API Configuration
+          </div>
+          <div class="card-body p-4">
+            <form method="POST">
+              <div class="mb-3">
+                <label class="form-label fw-bold">OpenAI API Key</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="bi bi-key-fill text-pink"></i></span>
+                  <input type="password" id="apiKeyInput" name="openai_api_key" class="form-control" placeholder="sk-proj-..." value="{{ current_key or '' }}">
+                  <button class="btn btn-outline-secondary" type="button" onclick="toggleKeyVisibility()">
+                    <i id="eyeIcon" class="bi bi-eye"></i>
+                  </button>
+                </div>
+                <div class="form-text text-muted">
+                  Provide your OpenAI API key to enable high-accuracy real-time Vision AI classification with <code>gpt-4o-mini</code> or <code>gpt-4o</code>.
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label fw-bold">OpenAI Model</label>
+                <select name="openai_model" class="form-select">
+                  <option value="gpt-4o-mini" {% if current_model == 'gpt-4o-mini' %}selected{% endif %}>gpt-4o-mini (Fastest, Cost-efficient & High Accuracy - Recommended)</option>
+                  <option value="gpt-4o" {% if current_model == 'gpt-4o' %}selected{% endif %}>gpt-4o (State-of-the-Art Multimodal Vision)</option>
+                  <option value="gpt-4-turbo" {% if current_model == 'gpt-4-turbo' %}selected{% endif %}>gpt-4-turbo</option>
+                </select>
+              </div>
+
+              <div class="d-flex gap-2">
+                <button type="submit" class="btn-pink px-4 py-2">
+                  <i class="bi bi-check-circle me-1"></i>Save Configuration
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="card mt-4">
+          <div class="card-header"><i class="bi bi-info-circle me-2"></i>Classification Engine Status</div>
+          <div class="card-body">
+            <div class="d-flex align-items-center gap-3 p-3 rounded-xl {% if current_key %}bg-light border border-success{% else %}bg-pink-light border border-pink{% endif %}">
+              <div style="font-size:2rem;">
+                {% if current_key %}🤖{% else %}👁️{% endif %}
+              </div>
+              <div>
+                <div class="fw-bold fs-6">
+                  {% if current_key %}
+                    <span class="text-success"><i class="bi bi-check-circle-fill me-1"></i>OpenAI Vision API Active</span>
+                  {% else %}
+                    <span class="text-pink"><i class="bi bi-cpu-fill me-1"></i>Computer Vision Ensemble Active (Local Fallback)</span>
+                  {% endif %}
+                </div>
+                <div class="text-muted small">
+                  {% if current_key %}
+                    Using <strong>{{ current_model }}</strong> vision prompt for exact multi-class waste material detection.
+                  {% else %}
+                    No OpenAI API key set. The system is using our built-in Computer Vision + color/edge/texture heuristic ensemble. Paste an OpenAI key above for direct GPT-4o Vision recognition.
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card">
+          <div class="card-header"><i class="bi bi-question-circle me-2"></i>How It Works</div>
+          <div class="card-body">
+            <ol class="small text-muted ps-3 mb-0 d-flex flex-column gap-2">
+              <li><strong>User uploads an image:</strong> Image is verified and saved.</li>
+              <li><strong>AI Detection:</strong> If an OpenAI API Key is configured, the image is passed to OpenAI Vision (GPT-4o) with prompt constraints.</li>
+              <li><strong>Smart Fallback:</strong> If no API key is entered or quota limit is reached, our OpenCV & feature extraction ensemble handles classification with high confidence.</li>
+              <li><strong>Full Visualization:</strong> All 10 performance comparison and loss/accuracy graphs render immediately.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function toggleKeyVisibility() {
+  const inp = document.getElementById('apiKeyInput');
+  const icon = document.getElementById('eyeIcon');
+  if (inp.type === 'password') {
+    inp.type = 'text';
+    icon.className = 'bi bi-eye-slash';
+  } else {
+    inp.type = 'password';
+    icon.className = 'bi bi-eye';
+  }
+}
+</script>
+{% endblock %}

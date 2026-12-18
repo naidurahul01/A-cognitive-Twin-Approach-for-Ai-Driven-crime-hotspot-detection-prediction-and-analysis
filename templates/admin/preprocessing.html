@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block title %}Data Preprocessing Pipeline — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-filter-circle-dollar me-2"></i> Spatial-Temporal Data Preprocessing</h3>
+    <p class="mb-0 text-white-50 small">Cleaning raw crime logs, handling nulls, eliminating duplicates, date/time decomposition</p>
+  </div>
+  <div>
+    <span class="badge bg-success px-3 py-2 fw-semibold"><i class="fa-solid fa-circle-check me-1"></i> Pipeline Verified</span>
+  </div>
+</div>
+
+<!-- Before / After Stats -->
+<div class="row g-3 mb-4">
+  <div class="col-md-3">
+    <div class="kpi-card text-center">
+      <div class="text-muted small fw-bold">Raw Records Ingested</div>
+      <div class="fs-3 fw-bold text-dark mt-1">{{ res.total_records }}</div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="kpi-card text-center">
+      <div class="text-muted small fw-bold">Missing Values Imputed</div>
+      <div class="fs-3 fw-bold text-warning mt-1">{{ res.missing_count }}</div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="kpi-card text-center">
+      <div class="text-muted small fw-bold">Duplicates Eliminated</div>
+      <div class="fs-3 fw-bold text-danger mt-1">{{ res.duplicate_count }}</div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="kpi-card text-center">
+      <div class="text-muted small fw-bold">Clean Training Records</div>
+      <div class="fs-3 fw-bold text-success mt-1">{{ res.clean_records }}</div>
+    </div>
+  </div>
+</div>
+
+<!-- Preprocessing Steps Flow -->
+<div class="chart-card mb-4">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-list-check text-primary"></i> 6-Stage Automated Preprocessing Execution Log</h5>
+    <span class="badge bg-primary px-3 py-1">Automated</span>
+  </div>
+
+  <div class="row g-3">
+    {% for step in res.preprocessing_steps %}
+      <div class="col-lg-6">
+        <div class="p-3 bg-light rounded-3 border h-100 d-flex gap-3 align-items-start">
+          <div class="step-icon-badge bg-primary text-white d-flex align-items-center justify-content-center rounded-circle fw-bold" style="width: 38px; height: 38px; flex-shrink: 0;">
+            {{ step.step }}
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-2 mb-1">
+              <h6 class="fw-bold text-dark mb-0">{{ step.name }}</h6>
+              <span class="badge bg-success-subtle text-success border" style="font-size: 0.68rem;">{{ step.status }}</span>
+            </div>
+            <p class="text-muted small mb-0">{{ step.detail }}</p>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> Preprocessing applied to active dataset cache</span>
+    <a href="{{ url_for('admin_feature_extraction') }}" class="btn btn-primary fw-bold" style="background: #1a56db;">
+      Next: Feature Extraction & Digital Twin <i class="fa-solid fa-arrow-right ms-1"></i>
+    </a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+23.0406,72.4586,Theft,2024-06-22,13:35,Saturday,6,Residential,6,25,Medium Risk,Ahmedabad,Bopal
+23.116,72.5835,Assault,2025-01-23,21:27,Thursday,1,Residential,5,73,Medium Risk,Ahmedabad,Chandkheda
+23.0361,72.4584,Theft,2024-09-28,15:11,Saturday,9,Industrial,7,76,Medium Risk,Ahmedabad,Bopal
+23.011,72.5553,Theft,2024-09-02,16:03,Monday,9,Residential,3,45,Low Risk,Ahmedabad,Paldi
+23.0196,72.5909,Robbery,2024-11-06,01:41,Wednesday,11,Transit,6,153,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.1132,72.5819,Theft,2024-07-07,21:17,Sunday,7,Park,5,69,Medium Risk,Ahmedabad,Chandkheda
+23.0606,72.5805,Drug Offense,2024-11-05,09:05,Tuesday,11,Park,1,23,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0311,72.5539,Theft,2024-08-25,11:51,Sunday,8,Commercial,4,200,High Risk,Ahmedabad,Navrangpura
+23.1112,72.5811,Theft,2024-05-07,12:55,Tuesday,5,Residential,2,29,Low Risk,Ahmedabad,Chandkheda
+23.0659,72.537,Robbery,2025-02-19,04:21,Wednesday,2,Residential,4,68,Medium Risk,Ahmedabad,Ghatlodia
+22.994,72.6057,Assault,2024-05-16,18:43,Thursday,5,Residential,6,38,Medium Risk,Ahmedabad,Maninagar
+23.0226,72.594,Burglary,2025-01-08,19:58,Wednesday,1,Residential,4,74,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0663,72.6524,Fraud,2024-12-13,14:37,Friday,12,Industrial,5,79,Medium Risk,Ahmedabad,Naroda GIDC
+22.994,72.6039,Theft,2024-05-02,15:01,Thursday,5,Transit,9,194,High Risk,Ahmedabad,Maninagar
+23.0319,72.5329,Theft,2024-12-22,16:09,Sunday,12,Park,3,51,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0292,72.5343,Drug Offense,2024-03-05,12:23,Tuesday,3,Commercial,10,112,High Risk,Ahmedabad,Satellite Shivranjani
+23.0394,72.571,Theft,2024-10-18,21:47,Friday,10,Commercial,4,107,Medium Risk,Ahmedabad,Ashram Road
+23.0366,72.522,Assault,2024-06-27,20:03,Thursday,6,Commercial,4,75,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0169,72.5629,Theft,2024-10-03,15:39,Thursday,10,Street,4,61,Medium Risk,Ahmedabad,Paldi
+23.1187,72.584,Assault,2024-09-24,02:13,Tuesday,9,Residential,3,24,Medium Risk,Ahmedabad,Chandkheda
+23.032,72.5289,Vandalism,2024-07-08,11:45,Monday,7,Commercial,10,79,High Risk,Ahmedabad,Satellite Shivranjani
+23.0397,72.5475,Robbery,2024-02-21,21:43,Wednesday,2,Commercial,4,150,High Risk,Ahmedabad,Navrangpura
+23.035,72.5588,Robbery,2024-02-24,03:46,Saturday,2,Commercial,6,82,High Risk,Ahmedabad,Navrangpura
+22.9966,72.6062,Theft,2024-09-18,20:09,Wednesday,9,Residential,6,47,Medium Risk,Ahmedabad,Maninagar
+23.07,72.6503,Assault,2024-06-02,02:35,Sunday,6,Transit,4,174,High Risk,Ahmedabad,Naroda GIDC
+23.0672,72.5384,Assault,2024-01-17,22:53,Wednesday,1,Residential,6,20,Medium Risk,Ahmedabad,Ghatlodia
+23.0236,72.6019,Assault,2024-05-30,18:10,Thursday,5,Transit,5,122,High Risk,Ahmedabad,Kalupur Railway Station
+23.0684,72.5306,Vandalism,2024-01-30,07:44,Tuesday,1,Residential,6,49,Medium Risk,Ahmedabad,Ghatlodia
+23.0339,72.567,Assault,2024-07-17,01:56,Wednesday,7,Commercial,10,74,High Risk,Ahmedabad,Ashram Road
+23.1077,72.5826,Burglary,2024-05-30,18:11,Thursday,5,Residential,4,67,Medium Risk,Ahmedabad,Chandkheda
+22.9917,72.3745,Fraud,2024-06-26,20:25,Wednesday,6,Commercial,5,117,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0557,72.5753,Theft,2024-01-06,19:05,Saturday,1,Park,3,82,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0346,72.536,Burglary,2024-12-10,20:19,Tuesday,12,Street,7,140,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0686,72.5309,Theft,2025-01-30,13:38,Thursday,1,Residential,6,46,Medium Risk,Ahmedabad,Ghatlodia
+23.0594,72.5741,Drug Offense,2024-08-11,06:58,Sunday,8,Park,5,58,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0289,72.531,Theft,2024-01-02,21:01,Tuesday,1,Street,5,99,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0673,72.5329,Theft,2024-04-08,17:14,Monday,4,Residential,3,43,Low Risk,Ahmedabad,Ghatlodia
+23.0304,72.5267,Theft,2024-10-14,13:58,Monday,10,Commercial,6,134,High Risk,Ahmedabad,Satellite Shivranjani
+23.0728,72.5381,Theft,2024-10-16,17:43,Wednesday,10,Residential,1,82,Low Risk,Ahmedabad,Ghatlodia
+23.1166,72.5778,Theft,2024-09-01,19:25,Sunday,9,Residential,6,61,Medium Risk,Ahmedabad,Chandkheda
+23.0206,72.5924,Burglary,2024-05-20,04:09,Monday,5,Transit,5,125,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.03,72.5291,Robbery,2024-10-24,19:02,Thursday,10,Park,5,83,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0034,72.6008,Assault,2024-11-18,20:57,Monday,11,Residential,4,29,Medium Risk,Ahmedabad,Maninagar
+23.0499,72.5139,Robbery,2024-09-06,19:09,Friday,9,Commercial,9,96,High Risk,Ahmedabad,SG Highway
+23.0307,72.4627,Theft,2024-11-21,14:55,Thursday,11,Residential,6,39,Medium Risk,Ahmedabad,Bopal
+22.9849,72.3853,Theft,2024-10-18,16:35,Friday,10,Commercial,7,122,High Risk,Ahmedabad,Sanand GIDC Area
+23.0625,72.6544,Burglary,2024-05-09,02:03,Thursday,5,Transit,10,165,High Risk,Ahmedabad,Naroda GIDC
+23.0561,72.5778,Vandalism,2024-04-23,05:48,Tuesday,4,Park,6,37,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.039,72.5566,Theft,2024-10-03,14:25,Thursday,10,Commercial,6,164,High Risk,Ahmedabad,Navrangpura
+23.0674,72.6533,Burglary,2024-04-09,02:51,Tuesday,4,Industrial,5,85,Medium Risk,Ahmedabad,Naroda GIDC
+23.068,72.6512,Robbery,2024-01-30,04:35,Tuesday,1,Industrial,5,133,High Risk,Ahmedabad,Naroda GIDC
+23.0315,72.5332,Robbery,2024-04-08,22:52,Monday,4,Industrial,7,115,High Risk,Ahmedabad,Satellite Shivranjani
+23.118,72.5838,Robbery,2024-12-16,03:42,Monday,12,Residential,5,54,Medium Risk,Ahmedabad,Chandkheda
+22.9811,72.3733,Burglary,2024-09-04,22:34,Wednesday,9,Commercial,7,82,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0615,72.582,Burglary,2024-04-11,04:05,Thursday,4,Park,2,53,Low Risk,Ahmedabad,Sabarmati Ashram Area
+22.9959,72.6052,Drug Offense,2024-09-09,22:48,Monday,9,Residential,1,58,Low Risk,Ahmedabad,Maninagar
+23.0322,72.5325,Theft,2024-12-31,20:12,Tuesday,12,Park,4,46,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0376,72.5511,Theft,2024-07-24,16:17,Wednesday,7,Commercial,9,67,Medium Risk,Ahmedabad,Navrangpura
+23.0618,72.5415,Burglary,2024-12-03,23:21,Tuesday,12,Residential,1,69,Low Risk,Ahmedabad,Ghatlodia
+23.0475,72.5738,Burglary,2024-05-02,23:17,Thursday,5,Commercial,5,113,Medium Risk,Ahmedabad,Ashram Road
+23.0634,72.6569,Drug Offense,2025-01-31,21:15,Friday,1,Industrial,7,106,Medium Risk,Ahmedabad,Naroda GIDC
+22.9903,72.3765,Robbery,2024-11-03,02:58,Sunday,11,Industrial,5,128,High Risk,Ahmedabad,Sanand GIDC Area
+23.0626,72.5828,Theft,2024-01-30,09:01,Tuesday,1,Park,1,57,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0588,72.5162,Theft,2025-02-19,21:45,Wednesday,2,Commercial,6,119,Medium Risk,Ahmedabad,SG Highway
+22.9912,72.3741,Robbery,2025-01-03,18:22,Friday,1,Industrial,4,58,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0172,72.557,Assault,2024-11-01,04:46,Friday,11,Residential,3,56,Medium Risk,Ahmedabad,Paldi
+23.0634,72.5373,Theft,2025-01-03,13:59,Friday,1,Residential,2,46,Low Risk,Ahmedabad,Ghatlodia
+23.0146,72.5595,Theft,2024-05-21,15:46,Tuesday,5,Residential,4,79,Medium Risk,Ahmedabad,Paldi
+23.01,72.5848,Theft,2024-10-04,11:01,Friday,10,Transit,6,116,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0638,72.5849,Drug Offense,2024-08-08,05:03,Thursday,8,Park,5,73,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0761,72.6551,Theft,2024-12-08,09:29,Sunday,12,Industrial,6,64,Medium Risk,Ahmedabad,Naroda GIDC
+23.0227,72.5942,Theft,2024-11-06,09:15,Wednesday,11,Transit,9,162,High Risk,Ahmedabad,Kalupur Railway Station
+23.0256,72.5332,Theft,2024-10-10,09:32,Thursday,10,Commercial,6,186,High Risk,Ahmedabad,Satellite Shivranjani
+23.0398,72.5328,Theft,2024-12-31,13:46,Tuesday,12,Park,1,70,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0673,72.5768,Theft,2024-03-31,17:51,Sunday,3,Park,4,86,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0307,72.5988,Burglary,2024-11-23,00:23,Saturday,11,Transit,9,175,High Risk,Ahmedabad,Kalupur Railway Station
+23.0336,72.5249,Burglary,2024-08-18,00:11,Sunday,8,Park,1,87,Low Risk,Ahmedabad,Vastrapur Lake Area
+22.9859,72.3833,Theft,2024-02-08,11:13,Thursday,2,Transit,8,70,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0566,72.5158,Theft,2024-01-31,11:27,Wednesday,1,Commercial,10,162,High Risk,Ahmedabad,SG Highway
+23.0118,72.5927,Assault,2024-05-07,23:36,Tuesday,5,Transit,6,63,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0529,72.5084,Theft,2024-01-07,09:14,Sunday,1,Commercial,4,151,Medium Risk,Ahmedabad,SG Highway
+23.0592,72.516,Theft,2025-02-14,18:30,Friday,2,Commercial,6,135,High Risk,Ahmedabad,SG Highway
+23.0329,72.5317,Assault,2024-05-17,19:21,Friday,5,Commercial,10,87,High Risk,Ahmedabad,Satellite Shivranjani
+23.0692,72.5327,Assault,2024-09-29,23:16,Sunday,9,Residential,6,23,Medium Risk,Ahmedabad,Ghatlodia
+23.1175,72.5849,Theft,2024-12-19,19:27,Thursday,12,Industrial,7,86,Medium Risk,Ahmedabad,Chandkheda
+23.0578,72.5877,Assault,2025-02-23,04:10,Sunday,2,Park,5,87,High Risk,Ahmedabad,Sabarmati Ashram Area
+23.0364,72.5348,Fraud,2024-03-16,11:31,Saturday,3,Commercial,9,114,High Risk,Ahmedabad,Satellite Shivranjani
+23.0318,72.525,Theft,2024-12-02,18:44,Monday,12,Commercial,8,95,High Risk,Ahmedabad,Satellite Shivranjani
+23.0677,72.532,Theft,2024-12-02,14:25,Monday,12,Park,4,31,Low Risk,Ahmedabad,Ghatlodia
+23.0653,72.6561,Theft,2024-06-29,15:56,Saturday,6,Industrial,4,116,Medium Risk,Ahmedabad,Naroda GIDC
+23.0704,72.6578,Assault,2024-07-20,18:32,Saturday,7,Industrial,7,126,High Risk,Ahmedabad,Naroda GIDC
+23.0027,72.6075,Burglary,2024-04-25,21:38,Thursday,4,Residential,4,48,Medium Risk,Ahmedabad,Maninagar
+23.0535,72.5852,Theft,2024-09-16,21:00,Monday,9,Park,2,15,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0398,72.574,Burglary,2024-11-05,03:27,Tuesday,11,Commercial,7,118,High Risk,Ahmedabad,Ashram Road
+23.0361,72.5346,Burglary,2024-04-21,23:49,Sunday,4,Park,5,76,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0263,72.5308,Robbery,2024-08-05,01:54,Monday,8,Commercial,10,197,High Risk,Ahmedabad,Satellite Shivranjani
+23.0699,72.5371,Drug Offense,2024-12-22,01:46,Sunday,12,Residential,5,88,Medium Risk,Ahmedabad,Ghatlodia
+23.009,72.5898,Vandalism,2024-11-09,11:16,Saturday,11,Transit,8,187,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0178,72.5955,Theft,2024-07-26,20:29,Friday,7,Street,6,59,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.119,72.5819,Theft,2025-01-04,12:24,Saturday,1,Park,6,35,Medium Risk,Ahmedabad,Chandkheda
+23.0354,72.5219,Robbery,2025-01-27,21:02,Monday,1,Park,2,76,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0382,72.5723,Burglary,2024-04-04,21:00,Thursday,4,Commercial,6,82,Medium Risk,Ahmedabad,Ashram Road
+23.0383,72.5523,Robbery,2024-10-26,23:03,Saturday,10,Commercial,7,70,High Risk,Ahmedabad,Navrangpura
+23.0357,72.5265,Assault,2024-04-08,23:56,Monday,4,Park,1,44,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0594,72.5182,Assault,2024-11-18,18:22,Monday,11,Commercial,8,99,High Risk,Ahmedabad,SG Highway
+23.0649,72.5741,Theft,2025-02-20,15:05,Thursday,2,Park,6,64,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0135,72.5682,Robbery,2024-03-21,20:40,Thursday,3,Park,5,39,Medium Risk,Ahmedabad,Paldi
+23.0285,72.5287,Assault,2024-12-28,21:45,Saturday,12,Park,2,72,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0631,72.6635,Burglary,2024-01-01,00:04,Monday,1,Industrial,5,63,Medium Risk,Ahmedabad,Naroda GIDC
+23.0346,72.5533,Drug Offense,2024-07-23,11:34,Tuesday,7,Commercial,6,88,Medium Risk,Ahmedabad,Navrangpura
+23.0176,72.5554,Robbery,2024-09-23,04:25,Monday,9,Residential,2,81,Medium Risk,Ahmedabad,Paldi
+22.9833,72.3788,Vandalism,2024-12-17,17:03,Tuesday,12,Industrial,6,48,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0668,72.655,Assault,2024-11-05,18:23,Tuesday,11,Industrial,5,136,High Risk,Ahmedabad,Naroda GIDC
+23.0588,72.5066,Robbery,2024-12-31,18:44,Tuesday,12,Commercial,4,180,High Risk,Ahmedabad,SG Highway
+23.0632,72.5847,Assault,2024-11-02,20:47,Saturday,11,Park,6,65,High Risk,Ahmedabad,Sabarmati Ashram Area
+23.0197,72.5931,Burglary,2024-08-11,00:39,Sunday,8,Street,8,108,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0373,72.527,Assault,2024-10-08,18:14,Tuesday,10,Commercial,5,150,High Risk,Ahmedabad,Satellite Shivranjani
+23.0705,72.6487,Assault,2024-04-08,00:05,Monday,4,Industrial,4,138,High Risk,Ahmedabad,Naroda GIDC
+23.0652,72.6523,Theft,2024-07-28,17:41,Sunday,7,Industrial,4,125,Medium Risk,Ahmedabad,Naroda GIDC
+23.04,72.5702,Theft,2024-10-05,15:48,Saturday,10,Commercial,9,157,High Risk,Ahmedabad,Ashram Road
+23.1181,72.5743,Assault,2024-07-08,04:37,Monday,7,Residential,2,71,Medium Risk,Ahmedabad,Chandkheda
+23.0406,72.4616,Theft,2024-02-05,11:41,Monday,2,Residential,3,33,Low Risk,Ahmedabad,Bopal
+23.0062,72.5621,Burglary,2024-09-28,03:56,Saturday,9,Residential,2,49,Low Risk,Ahmedabad,Paldi
+23.0455,72.5763,Burglary,2024-04-13,18:02,Saturday,4,Commercial,5,168,High Risk,Ahmedabad,Ashram Road
+22.9856,72.3753,Theft,2024-10-29,09:25,Tuesday,10,Industrial,8,123,High Risk,Ahmedabad,Sanand GIDC Area
+23.0242,72.6055,Assault,2024-05-10,19:12,Friday,5,Transit,7,85,High Risk,Ahmedabad,Kalupur Railway Station
+23.0272,72.4638,Theft,2024-01-10,21:33,Wednesday,1,Industrial,4,98,Medium Risk,Ahmedabad,Bopal
+23.0179,72.5658,Theft,2024-02-27,10:51,Tuesday,2,Residential,5,42,Medium Risk,Ahmedabad,Paldi
+23.0124,72.5628,Theft,2024-07-29,20:49,Monday,7,Industrial,8,75,Medium Risk,Ahmedabad,Paldi
+23.0437,72.5584,Theft,2024-01-30,12:29,Tuesday,1,Commercial,7,151,High Risk,Ahmedabad,Navrangpura
+23.0432,72.5554,Burglary,2024-03-25,02:42,Monday,3,Commercial,9,95,High Risk,Ahmedabad,Navrangpura
+22.9914,72.3863,Theft,2024-08-15,09:56,Thursday,8,Transit,10,155,High Risk,Ahmedabad,Sanand GIDC Area
+22.991,72.385,Theft,2024-12-10,15:41,Tuesday,12,Residential,4,90,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0728,72.5329,Assault,2024-07-25,23:21,Thursday,7,Residential,6,22,Medium Risk,Ahmedabad,Ghatlodia
+23.0565,72.5747,Theft,2024-08-17,18:45,Saturday,8,Park,1,87,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0558,72.5841,Fraud,2025-01-30,09:38,Thursday,1,Park,2,54,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0534,72.5873,Robbery,2024-03-21,04:54,Thursday,3,Park,4,81,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0295,72.5304,Theft,2025-01-01,20:51,Wednesday,1,Commercial,10,132,High Risk,Ahmedabad,Satellite Shivranjani
+23.0172,72.5645,Homicide,2024-11-26,19:35,Tuesday,11,Residential,4,89,Medium Risk,Ahmedabad,Paldi
+23.0367,72.5206,Theft,2024-10-29,13:10,Tuesday,10,Commercial,8,195,High Risk,Ahmedabad,Satellite Shivranjani
+23.0667,72.5833,Theft,2024-06-07,15:46,Friday,6,Park,1,65,Low Risk,Ahmedabad,Sabarmati Ashram Area
+22.9934,72.3818,Robbery,2024-06-24,01:07,Monday,6,Industrial,8,126,High Risk,Ahmedabad,Sanand GIDC Area
+23.0416,72.527,Burglary,2024-07-02,21:11,Tuesday,7,Park,4,40,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0736,72.6631,Theft,2024-09-08,11:03,Sunday,9,Industrial,7,135,High Risk,Ahmedabad,Naroda GIDC
+23.0374,72.5586,Theft,2024-10-18,11:41,Friday,10,Commercial,8,102,High Risk,Ahmedabad,Navrangpura
+22.9841,72.3759,Fraud,2024-07-30,09:31,Tuesday,7,Industrial,5,49,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0608,72.5319,Theft,2024-12-16,17:37,Monday,12,Residential,6,21,Medium Risk,Ahmedabad,Ghatlodia
+23.0152,72.5952,Robbery,2024-08-15,23:51,Thursday,8,Transit,10,131,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0595,72.588,Assault,2024-12-15,00:26,Sunday,12,Park,6,25,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.036,72.5254,Theft,2024-05-06,20:38,Monday,5,Commercial,5,152,High Risk,Ahmedabad,Satellite Shivranjani
+23.0323,72.5976,Burglary,2024-06-20,23:39,Thursday,6,Park,6,56,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0447,72.5571,Fraud,2024-05-10,10:11,Friday,5,Commercial,10,95,High Risk,Ahmedabad,Navrangpura
+23.0268,72.5935,Assault,2024-11-15,21:37,Friday,11,Transit,4,153,High Risk,Ahmedabad,Kalupur Railway Station
+23.0444,72.5704,Theft,2024-02-04,20:27,Sunday,2,Commercial,4,126,Medium Risk,Ahmedabad,Ashram Road
+23.02,72.6019,Assault,2024-01-11,01:00,Thursday,1,Transit,8,155,High Risk,Ahmedabad,Kalupur Railway Station
+23.0279,72.5245,Fraud,2024-12-26,14:19,Thursday,12,Park,1,42,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0341,72.5236,Robbery,2024-04-11,01:22,Thursday,4,Commercial,7,174,High Risk,Ahmedabad,Satellite Shivranjani
+23.0653,72.6621,Vandalism,2024-05-15,18:34,Wednesday,5,Street,6,102,Medium Risk,Ahmedabad,Naroda GIDC
+23.0744,72.65,Theft,2024-04-23,09:38,Tuesday,4,Industrial,8,97,High Risk,Ahmedabad,Naroda GIDC
+23.0361,72.4585,Assault,2024-09-30,19:07,Monday,9,Residential,4,73,Medium Risk,Ahmedabad,Bopal
+23.041,72.4715,Burglary,2024-08-21,01:32,Wednesday,8,Residential,5,78,Medium Risk,Ahmedabad,Bopal
+23.0411,72.5688,Theft,2024-05-17,13:05,Friday,5,Park,5,26,Medium Risk,Ahmedabad,Ashram Road
+23.0391,72.4671,Robbery,2025-02-20,19:17,Thursday,2,Residential,3,56,Medium Risk,Ahmedabad,Bopal
+23.031,72.5349,Burglary,2024-03-25,21:56,Monday,3,Commercial,6,105,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0387,72.4713,Vandalism,2024-02-11,08:17,Sunday,2,Residential,6,18,Medium Risk,Ahmedabad,Bopal
+23.0357,72.4674,Theft,2024-08-28,14:01,Wednesday,8,Residential,6,50,Medium Risk,Ahmedabad,Bopal
+23.0328,72.4669,Assault,2024-06-28,02:40,Friday,6,Transit,5,129,High Risk,Ahmedabad,Bopal
+23.0609,72.5357,Robbery,2024-10-24,22:36,Thursday,10,Residential,3,68,Medium Risk,Ahmedabad,Ghatlodia
+23.0086,72.558,Robbery,2024-06-10,21:00,Monday,6,Residential,3,63,Medium Risk,Ahmedabad,Paldi
+23.0497,72.519,Homicide,2024-04-06,01:03,Saturday,4,Commercial,10,177,High Risk,Ahmedabad,SG Highway
+23.0349,72.5778,Theft,2024-05-17,18:34,Friday,5,Commercial,7,95,Medium Risk,Ahmedabad,Ashram Road
+23.0232,72.5229,Burglary,2025-01-20,04:38,Monday,1,Commercial,4,184,High Risk,Ahmedabad,Satellite Shivranjani
+22.9834,72.3849,Drug Offense,2024-05-01,01:07,Wednesday,5,Industrial,8,107,High Risk,Ahmedabad,Sanand GIDC Area
+23.0429,72.5695,Robbery,2025-02-21,18:00,Friday,2,Commercial,6,104,High Risk,Ahmedabad,Ashram Road
+23.0278,72.4579,Theft,2025-02-11,21:04,Tuesday,2,Residential,6,38,Medium Risk,Ahmedabad,Bopal
+23.0111,72.591,Theft,2024-02-19,12:56,Monday,2,Transit,9,65,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0311,72.4616,Assault,2024-09-19,21:14,Thursday,9,Residential,3,68,Medium Risk,Ahmedabad,Bopal
+23.0465,72.572,Theft,2024-04-16,16:32,Tuesday,4,Commercial,7,69,Medium Risk,Ahmedabad,Ashram Road
+23.0323,72.6042,Drug Offense,2024-12-15,05:05,Sunday,12,Transit,4,103,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0102,72.5653,Drug Offense,2024-03-22,06:13,Friday,3,Residential,6,37,Medium Risk,Ahmedabad,Paldi
+23.0097,72.5615,Robbery,2024-01-25,21:54,Thursday,1,Transit,9,61,High Risk,Ahmedabad,Paldi
+22.9877,72.3796,Vandalism,2024-02-22,04:50,Thursday,2,Street,5,46,Medium Risk,Ahmedabad,Sanand GIDC Area
+22.9813,72.3829,Assault,2024-10-07,02:17,Monday,10,Industrial,4,62,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0369,72.5252,Theft,2024-01-12,17:22,Friday,1,Transit,5,178,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0282,72.5331,Theft,2024-08-24,14:59,Saturday,8,Park,5,65,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.1164,72.5868,Burglary,2024-01-21,02:51,Sunday,1,Residential,5,67,Medium Risk,Ahmedabad,Chandkheda
+23.0622,72.5789,Vandalism,2024-05-17,03:33,Friday,5,Park,4,48,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0158,72.5646,Theft,2024-12-30,09:50,Monday,12,Residential,1,18,Low Risk,Ahmedabad,Paldi
+23.0314,72.4582,Drug Offense,2025-01-18,04:09,Saturday,1,Industrial,3,112,Medium Risk,Ahmedabad,Bopal
+23.0088,72.5583,Burglary,2024-12-29,00:31,Sunday,12,Residential,3,38,Low Risk,Ahmedabad,Paldi
+23.0729,72.653,Theft,2024-09-17,13:34,Tuesday,9,Industrial,3,69,Medium Risk,Ahmedabad,Naroda GIDC
+23.1125,72.5747,Theft,2024-10-22,10:43,Tuesday,10,Residential,1,78,Low Risk,Ahmedabad,Chandkheda
+23.0361,72.5271,Theft,2024-04-11,13:39,Thursday,4,Commercial,8,167,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0672,72.5809,Assault,2024-08-18,20:44,Sunday,8,Park,2,36,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0203,72.5959,Theft,2025-02-06,21:11,Thursday,2,Transit,7,175,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0128,72.5642,Burglary,2024-04-17,21:32,Wednesday,4,Commercial,4,176,High Risk,Ahmedabad,Paldi
+23.0309,72.4718,Theft,2025-02-06,20:05,Thursday,2,Residential,3,65,Medium Risk,Ahmedabad,Bopal
+23.0375,72.5218,Robbery,2024-05-23,18:42,Thursday,5,Commercial,9,103,High Risk,Ahmedabad,Satellite Shivranjani
+22.9866,72.3828,Burglary,2024-08-21,03:23,Wednesday,8,Industrial,3,65,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0433,72.5692,Assault,2024-05-20,20:04,Monday,5,Commercial,10,187,High Risk,Ahmedabad,Ashram Road
+22.9932,72.6023,Theft,2024-03-05,11:22,Tuesday,3,Park,5,32,Medium Risk,Ahmedabad,Maninagar
+22.9929,72.372,Burglary,2024-06-18,03:05,Tuesday,6,Industrial,6,61,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0457,72.5732,Theft,2024-10-08,09:03,Tuesday,10,Transit,4,62,Medium Risk,Ahmedabad,Ashram Road
+23.0638,72.6503,Robbery,2025-01-28,18:19,Tuesday,1,Industrial,4,70,Medium Risk,Ahmedabad,Naroda GIDC
+23.0092,72.5913,Robbery,2024-08-30,03:58,Friday,8,Transit,7,177,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.013,72.5568,Vandalism,2024-05-17,16:01,Friday,5,Residential,3,57,Low Risk,Ahmedabad,Paldi
+23.0345,72.4576,Vandalism,2024-11-08,22:43,Friday,11,Residential,4,62,Medium Risk,Ahmedabad,Bopal
+23.0307,72.4677,Burglary,2024-05-07,18:34,Tuesday,5,Industrial,3,47,Low Risk,Ahmedabad,Bopal
+23.0195,72.5933,Robbery,2024-11-12,21:39,Tuesday,11,Transit,4,76,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0444,72.5731,Vandalism,2024-09-13,00:55,Friday,9,Park,4,88,Medium Risk,Ahmedabad,Ashram Road
+23.0393,72.5539,Assault,2024-09-21,19:06,Saturday,9,Commercial,4,67,Medium Risk,Ahmedabad,Navrangpura
+23.0457,72.573,Burglary,2024-09-21,21:28,Saturday,9,Commercial,8,78,Medium Risk,Ahmedabad,Ashram Road
+23.1174,72.5862,Fraud,2024-11-07,09:46,Thursday,11,Residential,6,53,Medium Risk,Ahmedabad,Chandkheda
+23.1099,72.5811,Vandalism,2025-02-10,19:55,Monday,2,Park,4,33,Low Risk,Ahmedabad,Chandkheda
+23.0701,72.6597,Theft,2024-05-07,09:06,Tuesday,5,Industrial,3,59,Low Risk,Ahmedabad,Naroda GIDC
+23.0053,72.6038,Theft,2024-07-04,14:44,Thursday,7,Residential,3,38,Low Risk,Ahmedabad,Maninagar
+23.0626,72.5791,Theft,2025-02-24,13:52,Monday,2,Park,3,68,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0369,72.5689,Vandalism,2024-07-06,10:15,Saturday,7,Commercial,4,159,Medium Risk,Ahmedabad,Ashram Road
+23.021,72.6056,Assault,2025-02-08,18:52,Saturday,2,Transit,7,61,High Risk,Ahmedabad,Kalupur Railway Station
+23.0364,72.548,Theft,2024-01-16,10:10,Tuesday,1,Commercial,7,190,High Risk,Ahmedabad,Navrangpura
+23.0394,72.549,Assault,2024-10-16,02:47,Wednesday,10,Commercial,10,67,High Risk,Ahmedabad,Navrangpura
+23.0585,72.5735,Theft,2024-12-16,15:06,Monday,12,Park,3,38,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0632,72.6539,Theft,2024-09-11,16:13,Wednesday,9,Industrial,8,96,High Risk,Ahmedabad,Naroda GIDC
+23.0718,72.5286,Theft,2024-10-17,21:37,Thursday,10,Residential,6,62,Medium Risk,Ahmedabad,Ghatlodia
+23.0658,72.6585,Theft,2024-03-22,10:19,Friday,3,Commercial,6,129,Medium Risk,Ahmedabad,Naroda GIDC
+23.071,72.6563,Assault,2024-06-03,02:42,Monday,6,Industrial,4,115,High Risk,Ahmedabad,Naroda GIDC
+23.0639,72.6602,Theft,2024-05-18,14:05,Saturday,5,Industrial,4,131,Medium Risk,Ahmedabad,Naroda GIDC
+22.9937,72.3736,Assault,2024-06-21,04:35,Friday,6,Industrial,8,77,High Risk,Ahmedabad,Sanand GIDC Area
+23.0156,72.5921,Vandalism,2024-11-30,12:14,Saturday,11,Industrial,5,111,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+22.9845,72.383,Theft,2024-07-02,11:26,Tuesday,7,Industrial,7,96,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0286,72.4693,Theft,2024-11-24,15:59,Sunday,11,Residential,3,20,Low Risk,Ahmedabad,Bopal
+23.0204,72.5973,Burglary,2024-12-27,20:18,Friday,12,Transit,8,126,High Risk,Ahmedabad,Kalupur Railway Station
+23.1162,72.5847,Fraud,2024-05-04,18:06,Saturday,5,Residential,4,72,Medium Risk,Ahmedabad,Chandkheda
+23.0145,72.5672,Robbery,2024-04-10,03:31,Wednesday,4,Residential,2,43,Medium Risk,Ahmedabad,Paldi
+22.9935,72.384,Assault,2024-12-24,20:38,Tuesday,12,Residential,1,24,Low Risk,Ahmedabad,Sanand GIDC Area
+23.0404,72.5274,Fraud,2024-02-13,20:45,Tuesday,2,Park,6,47,Medium Risk,Ahmedabad,Vastrapur Lake Area
+22.9893,72.3762,Vandalism,2024-01-05,21:36,Friday,1,Industrial,5,139,Medium Risk,Ahmedabad,Sanand GIDC Area
+22.9978,72.6058,Robbery,2024-03-16,00:12,Saturday,3,Residential,1,34,Medium Risk,Ahmedabad,Maninagar
+23.0366,72.5462,Theft,2024-12-27,15:03,Friday,12,Commercial,9,159,High Risk,Ahmedabad,Navrangpura
+23.0355,72.5335,Theft,2024-08-09,19:46,Friday,8,Commercial,9,132,High Risk,Ahmedabad,Satellite Shivranjani
+23.0115,72.5642,Theft,2024-05-04,15:49,Saturday,5,Residential,6,59,Medium Risk,Ahmedabad,Paldi
+23.0549,72.5753,Robbery,2024-07-09,21:15,Tuesday,7,Commercial,9,67,High Risk,Ahmedabad,Sabarmati Ashram Area
+23.0315,72.5319,Theft,2025-02-21,13:18,Friday,2,Commercial,10,145,High Risk,Ahmedabad,Satellite Shivranjani
+23.048,72.5083,Fraud,2024-11-03,15:55,Sunday,11,Commercial,4,152,Medium Risk,Ahmedabad,SG Highway
+22.9863,72.3764,Theft,2024-07-11,19:18,Thursday,7,Transit,9,63,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0282,72.4649,Burglary,2024-01-21,20:16,Sunday,1,Residential,5,20,Medium Risk,Ahmedabad,Bopal
+23.0232,72.593,Robbery,2024-02-24,22:26,Saturday,2,Transit,7,173,High Risk,Ahmedabad,Kalupur Railway Station
+23.0392,72.5349,Theft,2025-02-16,15:19,Sunday,2,Commercial,10,109,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0327,72.5675,Burglary,2025-02-14,20:14,Friday,2,Commercial,5,187,High Risk,Ahmedabad,Ashram Road
+23.0221,72.6026,Theft,2024-06-18,13:20,Tuesday,6,Transit,6,75,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0045,72.6092,Assault,2024-03-21,20:01,Thursday,3,Residential,5,85,High Risk,Ahmedabad,Maninagar
+23.1072,72.5782,Vandalism,2024-06-08,04:00,Saturday,6,Residential,5,68,Medium Risk,Ahmedabad,Chandkheda
+23.0286,72.5333,Assault,2024-12-28,03:38,Saturday,12,Park,2,65,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0378,72.5356,Robbery,2024-12-08,04:00,Sunday,12,Park,5,36,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0283,72.4691,Theft,2024-08-29,21:48,Thursday,8,Street,4,80,Medium Risk,Ahmedabad,Bopal
+23.0714,72.6545,Burglary,2024-08-13,03:48,Tuesday,8,Industrial,3,51,Low Risk,Ahmedabad,Naroda GIDC
+23.1103,72.5759,Theft,2024-01-28,11:55,Sunday,1,Residential,1,73,Low Risk,Ahmedabad,Chandkheda
+23.0289,72.458,Fraud,2024-02-25,16:00,Sunday,2,Residential,1,33,Low Risk,Ahmedabad,Bopal
+23.0348,72.4576,Theft,2025-01-12,09:20,Sunday,1,Residential,3,56,Low Risk,Ahmedabad,Bopal
+23.0256,72.6029,Vandalism,2024-10-12,21:03,Saturday,10,Transit,7,195,High Risk,Ahmedabad,Kalupur Railway Station
+23.0319,72.5223,Robbery,2025-01-19,00:34,Sunday,1,Commercial,7,90,High Risk,Ahmedabad,Satellite Shivranjani
+23.0447,72.5507,Assault,2024-01-20,18:19,Saturday,1,Commercial,8,100,High Risk,Ahmedabad,Navrangpura
+22.9797,72.3859,Theft,2025-01-24,19:51,Friday,1,Industrial,5,98,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0267,72.5975,Theft,2024-12-04,20:42,Wednesday,12,Residential,1,44,Low Risk,Ahmedabad,Kalupur Railway Station
+23.0622,72.5343,Robbery,2024-10-19,01:48,Saturday,10,Residential,5,81,High Risk,Ahmedabad,Ghatlodia
+23.0198,72.6028,Theft,2024-09-06,15:39,Friday,9,Transit,8,115,High Risk,Ahmedabad,Kalupur Railway Station
+23.0401,72.458,Assault,2024-01-19,04:56,Friday,1,Park,4,24,Medium Risk,Ahmedabad,Bopal
+23.0439,72.5702,Theft,2025-02-15,16:11,Saturday,2,Industrial,6,58,Medium Risk,Ahmedabad,Ashram Road
+23.0312,72.5215,Assault,2024-04-28,02:17,Sunday,4,Commercial,6,162,High Risk,Ahmedabad,Satellite Shivranjani
+23.0567,72.5151,Vandalism,2024-12-08,11:14,Sunday,12,Commercial,9,162,High Risk,Ahmedabad,SG Highway
+23.1133,72.5813,Theft,2024-07-31,09:16,Wednesday,7,Transit,7,186,High Risk,Ahmedabad,Chandkheda
+23.0363,72.5337,Assault,2024-05-05,22:52,Sunday,5,Commercial,4,176,High Risk,Ahmedabad,Satellite Shivranjani
+23.0626,72.5296,Theft,2025-02-11,14:31,Tuesday,2,Residential,2,66,Low Risk,Ahmedabad,Ghatlodia
+23.0158,72.5695,Theft,2024-02-03,09:45,Saturday,2,Residential,3,71,Medium Risk,Ahmedabad,Paldi
+23.0644,72.6523,Robbery,2024-03-24,21:26,Sunday,3,Industrial,4,127,High Risk,Ahmedabad,Naroda GIDC
+23.0374,72.4719,Theft,2025-02-23,18:22,Sunday,2,Transit,9,60,Medium Risk,Ahmedabad,Bopal
+23.0294,72.599,Vandalism,2024-08-11,23:06,Sunday,8,Commercial,9,188,High Risk,Ahmedabad,Kalupur Railway Station
+22.9917,72.3836,Fraud,2024-06-27,11:39,Thursday,6,Industrial,4,101,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0564,72.5165,Theft,2024-11-15,14:09,Friday,11,Commercial,4,124,Medium Risk,Ahmedabad,SG Highway
+23.0281,72.5251,Drug Offense,2025-01-22,06:27,Wednesday,1,Park,2,82,Medium Risk,Ahmedabad,Vastrapur Lake Area
+22.9878,72.3747,Theft,2024-04-25,13:00,Thursday,4,Residential,6,34,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0423,72.5356,Burglary,2024-04-04,03:35,Thursday,4,Park,6,24,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0372,72.4704,Drug Offense,2024-11-13,23:57,Wednesday,11,Residential,6,56,Medium Risk,Ahmedabad,Bopal
+23.0195,72.5661,Drug Offense,2024-11-02,11:52,Saturday,11,Residential,3,48,Low Risk,Ahmedabad,Paldi
+23.0346,72.5541,Theft,2024-02-14,19:15,Wednesday,2,Commercial,7,129,High Risk,Ahmedabad,Navrangpura
+23.0183,72.5832,Robbery,2024-08-04,22:56,Sunday,8,Transit,6,152,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0248,72.5971,Assault,2024-10-02,21:46,Wednesday,10,Transit,9,144,High Risk,Ahmedabad,Kalupur Railway Station
+23.0396,72.5642,Vandalism,2024-02-24,23:20,Saturday,2,Commercial,8,62,Medium Risk,Ahmedabad,Ashram Road
+23.071,72.5331,Burglary,2024-04-11,04:58,Thursday,4,Residential,1,67,Low Risk,Ahmedabad,Ghatlodia
+23.0675,72.5372,Assault,2024-04-30,01:15,Tuesday,4,Residential,5,63,Medium Risk,Ahmedabad,Ghatlodia
+23.0766,72.6625,Theft,2024-09-15,17:05,Sunday,9,Residential,4,87,Medium Risk,Ahmedabad,Naroda GIDC
+23.0413,72.5283,Burglary,2024-03-08,21:07,Friday,3,Park,3,80,Medium Risk,Ahmedabad,Vastrapur Lake Area
+22.9961,72.603,Vandalism,2024-03-14,08:12,Thursday,3,Residential,1,70,Low Risk,Ahmedabad,Maninagar
+22.991,72.6106,Theft,2025-02-12,20:44,Wednesday,2,Residential,4,27,Low Risk,Ahmedabad,Maninagar
+23.0128,72.5643,Robbery,2024-04-24,00:17,Wednesday,4,Transit,5,67,Medium Risk,Ahmedabad,Paldi
+23.0439,72.5545,Theft,2024-08-14,16:41,Wednesday,8,Commercial,9,175,High Risk,Ahmedabad,Navrangpura
+23.0278,72.5342,Theft,2024-11-09,12:06,Saturday,11,Park,1,55,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0152,72.5588,Theft,2024-04-25,21:25,Thursday,4,Residential,5,37,Medium Risk,Ahmedabad,Paldi
+23.0389,72.5238,Fraud,2024-03-15,10:16,Friday,3,Park,6,52,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.1079,72.575,Burglary,2025-01-04,02:55,Saturday,1,Residential,4,72,Medium Risk,Ahmedabad,Chandkheda
+23.0686,72.5315,Theft,2024-09-26,18:32,Thursday,9,Commercial,10,192,High Risk,Ahmedabad,Ghatlodia
+23.0193,72.5899,Theft,2024-08-20,18:21,Tuesday,8,Transit,7,74,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0348,72.5207,Vandalism,2024-09-27,19:45,Friday,9,Commercial,10,120,High Risk,Ahmedabad,Satellite Shivranjani
+23.0632,72.5331,Burglary,2025-01-04,22:19,Saturday,1,Residential,5,52,Medium Risk,Ahmedabad,Ghatlodia
+22.9817,72.3771,Fraud,2024-09-07,19:11,Saturday,9,Industrial,8,115,High Risk,Ahmedabad,Sanand GIDC Area
+23.005,72.6064,Theft,2024-05-08,16:11,Wednesday,5,Residential,6,82,Medium Risk,Ahmedabad,Maninagar
+23.0022,72.6017,Assault,2024-10-21,22:38,Monday,10,Residential,6,77,High Risk,Ahmedabad,Maninagar
+23.0403,72.5302,Theft,2024-10-13,12:27,Sunday,10,Residential,5,87,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0392,72.472,Theft,2024-06-03,16:46,Monday,6,Residential,1,86,Low Risk,Ahmedabad,Bopal
+23.0318,72.5925,Vandalism,2024-12-12,09:28,Thursday,12,Transit,6,171,High Risk,Ahmedabad,Kalupur Railway Station
+23.0711,72.653,Theft,2024-02-22,21:03,Thursday,2,Residential,3,45,Low Risk,Ahmedabad,Naroda GIDC
+22.9964,72.6053,Theft,2024-05-26,13:06,Sunday,5,Residential,5,25,Medium Risk,Ahmedabad,Maninagar
+23.0515,72.5114,Robbery,2024-01-09,23:30,Tuesday,1,Commercial,4,194,High Risk,Ahmedabad,SG Highway
+23.0424,72.5691,Assault,2024-06-22,20:49,Saturday,6,Commercial,9,76,High Risk,Ahmedabad,Ashram Road
+23.0698,72.5284,Assault,2024-03-22,03:15,Friday,3,Residential,4,55,Medium Risk,Ahmedabad,Ghatlodia
+23.0588,72.5188,Theft,2024-07-18,19:57,Thursday,7,Commercial,4,122,Medium Risk,Ahmedabad,SG Highway
+23.0169,72.5635,Robbery,2025-02-17,22:23,Monday,2,Residential,6,73,High Risk,Ahmedabad,Paldi
+22.9986,72.6061,Vandalism,2024-03-01,01:50,Friday,3,Street,3,68,Medium Risk,Ahmedabad,Maninagar
+23.024,72.5978,Burglary,2024-05-25,19:41,Saturday,5,Transit,9,171,High Risk,Ahmedabad,Kalupur Railway Station
+23.0019,72.6013,Burglary,2024-02-08,23:04,Thursday,2,Residential,4,90,Medium Risk,Ahmedabad,Maninagar
+23.0559,72.5807,Assault,2024-04-14,20:03,Sunday,4,Park,5,55,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+22.9934,72.3745,Theft,2024-02-23,09:41,Friday,2,Industrial,4,133,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0164,72.5944,Assault,2025-01-14,23:48,Tuesday,1,Transit,8,149,High Risk,Ahmedabad,Gita Mandir Bus Stand
+22.9926,72.6098,Theft,2024-02-13,10:10,Tuesday,2,Residential,5,40,Medium Risk,Ahmedabad,Maninagar
+23.0394,72.5554,Assault,2024-02-27,21:48,Tuesday,2,Commercial,6,105,High Risk,Ahmedabad,Navrangpura
+23.1184,72.5841,Vandalism,2024-05-25,20:47,Saturday,5,Street,7,73,Medium Risk,Ahmedabad,Chandkheda
+23.0116,72.5882,Fraud,2024-02-22,16:57,Thursday,2,Transit,9,67,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0408,72.4612,Burglary,2024-01-15,18:20,Monday,1,Street,6,83,Medium Risk,Ahmedabad,Bopal
+23.053,72.5149,Fraud,2024-09-04,13:04,Wednesday,9,Commercial,8,88,Medium Risk,Ahmedabad,SG Highway
+23.0073,72.5875,Theft,2024-06-21,18:21,Friday,6,Transit,7,170,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0352,72.576,Assault,2024-09-13,22:22,Friday,9,Residential,1,29,Medium Risk,Ahmedabad,Ashram Road
+23.0319,72.5223,Drug Offense,2024-10-30,18:08,Wednesday,10,Industrial,4,61,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0357,72.5303,Fraud,2024-10-22,13:04,Tuesday,10,Commercial,7,92,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0652,72.54,Burglary,2024-08-15,18:07,Thursday,8,Residential,3,59,Low Risk,Ahmedabad,Ghatlodia
+23.0548,72.5164,Theft,2025-02-01,11:01,Saturday,2,Commercial,9,95,High Risk,Ahmedabad,SG Highway
+23.0357,72.5239,Vandalism,2024-03-16,23:39,Saturday,3,Park,5,27,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0724,72.5416,Theft,2024-08-30,17:58,Friday,8,Residential,6,18,Medium Risk,Ahmedabad,Ghatlodia
+23.0049,72.6046,Assault,2024-09-05,23:00,Thursday,9,Industrial,8,44,High Risk,Ahmedabad,Maninagar
+22.9836,72.3808,Burglary,2024-10-19,20:30,Saturday,10,Industrial,5,120,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0136,72.5558,Robbery,2024-07-30,23:10,Tuesday,7,Residential,1,81,Medium Risk,Ahmedabad,Paldi
+23.0333,72.5349,Theft,2024-12-28,15:38,Saturday,12,Street,8,131,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0665,72.583,Theft,2024-02-10,09:09,Saturday,2,Industrial,4,53,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0574,72.5849,Assault,2024-05-31,23:04,Friday,5,Park,4,33,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0452,72.5686,Burglary,2024-04-27,04:29,Saturday,4,Park,2,25,Low Risk,Ahmedabad,Ashram Road
+23.0361,72.5643,Burglary,2024-01-30,00:25,Tuesday,1,Street,6,134,High Risk,Ahmedabad,Ashram Road
+23.043,72.5589,Theft,2024-08-10,18:24,Saturday,8,Commercial,9,154,High Risk,Ahmedabad,Navrangpura
+23.0084,72.5682,Robbery,2024-06-12,01:49,Wednesday,6,Residential,6,48,Medium Risk,Ahmedabad,Paldi
+23.0236,72.6035,Burglary,2024-06-14,02:47,Friday,6,Commercial,10,145,High Risk,Ahmedabad,Kalupur Railway Station
+23.0073,72.5567,Theft,2025-01-26,10:43,Sunday,1,Residential,4,45,Medium Risk,Ahmedabad,Paldi
+23.0279,72.5264,Burglary,2024-06-30,23:06,Sunday,6,Park,1,30,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0253,72.5299,Theft,2024-11-02,18:19,Saturday,11,Commercial,4,93,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0347,72.5568,Fraud,2024-08-31,19:20,Saturday,8,Industrial,8,114,High Risk,Ahmedabad,Navrangpura
+23.0369,72.5204,Assault,2024-08-27,19:36,Tuesday,8,Commercial,7,185,High Risk,Ahmedabad,Satellite Shivranjani
+23.0762,72.6511,Assault,2024-01-23,19:51,Tuesday,1,Industrial,5,126,High Risk,Ahmedabad,Naroda GIDC
+23.0704,72.5299,Assault,2024-07-21,21:50,Sunday,7,Residential,4,29,Medium Risk,Ahmedabad,Ghatlodia
+23.0234,72.5207,Assault,2024-01-18,01:18,Thursday,1,Commercial,9,199,High Risk,Ahmedabad,Satellite Shivranjani
+22.9992,72.6049,Theft,2024-10-20,10:33,Sunday,10,Residential,4,40,Medium Risk,Ahmedabad,Maninagar
+23.1159,72.5827,Assault,2024-01-19,02:35,Friday,1,Residential,6,76,High Risk,Ahmedabad,Chandkheda
+23.0681,72.5407,Vandalism,2024-07-27,12:16,Saturday,7,Residential,4,86,Medium Risk,Ahmedabad,Ghatlodia
+23.1173,72.5876,Assault,2024-04-17,19:17,Wednesday,4,Residential,6,48,Medium Risk,Ahmedabad,Chandkheda
+23.0254,72.5971,Theft,2024-05-03,20:54,Friday,5,Transit,10,125,High Risk,Ahmedabad,Kalupur Railway Station
+23.0564,72.5782,Theft,2025-02-02,18:26,Sunday,2,Park,3,50,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.072,72.6561,Vandalism,2024-08-28,08:22,Wednesday,8,Industrial,6,77,Medium Risk,Ahmedabad,Naroda GIDC
+23.0185,72.5841,Assault,2025-02-02,00:35,Sunday,2,Street,7,96,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0653,72.5366,Drug Offense,2024-05-11,19:58,Saturday,5,Residential,6,85,Medium Risk,Ahmedabad,Ghatlodia
+22.9987,72.6054,Theft,2025-01-20,09:45,Monday,1,Park,4,74,Medium Risk,Ahmedabad,Maninagar
+23.0347,72.5565,Theft,2024-09-26,12:58,Thursday,9,Commercial,7,131,High Risk,Ahmedabad,Navrangpura
+23.0324,72.5334,Theft,2024-02-16,12:39,Friday,2,Park,2,22,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0639,72.5405,Theft,2024-12-02,20:14,Monday,12,Park,4,17,Low Risk,Ahmedabad,Ghatlodia
+22.9941,72.3847,Robbery,2025-02-21,19:49,Friday,2,Industrial,4,117,High Risk,Ahmedabad,Sanand GIDC Area
+23.0323,72.6002,Drug Offense,2024-02-17,12:52,Saturday,2,Transit,8,83,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0513,72.5107,Fraud,2024-03-31,09:54,Sunday,3,Commercial,10,141,High Risk,Ahmedabad,SG Highway
+23.0416,72.5306,Robbery,2024-05-26,19:18,Sunday,5,Park,2,17,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0348,72.5247,Burglary,2024-09-20,00:04,Friday,9,Park,4,87,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0255,72.5274,Homicide,2024-01-14,19:44,Sunday,1,Commercial,6,200,High Risk,Ahmedabad,Satellite Shivranjani
+23.0309,72.554,Vandalism,2024-03-23,18:34,Saturday,3,Commercial,10,157,High Risk,Ahmedabad,Navrangpura
+23.0525,72.5176,Drug Offense,2024-02-15,20:55,Thursday,2,Commercial,6,107,Medium Risk,Ahmedabad,SG Highway
+23.0754,72.659,Vandalism,2024-08-17,05:08,Saturday,8,Industrial,5,104,Medium Risk,Ahmedabad,Naroda GIDC
+23.0337,72.5293,Robbery,2024-11-05,21:08,Tuesday,11,Commercial,10,84,High Risk,Ahmedabad,Satellite Shivranjani
+23.0594,72.5205,Robbery,2024-12-14,23:06,Saturday,12,Commercial,9,94,High Risk,Ahmedabad,SG Highway
+23.0748,72.6605,Robbery,2024-07-24,21:12,Wednesday,7,Street,4,98,High Risk,Ahmedabad,Naroda GIDC
+23.0662,72.6525,Burglary,2025-02-13,00:38,Thursday,2,Industrial,7,94,Medium Risk,Ahmedabad,Naroda GIDC
+23.035,72.5684,Burglary,2024-08-02,04:50,Friday,8,Commercial,6,99,Medium Risk,Ahmedabad,Ashram Road
+23.0505,72.5129,Theft,2024-10-16,09:52,Wednesday,10,Commercial,4,105,Medium Risk,Ahmedabad,SG Highway
+23.0741,72.6603,Assault,2024-05-23,04:08,Thursday,5,Industrial,8,61,High Risk,Ahmedabad,Naroda GIDC
+22.9938,72.3722,Robbery,2024-12-06,01:12,Friday,12,Industrial,8,46,High Risk,Ahmedabad,Sanand GIDC Area
+23.034,72.4603,Assault,2024-07-11,20:20,Thursday,7,Residential,6,73,High Risk,Ahmedabad,Bopal
+22.9995,72.5986,Theft,2025-01-13,13:50,Monday,1,Residential,3,78,Medium Risk,Ahmedabad,Maninagar
+23.0164,72.5885,Robbery,2024-07-30,21:26,Tuesday,7,Transit,7,62,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0588,72.5082,Theft,2024-11-27,19:32,Wednesday,11,Commercial,6,77,Medium Risk,Ahmedabad,SG Highway
+23.0489,72.5141,Homicide,2024-07-20,06:58,Saturday,7,Commercial,5,161,High Risk,Ahmedabad,SG Highway
+23.0751,72.5361,Robbery,2024-03-20,19:15,Wednesday,3,Residential,6,56,High Risk,Ahmedabad,Ghatlodia
+22.9805,72.3826,Theft,2024-02-17,15:32,Saturday,2,Industrial,5,48,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0127,72.5967,Assault,2024-08-19,00:21,Monday,8,Park,4,44,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0309,72.595,Vandalism,2024-12-29,16:11,Sunday,12,Transit,6,95,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0334,72.5202,Theft,2024-04-08,20:30,Monday,4,Commercial,4,156,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0342,72.5368,Robbery,2025-01-31,19:15,Friday,1,Park,5,30,Medium Risk,Ahmedabad,Vastrapur Lake Area
+22.9864,72.379,Fraud,2024-05-03,12:07,Friday,5,Street,7,60,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0445,72.5741,Burglary,2024-08-31,01:33,Saturday,8,Commercial,8,180,High Risk,Ahmedabad,Ashram Road
+23.0113,72.5633,Theft,2024-10-20,18:11,Sunday,10,Residential,4,53,Medium Risk,Ahmedabad,Paldi
+23.0334,72.5211,Assault,2024-11-01,00:03,Friday,11,Commercial,5,151,High Risk,Ahmedabad,Satellite Shivranjani
+23.0283,72.5338,Robbery,2024-09-12,23:32,Thursday,9,Park,4,42,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0318,72.5229,Fraud,2024-11-26,12:22,Tuesday,11,Transit,8,68,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0324,72.6062,Assault,2024-08-18,02:24,Sunday,8,Commercial,7,113,High Risk,Ahmedabad,Kalupur Railway Station
+23.1092,72.5804,Theft,2024-06-23,21:50,Sunday,6,Street,8,62,Medium Risk,Ahmedabad,Chandkheda
+23.0332,72.5751,Assault,2024-07-05,04:15,Friday,7,Commercial,8,69,High Risk,Ahmedabad,Ashram Road
+23.0392,72.5647,Theft,2025-01-21,11:41,Tuesday,1,Commercial,10,162,High Risk,Ahmedabad,Ashram Road
+22.9952,72.5981,Theft,2024-09-23,20:52,Monday,9,Residential,3,76,Medium Risk,Ahmedabad,Maninagar
+22.9994,72.5986,Fraud,2025-01-17,20:54,Friday,1,Transit,10,129,High Risk,Ahmedabad,Maninagar
+23.1186,72.5817,Fraud,2024-12-09,18:01,Monday,12,Residential,5,48,Medium Risk,Ahmedabad,Chandkheda
+23.0015,72.6095,Assault,2024-04-21,21:56,Sunday,4,Residential,2,40,Medium Risk,Ahmedabad,Maninagar
+23.0342,72.534,Burglary,2024-12-07,00:12,Saturday,12,Park,1,16,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0262,72.5974,Assault,2024-10-13,21:05,Sunday,10,Transit,9,156,High Risk,Ahmedabad,Kalupur Railway Station
+23.0375,72.5474,Robbery,2024-07-29,01:28,Monday,7,Commercial,5,166,High Risk,Ahmedabad,Navrangpura
+23.11,72.5754,Theft,2025-02-15,11:53,Saturday,2,Residential,1,80,Low Risk,Ahmedabad,Chandkheda
+23.0561,72.5842,Vandalism,2024-04-17,07:13,Wednesday,4,Park,5,19,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0619,72.5822,Theft,2025-01-28,12:09,Tuesday,1,Park,4,27,Low Risk,Ahmedabad,Sabarmati Ashram Area
+22.9879,72.379,Theft,2025-01-06,12:39,Monday,1,Industrial,5,93,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0366,72.5244,Burglary,2024-09-10,03:35,Tuesday,9,Park,1,39,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0375,72.5489,Robbery,2024-12-12,23:59,Thursday,12,Commercial,4,185,High Risk,Ahmedabad,Navrangpura
+23.0589,72.5874,Theft,2024-11-16,15:41,Saturday,11,Residential,5,44,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0364,72.5537,Assault,2025-01-15,18:18,Wednesday,1,Commercial,5,64,Medium Risk,Ahmedabad,Navrangpura
+22.9884,72.3796,Robbery,2024-12-19,22:04,Thursday,12,Park,6,48,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0289,72.6038,Theft,2024-04-16,19:02,Tuesday,4,Street,7,78,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0662,72.5313,Burglary,2024-05-19,03:59,Sunday,5,Commercial,8,71,Medium Risk,Ahmedabad,Ghatlodia
+23.0269,72.5927,Theft,2024-06-07,17:54,Friday,6,Transit,5,103,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0491,72.5174,Burglary,2025-01-09,22:46,Thursday,1,Commercial,6,143,High Risk,Ahmedabad,SG Highway
+23.0361,72.5345,Robbery,2024-09-12,18:50,Thursday,9,Commercial,5,148,High Risk,Ahmedabad,Satellite Shivranjani
+23.0484,72.5189,Theft,2024-04-06,09:50,Saturday,4,Commercial,5,176,High Risk,Ahmedabad,SG Highway
+23.0345,72.5456,Assault,2024-12-09,20:31,Monday,12,Industrial,8,80,High Risk,Ahmedabad,Navrangpura
+23.0378,72.4663,Vandalism,2024-03-19,04:22,Tuesday,3,Residential,2,77,Low Risk,Ahmedabad,Bopal
+23.0142,72.5611,Theft,2024-08-16,09:20,Friday,8,Residential,6,58,Medium Risk,Ahmedabad,Paldi
+23.0216,72.5972,Burglary,2024-06-28,22:54,Friday,6,Transit,6,101,Medium Risk,Ahmedabad,Kalupur Railway Station
+22.9904,72.3807,Burglary,2024-09-04,00:21,Wednesday,9,Industrial,6,44,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0656,72.5398,Vandalism,2024-12-02,15:56,Monday,12,Residential,5,53,Medium Risk,Ahmedabad,Ghatlodia
+23.0007,72.5982,Robbery,2024-05-18,21:23,Saturday,5,Residential,1,63,Medium Risk,Ahmedabad,Maninagar
+23.0203,72.5921,Assault,2024-10-31,02:21,Thursday,10,Transit,7,120,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0068,72.5892,Theft,2024-05-15,17:23,Wednesday,5,Transit,9,173,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.111,72.5798,Theft,2024-10-17,19:59,Thursday,10,Residential,2,66,Low Risk,Ahmedabad,Chandkheda
+23.0262,72.5265,Robbery,2024-03-28,21:15,Thursday,3,Industrial,7,78,High Risk,Ahmedabad,Satellite Shivranjani
+23.1047,72.584,Theft,2024-08-07,19:33,Wednesday,8,Residential,5,25,Medium Risk,Ahmedabad,Chandkheda
+23.0321,72.5923,Assault,2024-11-24,00:26,Sunday,11,Transit,9,67,High Risk,Ahmedabad,Kalupur Railway Station
+23.0202,72.593,Theft,2024-01-26,16:43,Friday,1,Transit,8,124,High Risk,Ahmedabad,Kalupur Railway Station
+23.0437,72.5502,Vandalism,2024-10-22,10:10,Tuesday,10,Commercial,6,104,Medium Risk,Ahmedabad,Navrangpura
+23.0168,72.5913,Burglary,2024-05-13,20:30,Monday,5,Park,1,26,Low Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0125,72.5677,Theft,2024-03-10,21:59,Sunday,3,Residential,4,49,Medium Risk,Ahmedabad,Paldi
+23.0445,72.556,Drug Offense,2024-08-27,12:39,Tuesday,8,Residential,1,34,Low Risk,Ahmedabad,Navrangpura
+23.0253,72.6034,Assault,2024-06-27,04:17,Thursday,6,Transit,4,80,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0584,72.5187,Burglary,2024-04-04,04:31,Thursday,4,Commercial,10,193,High Risk,Ahmedabad,SG Highway
+23.0411,72.5717,Burglary,2024-02-16,21:20,Friday,2,Commercial,9,166,High Risk,Ahmedabad,Ashram Road
+23.0412,72.5521,Assault,2025-02-12,04:12,Wednesday,2,Commercial,8,136,High Risk,Ahmedabad,Navrangpura
+23.0091,72.5835,Theft,2024-04-05,18:55,Friday,4,Transit,5,156,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0307,72.5559,Assault,2024-03-24,22:06,Sunday,3,Commercial,4,84,Medium Risk,Ahmedabad,Navrangpura
+23.0701,72.5392,Theft,2024-12-26,19:34,Thursday,12,Residential,5,64,Medium Risk,Ahmedabad,Ghatlodia
+23.0138,72.5573,Robbery,2025-02-06,20:48,Thursday,2,Residential,4,33,Medium Risk,Ahmedabad,Paldi
+23.046,72.5093,Assault,2024-08-03,22:02,Saturday,8,Transit,8,141,High Risk,Ahmedabad,SG Highway
+23.1162,72.5776,Robbery,2024-12-18,18:07,Wednesday,12,Street,4,129,High Risk,Ahmedabad,Chandkheda
+23.0372,72.5272,Theft,2024-02-06,09:03,Tuesday,2,Park,3,41,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0251,72.5945,Robbery,2024-04-23,20:39,Tuesday,4,Transit,6,109,High Risk,Ahmedabad,Kalupur Railway Station
+23.0152,72.5879,Assault,2024-10-08,19:24,Tuesday,10,Transit,6,106,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0406,72.5358,Vandalism,2025-01-05,08:07,Sunday,1,Park,1,25,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0259,72.5987,Theft,2024-03-29,15:40,Friday,3,Transit,7,148,High Risk,Ahmedabad,Kalupur Railway Station
+22.9873,72.3835,Assault,2025-01-18,01:31,Saturday,1,Industrial,3,64,Medium Risk,Ahmedabad,Sanand GIDC Area
+22.9854,72.3825,Robbery,2024-03-04,00:38,Monday,3,Street,5,115,High Risk,Ahmedabad,Sanand GIDC Area
+23.0009,72.6006,Assault,2024-02-26,21:26,Monday,2,Street,8,63,High Risk,Ahmedabad,Maninagar
+23.0626,72.5804,Theft,2024-10-15,13:49,Tuesday,10,Park,5,25,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+22.9858,72.3819,Fraud,2024-07-10,21:08,Wednesday,7,Park,1,73,Low Risk,Ahmedabad,Sanand GIDC Area
+23.1069,72.5788,Theft,2024-03-31,11:22,Sunday,3,Residential,2,16,Low Risk,Ahmedabad,Chandkheda
+23.0359,72.5316,Theft,2024-04-22,11:45,Monday,4,Park,2,86,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0344,72.5295,Theft,2024-01-10,19:30,Wednesday,1,Park,6,55,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0397,72.5587,Burglary,2025-02-09,22:16,Sunday,2,Commercial,5,125,Medium Risk,Ahmedabad,Navrangpura
+23.0637,72.6548,Burglary,2024-08-02,00:07,Friday,8,Industrial,3,128,Medium Risk,Ahmedabad,Naroda GIDC
+23.067,72.5883,Theft,2024-08-17,16:54,Saturday,8,Park,4,49,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.038,72.5324,Theft,2024-12-26,10:51,Thursday,12,Park,4,32,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.1167,72.578,Homicide,2024-07-10,05:22,Wednesday,7,Residential,4,54,Medium Risk,Ahmedabad,Chandkheda
+22.9889,72.3743,Theft,2025-02-04,13:30,Tuesday,2,Transit,6,75,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0344,72.4666,Theft,2024-11-10,16:43,Sunday,11,Street,7,100,Medium Risk,Ahmedabad,Bopal
+23.0699,72.6503,Burglary,2024-02-23,21:40,Friday,2,Industrial,5,49,Medium Risk,Ahmedabad,Naroda GIDC
+22.9895,72.3772,Vandalism,2025-02-09,18:41,Sunday,2,Park,1,65,Low Risk,Ahmedabad,Sanand GIDC Area
+23.0297,72.6055,Theft,2024-05-22,13:28,Wednesday,5,Industrial,5,120,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0576,72.5872,Assault,2024-02-24,02:01,Saturday,2,Park,1,54,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0336,72.4635,Vandalism,2024-08-01,00:24,Thursday,8,Residential,3,79,Medium Risk,Ahmedabad,Bopal
+23.0364,72.5712,Fraud,2025-02-12,16:57,Wednesday,2,Commercial,10,161,High Risk,Ahmedabad,Ashram Road
+23.0345,72.5595,Robbery,2025-02-19,03:45,Wednesday,2,Street,5,105,High Risk,Ahmedabad,Navrangpura
+23.0303,72.53,Assault,2024-09-24,01:11,Tuesday,9,Park,2,86,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0266,72.5312,Robbery,2024-11-12,20:09,Tuesday,11,Commercial,8,100,High Risk,Ahmedabad,Satellite Shivranjani
+23.1119,72.5762,Assault,2024-08-10,04:21,Saturday,8,Residential,6,58,High Risk,Ahmedabad,Chandkheda
+23.0634,72.5846,Robbery,2024-02-24,04:04,Saturday,2,Park,2,41,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0394,72.4606,Assault,2024-09-03,02:44,Tuesday,9,Residential,5,15,Medium Risk,Ahmedabad,Bopal
+23.0234,72.5212,Assault,2024-10-30,00:49,Wednesday,10,Commercial,6,195,High Risk,Ahmedabad,Satellite Shivranjani
+23.0107,72.5857,Theft,2024-02-08,19:42,Thursday,2,Transit,10,117,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0402,72.4683,Theft,2024-07-23,12:44,Tuesday,7,Residential,5,79,Medium Risk,Ahmedabad,Bopal
+23.0568,72.5165,Robbery,2024-06-19,23:05,Wednesday,6,Residential,1,22,Low Risk,Ahmedabad,SG Highway
+23.0701,72.5386,Theft,2024-12-11,13:50,Wednesday,12,Residential,1,45,Low Risk,Ahmedabad,Ghatlodia
+23.0577,72.5107,Vandalism,2024-11-28,15:47,Thursday,11,Commercial,4,94,Medium Risk,Ahmedabad,SG Highway
+23.0642,72.6558,Robbery,2024-07-17,01:42,Wednesday,7,Industrial,7,71,High Risk,Ahmedabad,Naroda GIDC
+23.0297,72.5279,Fraud,2024-08-28,11:38,Wednesday,8,Commercial,9,125,High Risk,Ahmedabad,Satellite Shivranjani
+23.1098,72.5776,Vandalism,2024-03-19,13:55,Tuesday,3,Transit,8,155,High Risk,Ahmedabad,Chandkheda
+22.9933,72.5997,Theft,2024-02-27,10:35,Tuesday,2,Residential,4,21,Low Risk,Ahmedabad,Maninagar
+23.0353,72.5677,Theft,2024-03-02,15:50,Saturday,3,Commercial,5,92,Medium Risk,Ahmedabad,Ashram Road
+23.0042,72.5972,Vandalism,2024-10-07,00:21,Monday,10,Residential,4,45,Medium Risk,Ahmedabad,Maninagar
+23.0383,72.523,Theft,2024-10-27,15:01,Sunday,10,Park,5,21,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0386,72.5709,Assault,2024-05-16,21:33,Thursday,5,Commercial,8,197,High Risk,Ahmedabad,Ashram Road
+23.0742,72.5379,Theft,2025-01-10,09:38,Friday,1,Residential,1,82,Low Risk,Ahmedabad,Ghatlodia
+23.0547,72.5127,Theft,2024-07-04,19:34,Thursday,7,Commercial,5,117,Medium Risk,Ahmedabad,SG Highway
+23.0696,72.5301,Robbery,2025-01-03,19:49,Friday,1,Residential,6,55,High Risk,Ahmedabad,Ghatlodia
+23.0504,72.5115,Robbery,2024-09-18,03:44,Wednesday,9,Commercial,6,93,High Risk,Ahmedabad,SG Highway
+22.9831,72.38,Burglary,2024-11-28,02:48,Thursday,11,Industrial,3,62,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0234,72.6032,Robbery,2025-02-15,01:18,Saturday,2,Transit,7,122,High Risk,Ahmedabad,Kalupur Railway Station
+23.0317,72.5523,Theft,2024-05-27,21:04,Monday,5,Commercial,5,179,High Risk,Ahmedabad,Navrangpura
+23.0122,72.5865,Fraud,2024-12-29,10:41,Sunday,12,Transit,7,109,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0399,72.4581,Theft,2024-01-15,14:37,Monday,1,Street,6,91,Medium Risk,Ahmedabad,Bopal
+23.0343,72.4718,Theft,2024-12-11,18:50,Wednesday,12,Residential,1,54,Low Risk,Ahmedabad,Bopal
+23.0164,72.5582,Homicide,2024-02-13,05:21,Tuesday,2,Residential,3,21,Medium Risk,Ahmedabad,Paldi
+23.0585,72.5779,Fraud,2024-03-13,13:20,Wednesday,3,Park,5,52,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0596,72.5184,Fraud,2024-01-17,12:32,Wednesday,1,Commercial,8,73,Medium Risk,Ahmedabad,SG Highway
+23.0534,72.5079,Assault,2024-10-09,02:32,Wednesday,10,Commercial,5,84,High Risk,Ahmedabad,SG Highway
+23.0702,72.6521,Drug Offense,2024-11-23,13:32,Saturday,11,Industrial,6,84,Medium Risk,Ahmedabad,Naroda GIDC
+23.1168,72.5825,Assault,2024-07-29,18:20,Monday,7,Residential,2,47,Medium Risk,Ahmedabad,Chandkheda
+23.007,72.5645,Assault,2025-01-11,23:55,Saturday,1,Residential,4,36,Medium Risk,Ahmedabad,Paldi
+23.1125,72.5841,Assault,2024-04-24,23:48,Wednesday,4,Park,6,33,Medium Risk,Ahmedabad,Chandkheda
+23.032,72.5999,Burglary,2024-01-25,19:14,Thursday,1,Transit,4,159,Medium Risk,Ahmedabad,Kalupur Railway Station
+22.9836,72.3757,Robbery,2024-11-12,02:30,Tuesday,11,Commercial,7,178,High Risk,Ahmedabad,Sanand GIDC Area
+23.0162,72.5648,Burglary,2024-12-11,00:45,Wednesday,12,Park,5,36,Medium Risk,Ahmedabad,Paldi
+23.0103,72.556,Robbery,2024-07-27,20:33,Saturday,7,Residential,1,57,Medium Risk,Ahmedabad,Paldi
+23.0626,72.5343,Theft,2024-06-11,14:49,Tuesday,6,Industrial,6,79,Medium Risk,Ahmedabad,Ghatlodia
+23.046,72.5706,Theft,2024-12-04,18:06,Wednesday,12,Commercial,9,100,High Risk,Ahmedabad,Ashram Road
+23.0648,72.5321,Theft,2024-02-21,10:05,Wednesday,2,Industrial,7,93,Medium Risk,Ahmedabad,Ghatlodia
+23.0276,72.4617,Theft,2025-02-03,09:11,Monday,2,Residential,3,32,Low Risk,Ahmedabad,Bopal
+23.119,72.5778,Assault,2025-02-15,21:20,Saturday,2,Transit,5,82,High Risk,Ahmedabad,Chandkheda
+22.9879,72.3719,Theft,2024-02-27,16:37,Tuesday,2,Industrial,6,88,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0559,72.5108,Burglary,2025-01-08,21:31,Wednesday,1,Commercial,4,130,Medium Risk,Ahmedabad,SG Highway
+23.0717,72.6561,Theft,2024-10-13,13:30,Sunday,10,Industrial,8,83,Medium Risk,Ahmedabad,Naroda GIDC
+23.0362,72.5515,Drug Offense,2024-02-23,16:49,Friday,2,Park,6,74,Medium Risk,Ahmedabad,Navrangpura
+23.1121,72.583,Robbery,2024-08-02,01:02,Friday,8,Residential,6,29,Medium Risk,Ahmedabad,Chandkheda
+23.0261,72.6027,Burglary,2024-08-02,03:24,Friday,8,Transit,8,119,High Risk,Ahmedabad,Kalupur Railway Station
+23.0638,72.6541,Theft,2024-09-05,14:45,Thursday,9,Commercial,8,109,High Risk,Ahmedabad,Naroda GIDC
+23.0081,72.5827,Theft,2024-05-24,13:37,Friday,5,Transit,7,91,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0621,72.5391,Vandalism,2025-02-09,05:59,Sunday,2,Residential,6,48,Medium Risk,Ahmedabad,Ghatlodia
+23.0723,72.6505,Assault,2024-11-27,04:50,Wednesday,11,Industrial,3,77,Medium Risk,Ahmedabad,Naroda GIDC
+23.1087,72.5766,Assault,2024-04-12,18:22,Friday,4,Residential,1,53,Medium Risk,Ahmedabad,Chandkheda
+23.026,72.5964,Robbery,2024-02-08,00:12,Thursday,2,Transit,8,144,High Risk,Ahmedabad,Kalupur Railway Station
+23.019,72.5652,Burglary,2025-01-15,04:11,Wednesday,1,Residential,2,86,Medium Risk,Ahmedabad,Paldi
+22.98,72.3799,Vandalism,2024-06-26,05:00,Wednesday,6,Residential,6,49,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.1059,72.5734,Assault,2024-11-30,03:18,Saturday,11,Residential,1,85,Medium Risk,Ahmedabad,Chandkheda
+23.1168,72.5822,Theft,2024-02-26,14:36,Monday,2,Residential,5,69,Medium Risk,Ahmedabad,Chandkheda
+23.0251,72.5244,Assault,2025-02-19,18:09,Wednesday,2,Transit,9,76,High Risk,Ahmedabad,Satellite Shivranjani
+23.0166,72.5844,Theft,2024-08-01,10:02,Thursday,8,Transit,9,185,High Risk,Ahmedabad,Gita Mandir Bus Stand
+22.9824,72.3767,Theft,2024-01-21,21:33,Sunday,1,Industrial,8,41,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0183,72.5887,Drug Offense,2024-01-16,03:50,Tuesday,1,Transit,4,131,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+22.9972,72.6066,Robbery,2024-06-07,00:10,Friday,6,Residential,3,80,Medium Risk,Ahmedabad,Maninagar
+23.1154,72.5815,Assault,2024-02-21,02:20,Wednesday,2,Residential,4,77,Medium Risk,Ahmedabad,Chandkheda
+23.0024,72.6094,Robbery,2024-04-19,01:26,Friday,4,Residential,3,83,Medium Risk,Ahmedabad,Maninagar
+23.1152,72.5841,Robbery,2024-12-18,22:06,Wednesday,12,Transit,5,65,Medium Risk,Ahmedabad,Chandkheda
+23.0509,72.5122,Theft,2024-12-14,18:07,Saturday,12,Commercial,5,115,Medium Risk,Ahmedabad,SG Highway
+23.0382,72.5583,Assault,2024-11-14,21:47,Thursday,11,Commercial,7,148,High Risk,Ahmedabad,Navrangpura
+23.0383,72.5736,Robbery,2024-02-28,20:29,Wednesday,2,Commercial,7,96,High Risk,Ahmedabad,Ashram Road
+23.0764,72.6555,Robbery,2024-03-31,00:02,Sunday,3,Industrial,4,96,High Risk,Ahmedabad,Naroda GIDC
+23.0111,72.587,Assault,2024-03-24,23:48,Sunday,3,Transit,8,97,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0316,72.5932,Fraud,2024-04-10,11:17,Wednesday,4,Transit,10,156,High Risk,Ahmedabad,Kalupur Railway Station
+23.0421,72.5312,Theft,2024-10-28,18:01,Monday,10,Park,3,46,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.107,72.5836,Assault,2024-02-24,02:08,Saturday,2,Residential,1,68,Medium Risk,Ahmedabad,Chandkheda
+23.1068,72.5873,Robbery,2024-05-29,01:57,Wednesday,5,Residential,3,84,Medium Risk,Ahmedabad,Chandkheda
+23.0355,72.5366,Burglary,2025-02-07,20:39,Friday,2,Residential,6,72,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.036,72.5214,Assault,2024-04-01,04:44,Monday,4,Commercial,6,136,High Risk,Ahmedabad,Satellite Shivranjani
+22.9826,72.3814,Robbery,2024-01-01,21:23,Monday,1,Industrial,4,53,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0304,72.4683,Theft,2024-07-04,20:26,Thursday,7,Residential,6,73,Medium Risk,Ahmedabad,Bopal
+23.1159,72.577,Theft,2024-12-31,21:52,Tuesday,12,Residential,3,44,Low Risk,Ahmedabad,Chandkheda
+23.0232,72.6034,Theft,2024-02-05,16:29,Monday,2,Transit,8,154,High Risk,Ahmedabad,Kalupur Railway Station
+23.0533,72.5786,Theft,2024-03-01,10:33,Friday,3,Park,1,23,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0351,72.5554,Assault,2024-07-29,02:55,Monday,7,Industrial,8,67,High Risk,Ahmedabad,Navrangpura
+23.0516,72.5125,Burglary,2024-03-30,18:22,Saturday,3,Transit,4,76,Medium Risk,Ahmedabad,SG Highway
+23.0363,72.5771,Robbery,2024-02-29,22:28,Thursday,2,Park,5,39,Medium Risk,Ahmedabad,Ashram Road
+23.0409,72.4589,Theft,2024-05-07,15:41,Tuesday,5,Residential,2,81,Medium Risk,Ahmedabad,Bopal
+23.1044,72.5766,Fraud,2025-02-07,21:17,Friday,2,Residential,5,21,Medium Risk,Ahmedabad,Chandkheda
+23.0069,72.5557,Burglary,2024-08-18,02:44,Sunday,8,Residential,2,26,Low Risk,Ahmedabad,Paldi
+23.0355,72.5487,Theft,2025-02-05,14:11,Wednesday,2,Commercial,5,190,High Risk,Ahmedabad,Navrangpura
+23.039,72.4694,Assault,2024-02-20,23:23,Tuesday,2,Residential,2,83,Medium Risk,Ahmedabad,Bopal
+23.019,72.5572,Theft,2024-11-22,20:53,Friday,11,Residential,5,44,Medium Risk,Ahmedabad,Paldi
+23.0742,72.65,Robbery,2024-07-10,19:38,Wednesday,7,Commercial,4,99,High Risk,Ahmedabad,Naroda GIDC
+23.0444,72.5562,Theft,2024-02-28,13:59,Wednesday,2,Commercial,9,139,High Risk,Ahmedabad,Navrangpura
+23.0299,72.5227,Assault,2024-01-16,21:13,Tuesday,1,Park,4,62,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0404,72.5273,Assault,2024-03-07,03:12,Thursday,3,Park,3,40,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.043,72.547,Assault,2024-11-30,02:02,Saturday,11,Commercial,4,142,High Risk,Ahmedabad,Navrangpura
+23.0214,72.6024,Burglary,2024-07-08,18:36,Monday,7,Transit,10,140,High Risk,Ahmedabad,Kalupur Railway Station
+23.063,72.6552,Theft,2024-10-31,11:09,Thursday,10,Street,7,100,Medium Risk,Ahmedabad,Naroda GIDC
+23.0056,72.5578,Fraud,2024-06-04,13:01,Tuesday,6,Residential,4,37,Low Risk,Ahmedabad,Paldi
+22.9865,72.3757,Burglary,2025-02-03,23:11,Monday,2,Industrial,5,113,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0275,72.534,Theft,2024-01-12,17:35,Friday,1,Commercial,7,152,High Risk,Ahmedabad,Satellite Shivranjani
+23.0416,72.4635,Vandalism,2024-01-14,17:23,Sunday,1,Residential,2,88,Medium Risk,Ahmedabad,Bopal
+23.0262,72.5315,Theft,2024-02-12,10:22,Monday,2,Commercial,6,133,High Risk,Ahmedabad,Satellite Shivranjani
+22.9827,72.3836,Fraud,2024-10-20,15:13,Sunday,10,Industrial,3,102,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0315,72.4719,Theft,2024-10-03,10:45,Thursday,10,Street,7,136,High Risk,Ahmedabad,Bopal
+23.0537,72.5165,Robbery,2024-02-03,04:42,Saturday,2,Transit,4,81,Medium Risk,Ahmedabad,SG Highway
+23.0636,72.5381,Vandalism,2024-12-15,13:38,Sunday,12,Residential,1,57,Low Risk,Ahmedabad,Ghatlodia
+23.0469,72.5068,Drug Offense,2024-05-25,01:04,Saturday,5,Commercial,7,108,Medium Risk,Ahmedabad,SG Highway
+23.0547,72.5122,Drug Offense,2024-02-19,23:54,Monday,2,Commercial,6,190,High Risk,Ahmedabad,SG Highway
+23.1164,72.5798,Assault,2024-06-20,19:57,Thursday,6,Transit,5,65,Medium Risk,Ahmedabad,Chandkheda
+23.0133,72.597,Vandalism,2024-05-22,05:08,Wednesday,5,Transit,5,186,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.049,72.5194,Burglary,2024-10-21,23:51,Monday,10,Residential,4,84,Medium Risk,Ahmedabad,SG Highway
+23.0667,72.535,Theft,2024-05-16,10:55,Thursday,5,Commercial,6,110,Medium Risk,Ahmedabad,Ghatlodia
+23.055,72.5759,Burglary,2025-01-24,18:42,Friday,1,Park,3,59,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0168,72.5924,Theft,2024-05-15,09:29,Wednesday,5,Transit,10,117,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0331,72.5648,Assault,2024-06-20,18:26,Thursday,6,Industrial,6,86,High Risk,Ahmedabad,Ashram Road
+22.9925,72.3805,Robbery,2025-01-24,02:45,Friday,1,Industrial,5,71,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0562,72.5189,Theft,2025-02-14,15:12,Friday,2,Commercial,10,137,High Risk,Ahmedabad,SG Highway
+23.001,72.6049,Theft,2024-06-10,15:38,Monday,6,Residential,6,66,Medium Risk,Ahmedabad,Maninagar
+23.0318,72.5282,Vandalism,2024-11-25,19:01,Monday,11,Park,2,39,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.1092,72.5863,Assault,2024-04-18,00:52,Thursday,4,Residential,5,25,Medium Risk,Ahmedabad,Chandkheda
+23.0414,72.4687,Assault,2024-10-29,02:40,Tuesday,10,Residential,3,83,Medium Risk,Ahmedabad,Bopal
+23.064,72.578,Theft,2024-08-07,18:06,Wednesday,8,Park,3,77,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0557,72.5119,Burglary,2024-01-30,02:07,Tuesday,1,Commercial,10,182,High Risk,Ahmedabad,SG Highway
+23.0048,72.5571,Robbery,2024-07-10,20:12,Wednesday,7,Park,4,66,Medium Risk,Ahmedabad,Paldi
+23.036,72.5527,Burglary,2024-04-20,04:47,Saturday,4,Commercial,7,163,High Risk,Ahmedabad,Navrangpura
+23.0386,72.5689,Theft,2024-09-27,12:53,Friday,9,Industrial,8,109,High Risk,Ahmedabad,Ashram Road
+23.0235,72.6057,Theft,2024-05-23,16:43,Thursday,5,Transit,6,122,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0488,72.5156,Theft,2025-01-09,09:25,Thursday,1,Commercial,7,77,Medium Risk,Ahmedabad,SG Highway
+23.0109,72.5969,Drug Offense,2024-12-04,05:18,Wednesday,12,Transit,4,166,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0347,72.5556,Theft,2024-04-11,09:56,Thursday,4,Commercial,5,122,Medium Risk,Ahmedabad,Navrangpura
+22.9935,72.6035,Assault,2024-07-14,03:28,Sunday,7,Residential,4,42,Medium Risk,Ahmedabad,Maninagar
+23.0298,72.5326,Vandalism,2024-08-11,10:54,Sunday,8,Commercial,10,70,High Risk,Ahmedabad,Satellite Shivranjani
+23.0566,72.5747,Assault,2024-06-12,22:34,Wednesday,6,Park,1,84,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0384,72.4583,Theft,2024-01-13,20:00,Saturday,1,Residential,1,42,Low Risk,Ahmedabad,Bopal
+23.064,72.6511,Theft,2024-08-30,09:11,Friday,8,Industrial,3,44,Low Risk,Ahmedabad,Naroda GIDC
+23.0518,72.5078,Theft,2024-01-26,12:46,Friday,1,Commercial,4,126,Medium Risk,Ahmedabad,SG Highway
+23.0372,72.5738,Vandalism,2024-07-12,09:51,Friday,7,Commercial,5,194,High Risk,Ahmedabad,Ashram Road
+23.0545,72.5796,Theft,2024-12-14,11:12,Saturday,12,Residential,4,19,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0704,72.5359,Theft,2024-11-07,15:37,Thursday,11,Residential,6,19,Medium Risk,Ahmedabad,Ghatlodia
+23.1153,72.5864,Theft,2024-06-20,17:56,Thursday,6,Residential,5,61,Medium Risk,Ahmedabad,Chandkheda
+23.0387,72.5463,Assault,2024-02-21,21:32,Wednesday,2,Commercial,8,103,High Risk,Ahmedabad,Navrangpura
+23.0364,72.5586,Theft,2024-03-28,19:50,Thursday,3,Transit,8,86,Medium Risk,Ahmedabad,Navrangpura
+23.0552,72.5099,Theft,2024-01-11,21:23,Thursday,1,Commercial,6,133,High Risk,Ahmedabad,SG Highway
+23.0382,72.4672,Theft,2024-07-20,10:01,Saturday,7,Residential,2,39,Low Risk,Ahmedabad,Bopal
+23.0645,72.5864,Theft,2025-02-20,15:32,Thursday,2,Park,3,72,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0286,72.5222,Burglary,2024-08-22,03:12,Thursday,8,Park,5,90,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0025,72.6024,Theft,2024-11-10,19:30,Sunday,11,Residential,6,56,Medium Risk,Ahmedabad,Maninagar
+23.0405,72.5243,Theft,2024-02-25,16:29,Sunday,2,Park,4,61,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0312,72.5308,Theft,2024-11-10,13:40,Sunday,11,Commercial,4,92,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0312,72.5489,Burglary,2024-03-30,03:11,Saturday,3,Commercial,6,187,High Risk,Ahmedabad,Navrangpura
+23.044,72.5544,Theft,2024-11-04,12:17,Monday,11,Commercial,6,76,Medium Risk,Ahmedabad,Navrangpura
+23.0364,72.5284,Assault,2025-02-03,04:04,Monday,2,Park,3,16,Medium Risk,Ahmedabad,Vastrapur Lake Area
+22.988,72.3741,Vandalism,2024-07-21,17:36,Sunday,7,Commercial,4,169,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0518,72.506,Theft,2024-06-13,18:58,Thursday,6,Commercial,9,168,High Risk,Ahmedabad,SG Highway
+22.9875,72.3841,Robbery,2024-07-25,04:00,Thursday,7,Industrial,4,112,High Risk,Ahmedabad,Sanand GIDC Area
+23.1045,72.5843,Assault,2024-02-15,03:48,Thursday,2,Residential,4,32,Medium Risk,Ahmedabad,Chandkheda
+22.9962,72.6097,Theft,2024-06-03,14:13,Monday,6,Residential,4,83,Medium Risk,Ahmedabad,Maninagar
+23.1096,72.5881,Theft,2024-05-07,18:48,Tuesday,5,Residential,4,56,Medium Risk,Ahmedabad,Chandkheda
+22.9931,72.3752,Theft,2024-04-23,18:47,Tuesday,4,Industrial,7,43,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.023,72.5346,Theft,2024-08-28,13:25,Wednesday,8,Commercial,9,199,High Risk,Ahmedabad,Satellite Shivranjani
+22.9931,72.3808,Theft,2024-02-03,14:21,Saturday,2,Industrial,4,116,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.062,72.6528,Burglary,2024-11-06,23:00,Wednesday,11,Residential,1,32,Low Risk,Ahmedabad,Naroda GIDC
+23.0461,72.5681,Burglary,2024-09-09,19:41,Monday,9,Commercial,4,163,Medium Risk,Ahmedabad,Ashram Road
+23.047,72.5645,Drug Offense,2024-03-18,08:32,Monday,3,Park,2,58,Low Risk,Ahmedabad,Ashram Road
+23.0082,72.5647,Theft,2025-02-07,19:05,Friday,2,Residential,3,41,Low Risk,Ahmedabad,Paldi
+22.9994,72.6067,Assault,2024-01-27,22:21,Saturday,1,Residential,5,43,Medium Risk,Ahmedabad,Maninagar
+23.0274,72.4626,Burglary,2024-10-06,00:04,Sunday,10,Residential,3,58,Low Risk,Ahmedabad,Bopal
+22.9906,72.3741,Theft,2025-01-30,21:18,Thursday,1,Industrial,7,72,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0619,72.6562,Robbery,2024-06-29,20:53,Saturday,6,Industrial,5,88,High Risk,Ahmedabad,Naroda GIDC
+23.063,72.6634,Burglary,2025-02-17,21:40,Monday,2,Industrial,7,74,Medium Risk,Ahmedabad,Naroda GIDC
+23.0147,72.5909,Assault,2024-01-28,19:25,Sunday,1,Transit,9,68,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0384,72.5565,Theft,2025-02-10,19:00,Monday,2,Commercial,8,116,High Risk,Ahmedabad,Navrangpura
+23.0415,72.5324,Assault,2024-10-06,19:22,Sunday,10,Residential,3,80,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0679,72.6554,Assault,2024-04-22,02:28,Monday,4,Industrial,4,117,High Risk,Ahmedabad,Naroda GIDC
+23.0338,72.6026,Theft,2024-08-28,16:33,Wednesday,8,Transit,6,136,High Risk,Ahmedabad,Kalupur Railway Station
+23.0674,72.5737,Fraud,2024-10-03,12:41,Thursday,10,Industrial,3,116,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0539,72.5117,Theft,2024-04-26,18:23,Friday,4,Commercial,5,130,Medium Risk,Ahmedabad,SG Highway
+23.0435,72.564,Assault,2024-08-12,22:35,Monday,8,Commercial,5,183,High Risk,Ahmedabad,Ashram Road
+23.0071,72.5591,Robbery,2024-08-15,03:52,Thursday,8,Residential,1,34,Medium Risk,Ahmedabad,Paldi
+23.0379,72.4667,Fraud,2024-10-13,16:16,Sunday,10,Residential,3,51,Low Risk,Ahmedabad,Bopal
+23.0683,72.538,Assault,2024-09-25,01:41,Wednesday,9,Residential,4,76,Medium Risk,Ahmedabad,Ghatlodia
+22.9824,72.3774,Theft,2024-04-09,18:15,Tuesday,4,Industrial,4,92,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0416,72.5687,Theft,2024-05-26,20:40,Sunday,5,Commercial,8,199,High Risk,Ahmedabad,Ashram Road
+23.0534,72.583,Fraud,2024-08-04,20:13,Sunday,8,Park,3,51,Low Risk,Ahmedabad,Sabarmati Ashram Area
+22.9921,72.3742,Theft,2024-08-16,16:08,Friday,8,Park,1,76,Low Risk,Ahmedabad,Sanand GIDC Area
+23.0152,72.5952,Theft,2024-06-26,10:10,Wednesday,6,Transit,7,144,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0203,72.5981,Theft,2024-04-11,21:56,Thursday,4,Transit,6,123,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0076,72.5944,Fraud,2024-10-05,12:09,Saturday,10,Transit,10,118,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0638,72.5361,Drug Offense,2025-01-01,08:11,Wednesday,1,Transit,7,145,High Risk,Ahmedabad,Ghatlodia
+22.9806,72.38,Theft,2024-04-10,20:07,Wednesday,4,Industrial,6,125,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.1156,72.5826,Burglary,2025-01-17,03:49,Friday,1,Residential,1,87,Low Risk,Ahmedabad,Chandkheda
+23.0359,72.5666,Fraud,2024-09-29,15:14,Sunday,9,Commercial,5,120,Medium Risk,Ahmedabad,Ashram Road
+23.0434,72.5669,Burglary,2024-02-26,23:00,Monday,2,Commercial,10,71,High Risk,Ahmedabad,Ashram Road
+22.9993,72.598,Fraud,2024-03-12,17:34,Tuesday,3,Street,3,50,Low Risk,Ahmedabad,Maninagar
+23.0544,72.5815,Theft,2025-02-01,09:28,Saturday,2,Park,5,18,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0542,72.51,Vandalism,2024-08-24,14:52,Saturday,8,Commercial,5,137,Medium Risk,Ahmedabad,SG Highway
+23.0291,72.5256,Theft,2024-08-03,21:31,Saturday,8,Commercial,9,98,High Risk,Ahmedabad,Satellite Shivranjani
+23.0359,72.5562,Drug Offense,2025-01-31,22:45,Friday,1,Commercial,8,152,High Risk,Ahmedabad,Navrangpura
+22.9927,72.5982,Fraud,2025-01-07,12:09,Tuesday,1,Residential,3,72,Medium Risk,Ahmedabad,Maninagar
+22.9966,72.6098,Theft,2024-05-27,19:27,Monday,5,Transit,8,149,High Risk,Ahmedabad,Maninagar
+23.0373,72.5752,Vandalism,2024-04-01,15:55,Monday,4,Commercial,4,110,Medium Risk,Ahmedabad,Ashram Road
+23.1058,72.5789,Drug Offense,2024-08-21,03:44,Wednesday,8,Residential,6,17,Medium Risk,Ahmedabad,Chandkheda
+23.0296,72.4671,Burglary,2024-09-05,04:01,Thursday,9,Residential,2,45,Low Risk,Ahmedabad,Bopal
+23.0231,72.6042,Theft,2024-12-06,15:02,Friday,12,Transit,7,141,High Risk,Ahmedabad,Kalupur Railway Station
+23.0618,72.5771,Theft,2024-12-18,16:22,Wednesday,12,Park,3,25,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0195,72.587,Robbery,2024-03-03,02:08,Sunday,3,Transit,4,160,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.1104,72.5865,Vandalism,2024-05-30,12:16,Thursday,5,Residential,4,18,Low Risk,Ahmedabad,Chandkheda
+23.0709,72.6628,Theft,2024-06-16,09:11,Sunday,6,Industrial,3,117,Medium Risk,Ahmedabad,Naroda GIDC
+23.0399,72.4582,Theft,2025-01-21,19:37,Tuesday,1,Residential,6,37,Medium Risk,Ahmedabad,Bopal
+23.0527,72.5152,Theft,2024-11-29,16:06,Friday,11,Residential,6,23,Medium Risk,Ahmedabad,SG Highway
+22.9817,72.3853,Robbery,2024-07-29,18:07,Monday,7,Industrial,6,96,High Risk,Ahmedabad,Sanand GIDC Area
+23.0483,72.5057,Drug Offense,2025-01-28,06:27,Tuesday,1,Commercial,4,68,Medium Risk,Ahmedabad,SG Highway
+23.0176,72.5931,Burglary,2025-01-14,18:47,Tuesday,1,Transit,4,180,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0306,72.6027,Robbery,2025-01-17,01:19,Friday,1,Transit,7,133,High Risk,Ahmedabad,Kalupur Railway Station
+22.9834,72.3794,Theft,2024-11-09,17:04,Saturday,11,Commercial,4,64,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0709,72.5415,Vandalism,2024-02-28,15:45,Wednesday,2,Residential,5,76,Medium Risk,Ahmedabad,Ghatlodia
+23.0167,72.5884,Assault,2024-11-27,04:13,Wednesday,11,Transit,6,132,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0361,72.5304,Theft,2024-10-26,15:56,Saturday,10,Commercial,6,200,High Risk,Ahmedabad,Satellite Shivranjani
+23.0071,72.5669,Theft,2024-10-29,17:42,Tuesday,10,Street,4,64,Medium Risk,Ahmedabad,Paldi
+23.0355,72.5735,Theft,2024-05-15,17:32,Wednesday,5,Commercial,4,154,Medium Risk,Ahmedabad,Ashram Road
+23.0476,72.5751,Assault,2024-09-24,01:04,Tuesday,9,Commercial,10,192,High Risk,Ahmedabad,Ashram Road
+23.0495,72.5124,Burglary,2024-06-29,00:40,Saturday,6,Transit,7,145,High Risk,Ahmedabad,SG Highway
+23.0304,72.463,Fraud,2025-02-19,21:46,Wednesday,2,Residential,4,81,Medium Risk,Ahmedabad,Bopal
+23.0068,72.5655,Robbery,2025-01-08,20:36,Wednesday,1,Residential,2,81,Medium Risk,Ahmedabad,Paldi
+23.0233,72.5978,Theft,2025-01-27,13:23,Monday,1,Transit,5,110,Medium Risk,Ahmedabad,Kalupur Railway Station
+22.9884,72.3799,Theft,2024-06-29,20:39,Saturday,6,Park,3,47,Low Risk,Ahmedabad,Sanand GIDC Area
+23.0233,72.5258,Theft,2024-11-10,10:34,Sunday,11,Commercial,6,144,High Risk,Ahmedabad,Satellite Shivranjani
+23.0539,72.5164,Theft,2024-08-21,14:24,Wednesday,8,Commercial,5,65,Medium Risk,Ahmedabad,SG Highway
+23.0665,72.6501,Theft,2024-10-26,10:07,Saturday,10,Industrial,7,140,High Risk,Ahmedabad,Naroda GIDC
+23.0701,72.6568,Assault,2024-12-18,00:57,Wednesday,12,Industrial,5,82,High Risk,Ahmedabad,Naroda GIDC
+23.0123,72.5582,Drug Offense,2024-02-09,22:56,Friday,2,Residential,6,16,Medium Risk,Ahmedabad,Paldi
+22.983,72.3838,Assault,2024-05-19,18:19,Sunday,5,Street,7,121,High Risk,Ahmedabad,Sanand GIDC Area
+23.0714,72.6632,Vandalism,2024-09-19,20:12,Thursday,9,Transit,5,95,Medium Risk,Ahmedabad,Naroda GIDC
+23.0522,72.5097,Assault,2025-01-15,01:41,Wednesday,1,Commercial,4,189,High Risk,Ahmedabad,SG Highway
+23.0079,72.563,Drug Offense,2025-01-01,19:46,Wednesday,1,Residential,6,79,Medium Risk,Ahmedabad,Paldi
+23.0274,72.4712,Fraud,2024-12-02,13:53,Monday,12,Residential,3,76,Medium Risk,Ahmedabad,Bopal
+23.0276,72.5349,Theft,2025-02-08,12:58,Saturday,2,Park,1,68,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0467,72.52,Theft,2024-05-02,09:01,Thursday,5,Commercial,7,170,High Risk,Ahmedabad,SG Highway
+23.0017,72.6054,Drug Offense,2024-06-23,05:06,Sunday,6,Residential,5,25,Medium Risk,Ahmedabad,Maninagar
+23.0388,72.5498,Theft,2024-03-21,19:29,Thursday,3,Commercial,10,85,High Risk,Ahmedabad,Navrangpura
+23.0678,72.5405,Vandalism,2024-07-14,06:01,Sunday,7,Residential,1,73,Low Risk,Ahmedabad,Ghatlodia
+22.9945,72.6083,Vandalism,2024-10-13,19:36,Sunday,10,Residential,5,25,Medium Risk,Ahmedabad,Maninagar
+23.0441,72.5665,Burglary,2024-01-27,00:51,Saturday,1,Commercial,9,182,High Risk,Ahmedabad,Ashram Road
+23.0116,72.5968,Assault,2025-02-10,01:17,Monday,2,Transit,9,112,High Risk,Ahmedabad,Gita Mandir Bus Stand
+22.9804,72.3844,Theft,2024-11-20,09:38,Wednesday,11,Industrial,7,103,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0565,72.5867,Vandalism,2024-10-28,16:37,Monday,10,Park,5,77,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0128,72.5971,Theft,2024-06-13,13:51,Thursday,6,Transit,4,155,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0531,72.5188,Burglary,2024-09-20,01:31,Friday,9,Transit,8,134,High Risk,Ahmedabad,SG Highway
+23.0281,72.5349,Burglary,2024-04-21,03:54,Sunday,4,Commercial,8,136,High Risk,Ahmedabad,Satellite Shivranjani
+23.0067,72.5644,Burglary,2024-03-29,20:40,Friday,3,Residential,2,36,Low Risk,Ahmedabad,Paldi
+22.9842,72.3803,Assault,2024-07-21,03:00,Sunday,7,Street,6,70,High Risk,Ahmedabad,Sanand GIDC Area
+23.1154,72.5756,Robbery,2024-04-28,22:35,Sunday,4,Residential,2,63,Medium Risk,Ahmedabad,Chandkheda
+23.0746,72.5385,Homicide,2024-04-18,05:43,Thursday,4,Residential,1,39,Medium Risk,Ahmedabad,Ghatlodia
+23.0214,72.6004,Robbery,2024-03-19,23:02,Tuesday,3,Transit,9,140,High Risk,Ahmedabad,Kalupur Railway Station
+23.0321,72.605,Theft,2024-07-09,11:36,Tuesday,7,Transit,10,199,High Risk,Ahmedabad,Kalupur Railway Station
+23.0322,72.4702,Assault,2024-11-24,18:06,Sunday,11,Residential,3,21,Medium Risk,Ahmedabad,Bopal
+23.0628,72.6566,Robbery,2024-01-02,02:56,Tuesday,1,Industrial,3,68,Medium Risk,Ahmedabad,Naroda GIDC
+23.1099,72.5877,Theft,2025-01-22,18:19,Wednesday,1,Residential,1,53,Low Risk,Ahmedabad,Chandkheda
+23.0114,72.5651,Assault,2024-02-01,02:21,Thursday,2,Residential,4,72,Medium Risk,Ahmedabad,Paldi
+23.0066,72.5962,Theft,2024-08-26,18:21,Monday,8,Transit,5,176,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0336,72.5336,Fraud,2024-04-28,10:10,Sunday,4,Commercial,9,90,High Risk,Ahmedabad,Satellite Shivranjani
+23.0292,72.469,Theft,2024-04-24,13:21,Wednesday,4,Residential,4,61,Medium Risk,Ahmedabad,Bopal
+23.0329,72.5496,Theft,2024-08-13,21:55,Tuesday,8,Commercial,9,63,Medium Risk,Ahmedabad,Navrangpura
+23.0344,72.465,Burglary,2024-03-06,19:01,Wednesday,3,Residential,5,80,Medium Risk,Ahmedabad,Bopal
+23.0557,72.5063,Theft,2024-02-07,15:57,Wednesday,2,Industrial,7,74,Medium Risk,Ahmedabad,SG Highway
+23.0295,72.5219,Robbery,2024-08-13,02:38,Tuesday,8,Commercial,4,66,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0058,72.5584,Assault,2025-01-01,04:28,Wednesday,1,Residential,3,28,Medium Risk,Ahmedabad,Paldi
+23.0232,72.6043,Assault,2025-02-13,00:07,Thursday,2,Transit,5,102,High Risk,Ahmedabad,Kalupur Railway Station
+23.043,72.5642,Theft,2024-05-02,20:33,Thursday,5,Commercial,4,119,Medium Risk,Ahmedabad,Ashram Road
+23.0373,72.4573,Theft,2024-10-13,13:15,Sunday,10,Residential,3,67,Medium Risk,Ahmedabad,Bopal
+23.0363,72.5337,Burglary,2025-01-05,04:12,Sunday,1,Commercial,6,100,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0624,72.6505,Assault,2024-06-26,01:53,Wednesday,6,Industrial,8,133,High Risk,Ahmedabad,Naroda GIDC
+23.0204,72.6024,Theft,2024-12-10,17:45,Tuesday,12,Transit,4,177,High Risk,Ahmedabad,Kalupur Railway Station
+23.0309,72.6056,Theft,2024-09-20,09:10,Friday,9,Transit,6,195,High Risk,Ahmedabad,Kalupur Railway Station
+23.1175,72.5737,Assault,2024-03-05,00:39,Tuesday,3,Residential,6,42,Medium Risk,Ahmedabad,Chandkheda
+23.0518,72.5128,Robbery,2025-01-10,21:56,Friday,1,Commercial,7,176,High Risk,Ahmedabad,SG Highway
+23.0365,72.5532,Fraud,2024-01-15,15:37,Monday,1,Industrial,4,93,Medium Risk,Ahmedabad,Navrangpura
+23.046,72.5071,Theft,2024-04-23,11:12,Tuesday,4,Commercial,7,196,High Risk,Ahmedabad,SG Highway
+23.035,72.5719,Burglary,2024-09-28,19:37,Saturday,9,Commercial,6,62,Medium Risk,Ahmedabad,Ashram Road
+23.0659,72.5735,Theft,2024-04-03,14:09,Wednesday,4,Park,4,52,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0229,72.5992,Fraud,2024-11-26,16:05,Tuesday,11,Transit,4,60,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0319,72.5963,Theft,2024-10-02,11:30,Wednesday,10,Park,4,24,Low Risk,Ahmedabad,Kalupur Railway Station
+23.0447,72.5737,Robbery,2024-08-17,23:56,Saturday,8,Commercial,10,167,High Risk,Ahmedabad,Ashram Road
+23.0375,72.4656,Theft,2024-01-03,17:31,Wednesday,1,Residential,4,16,Low Risk,Ahmedabad,Bopal
+23.072,72.5351,Theft,2024-04-14,10:27,Sunday,4,Residential,2,85,Medium Risk,Ahmedabad,Ghatlodia
+23.0067,72.584,Theft,2025-01-19,20:33,Sunday,1,Transit,10,109,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0346,72.5257,Theft,2024-01-28,15:25,Sunday,1,Transit,6,116,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.018,72.5629,Theft,2024-08-10,16:57,Saturday,8,Transit,8,152,High Risk,Ahmedabad,Paldi
+23.0458,72.518,Vandalism,2024-06-11,22:38,Tuesday,6,Commercial,4,193,High Risk,Ahmedabad,SG Highway
+23.0219,72.6065,Assault,2025-01-23,22:43,Thursday,1,Transit,8,63,High Risk,Ahmedabad,Kalupur Railway Station
+23.1092,72.5822,Drug Offense,2024-03-24,10:30,Sunday,3,Industrial,8,74,Medium Risk,Ahmedabad,Chandkheda
+23.0067,72.5576,Homicide,2024-05-23,05:52,Thursday,5,Park,5,77,High Risk,Ahmedabad,Paldi
+22.9955,72.6001,Burglary,2024-08-17,02:29,Saturday,8,Commercial,6,110,Medium Risk,Ahmedabad,Maninagar
+23.0081,72.5647,Robbery,2025-02-12,04:03,Wednesday,2,Residential,3,21,Medium Risk,Ahmedabad,Paldi
+22.985,72.3775,Theft,2024-04-29,12:09,Monday,4,Industrial,6,51,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0407,72.5223,Robbery,2024-03-23,20:54,Saturday,3,Park,6,77,High Risk,Ahmedabad,Vastrapur Lake Area
+23.1058,72.5875,Assault,2024-05-14,20:05,Tuesday,5,Residential,4,43,Medium Risk,Ahmedabad,Chandkheda
+23.0294,72.4627,Assault,2024-10-25,01:33,Friday,10,Residential,5,85,High Risk,Ahmedabad,Bopal
+23.0111,72.5895,Theft,2024-10-30,18:00,Wednesday,10,Transit,5,146,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0235,72.5231,Vandalism,2024-04-02,10:20,Tuesday,4,Commercial,8,93,High Risk,Ahmedabad,Satellite Shivranjani
+23.0666,72.5402,Vandalism,2024-12-30,04:42,Monday,12,Residential,5,72,Medium Risk,Ahmedabad,Ghatlodia
+23.0344,72.5287,Homicide,2024-05-08,23:10,Wednesday,5,Commercial,8,79,High Risk,Ahmedabad,Satellite Shivranjani
+22.9906,72.3763,Robbery,2024-07-23,19:34,Tuesday,7,Commercial,5,120,High Risk,Ahmedabad,Sanand GIDC Area
+23.0182,72.5552,Assault,2024-03-22,01:01,Friday,3,Residential,5,76,High Risk,Ahmedabad,Paldi
+23.0479,72.5168,Robbery,2024-07-18,01:29,Thursday,7,Industrial,3,120,High Risk,Ahmedabad,SG Highway
+23.008,72.5589,Theft,2024-08-02,21:01,Friday,8,Residential,3,87,Medium Risk,Ahmedabad,Paldi
+23.0349,72.5734,Theft,2024-01-09,10:22,Tuesday,1,Commercial,5,174,High Risk,Ahmedabad,Ashram Road
+23.0562,72.5839,Robbery,2025-02-21,04:17,Friday,2,Park,1,34,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0637,72.6574,Vandalism,2024-08-17,01:14,Saturday,8,Industrial,3,137,Medium Risk,Ahmedabad,Naroda GIDC
+23.0314,72.4719,Theft,2024-08-06,21:33,Tuesday,8,Residential,6,55,Medium Risk,Ahmedabad,Bopal
+23.0107,72.5847,Robbery,2025-01-26,22:44,Sunday,1,Street,4,68,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0643,72.5831,Drug Offense,2024-07-04,13:21,Thursday,7,Industrial,6,49,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0316,72.6028,Assault,2024-06-25,19:20,Tuesday,6,Transit,5,121,High Risk,Ahmedabad,Kalupur Railway Station
+23.025,72.5219,Burglary,2024-04-12,18:10,Friday,4,Commercial,7,89,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0317,72.5224,Burglary,2024-07-12,02:02,Friday,7,Park,5,84,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0362,72.5687,Robbery,2024-03-30,19:24,Saturday,3,Commercial,10,94,High Risk,Ahmedabad,Ashram Road
+23.0709,72.5326,Robbery,2024-02-09,02:12,Friday,2,Residential,3,72,Medium Risk,Ahmedabad,Ghatlodia
+22.9989,72.5966,Drug Offense,2024-03-22,13:58,Friday,3,Residential,4,17,Low Risk,Ahmedabad,Maninagar
+23.034,72.4704,Homicide,2025-01-18,16:40,Saturday,1,Residential,5,34,Medium Risk,Ahmedabad,Bopal
+23.0254,72.5256,Theft,2024-06-14,09:53,Friday,6,Commercial,10,129,High Risk,Ahmedabad,Satellite Shivranjani
+23.0387,72.5283,Homicide,2024-09-15,14:08,Sunday,9,Park,3,69,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0292,72.4586,Theft,2024-01-08,09:58,Monday,1,Residential,2,15,Low Risk,Ahmedabad,Bopal
+23.0377,72.5255,Assault,2024-11-18,18:35,Monday,11,Commercial,8,170,High Risk,Ahmedabad,Satellite Shivranjani
+23.0196,72.5682,Theft,2024-05-24,21:26,Friday,5,Residential,3,54,Low Risk,Ahmedabad,Paldi
+23.0654,72.6531,Robbery,2024-08-24,23:50,Saturday,8,Industrial,4,87,Medium Risk,Ahmedabad,Naroda GIDC
+22.989,72.3783,Assault,2024-10-09,21:52,Wednesday,10,Industrial,4,81,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0374,72.5489,Theft,2024-10-28,15:09,Monday,10,Commercial,4,79,Medium Risk,Ahmedabad,Navrangpura
+23.0188,72.5947,Robbery,2024-02-26,19:00,Monday,2,Transit,5,148,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0632,72.531,Vandalism,2024-03-10,17:58,Sunday,3,Residential,6,66,Medium Risk,Ahmedabad,Ghatlodia
+22.9842,72.3837,Robbery,2024-10-03,18:36,Thursday,10,Industrial,8,92,High Risk,Ahmedabad,Sanand GIDC Area
+22.9796,72.3717,Burglary,2025-02-21,20:14,Friday,2,Commercial,5,194,High Risk,Ahmedabad,Sanand GIDC Area
+23.0655,72.5801,Theft,2024-06-24,17:21,Monday,6,Park,2,72,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0343,72.5525,Robbery,2024-01-25,04:40,Thursday,1,Commercial,6,138,High Risk,Ahmedabad,Navrangpura
+23.0468,72.5165,Assault,2024-08-12,19:02,Monday,8,Commercial,5,179,High Risk,Ahmedabad,SG Highway
+23.0309,72.5224,Theft,2025-02-17,09:52,Monday,2,Commercial,7,116,High Risk,Ahmedabad,Satellite Shivranjani
+23.0275,72.4691,Burglary,2024-04-12,21:59,Friday,4,Residential,2,54,Low Risk,Ahmedabad,Bopal
+23.0235,72.5991,Burglary,2024-01-07,22:23,Sunday,1,Residential,2,72,Low Risk,Ahmedabad,Kalupur Railway Station
+23.0664,72.5735,Burglary,2024-08-07,00:00,Wednesday,8,Transit,8,162,High Risk,Ahmedabad,Sabarmati Ashram Area
+23.0548,72.514,Assault,2024-03-27,21:50,Wednesday,3,Commercial,8,183,High Risk,Ahmedabad,SG Highway
+23.0392,72.569,Theft,2024-11-23,10:50,Saturday,11,Commercial,8,153,High Risk,Ahmedabad,Ashram Road
+23.0104,72.5934,Theft,2024-10-27,09:12,Sunday,10,Transit,10,93,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0347,72.5365,Theft,2024-04-23,13:41,Tuesday,4,Park,1,51,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0408,72.4655,Drug Offense,2024-03-31,04:42,Sunday,3,Residential,4,39,Low Risk,Ahmedabad,Bopal
+23.0535,72.5761,Theft,2024-12-16,11:44,Monday,12,Park,6,77,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0644,72.659,Burglary,2025-02-01,22:27,Saturday,2,Industrial,3,113,Medium Risk,Ahmedabad,Naroda GIDC
+23.033,72.5228,Burglary,2024-04-06,18:56,Saturday,4,Park,5,49,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0469,72.5113,Fraud,2024-06-15,11:04,Saturday,6,Commercial,7,120,High Risk,Ahmedabad,SG Highway
+23.0271,72.4651,Theft,2024-12-15,15:24,Sunday,12,Residential,3,50,Low Risk,Ahmedabad,Bopal
+23.0078,72.5949,Theft,2024-02-13,20:20,Tuesday,2,Transit,10,172,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0705,72.6488,Robbery,2024-02-07,21:01,Wednesday,2,Industrial,8,120,High Risk,Ahmedabad,Naroda GIDC
+23.0202,72.6068,Theft,2024-05-30,14:27,Thursday,5,Transit,6,190,High Risk,Ahmedabad,Kalupur Railway Station
+23.0462,72.5652,Homicide,2024-01-27,12:36,Saturday,1,Residential,6,35,Medium Risk,Ahmedabad,Ashram Road
+23.0052,72.6084,Drug Offense,2024-07-16,13:31,Tuesday,7,Residential,6,63,Medium Risk,Ahmedabad,Maninagar
+23.0341,72.5321,Robbery,2024-05-24,01:11,Friday,5,Park,5,90,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0496,72.51,Assault,2024-02-15,20:27,Thursday,2,Street,5,101,High Risk,Ahmedabad,SG Highway
+23.1171,72.5802,Robbery,2024-04-22,21:34,Monday,4,Residential,1,77,Medium Risk,Ahmedabad,Chandkheda
+23.0158,72.5557,Fraud,2024-11-08,14:53,Friday,11,Residential,6,31,Medium Risk,Ahmedabad,Paldi
+23.0335,72.5328,Theft,2024-04-11,14:55,Thursday,4,Commercial,9,73,High Risk,Ahmedabad,Satellite Shivranjani
+23.1133,72.5826,Fraud,2024-08-03,15:03,Saturday,8,Residential,1,36,Low Risk,Ahmedabad,Chandkheda
+23.0556,72.5176,Vandalism,2024-10-29,12:27,Tuesday,10,Commercial,5,192,High Risk,Ahmedabad,SG Highway
+23.0752,72.6622,Robbery,2024-12-17,01:57,Tuesday,12,Industrial,8,86,High Risk,Ahmedabad,Naroda GIDC
+23.0277,72.5961,Theft,2024-06-24,18:21,Monday,6,Transit,6,130,High Risk,Ahmedabad,Kalupur Railway Station
+23.0474,72.519,Theft,2024-03-26,11:58,Tuesday,3,Commercial,7,178,High Risk,Ahmedabad,SG Highway
+23.1044,72.5735,Theft,2024-06-23,17:36,Sunday,6,Residential,2,88,Medium Risk,Ahmedabad,Chandkheda
+23.0657,72.6489,Theft,2024-01-01,13:46,Monday,1,Industrial,8,120,High Risk,Ahmedabad,Naroda GIDC
+22.9808,72.3831,Assault,2024-12-28,00:55,Saturday,12,Residential,5,21,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0666,72.5737,Theft,2025-01-31,16:47,Friday,1,Park,1,16,Low Risk,Ahmedabad,Sabarmati Ashram Area
+22.9898,72.3716,Vandalism,2024-11-21,14:55,Thursday,11,Industrial,6,117,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0653,72.5401,Burglary,2024-05-08,20:13,Wednesday,5,Residential,4,26,Low Risk,Ahmedabad,Ghatlodia
+23.0457,72.517,Burglary,2024-05-16,19:25,Thursday,5,Commercial,9,168,High Risk,Ahmedabad,SG Highway
+23.1154,72.5857,Theft,2024-02-17,09:33,Saturday,2,Residential,2,28,Low Risk,Ahmedabad,Chandkheda
+23.0442,72.5646,Robbery,2024-12-24,04:35,Tuesday,12,Commercial,4,67,Medium Risk,Ahmedabad,Ashram Road
+23.0737,72.5407,Theft,2024-10-01,09:24,Tuesday,10,Residential,4,74,Medium Risk,Ahmedabad,Ghatlodia
+23.0421,72.5707,Robbery,2024-10-21,21:42,Monday,10,Transit,4,85,Medium Risk,Ahmedabad,Ashram Road
+23.0542,72.5874,Assault,2024-01-21,01:30,Sunday,1,Park,4,42,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0321,72.5323,Assault,2024-05-11,00:46,Saturday,5,Residential,1,78,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0663,72.5345,Burglary,2024-03-06,02:11,Wednesday,3,Residential,6,81,Medium Risk,Ahmedabad,Ghatlodia
+23.0145,72.5972,Assault,2024-08-13,20:16,Tuesday,8,Transit,6,127,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0457,72.5075,Theft,2024-08-31,10:28,Saturday,8,Industrial,5,53,Medium Risk,Ahmedabad,SG Highway
+23.056,72.5766,Theft,2024-03-09,10:02,Saturday,3,Park,4,29,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0337,72.522,Burglary,2024-09-28,00:52,Saturday,9,Park,2,46,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0393,72.5487,Theft,2025-01-22,18:03,Wednesday,1,Commercial,4,76,Medium Risk,Ahmedabad,Navrangpura
+23.1156,72.5812,Burglary,2024-12-03,18:07,Tuesday,12,Residential,5,32,Medium Risk,Ahmedabad,Chandkheda
+23.0714,72.6563,Theft,2024-10-21,17:16,Monday,10,Industrial,6,102,Medium Risk,Ahmedabad,Naroda GIDC
+22.9929,72.6052,Assault,2024-06-04,01:20,Tuesday,6,Residential,1,44,Medium Risk,Ahmedabad,Maninagar
+23.0355,72.5232,Burglary,2024-02-05,01:13,Monday,2,Park,5,71,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0451,72.5694,Theft,2024-10-15,21:54,Tuesday,10,Street,5,107,Medium Risk,Ahmedabad,Ashram Road
+23.1058,72.5814,Burglary,2024-04-05,02:37,Friday,4,Residential,4,22,Low Risk,Ahmedabad,Chandkheda
+23.0117,72.5886,Theft,2024-06-23,12:40,Sunday,6,Industrial,4,69,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0643,72.6556,Assault,2024-01-30,03:05,Tuesday,1,Commercial,10,187,High Risk,Ahmedabad,Naroda GIDC
+23.0656,72.6576,Robbery,2024-11-05,04:51,Tuesday,11,Industrial,3,48,Medium Risk,Ahmedabad,Naroda GIDC
+23.1145,72.5764,Theft,2025-01-23,15:02,Thursday,1,Park,3,35,Low Risk,Ahmedabad,Chandkheda
+23.0083,72.5685,Vandalism,2024-08-19,21:15,Monday,8,Residential,3,74,Medium Risk,Ahmedabad,Paldi
+23.0317,72.4584,Burglary,2024-09-03,00:38,Tuesday,9,Park,6,88,Medium Risk,Ahmedabad,Bopal
+23.0415,72.4641,Theft,2025-02-17,10:49,Monday,2,Residential,1,53,Low Risk,Ahmedabad,Bopal
+23.046,72.5669,Theft,2024-12-16,12:52,Monday,12,Commercial,6,195,High Risk,Ahmedabad,Ashram Road
+23.0746,72.5334,Vandalism,2024-09-20,02:48,Friday,9,Transit,4,113,Medium Risk,Ahmedabad,Ghatlodia
+23.0337,72.5706,Assault,2025-01-27,21:13,Monday,1,Commercial,10,130,High Risk,Ahmedabad,Ashram Road
+22.9822,72.3805,Vandalism,2024-03-09,00:30,Saturday,3,Industrial,8,71,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0011,72.6003,Homicide,2024-04-07,03:38,Sunday,4,Residential,3,17,Medium Risk,Ahmedabad,Maninagar
+23.0173,72.5588,Theft,2024-02-16,17:53,Friday,2,Transit,8,171,High Risk,Ahmedabad,Paldi
+23.0301,72.5345,Theft,2024-04-29,09:25,Monday,4,Transit,10,86,High Risk,Ahmedabad,Satellite Shivranjani
+22.9827,72.3723,Robbery,2024-06-05,01:27,Wednesday,6,Industrial,4,73,Medium Risk,Ahmedabad,Sanand GIDC Area
+22.988,72.3837,Theft,2024-10-22,19:04,Tuesday,10,Industrial,5,83,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0348,72.5492,Assault,2024-08-07,00:41,Wednesday,8,Commercial,6,138,High Risk,Ahmedabad,Navrangpura
+23.0607,72.5824,Theft,2024-03-10,09:33,Sunday,3,Park,2,68,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.039,72.5582,Assault,2024-11-12,01:40,Tuesday,11,Park,2,80,Medium Risk,Ahmedabad,Navrangpura
+23.0158,72.584,Theft,2024-08-19,19:16,Monday,8,Transit,8,147,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0292,72.5216,Robbery,2024-06-04,01:30,Tuesday,6,Commercial,7,132,High Risk,Ahmedabad,Satellite Shivranjani
+22.9835,72.382,Fraud,2024-11-09,14:42,Saturday,11,Industrial,3,121,Medium Risk,Ahmedabad,Sanand GIDC Area
+22.9894,72.3757,Theft,2024-06-06,10:21,Thursday,6,Park,5,16,Low Risk,Ahmedabad,Sanand GIDC Area
+23.0218,72.5974,Assault,2024-10-27,03:56,Sunday,10,Transit,10,189,High Risk,Ahmedabad,Kalupur Railway Station
+22.9811,72.372,Theft,2025-02-16,09:28,Sunday,2,Industrial,8,128,High Risk,Ahmedabad,Sanand GIDC Area
+22.9794,72.3785,Fraud,2024-10-08,21:46,Tuesday,10,Industrial,3,57,Low Risk,Ahmedabad,Sanand GIDC Area
+23.0414,72.4664,Burglary,2024-11-12,19:47,Tuesday,11,Residential,5,40,Medium Risk,Ahmedabad,Bopal
+23.0404,72.5684,Vandalism,2024-09-03,21:29,Tuesday,9,Commercial,5,114,Medium Risk,Ahmedabad,Ashram Road
+23.0314,72.5951,Robbery,2025-01-09,21:44,Thursday,1,Transit,9,82,High Risk,Ahmedabad,Kalupur Railway Station
+23.0713,72.6516,Theft,2024-01-13,15:37,Saturday,1,Industrial,4,58,Medium Risk,Ahmedabad,Naroda GIDC
+23.0136,72.5676,Fraud,2024-11-11,15:22,Monday,11,Transit,9,130,High Risk,Ahmedabad,Paldi
+23.0405,72.4671,Theft,2024-03-12,13:40,Tuesday,3,Residential,6,89,Medium Risk,Ahmedabad,Bopal
+22.9892,72.3802,Theft,2025-01-31,19:03,Friday,1,Industrial,8,92,High Risk,Ahmedabad,Sanand GIDC Area
+23.018,72.5957,Theft,2024-04-28,17:26,Sunday,4,Transit,10,138,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0618,72.5823,Theft,2024-08-08,12:45,Thursday,8,Park,5,32,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0242,72.6012,Vandalism,2024-11-07,17:26,Thursday,11,Transit,9,81,High Risk,Ahmedabad,Kalupur Railway Station
+23.026,72.5247,Robbery,2025-02-08,20:38,Saturday,2,Commercial,6,138,High Risk,Ahmedabad,Satellite Shivranjani
+22.9819,72.384,Assault,2024-08-03,00:18,Saturday,8,Industrial,6,100,High Risk,Ahmedabad,Sanand GIDC Area
+23.0751,72.6597,Theft,2024-09-16,12:59,Monday,9,Industrial,7,50,Medium Risk,Ahmedabad,Naroda GIDC
+23.0257,72.6037,Theft,2025-01-10,20:36,Friday,1,Transit,8,169,High Risk,Ahmedabad,Kalupur Railway Station
+23.0075,72.5893,Theft,2025-01-14,16:36,Tuesday,1,Transit,7,118,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0105,72.5927,Theft,2024-04-30,21:35,Tuesday,4,Transit,6,123,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0625,72.5763,Theft,2024-04-28,14:28,Sunday,4,Park,3,36,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0217,72.6007,Robbery,2024-04-19,18:03,Friday,4,Park,1,45,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0167,72.5885,Burglary,2024-01-05,21:46,Friday,1,Residential,5,76,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0332,72.4718,Burglary,2024-01-21,01:54,Sunday,1,Residential,5,30,Medium Risk,Ahmedabad,Bopal
+22.9954,72.6053,Theft,2024-11-09,11:40,Saturday,11,Residential,3,65,Medium Risk,Ahmedabad,Maninagar
+23.03,72.4611,Theft,2025-01-17,20:42,Friday,1,Residential,3,22,Low Risk,Ahmedabad,Bopal
+23.04,72.4718,Robbery,2024-01-20,04:09,Saturday,1,Residential,2,31,Medium Risk,Ahmedabad,Bopal
+23.0188,72.5684,Vandalism,2024-09-07,04:39,Saturday,9,Park,1,69,Low Risk,Ahmedabad,Paldi
+23.0324,72.5496,Fraud,2024-08-01,19:42,Thursday,8,Commercial,8,84,Medium Risk,Ahmedabad,Navrangpura
+23.0405,72.4694,Fraud,2024-05-16,09:21,Thursday,5,Residential,6,58,Medium Risk,Ahmedabad,Bopal
+23.0423,72.559,Theft,2024-03-06,20:50,Wednesday,3,Commercial,8,168,High Risk,Ahmedabad,Navrangpura
+23.0635,72.5809,Burglary,2024-07-14,19:46,Sunday,7,Park,2,45,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0175,72.5973,Theft,2025-02-22,14:18,Saturday,2,Transit,9,80,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0311,72.4634,Theft,2025-02-11,19:40,Tuesday,2,Residential,2,76,Low Risk,Ahmedabad,Bopal
+23.0319,72.596,Theft,2025-01-18,10:45,Saturday,1,Transit,8,149,High Risk,Ahmedabad,Kalupur Railway Station
+23.1052,72.5753,Burglary,2024-07-27,20:22,Saturday,7,Residential,1,38,Low Risk,Ahmedabad,Chandkheda
+23.0475,72.5684,Theft,2024-10-15,09:13,Tuesday,10,Street,7,93,Medium Risk,Ahmedabad,Ashram Road
+23.0642,72.5781,Theft,2025-02-19,20:19,Wednesday,2,Park,1,29,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0426,72.5597,Burglary,2024-08-21,01:56,Wednesday,8,Commercial,5,60,Medium Risk,Ahmedabad,Navrangpura
+23.0299,72.4592,Theft,2024-11-16,21:20,Saturday,11,Residential,5,20,Medium Risk,Ahmedabad,Bopal
+23.1058,72.5877,Assault,2025-01-03,20:06,Friday,1,Residential,5,61,Medium Risk,Ahmedabad,Chandkheda
+23.0491,72.5178,Theft,2024-09-11,11:33,Wednesday,9,Residential,1,41,Low Risk,Ahmedabad,SG Highway
+23.0015,72.5988,Theft,2024-01-13,17:26,Saturday,1,Residential,6,42,Medium Risk,Ahmedabad,Maninagar
+23.0355,72.5218,Homicide,2024-07-05,11:26,Friday,7,Residential,6,63,High Risk,Ahmedabad,Satellite Shivranjani
+23.0203,72.6068,Burglary,2024-05-03,03:53,Friday,5,Transit,10,92,High Risk,Ahmedabad,Kalupur Railway Station
+23.0396,72.5781,Theft,2024-03-10,12:44,Sunday,3,Commercial,7,170,High Risk,Ahmedabad,Ashram Road
+23.0637,72.6628,Robbery,2024-03-24,21:31,Sunday,3,Industrial,4,62,Medium Risk,Ahmedabad,Naroda GIDC
+22.9845,72.3792,Theft,2024-01-10,20:09,Wednesday,1,Street,3,110,Medium Risk,Ahmedabad,Sanand GIDC Area
+23.0331,72.4652,Theft,2024-01-13,16:16,Saturday,1,Residential,3,86,Medium Risk,Ahmedabad,Bopal
+23.0315,72.5267,Theft,2024-03-03,13:34,Sunday,3,Industrial,4,76,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.028,72.4706,Theft,2024-08-04,14:12,Sunday,8,Residential,3,51,Low Risk,Ahmedabad,Bopal
+23.0291,72.4681,Assault,2024-05-02,02:05,Thursday,5,Residential,5,29,Medium Risk,Ahmedabad,Bopal
+23.0306,72.5236,Theft,2024-08-06,21:41,Tuesday,8,Street,3,138,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.0618,72.5335,Drug Offense,2024-02-12,23:42,Monday,2,Residential,1,19,Low Risk,Ahmedabad,Ghatlodia
+23.0546,72.5141,Theft,2024-09-16,12:49,Monday,9,Commercial,5,150,High Risk,Ahmedabad,SG Highway
+23.0407,72.5672,Robbery,2024-05-02,20:28,Thursday,5,Commercial,9,150,High Risk,Ahmedabad,Ashram Road
+23.0303,72.5555,Theft,2024-03-16,11:27,Saturday,3,Commercial,10,109,High Risk,Ahmedabad,Navrangpura
+23.03,72.5227,Theft,2024-12-28,18:48,Saturday,12,Commercial,10,113,High Risk,Ahmedabad,Satellite Shivranjani
+23.0293,72.5215,Theft,2024-03-21,09:30,Thursday,3,Commercial,5,130,Medium Risk,Ahmedabad,Satellite Shivranjani
+23.038,72.5746,Theft,2024-02-15,10:19,Thursday,2,Commercial,9,161,High Risk,Ahmedabad,Ashram Road
+22.994,72.6047,Robbery,2024-04-12,20:31,Friday,4,Residential,3,78,Medium Risk,Ahmedabad,Maninagar
+23.039,72.5768,Assault,2025-01-27,00:37,Monday,1,Commercial,8,173,High Risk,Ahmedabad,Ashram Road
+23.0654,72.6492,Theft,2024-05-08,09:51,Wednesday,5,Industrial,5,125,Medium Risk,Ahmedabad,Naroda GIDC
+23.0375,72.4627,Assault,2025-01-18,01:34,Saturday,1,Residential,5,17,Medium Risk,Ahmedabad,Bopal
+23.0043,72.6051,Theft,2025-02-07,18:53,Friday,2,Residential,2,64,Low Risk,Ahmedabad,Maninagar
+23.072,72.657,Assault,2024-07-10,23:31,Wednesday,7,Residential,2,85,Medium Risk,Ahmedabad,Naroda GIDC
+23.0255,72.5969,Robbery,2024-11-08,18:46,Friday,11,Residential,1,16,Low Risk,Ahmedabad,Kalupur Railway Station
+23.0098,72.5834,Vandalism,2024-12-07,02:38,Saturday,12,Transit,6,152,High Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0191,72.5968,Burglary,2024-08-07,20:02,Wednesday,8,Residential,6,19,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.1163,72.5834,Drug Offense,2024-11-10,21:16,Sunday,11,Residential,1,85,Low Risk,Ahmedabad,Chandkheda
+23.0348,72.4572,Robbery,2024-09-30,03:45,Monday,9,Residential,4,80,Medium Risk,Ahmedabad,Bopal
+22.9941,72.376,Assault,2024-03-08,02:39,Friday,3,Industrial,4,130,High Risk,Ahmedabad,Sanand GIDC Area
+23.0676,72.5879,Assault,2024-02-24,19:00,Saturday,2,Park,6,29,Medium Risk,Ahmedabad,Sabarmati Ashram Area
+23.0369,72.5552,Drug Offense,2024-08-18,10:03,Sunday,8,Commercial,4,99,Medium Risk,Ahmedabad,Navrangpura
+23.0726,72.5402,Assault,2024-01-28,03:27,Sunday,1,Residential,1,87,Medium Risk,Ahmedabad,Ghatlodia
+23.0277,72.4604,Burglary,2024-03-17,20:34,Sunday,3,Residential,4,22,Low Risk,Ahmedabad,Bopal
+23.0497,72.5139,Robbery,2024-08-30,21:42,Friday,8,Commercial,7,192,High Risk,Ahmedabad,SG Highway
+23.0325,72.5337,Theft,2024-04-14,13:01,Sunday,4,Commercial,7,161,High Risk,Ahmedabad,Vastrapur Lake Area
+23.0373,72.5776,Burglary,2024-01-11,22:56,Thursday,1,Commercial,7,196,High Risk,Ahmedabad,Ashram Road
+23.0678,72.6618,Assault,2025-02-19,01:40,Wednesday,2,Industrial,7,70,High Risk,Ahmedabad,Naroda GIDC
+23.0636,72.5394,Theft,2024-08-09,16:07,Friday,8,Residential,6,54,Medium Risk,Ahmedabad,Ghatlodia
+23.0391,72.5641,Theft,2024-07-18,12:42,Thursday,7,Commercial,5,89,Medium Risk,Ahmedabad,Ashram Road
+23.0358,72.528,Vandalism,2024-10-15,15:03,Tuesday,10,Park,4,66,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0073,72.5903,Theft,2024-12-24,21:06,Tuesday,12,Street,5,90,Medium Risk,Ahmedabad,Gita Mandir Bus Stand
+23.0689,72.5424,Theft,2024-08-11,13:51,Sunday,8,Residential,6,80,Medium Risk,Ahmedabad,Ghatlodia
+23.0302,72.5226,Fraud,2024-06-03,11:01,Monday,6,Park,1,89,Low Risk,Ahmedabad,Vastrapur Lake Area
+23.0745,72.5382,Theft,2024-06-26,15:15,Wednesday,6,Industrial,5,102,Medium Risk,Ahmedabad,Ghatlodia
+23.0402,72.5516,Theft,2024-02-08,19:25,Thursday,2,Commercial,9,154,High Risk,Ahmedabad,Navrangpura
+23.0091,72.555,Robbery,2024-06-16,22:07,Sunday,6,Residential,3,27,Medium Risk,Ahmedabad,Paldi
+23.0389,72.5319,Burglary,2024-01-15,04:15,Monday,1,Park,5,20,Medium Risk,Ahmedabad,Vastrapur Lake Area
+23.0692,72.5361,Theft,2024-04-14,10:33,Sunday,4,Residential,1,18,Low Risk,Ahmedabad,Ghatlodia
+23.056,72.5058,Burglary,2024-04-05,04:12,Friday,4,Commercial,7,119,High Risk,Ahmedabad,SG Highway
+23.0612,72.5734,Assault,2024-12-11,03:19,Wednesday,12,Commercial,7,194,High Risk,Ahmedabad,Sabarmati Ashram Area
+23.0308,72.5462,Burglary,2024-06-29,19:36,Saturday,6,Commercial,4,158,Medium Risk,Ahmedabad,Navrangpura
+23.1192,72.5779,Theft,2024-06-28,15:59,Friday,6,Residential,3,16,Low Risk,Ahmedabad,Chandkheda
+23.0198,72.6,Theft,2024-07-26,18:25,Friday,7,Transit,7,169,High Risk,Ahmedabad,Kalupur Railway Station
+23.0576,72.5824,Theft,2024-05-24,18:46,Friday,5,Park,1,29,Low Risk,Ahmedabad,Sabarmati Ashram Area
+23.0742,72.539,Robbery,2024-10-08,19:15,Tuesday,10,Residential,1,17,Low Risk,Ahmedabad,Ghatlodia
+23.0295,72.6019,Assault,2024-11-15,19:55,Friday,11,Park,1,78,Medium Risk,Ahmedabad,Kalupur Railway Station
+23.0467,72.5135,Theft,2024-03-07,19:37,Thursday,3,Commercial,8,105,High Risk,Ahmedabad,SG Highway
+23.0096,72.561,Fraud,2024-09-02,17:27,Monday,9,Industrial,6,113,Medium Risk,Ahmedabad,Paldi

@@ -1,0 +1,139 @@
+{% extends 'base.html' %}
+{% block title %}Feature Extraction & Digital Twin Mapping — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-diagram-project me-2"></i> Feature Extraction & Cognitive Digital Twin</h3>
+    <p class="mb-0 text-white-50 small">Derived spatial density kernels, temporal cyclic features, and computational geographic grid representation</p>
+  </div>
+  <div>
+    <a href="{{ url_for('admin_training') }}" class="btn btn-light btn-sm fw-semibold shadow-sm">
+      <i class="fa-solid fa-microchip me-1"></i> Proceed to Model Training
+    </a>
+  </div>
+</div>
+
+<!-- Digital Twin Concept Flow Card -->
+<div class="chart-card mb-4">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-network-wired text-primary"></i> Computational Cognitive Digital Twin Workflow</h5>
+  </div>
+  <div class="p-3 bg-light rounded-3 border">
+    <div class="row g-2 text-center align-items-center">
+      <div class="col-md-2">
+        <div class="p-2 bg-white rounded border shadow-sm">
+          <small class="text-muted fw-bold d-block">Physical Zone</small>
+          <span class="badge bg-primary mt-1">Geo Coordinates</span>
+        </div>
+      </div>
+      <div class="col-md-1 text-muted"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="col-md-2">
+        <div class="p-2 bg-white rounded border shadow-sm">
+          <small class="text-muted fw-bold d-block">Spatial Repr</small>
+          <span class="badge bg-info text-dark mt-1">Density Kernels</span>
+        </div>
+      </div>
+      <div class="col-md-1 text-muted"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="col-md-2">
+        <div class="p-2 bg-white rounded border shadow-sm">
+          <small class="text-muted fw-bold d-block">Temporal Repr</small>
+          <span class="badge bg-warning text-dark mt-1">Hourly / Monthly</span>
+        </div>
+      </div>
+      <div class="col-md-1 text-muted"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="col-md-3">
+        <div class="p-2 bg-white rounded border shadow-sm">
+          <small class="text-muted fw-bold d-block">Cognitive Twin AI</small>
+          <span class="badge bg-success mt-1">Hotspot Prediction</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-4 mb-4">
+  <!-- Feature Importance Chart -->
+  <div class="col-lg-7">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-chart-column text-primary"></i> Spatial-Temporal Feature Importance Weightings</h5>
+        <span class="badge bg-primary-subtle text-primary border">Horizontal Bar</span>
+      </div>
+      <div style="height: 340px;">
+        <canvas id="featureImportanceChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Digital Twin Sample Zones -->
+  <div class="col-lg-5">
+    <div class="chart-card h-100">
+      <div class="chart-card-header">
+        <h5 class="chart-title"><i class="fa-solid fa-map-location-dot text-danger"></i> Digital Twin Zone Matrix</h5>
+        <span class="badge bg-danger-subtle text-danger border">36 Grid Cells</span>
+      </div>
+      <div class="table-responsive" style="max-height: 340px; overflow-y: auto;">
+        <table class="table table-custom table-sm table-hover">
+          <thead>
+            <tr>
+              <th>Zone ID</th>
+              <th>Coordinates</th>
+              <th>Incident Count</th>
+              <th>Twin Risk Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for z in zones[:12] %}
+              <tr>
+                <td class="fw-bold">{{ z.zone_id }}</td>
+                <td class="text-muted small">{{ z.latitude }}, {{ z.longitude }}</td>
+                <td><span class="badge bg-light text-dark border">{{ z.crime_count }}</span></td>
+                <td>
+                  {% if z.risk_level == 'High Risk' %}
+                    <span class="badge-risk high"><i class="fa-solid fa-triangle-exclamation"></i> High</span>
+                  {% elif z.risk_level == 'Medium Risk' %}
+                    <span class="badge-risk medium"><i class="fa-solid fa-circle-exclamation"></i> Med</span>
+                  {% else %}
+                    <span class="badge-risk low"><i class="fa-solid fa-shield-check"></i> Low</span>
+                  {% endif %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const featureNames = {{ feature_names | safe }};
+  const featureImportances = {{ feature_importances | safe }};
+
+  new Chart(document.getElementById('featureImportanceChart'), {
+    type: 'bar',
+    data: {
+      labels: featureNames,
+      datasets: [{
+        label: 'Feature Contribution Weight',
+        data: featureImportances,
+        backgroundColor: '#1a56db',
+        borderRadius: 6
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+        y: { grid: { display: false } }
+      }
+    }
+  });
+</script>
+{% endblock %}

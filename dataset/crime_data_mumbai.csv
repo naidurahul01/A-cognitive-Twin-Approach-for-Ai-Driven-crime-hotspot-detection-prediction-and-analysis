@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+19.0552,72.8921,Assault,2024-11-06,22:20,Wednesday,11,Residential,3,76,Medium Risk,Mumbai,Chembur
+19.2368,72.8515,Burglary,2024-02-16,20:11,Friday,2,Residential,5,31,Medium Risk,Mumbai,Borivali West
+19.1358,72.8203,Burglary,2025-01-24,02:12,Friday,1,Commercial,10,125,High Risk,Mumbai,Andheri West
+19.1246,72.9012,Assault,2025-02-11,22:12,Tuesday,2,Residential,4,24,Medium Risk,Mumbai,Powai
+19.0767,72.9917,Robbery,2025-02-22,21:39,Saturday,2,Residential,5,45,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0836,72.9913,Theft,2024-08-03,17:44,Saturday,8,Street,3,53,Low Risk,Mumbai,Navi Mumbai Vashi
+19.1316,72.8321,Theft,2024-02-08,13:56,Thursday,2,Residential,4,38,Low Risk,Mumbai,Andheri West
+19.0547,72.9042,Assault,2024-11-20,20:52,Wednesday,11,Residential,4,28,Medium Risk,Mumbai,Chembur
+19.1241,72.8999,Fraud,2024-04-17,20:20,Wednesday,4,Industrial,8,81,Medium Risk,Mumbai,Powai
+19.0645,72.8246,Vandalism,2024-03-27,02:50,Wednesday,3,Commercial,5,184,High Risk,Mumbai,Bandra West
+19.0804,72.9926,Theft,2024-12-27,11:31,Friday,12,Commercial,6,92,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0192,72.8148,Theft,2024-04-10,10:53,Wednesday,4,Commercial,4,174,High Risk,Mumbai,Worli
+19.1038,72.8323,Theft,2025-01-22,10:13,Wednesday,1,Park,3,68,Medium Risk,Mumbai,Juhu
+19.1107,72.9123,Drug Offense,2025-02-15,01:16,Saturday,2,Residential,6,57,Medium Risk,Mumbai,Powai
+19.1302,72.8247,Robbery,2024-05-02,00:58,Thursday,5,Commercial,6,154,High Risk,Mumbai,Andheri West
+18.9463,72.8336,Assault,2024-07-02,18:07,Tuesday,7,Commercial,6,200,High Risk,Mumbai,Fort CST
+19.1129,72.8232,Burglary,2024-01-29,04:19,Monday,1,Park,1,82,Low Risk,Mumbai,Juhu
+19.1143,72.8287,Vandalism,2024-02-19,09:01,Monday,2,Park,4,42,Medium Risk,Mumbai,Juhu
+19.0842,72.9057,Robbery,2024-05-23,18:58,Thursday,5,Commercial,6,125,High Risk,Mumbai,Ghatkopar
+19.1883,72.8555,Drug Offense,2025-01-21,01:58,Tuesday,1,Residential,1,25,Low Risk,Mumbai,Malad West
+19.2251,72.9723,Theft,2024-10-04,18:10,Friday,10,Residential,3,65,Medium Risk,Mumbai,Thane West
+18.8998,72.8151,Theft,2024-05-03,17:36,Friday,5,Commercial,9,194,High Risk,Mumbai,Colaba
+19.0725,72.8812,Assault,2024-07-08,04:22,Monday,7,Street,7,131,High Risk,Mumbai,Kurla
+19.0564,72.8966,Fraud,2025-01-28,09:39,Tuesday,1,Residential,4,90,Medium Risk,Mumbai,Chembur
+19.0193,72.844,Theft,2024-07-21,10:13,Sunday,7,Residential,4,90,Medium Risk,Mumbai,Dadar
+19.0251,72.8466,Theft,2024-04-15,15:46,Monday,4,Transit,8,113,High Risk,Mumbai,Dadar
+18.9142,72.813,Theft,2025-02-16,11:47,Sunday,2,Commercial,8,184,High Risk,Mumbai,Colaba
+18.9024,72.8151,Theft,2024-10-15,21:19,Tuesday,10,Industrial,4,85,Medium Risk,Mumbai,Colaba
+18.8996,72.8111,Theft,2024-07-17,12:09,Wednesday,7,Commercial,8,105,High Risk,Mumbai,Colaba
+18.9424,72.8304,Robbery,2024-09-06,20:18,Friday,9,Commercial,6,157,High Risk,Mumbai,Fort CST
+19.1172,72.8985,Assault,2024-05-08,23:32,Wednesday,5,Industrial,3,59,Medium Risk,Mumbai,Powai
+19.1867,72.8524,Assault,2024-04-06,21:47,Saturday,4,Street,7,76,High Risk,Mumbai,Malad West
+19.074,72.9953,Vandalism,2024-08-17,16:47,Saturday,8,Commercial,10,68,High Risk,Mumbai,Navi Mumbai Vashi
+19.0545,72.9035,Vandalism,2024-10-10,19:22,Thursday,10,Industrial,3,52,Low Risk,Mumbai,Chembur
+19.0842,72.9964,Burglary,2024-07-21,23:56,Sunday,7,Commercial,9,199,High Risk,Mumbai,Navi Mumbai Vashi
+19.0924,72.9015,Theft,2024-05-13,14:03,Monday,5,Commercial,8,102,High Risk,Mumbai,Ghatkopar
+19.0787,72.9028,Assault,2025-02-04,01:41,Tuesday,2,Commercial,7,127,High Risk,Mumbai,Ghatkopar
+19.0881,72.9152,Theft,2024-03-08,17:54,Friday,3,Commercial,10,147,High Risk,Mumbai,Ghatkopar
+18.943,72.8392,Theft,2024-10-10,14:06,Thursday,10,Commercial,4,85,Medium Risk,Mumbai,Fort CST
+19.1243,72.9031,Homicide,2024-04-18,14:02,Thursday,4,Industrial,6,101,High Risk,Mumbai,Powai
+19.216,72.9806,Robbery,2024-05-24,23:08,Friday,5,Street,6,100,High Risk,Mumbai,Thane West
+19.024,72.8419,Theft,2024-10-30,13:20,Wednesday,10,Commercial,10,84,High Risk,Mumbai,Dadar
+19.2349,72.855,Vandalism,2024-03-22,22:38,Friday,3,Residential,5,64,Medium Risk,Mumbai,Borivali West
+19.0894,72.914,Theft,2024-01-24,12:26,Wednesday,1,Commercial,4,162,Medium Risk,Mumbai,Ghatkopar
+19.0207,72.8536,Theft,2024-06-28,09:24,Friday,6,Street,5,113,Medium Risk,Mumbai,Dadar
+19.0526,72.8367,Theft,2025-01-26,19:06,Sunday,1,Commercial,6,96,Medium Risk,Mumbai,Bandra West
+19.0774,72.9939,Robbery,2024-12-19,02:35,Thursday,12,Commercial,4,78,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0218,72.8471,Fraud,2024-05-31,14:46,Friday,5,Transit,9,96,High Risk,Mumbai,Dadar
+19.129,72.8254,Theft,2024-12-12,20:11,Thursday,12,Transit,4,79,Medium Risk,Mumbai,Andheri West
+19.0794,72.9977,Theft,2024-03-08,19:00,Friday,3,Commercial,5,92,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0741,73.0044,Theft,2025-01-25,16:11,Saturday,1,Industrial,5,42,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.016,72.8179,Theft,2024-09-07,14:23,Saturday,9,Commercial,8,97,High Risk,Mumbai,Worli
+19.1929,72.8502,Theft,2024-09-12,09:06,Thursday,9,Commercial,4,85,Medium Risk,Mumbai,Malad West
+19.1842,72.8506,Burglary,2024-12-14,01:51,Saturday,12,Commercial,4,171,High Risk,Mumbai,Malad West
+19.2248,72.8549,Burglary,2024-03-14,02:27,Thursday,3,Residential,1,19,Low Risk,Mumbai,Borivali West
+19.0796,72.8827,Robbery,2024-01-09,00:15,Tuesday,1,Transit,5,136,High Risk,Mumbai,Kurla
+19.1906,72.8435,Assault,2025-02-02,22:24,Sunday,2,Industrial,8,72,High Risk,Mumbai,Malad West
+19.23,72.8495,Burglary,2024-08-08,23:06,Thursday,8,Residential,1,66,Low Risk,Mumbai,Borivali West
+19.1933,72.8468,Vandalism,2024-12-04,00:45,Wednesday,12,Commercial,8,103,High Risk,Mumbai,Malad West
+19.184,72.8477,Theft,2024-02-14,15:34,Wednesday,2,Commercial,10,153,High Risk,Mumbai,Malad West
+19.1305,72.8254,Theft,2024-09-05,12:00,Thursday,9,Commercial,8,195,High Risk,Mumbai,Andheri West
+18.9356,72.8287,Theft,2025-02-14,17:10,Friday,2,Industrial,8,71,Medium Risk,Mumbai,Fort CST
+19.0174,72.8126,Burglary,2024-11-28,18:45,Thursday,11,Commercial,7,73,Medium Risk,Mumbai,Worli
+19.0235,72.8527,Theft,2025-02-17,15:44,Monday,2,Residential,2,56,Low Risk,Mumbai,Dadar
+19.1076,72.8261,Theft,2024-11-12,10:21,Tuesday,11,Park,4,89,Medium Risk,Mumbai,Juhu
+18.9335,72.8418,Fraud,2024-12-25,09:17,Wednesday,12,Commercial,4,174,High Risk,Mumbai,Fort CST
+18.9418,72.8284,Robbery,2025-01-26,02:14,Sunday,1,Commercial,6,112,High Risk,Mumbai,Fort CST
+19.0627,72.8258,Vandalism,2024-11-23,16:49,Saturday,11,Commercial,9,84,High Risk,Mumbai,Bandra West
+19.1201,72.9013,Assault,2024-04-24,03:36,Wednesday,4,Residential,4,43,Medium Risk,Mumbai,Powai
+19.0123,72.8239,Theft,2024-01-01,20:06,Monday,1,Commercial,6,102,Medium Risk,Mumbai,Worli
+19.0529,72.8932,Burglary,2024-01-16,00:14,Tuesday,1,Residential,3,69,Medium Risk,Mumbai,Chembur
+19.0168,72.8473,Robbery,2024-10-16,22:16,Wednesday,10,Commercial,4,199,High Risk,Mumbai,Dadar
+19.1188,72.9015,Assault,2024-01-21,23:24,Sunday,1,Residential,3,19,Medium Risk,Mumbai,Powai
+19.0169,72.8485,Theft,2024-01-12,14:41,Friday,1,Industrial,7,93,Medium Risk,Mumbai,Dadar
+18.9006,72.8077,Theft,2025-02-01,10:52,Saturday,2,Commercial,7,128,High Risk,Mumbai,Colaba
+19.1056,72.8311,Burglary,2024-08-18,03:09,Sunday,8,Park,3,48,Low Risk,Mumbai,Juhu
+19.1223,72.9106,Assault,2024-04-26,21:29,Friday,4,Residential,1,37,Medium Risk,Mumbai,Powai
+19.0932,72.9048,Theft,2024-09-19,10:57,Thursday,9,Commercial,6,64,Medium Risk,Mumbai,Ghatkopar
+19.0201,72.8548,Theft,2025-01-14,10:38,Tuesday,1,Transit,7,167,High Risk,Mumbai,Dadar
+19.1119,72.8303,Assault,2024-09-09,19:05,Monday,9,Park,1,49,Medium Risk,Mumbai,Juhu
+19.2303,72.856,Fraud,2024-12-09,18:21,Monday,12,Residential,2,79,Low Risk,Mumbai,Borivali West
+19.2136,72.9787,Theft,2024-03-19,20:41,Tuesday,3,Residential,1,80,Low Risk,Mumbai,Thane West
+19.0712,73.0011,Drug Offense,2024-05-26,11:20,Sunday,5,Commercial,8,176,High Risk,Mumbai,Navi Mumbai Vashi
+19.2336,72.862,Fraud,2024-03-03,19:41,Sunday,3,Residential,6,51,Medium Risk,Mumbai,Borivali West
+19.0147,72.8539,Robbery,2025-01-26,00:09,Sunday,1,Transit,5,96,High Risk,Mumbai,Dadar
+19.0613,72.8337,Theft,2024-01-28,10:34,Sunday,1,Commercial,9,157,High Risk,Mumbai,Bandra West
+19.0629,72.8268,Drug Offense,2024-09-24,07:23,Tuesday,9,Park,1,41,Low Risk,Mumbai,Bandra West
+19.2349,72.852,Robbery,2025-01-30,18:42,Thursday,1,Transit,7,151,High Risk,Mumbai,Borivali West
+19.0847,72.9041,Theft,2024-08-26,15:11,Monday,8,Commercial,7,169,High Risk,Mumbai,Ghatkopar
+19.1098,72.824,Robbery,2025-02-14,19:36,Friday,2,Park,5,17,Medium Risk,Mumbai,Juhu
+18.9413,72.8311,Fraud,2024-09-13,09:36,Friday,9,Commercial,5,161,High Risk,Mumbai,Fort CST
+19.0694,72.8782,Theft,2024-03-01,14:50,Friday,3,Commercial,10,191,High Risk,Mumbai,Kurla
+18.9107,72.8097,Theft,2024-10-09,11:06,Wednesday,10,Commercial,5,177,High Risk,Mumbai,Colaba
+19.0818,72.9025,Assault,2024-06-28,04:54,Friday,6,Commercial,9,98,High Risk,Mumbai,Ghatkopar
+19.1045,72.8299,Assault,2024-02-04,01:46,Sunday,2,Transit,5,158,High Risk,Mumbai,Juhu
+19.2149,72.9839,Burglary,2024-08-20,00:37,Tuesday,8,Industrial,8,52,Medium Risk,Mumbai,Thane West
+19.0651,72.8867,Theft,2024-03-22,15:51,Friday,3,Transit,8,96,High Risk,Mumbai,Kurla
+18.911,72.8189,Vandalism,2024-07-11,21:52,Thursday,7,Commercial,5,75,Medium Risk,Mumbai,Colaba
+19.0703,72.9964,Assault,2024-01-30,23:42,Tuesday,1,Commercial,4,200,High Risk,Mumbai,Navi Mumbai Vashi
+19.0135,72.8181,Fraud,2024-08-08,10:10,Thursday,8,Residential,6,74,Medium Risk,Mumbai,Worli
+18.9387,72.8315,Homicide,2024-05-05,03:40,Sunday,5,Park,3,25,Medium Risk,Mumbai,Fort CST
+19.1342,72.8213,Theft,2024-01-25,21:10,Thursday,1,Commercial,9,146,High Risk,Mumbai,Andheri West
+19.0549,72.8965,Theft,2024-08-18,15:10,Sunday,8,Residential,1,40,Low Risk,Mumbai,Chembur
+19.1333,72.8258,Burglary,2024-03-08,02:57,Friday,3,Commercial,10,117,High Risk,Mumbai,Andheri West
+19.0675,72.8831,Burglary,2025-02-18,19:34,Tuesday,2,Transit,8,85,Medium Risk,Mumbai,Kurla
+19.1072,72.8337,Homicide,2024-03-07,09:52,Thursday,3,Park,3,27,Medium Risk,Mumbai,Juhu
+19.2177,72.9729,Robbery,2025-01-13,23:42,Monday,1,Residential,2,42,Medium Risk,Mumbai,Thane West
+19.1288,72.8303,Theft,2024-06-15,14:13,Saturday,6,Commercial,6,79,Medium Risk,Mumbai,Andheri West
+19.0229,72.8528,Robbery,2024-11-20,21:46,Wednesday,11,Transit,10,197,High Risk,Mumbai,Dadar
+19.1111,72.9044,Theft,2024-01-09,12:37,Tuesday,1,Street,4,103,Medium Risk,Mumbai,Powai
+19.228,72.8547,Assault,2024-06-12,20:51,Wednesday,6,Residential,3,58,Medium Risk,Mumbai,Borivali West
+19.0665,72.8263,Assault,2024-10-25,03:35,Friday,10,Commercial,4,104,High Risk,Mumbai,Bandra West
+19.0185,72.8525,Fraud,2024-12-31,21:58,Tuesday,12,Transit,8,200,High Risk,Mumbai,Dadar
+19.0757,72.8907,Theft,2024-06-03,21:38,Monday,6,Transit,5,197,High Risk,Mumbai,Kurla
+19.0137,72.8216,Theft,2024-01-06,10:46,Saturday,1,Commercial,10,77,High Risk,Mumbai,Worli
+19.066,72.8342,Fraud,2024-03-05,19:18,Tuesday,3,Commercial,9,132,High Risk,Mumbai,Bandra West
+19.0664,72.8882,Assault,2024-12-29,03:21,Sunday,12,Park,2,83,Medium Risk,Mumbai,Kurla
+18.9393,72.8381,Burglary,2024-11-02,04:32,Saturday,11,Residential,6,67,Medium Risk,Mumbai,Fort CST
+19.0489,72.8956,Fraud,2024-05-20,10:55,Monday,5,Residential,4,60,Medium Risk,Mumbai,Chembur
+19.116,72.911,Fraud,2024-01-19,14:10,Friday,1,Residential,1,56,Low Risk,Mumbai,Powai
+19.229,72.8628,Robbery,2024-03-31,21:06,Sunday,3,Street,5,45,Medium Risk,Mumbai,Borivali West
+19.218,72.9772,Theft,2024-12-18,09:59,Wednesday,12,Residential,1,62,Low Risk,Mumbai,Thane West
+19.019,72.8495,Theft,2024-03-19,20:34,Tuesday,3,Park,4,45,Medium Risk,Mumbai,Dadar
+19.1149,72.8297,Burglary,2025-01-25,01:04,Saturday,1,Street,7,110,High Risk,Mumbai,Juhu
+19.0724,72.8872,Assault,2024-03-22,19:38,Friday,3,Commercial,4,98,High Risk,Mumbai,Kurla
+19.1847,72.8518,Burglary,2024-10-04,02:20,Friday,10,Commercial,9,84,High Risk,Mumbai,Malad West
+18.906,72.8116,Robbery,2025-01-06,22:23,Monday,1,Commercial,8,156,High Risk,Mumbai,Colaba
+19.0621,72.8295,Robbery,2025-02-24,00:40,Monday,2,Commercial,4,196,High Risk,Mumbai,Bandra West
+18.9366,72.8416,Theft,2025-02-09,20:33,Sunday,2,Transit,9,94,High Risk,Mumbai,Fort CST
+19.0704,72.8802,Vandalism,2024-06-25,08:57,Tuesday,6,Transit,9,64,Medium Risk,Mumbai,Kurla
+18.9444,72.841,Assault,2024-05-20,00:40,Monday,5,Transit,9,106,High Risk,Mumbai,Fort CST
+19.0921,72.9151,Burglary,2024-12-03,20:25,Tuesday,12,Commercial,7,177,High Risk,Mumbai,Ghatkopar
+19.0179,72.8227,Theft,2025-02-11,10:58,Tuesday,2,Transit,5,95,Medium Risk,Mumbai,Worli
+19.0161,72.8225,Vandalism,2024-07-30,05:50,Tuesday,7,Commercial,9,62,Medium Risk,Mumbai,Worli
+18.9086,72.8085,Theft,2024-06-15,21:50,Saturday,6,Commercial,10,144,High Risk,Mumbai,Colaba
+19.0226,72.821,Assault,2024-08-31,20:53,Saturday,8,Commercial,10,139,High Risk,Mumbai,Worli
+19.1135,72.9014,Fraud,2025-01-06,15:20,Monday,1,Residential,5,75,Medium Risk,Mumbai,Powai
+19.1814,72.847,Theft,2025-01-27,19:48,Monday,1,Commercial,7,83,Medium Risk,Mumbai,Malad West
+19.0163,72.8134,Theft,2024-01-07,18:58,Sunday,1,Commercial,7,116,High Risk,Mumbai,Worli
+19.09,72.9095,Drug Offense,2024-06-18,23:26,Tuesday,6,Commercial,10,73,High Risk,Mumbai,Ghatkopar
+18.9068,72.8184,Fraud,2024-07-22,17:01,Monday,7,Residential,2,58,Low Risk,Mumbai,Colaba
+19.1391,72.8345,Theft,2024-12-29,16:10,Sunday,12,Industrial,5,60,Medium Risk,Mumbai,Andheri West
+19.0561,72.8957,Assault,2024-11-01,00:39,Friday,11,Residential,6,83,High Risk,Mumbai,Chembur
+19.071,72.8817,Theft,2024-02-25,19:27,Sunday,2,Transit,7,155,High Risk,Mumbai,Kurla
+19.1093,72.8279,Theft,2024-12-28,18:10,Saturday,12,Park,5,82,Medium Risk,Mumbai,Juhu
+19.0203,72.8522,Fraud,2024-06-22,10:16,Saturday,6,Transit,7,162,High Risk,Mumbai,Dadar
+19.0812,72.9105,Assault,2024-01-14,23:11,Sunday,1,Commercial,8,115,High Risk,Mumbai,Ghatkopar
+19.2324,72.8602,Fraud,2025-01-26,13:49,Sunday,1,Residential,2,69,Low Risk,Mumbai,Borivali West
+19.2243,72.9719,Theft,2025-01-21,10:03,Tuesday,1,Industrial,3,75,Medium Risk,Mumbai,Thane West
+18.9413,72.8362,Theft,2024-07-31,11:55,Wednesday,7,Commercial,4,64,Medium Risk,Mumbai,Fort CST
+19.1234,72.9047,Vandalism,2024-01-29,14:37,Monday,1,Residential,1,86,Low Risk,Mumbai,Powai
+19.0157,72.814,Assault,2024-08-20,04:08,Tuesday,8,Commercial,6,155,High Risk,Mumbai,Worli
+19.021,72.8408,Burglary,2024-07-16,02:46,Tuesday,7,Transit,6,105,Medium Risk,Mumbai,Dadar
+19.2136,72.9832,Drug Offense,2024-02-09,07:43,Friday,2,Residential,1,23,Low Risk,Mumbai,Thane West
+19.083,72.9071,Theft,2024-06-18,16:17,Tuesday,6,Commercial,4,69,Medium Risk,Mumbai,Ghatkopar
+19.1117,72.8986,Vandalism,2024-10-03,23:47,Thursday,10,Residential,2,47,Low Risk,Mumbai,Powai
+19.0662,72.8821,Burglary,2024-02-16,03:55,Friday,2,Transit,4,180,High Risk,Mumbai,Kurla
+19.1858,72.855,Burglary,2024-02-06,20:26,Tuesday,2,Residential,1,21,Low Risk,Mumbai,Malad West
+19.1146,72.8225,Theft,2024-04-17,20:56,Wednesday,4,Industrial,4,71,Medium Risk,Mumbai,Juhu
+19.0492,72.9044,Assault,2025-01-18,19:02,Saturday,1,Residential,5,17,Medium Risk,Mumbai,Chembur
+19.0683,72.8906,Robbery,2024-09-03,04:53,Tuesday,9,Transit,4,75,Medium Risk,Mumbai,Kurla
+19.2223,72.9853,Fraud,2024-02-26,09:36,Monday,2,Industrial,4,90,Medium Risk,Mumbai,Thane West
+19.1165,72.9034,Assault,2024-08-26,01:02,Monday,8,Transit,6,189,High Risk,Mumbai,Powai
+19.0584,72.8227,Theft,2024-07-13,10:44,Saturday,7,Park,6,54,Medium Risk,Mumbai,Bandra West
+19.0512,72.8995,Robbery,2024-06-21,20:58,Friday,6,Residential,1,68,Medium Risk,Mumbai,Chembur
+18.9408,72.8292,Theft,2024-06-06,09:24,Thursday,6,Commercial,10,74,High Risk,Mumbai,Fort CST
+19.0778,72.8801,Burglary,2024-06-15,03:44,Saturday,6,Transit,6,106,Medium Risk,Mumbai,Kurla
+19.2153,72.9765,Burglary,2024-08-20,00:39,Tuesday,8,Residential,5,27,Medium Risk,Mumbai,Thane West
+19.0471,72.8977,Burglary,2024-06-24,02:51,Monday,6,Transit,7,124,High Risk,Mumbai,Chembur
+19.0565,72.8252,Theft,2024-01-26,12:28,Friday,1,Commercial,4,140,Medium Risk,Mumbai,Bandra West
+19.2192,72.9713,Assault,2024-07-03,21:04,Wednesday,7,Residential,6,22,Medium Risk,Mumbai,Thane West
+19.118,72.9037,Assault,2024-01-05,18:10,Friday,1,Park,2,68,Medium Risk,Mumbai,Powai
+19.1345,72.8236,Robbery,2024-03-16,01:02,Saturday,3,Commercial,4,99,High Risk,Mumbai,Andheri West
+19.0476,72.8928,Drug Offense,2024-08-28,00:27,Wednesday,8,Residential,4,57,Medium Risk,Mumbai,Chembur
+19.2208,72.9824,Drug Offense,2024-07-04,13:18,Thursday,7,Residential,6,74,Medium Risk,Mumbai,Thane West
+19.087,72.9141,Theft,2024-10-28,09:58,Monday,10,Commercial,9,83,High Risk,Mumbai,Ghatkopar
+18.9474,72.8374,Theft,2025-01-05,13:24,Sunday,1,Commercial,9,92,High Risk,Mumbai,Fort CST
+19.0638,72.8305,Robbery,2024-05-27,01:59,Monday,5,Industrial,3,129,High Risk,Mumbai,Bandra West
+19.0133,72.8479,Burglary,2024-01-10,01:57,Wednesday,1,Transit,5,143,Medium Risk,Mumbai,Dadar
+19.0754,72.8785,Theft,2024-05-20,20:29,Monday,5,Transit,4,168,Medium Risk,Mumbai,Kurla
+19.0862,72.9101,Fraud,2025-01-28,16:38,Tuesday,1,Commercial,10,146,High Risk,Mumbai,Ghatkopar
+19.1857,72.8412,Assault,2024-11-15,01:38,Friday,11,Commercial,7,173,High Risk,Mumbai,Malad West
+19.2225,72.9791,Theft,2024-11-11,09:42,Monday,11,Residential,4,86,Medium Risk,Mumbai,Thane West
+18.9387,72.829,Theft,2024-12-17,13:56,Tuesday,12,Commercial,5,71,Medium Risk,Mumbai,Fort CST
+19.0115,72.8104,Theft,2024-02-23,19:59,Friday,2,Commercial,7,109,Medium Risk,Mumbai,Worli
+19.2158,72.9819,Assault,2024-05-05,18:16,Sunday,5,Residential,3,57,Medium Risk,Mumbai,Thane West
+19.117,72.9005,Vandalism,2024-09-06,04:09,Friday,9,Residential,3,46,Low Risk,Mumbai,Powai
+19.1833,72.8537,Assault,2024-12-31,01:02,Tuesday,12,Residential,6,71,High Risk,Mumbai,Malad West
+19.2336,72.8592,Burglary,2024-01-25,22:59,Thursday,1,Residential,1,16,Low Risk,Mumbai,Borivali West
+19.1874,72.8538,Assault,2024-11-29,01:09,Friday,11,Commercial,4,130,High Risk,Mumbai,Malad West
+19.1302,72.8253,Fraud,2025-01-16,21:32,Thursday,1,Commercial,8,151,High Risk,Mumbai,Andheri West
+19.2237,72.9829,Theft,2024-12-07,20:29,Saturday,12,Residential,5,40,Medium Risk,Mumbai,Thane West
+19.0531,72.895,Theft,2024-05-11,16:04,Saturday,5,Residential,5,75,Medium Risk,Mumbai,Chembur
+19.1362,72.8297,Homicide,2024-09-12,06:24,Thursday,9,Commercial,4,118,High Risk,Mumbai,Andheri West
+19.1436,72.8324,Theft,2024-11-07,18:51,Thursday,11,Commercial,7,122,High Risk,Mumbai,Andheri West
+19.0183,72.843,Vandalism,2024-01-14,21:51,Sunday,1,Transit,5,131,Medium Risk,Mumbai,Dadar
+19.1111,72.8222,Theft,2024-05-18,14:21,Saturday,5,Park,6,21,Medium Risk,Mumbai,Juhu
+19.1902,72.8441,Theft,2024-04-22,15:55,Monday,4,Commercial,7,165,High Risk,Mumbai,Malad West
+19.1303,72.8317,Theft,2024-09-13,19:50,Friday,9,Commercial,7,154,High Risk,Mumbai,Andheri West
+19.0781,72.8909,Fraud,2024-12-22,15:40,Sunday,12,Transit,5,74,Medium Risk,Mumbai,Kurla
+19.1925,72.8527,Theft,2025-02-10,11:49,Monday,2,Commercial,6,106,Medium Risk,Mumbai,Malad West
+19.0671,72.8801,Fraud,2024-01-27,19:23,Saturday,1,Transit,6,182,High Risk,Mumbai,Kurla
+19.2333,72.8627,Drug Offense,2024-02-22,21:06,Thursday,2,Residential,3,21,Low Risk,Mumbai,Borivali West
+19.0452,72.8965,Drug Offense,2024-08-27,04:22,Tuesday,8,Transit,5,192,High Risk,Mumbai,Chembur
+19.1203,72.9012,Fraud,2024-10-14,16:13,Monday,10,Residential,4,27,Low Risk,Mumbai,Powai
+19.013,72.8532,Theft,2024-11-03,20:36,Sunday,11,Transit,10,192,High Risk,Mumbai,Dadar
+19.1126,72.9048,Vandalism,2024-12-03,10:27,Tuesday,12,Residential,2,34,Low Risk,Mumbai,Powai
+19.0177,72.814,Theft,2024-10-12,21:06,Saturday,10,Transit,10,140,High Risk,Mumbai,Worli
+19.1902,72.8477,Assault,2024-05-07,02:44,Tuesday,5,Commercial,8,66,High Risk,Mumbai,Malad West
+19.0801,72.9131,Vandalism,2024-12-29,17:46,Sunday,12,Commercial,8,123,High Risk,Mumbai,Ghatkopar
+19.2279,72.8609,Assault,2024-06-27,04:14,Thursday,6,Residential,6,71,High Risk,Mumbai,Borivali West
+19.0168,72.8498,Theft,2024-07-31,20:15,Wednesday,7,Park,1,86,Low Risk,Mumbai,Dadar
+19.0171,72.8516,Fraud,2025-01-05,19:47,Sunday,1,Transit,5,196,High Risk,Mumbai,Dadar
+19.0721,72.9957,Drug Offense,2025-01-08,01:39,Wednesday,1,Commercial,10,190,High Risk,Mumbai,Navi Mumbai Vashi
+19.0849,72.9037,Assault,2024-04-14,00:59,Sunday,4,Commercial,10,158,High Risk,Mumbai,Ghatkopar
+18.9403,72.84,Theft,2024-04-25,11:50,Thursday,4,Commercial,7,153,High Risk,Mumbai,Fort CST
+19.0743,72.8879,Theft,2024-10-28,09:25,Monday,10,Transit,7,83,Medium Risk,Mumbai,Kurla
+19.1117,72.8296,Theft,2024-06-20,15:59,Thursday,6,Street,6,83,Medium Risk,Mumbai,Juhu
+19.0161,72.8436,Drug Offense,2024-06-20,00:29,Thursday,6,Transit,6,174,High Risk,Mumbai,Dadar
+19.1062,72.8298,Fraud,2024-08-04,10:37,Sunday,8,Park,5,56,Medium Risk,Mumbai,Juhu
+19.0843,72.9106,Assault,2024-10-12,22:02,Saturday,10,Commercial,7,84,High Risk,Mumbai,Ghatkopar
+18.9048,72.8184,Theft,2024-09-30,18:22,Monday,9,Commercial,4,87,Medium Risk,Mumbai,Colaba
+19.2252,72.9781,Assault,2025-02-01,00:00,Saturday,2,Residential,2,63,Medium Risk,Mumbai,Thane West
+19.1194,72.9126,Assault,2024-04-14,04:14,Sunday,4,Transit,8,144,High Risk,Mumbai,Powai
+19.057,72.906,Fraud,2024-03-12,14:13,Tuesday,3,Residential,3,52,Low Risk,Mumbai,Chembur
+19.2193,72.979,Drug Offense,2024-10-23,13:24,Wednesday,10,Residential,5,65,Medium Risk,Mumbai,Thane West
+19.0119,72.8488,Theft,2024-05-13,14:57,Monday,5,Transit,8,163,High Risk,Mumbai,Dadar
+19.024,72.8118,Robbery,2024-05-09,18:49,Thursday,5,Commercial,4,114,High Risk,Mumbai,Worli
+19.0721,73.0029,Assault,2024-12-15,03:31,Sunday,12,Commercial,5,184,High Risk,Mumbai,Navi Mumbai Vashi
+19.0603,72.8234,Theft,2024-08-25,16:19,Sunday,8,Commercial,9,189,High Risk,Mumbai,Bandra West
+18.9129,72.8198,Theft,2024-04-27,14:21,Saturday,4,Commercial,6,90,Medium Risk,Mumbai,Colaba
+19.189,72.8413,Burglary,2025-01-22,23:36,Wednesday,1,Commercial,10,82,High Risk,Mumbai,Malad West
+18.9347,72.8394,Fraud,2024-01-17,15:07,Wednesday,1,Commercial,10,155,High Risk,Mumbai,Fort CST
+19.2301,72.8564,Theft,2024-03-25,11:34,Monday,3,Residential,5,27,Medium Risk,Mumbai,Borivali West
+19.0122,72.82,Robbery,2025-02-22,19:44,Saturday,2,Commercial,10,100,High Risk,Mumbai,Worli
+19.0484,72.8999,Theft,2024-09-30,19:08,Monday,9,Residential,2,56,Low Risk,Mumbai,Chembur
+19.0903,72.9119,Theft,2024-03-27,14:11,Wednesday,3,Commercial,4,164,Medium Risk,Mumbai,Ghatkopar
+19.0802,72.9078,Assault,2024-01-03,20:06,Wednesday,1,Park,2,31,Medium Risk,Mumbai,Ghatkopar
+19.216,72.9738,Theft,2024-01-29,09:01,Monday,1,Residential,1,30,Low Risk,Mumbai,Thane West
+19.0112,72.8238,Fraud,2024-11-12,20:29,Tuesday,11,Commercial,4,78,Medium Risk,Mumbai,Worli
+19.0739,73.0001,Theft,2024-11-29,15:34,Friday,11,Commercial,7,62,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0697,72.8848,Vandalism,2024-07-15,23:26,Monday,7,Commercial,5,78,Medium Risk,Mumbai,Kurla
+19.0798,72.9962,Burglary,2024-05-22,01:18,Wednesday,5,Commercial,5,113,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0573,72.8302,Assault,2024-06-29,21:06,Saturday,6,Commercial,7,66,High Risk,Mumbai,Bandra West
+19.2314,72.8546,Theft,2024-05-01,14:06,Wednesday,5,Residential,2,57,Low Risk,Mumbai,Borivali West
+19.1054,72.8288,Drug Offense,2025-02-25,20:40,Tuesday,2,Park,2,79,Low Risk,Mumbai,Juhu
+19.0571,72.8973,Theft,2025-01-14,20:31,Tuesday,1,Residential,1,36,Low Risk,Mumbai,Chembur
+19.0464,72.8925,Assault,2024-06-07,03:00,Friday,6,Residential,1,27,Medium Risk,Mumbai,Chembur
+19.0217,72.8227,Drug Offense,2025-01-05,23:25,Sunday,1,Commercial,4,187,High Risk,Mumbai,Worli
+19.0156,72.8437,Assault,2024-08-24,19:54,Saturday,8,Residential,2,32,Medium Risk,Mumbai,Dadar
+19.0571,72.9036,Theft,2024-06-11,15:36,Tuesday,6,Street,7,95,Medium Risk,Mumbai,Chembur
+19.0842,72.9104,Theft,2024-03-28,20:48,Thursday,3,Commercial,9,141,High Risk,Mumbai,Ghatkopar
+19.2225,72.9804,Theft,2024-06-17,14:11,Monday,6,Residential,2,45,Low Risk,Mumbai,Thane West
+19.1067,72.8202,Theft,2024-05-23,13:58,Thursday,5,Park,5,21,Medium Risk,Mumbai,Juhu
+19.1877,72.8464,Theft,2024-01-12,17:32,Friday,1,Commercial,8,64,Medium Risk,Mumbai,Malad West
+19.0215,72.8104,Fraud,2024-09-25,20:20,Wednesday,9,Commercial,8,99,High Risk,Mumbai,Worli
+19.1114,72.8256,Theft,2024-05-24,13:08,Friday,5,Park,2,58,Low Risk,Mumbai,Juhu
+18.9415,72.8299,Theft,2024-01-20,20:39,Saturday,1,Commercial,10,82,High Risk,Mumbai,Fort CST
+19.2214,72.9824,Assault,2024-07-09,04:40,Tuesday,7,Residential,3,27,Medium Risk,Mumbai,Thane West
+19.0663,72.832,Robbery,2024-07-03,04:17,Wednesday,7,Street,8,74,High Risk,Mumbai,Bandra West
+19.139,72.8219,Burglary,2024-05-18,04:57,Saturday,5,Commercial,9,71,High Risk,Mumbai,Andheri West
+19.0669,72.8307,Fraud,2024-08-10,16:02,Saturday,8,Park,2,25,Low Risk,Mumbai,Bandra West
+18.9333,72.8373,Theft,2024-01-31,20:35,Wednesday,1,Commercial,9,194,High Risk,Mumbai,Fort CST
+19.0812,72.9139,Fraud,2024-10-19,17:20,Saturday,10,Commercial,5,168,High Risk,Mumbai,Ghatkopar
+19.0778,72.8813,Robbery,2024-11-08,04:50,Friday,11,Transit,9,187,High Risk,Mumbai,Kurla
+19.2183,72.9851,Theft,2024-07-02,11:27,Tuesday,7,Residential,1,33,Low Risk,Mumbai,Thane West
+19.0114,72.8478,Robbery,2024-11-03,21:10,Sunday,11,Transit,4,198,High Risk,Mumbai,Dadar
+19.0746,73.0059,Theft,2024-06-19,15:39,Wednesday,6,Commercial,8,198,High Risk,Mumbai,Navi Mumbai Vashi
+19.0912,72.9035,Burglary,2024-01-20,21:55,Saturday,1,Commercial,9,78,High Risk,Mumbai,Ghatkopar
+19.0141,72.852,Assault,2024-08-23,19:39,Friday,8,Transit,5,111,High Risk,Mumbai,Dadar
+19.0697,72.8891,Robbery,2024-05-12,04:55,Sunday,5,Transit,8,152,High Risk,Mumbai,Kurla
+19.0528,72.8336,Theft,2024-08-19,11:39,Monday,8,Park,2,49,Low Risk,Mumbai,Bandra West
+19.0931,72.9085,Assault,2024-02-18,18:42,Sunday,2,Commercial,6,193,High Risk,Mumbai,Ghatkopar
+19.0113,72.8448,Theft,2024-11-14,11:03,Thursday,11,Residential,1,70,Low Risk,Mumbai,Dadar
+19.0708,72.9912,Robbery,2024-12-06,01:02,Friday,12,Commercial,6,91,High Risk,Mumbai,Navi Mumbai Vashi
+19.1129,72.9032,Homicide,2024-04-04,06:04,Thursday,4,Residential,5,35,Medium Risk,Mumbai,Powai
+19.103,72.8288,Drug Offense,2024-11-09,10:50,Saturday,11,Park,5,79,Medium Risk,Mumbai,Juhu
+19.0829,72.9026,Theft,2024-06-06,10:04,Thursday,6,Commercial,4,159,Medium Risk,Mumbai,Ghatkopar
+19.0711,72.8781,Theft,2024-02-24,18:01,Saturday,2,Park,1,77,Low Risk,Mumbai,Kurla
+19.2295,72.8561,Burglary,2024-08-10,18:53,Saturday,8,Residential,6,58,Medium Risk,Mumbai,Borivali West
+19.1134,72.8218,Assault,2024-08-10,01:50,Saturday,8,Park,1,18,Low Risk,Mumbai,Juhu
+19.0236,72.8094,Vandalism,2024-09-15,21:29,Sunday,9,Commercial,8,164,High Risk,Mumbai,Worli
+19.1191,72.8997,Theft,2024-11-23,19:06,Saturday,11,Residential,4,58,Medium Risk,Mumbai,Powai
+19.075,72.9983,Vandalism,2024-01-21,09:15,Sunday,1,Commercial,4,129,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.1882,72.8444,Vandalism,2024-10-27,13:37,Sunday,10,Residential,3,79,Medium Risk,Mumbai,Malad West
+19.1294,72.8301,Robbery,2024-01-30,21:58,Tuesday,1,Commercial,7,151,High Risk,Mumbai,Andheri West
+19.0619,72.8324,Robbery,2024-09-29,00:43,Sunday,9,Commercial,6,163,High Risk,Mumbai,Bandra West
+19.1939,72.8445,Vandalism,2024-03-14,15:16,Thursday,3,Commercial,9,184,High Risk,Mumbai,Malad West
+19.1209,72.9087,Burglary,2024-12-18,23:24,Wednesday,12,Residential,4,89,Medium Risk,Mumbai,Powai
+19.2249,72.9766,Assault,2024-10-11,00:29,Friday,10,Residential,4,58,Medium Risk,Mumbai,Thane West
+19.0545,72.8995,Theft,2024-04-26,11:29,Friday,4,Residential,4,71,Medium Risk,Mumbai,Chembur
+19.071,72.8882,Theft,2024-04-17,15:51,Wednesday,4,Transit,8,170,High Risk,Mumbai,Kurla
+19.0648,72.8254,Assault,2025-02-04,00:18,Tuesday,2,Commercial,10,99,High Risk,Mumbai,Bandra West
+19.0775,72.8839,Assault,2024-12-28,01:57,Saturday,12,Transit,6,108,High Risk,Mumbai,Kurla
+19.018,72.8097,Assault,2024-03-20,04:17,Wednesday,3,Commercial,8,126,High Risk,Mumbai,Worli
+18.9136,72.8208,Robbery,2025-01-07,21:54,Tuesday,1,Commercial,8,76,High Risk,Mumbai,Colaba
+19.0825,73.0028,Homicide,2024-09-04,10:03,Wednesday,9,Commercial,10,113,High Risk,Mumbai,Navi Mumbai Vashi
+19.0536,72.8982,Fraud,2025-02-05,14:43,Wednesday,2,Residential,5,34,Medium Risk,Mumbai,Chembur
+19.1344,72.8266,Theft,2024-06-24,16:08,Monday,6,Street,4,78,Medium Risk,Mumbai,Andheri West
+19.117,72.9058,Assault,2024-06-25,03:06,Tuesday,6,Residential,1,33,Medium Risk,Mumbai,Powai
+19.0167,72.8436,Assault,2025-01-20,22:34,Monday,1,Transit,5,69,Medium Risk,Mumbai,Dadar
+19.22,72.9841,Burglary,2024-05-12,19:37,Sunday,5,Transit,6,81,Medium Risk,Mumbai,Thane West
+18.9456,72.8303,Burglary,2024-09-12,04:15,Thursday,9,Commercial,7,77,Medium Risk,Mumbai,Fort CST
+19.2129,72.9853,Theft,2024-07-17,21:56,Wednesday,7,Residential,1,28,Low Risk,Mumbai,Thane West
+19.189,72.8443,Assault,2024-10-09,18:34,Wednesday,10,Commercial,10,102,High Risk,Mumbai,Malad West
+19.0201,72.8093,Theft,2024-10-22,21:47,Tuesday,10,Park,4,86,Medium Risk,Mumbai,Worli
+19.2115,72.9713,Burglary,2024-09-13,18:23,Friday,9,Street,7,78,Medium Risk,Mumbai,Thane West
+19.141,72.8321,Theft,2024-10-26,09:29,Saturday,10,Commercial,4,119,Medium Risk,Mumbai,Andheri West
+19.2239,72.9845,Theft,2024-04-19,09:25,Friday,4,Residential,4,26,Low Risk,Mumbai,Thane West
+19.135,72.8308,Theft,2024-02-13,17:04,Tuesday,2,Industrial,6,82,Medium Risk,Mumbai,Andheri West
+19.2322,72.8571,Robbery,2024-07-23,18:17,Tuesday,7,Residential,1,53,Medium Risk,Mumbai,Borivali West
+19.0779,72.8874,Burglary,2024-05-06,18:44,Monday,5,Commercial,6,114,Medium Risk,Mumbai,Kurla
+19.0922,72.9155,Burglary,2024-09-13,01:20,Friday,9,Commercial,5,138,Medium Risk,Mumbai,Ghatkopar
+19.2122,72.9783,Assault,2024-07-24,19:29,Wednesday,7,Residential,2,33,Medium Risk,Mumbai,Thane West
+19.1849,72.8449,Theft,2024-02-27,15:44,Tuesday,2,Commercial,5,164,High Risk,Mumbai,Malad West
+18.9023,72.8199,Drug Offense,2024-01-11,17:53,Thursday,1,Industrial,7,93,Medium Risk,Mumbai,Colaba
+19.1149,72.8299,Robbery,2024-07-10,04:49,Wednesday,7,Park,4,74,Medium Risk,Mumbai,Juhu
+19.1167,72.9109,Assault,2025-02-05,03:51,Wednesday,2,Residential,3,60,Medium Risk,Mumbai,Powai
+19.0449,72.9003,Robbery,2024-07-19,18:55,Friday,7,Residential,1,52,Medium Risk,Mumbai,Chembur
+19.1391,72.8229,Assault,2024-08-18,01:27,Sunday,8,Commercial,10,101,High Risk,Mumbai,Andheri West
+19.0163,72.8126,Theft,2025-02-20,09:43,Thursday,2,Commercial,8,70,Medium Risk,Mumbai,Worli
+19.1108,72.8311,Theft,2024-05-14,14:56,Tuesday,5,Transit,4,194,High Risk,Mumbai,Juhu
+19.0459,72.9055,Robbery,2024-09-13,04:27,Friday,9,Residential,3,18,Medium Risk,Mumbai,Chembur
+19.111,72.8995,Robbery,2024-09-05,20:53,Thursday,9,Residential,4,37,Medium Risk,Mumbai,Powai
+19.1022,72.8327,Robbery,2024-04-24,23:57,Wednesday,4,Industrial,6,97,High Risk,Mumbai,Juhu
+19.2353,72.8493,Theft,2024-07-21,12:17,Sunday,7,Industrial,7,85,Medium Risk,Mumbai,Borivali West
+19.1204,72.909,Robbery,2024-07-18,22:11,Thursday,7,Residential,5,70,Medium Risk,Mumbai,Powai
+19.022,72.8116,Theft,2024-06-30,11:40,Sunday,6,Commercial,7,69,Medium Risk,Mumbai,Worli
+19.2278,72.861,Theft,2024-12-05,20:03,Thursday,12,Residential,2,36,Low Risk,Mumbai,Borivali West
+19.0162,72.8508,Fraud,2024-12-08,13:58,Sunday,12,Transit,4,154,Medium Risk,Mumbai,Dadar
+18.9008,72.8115,Vandalism,2024-10-22,17:50,Tuesday,10,Commercial,10,140,High Risk,Mumbai,Colaba
+19.07,72.8815,Assault,2025-01-14,22:46,Tuesday,1,Industrial,5,83,High Risk,Mumbai,Kurla
+18.9087,72.8213,Burglary,2024-12-12,03:40,Thursday,12,Street,4,57,Medium Risk,Mumbai,Colaba
+19.1907,72.8462,Drug Offense,2024-10-14,19:51,Monday,10,Commercial,9,184,High Risk,Mumbai,Malad West
+19.2244,72.8528,Robbery,2024-04-01,23:56,Monday,4,Residential,4,87,Medium Risk,Mumbai,Borivali West
+19.1027,72.8325,Vandalism,2024-01-07,19:29,Sunday,1,Industrial,4,79,Medium Risk,Mumbai,Juhu
+19.1207,72.9045,Theft,2024-06-15,18:03,Saturday,6,Residential,6,61,Medium Risk,Mumbai,Powai
+19.0568,72.8308,Robbery,2025-02-21,03:36,Friday,2,Commercial,9,161,High Risk,Mumbai,Bandra West
+19.111,72.8298,Assault,2024-07-28,03:29,Sunday,7,Park,4,57,Medium Risk,Mumbai,Juhu
+19.2247,72.9795,Robbery,2025-01-16,01:40,Thursday,1,Transit,8,147,High Risk,Mumbai,Thane West
+19.2165,72.9787,Theft,2024-01-10,18:33,Wednesday,1,Street,4,69,Medium Risk,Mumbai,Thane West
+19.1885,72.8439,Fraud,2024-05-01,18:00,Wednesday,5,Commercial,7,171,High Risk,Mumbai,Malad West
+19.1831,72.8495,Theft,2024-04-16,13:08,Tuesday,4,Commercial,8,151,High Risk,Mumbai,Malad West
+19.0225,72.8094,Robbery,2024-04-10,01:45,Wednesday,4,Commercial,8,159,High Risk,Mumbai,Worli
+19.0852,72.9094,Theft,2024-10-10,17:43,Thursday,10,Commercial,6,112,Medium Risk,Mumbai,Ghatkopar
+19.0774,72.8794,Robbery,2024-06-21,19:01,Friday,6,Transit,10,133,High Risk,Mumbai,Kurla
+18.9033,72.8105,Robbery,2024-11-17,00:14,Sunday,11,Park,1,19,Low Risk,Mumbai,Colaba
+19.0672,72.892,Theft,2024-04-20,15:55,Saturday,4,Transit,6,122,Medium Risk,Mumbai,Kurla
+19.0838,73.0054,Burglary,2024-12-01,03:24,Sunday,12,Industrial,7,58,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0612,72.8322,Theft,2024-06-24,14:22,Monday,6,Commercial,4,149,Medium Risk,Mumbai,Bandra West
+19.1129,72.8253,Theft,2024-12-22,10:02,Sunday,12,Street,4,133,Medium Risk,Mumbai,Juhu
+19.014,72.8475,Drug Offense,2024-10-18,01:45,Friday,10,Residential,1,63,Low Risk,Mumbai,Dadar
+19.2179,72.9724,Assault,2024-03-28,22:04,Thursday,3,Residential,2,55,Medium Risk,Mumbai,Thane West
+19.0798,72.9075,Theft,2024-12-05,18:43,Thursday,12,Commercial,4,163,Medium Risk,Mumbai,Ghatkopar
+19.012,72.8435,Robbery,2024-11-18,20:18,Monday,11,Transit,7,176,High Risk,Mumbai,Dadar
+19.114,72.8256,Drug Offense,2025-01-15,10:42,Wednesday,1,Park,5,66,Medium Risk,Mumbai,Juhu
+19.1376,72.8215,Assault,2024-11-29,04:39,Friday,11,Commercial,9,200,High Risk,Mumbai,Andheri West
+19.0635,72.8276,Assault,2025-01-01,23:39,Wednesday,1,Commercial,7,101,High Risk,Mumbai,Bandra West
+18.9096,72.8132,Theft,2024-08-24,16:51,Saturday,8,Commercial,6,97,Medium Risk,Mumbai,Colaba
+19.2371,72.8553,Burglary,2024-11-25,03:23,Monday,11,Residential,4,62,Medium Risk,Mumbai,Borivali West
+19.0159,72.8159,Theft,2024-05-03,09:07,Friday,5,Park,5,30,Medium Risk,Mumbai,Worli
+18.9452,72.832,Theft,2024-02-28,12:26,Wednesday,2,Commercial,10,161,High Risk,Mumbai,Fort CST
+19.1057,72.8223,Fraud,2024-10-01,09:02,Tuesday,10,Park,6,54,Medium Risk,Mumbai,Juhu
+19.0519,72.8929,Robbery,2024-06-09,20:52,Sunday,6,Street,3,49,Medium Risk,Mumbai,Chembur
+19.1372,72.8268,Burglary,2024-12-13,23:06,Friday,12,Transit,9,175,High Risk,Mumbai,Andheri West
+19.1097,72.8229,Fraud,2024-08-23,14:26,Friday,8,Park,5,45,Medium Risk,Mumbai,Juhu
+19.1351,72.8224,Burglary,2024-01-20,00:34,Saturday,1,Street,5,139,Medium Risk,Mumbai,Andheri West
+19.1821,72.8455,Assault,2024-11-16,20:37,Saturday,11,Commercial,6,185,High Risk,Mumbai,Malad West
+19.1183,72.9104,Theft,2024-10-13,19:12,Sunday,10,Residential,6,24,Medium Risk,Mumbai,Powai
+18.9441,72.8396,Assault,2024-11-20,18:55,Wednesday,11,Commercial,9,72,High Risk,Mumbai,Fort CST
+19.0152,72.8216,Assault,2024-02-11,21:54,Sunday,2,Commercial,7,128,High Risk,Mumbai,Worli
+19.065,72.8279,Assault,2024-08-16,03:25,Friday,8,Commercial,9,170,High Risk,Mumbai,Bandra West
+19.0498,72.9055,Theft,2024-10-24,09:07,Thursday,10,Residential,6,86,Medium Risk,Mumbai,Chembur
+19.0528,72.9028,Burglary,2025-01-07,20:03,Tuesday,1,Street,7,86,Medium Risk,Mumbai,Chembur
+19.0559,72.823,Robbery,2024-10-20,18:21,Sunday,10,Commercial,7,180,High Risk,Mumbai,Bandra West
+19.2155,72.9771,Drug Offense,2025-02-15,23:10,Saturday,2,Residential,3,54,Low Risk,Mumbai,Thane West
+19.0636,72.8248,Fraud,2024-04-14,14:28,Sunday,4,Commercial,9,92,High Risk,Mumbai,Bandra West
+19.214,72.9835,Drug Offense,2025-01-12,21:33,Sunday,1,Commercial,6,191,High Risk,Mumbai,Thane West
+18.9438,72.8402,Robbery,2024-05-01,03:42,Wednesday,5,Commercial,7,170,High Risk,Mumbai,Fort CST
+18.9412,72.8345,Burglary,2024-06-05,01:49,Wednesday,6,Residential,6,29,Medium Risk,Mumbai,Fort CST
+19.0723,72.8814,Assault,2024-09-07,18:17,Saturday,9,Transit,10,196,High Risk,Mumbai,Kurla
+19.017,72.8217,Assault,2024-01-01,20:37,Monday,1,Commercial,9,172,High Risk,Mumbai,Worli
+19.1143,72.8297,Theft,2024-08-24,16:01,Saturday,8,Park,4,25,Low Risk,Mumbai,Juhu
+19.1302,72.8325,Theft,2024-12-16,11:48,Monday,12,Street,4,57,Medium Risk,Mumbai,Andheri West
+18.9089,72.822,Burglary,2024-11-22,23:43,Friday,11,Commercial,9,190,High Risk,Mumbai,Colaba
+19.0559,72.8364,Robbery,2024-12-12,23:20,Thursday,12,Commercial,8,174,High Risk,Mumbai,Bandra West
+19.0502,72.8924,Theft,2024-05-13,15:06,Monday,5,Residential,4,47,Medium Risk,Mumbai,Chembur
+19.2249,72.8526,Robbery,2025-01-20,18:00,Monday,1,Residential,4,17,Medium Risk,Mumbai,Borivali West
+19.074,72.9967,Robbery,2024-04-29,20:34,Monday,4,Commercial,8,119,High Risk,Mumbai,Navi Mumbai Vashi
+19.0166,72.8418,Vandalism,2024-09-25,17:27,Wednesday,9,Transit,7,70,Medium Risk,Mumbai,Dadar
+19.1399,72.8249,Theft,2024-08-31,11:15,Saturday,8,Commercial,9,164,High Risk,Mumbai,Andheri West
+19.0474,72.9061,Theft,2024-10-02,15:13,Wednesday,10,Residential,5,44,Medium Risk,Mumbai,Chembur
+19.0765,72.8909,Theft,2024-09-23,17:50,Monday,9,Park,4,81,Medium Risk,Mumbai,Kurla
+19.0676,72.8915,Burglary,2024-02-18,18:53,Sunday,2,Transit,8,95,High Risk,Mumbai,Kurla
+19.1841,72.8451,Theft,2024-01-04,13:35,Thursday,1,Commercial,10,98,High Risk,Mumbai,Malad West
+19.0561,72.9002,Theft,2024-06-07,20:16,Friday,6,Residential,5,18,Low Risk,Mumbai,Chembur
+18.936,72.8356,Burglary,2024-03-06,04:24,Wednesday,3,Commercial,6,120,Medium Risk,Mumbai,Fort CST
+18.9355,72.8303,Theft,2024-05-21,15:22,Tuesday,5,Commercial,7,74,Medium Risk,Mumbai,Fort CST
+19.0833,72.9128,Burglary,2025-01-04,04:32,Saturday,1,Commercial,8,115,High Risk,Mumbai,Ghatkopar
+19.0779,72.8906,Theft,2024-03-04,17:08,Monday,3,Transit,6,196,High Risk,Mumbai,Kurla
+19.2208,72.974,Robbery,2024-02-06,23:49,Tuesday,2,Residential,1,80,Medium Risk,Mumbai,Thane West
+18.9111,72.8108,Theft,2024-11-24,10:27,Sunday,11,Commercial,9,150,High Risk,Mumbai,Colaba
+19.2268,72.8609,Burglary,2024-05-27,22:10,Monday,5,Residential,4,67,Medium Risk,Mumbai,Borivali West
+18.911,72.8177,Burglary,2024-01-23,19:39,Tuesday,1,Commercial,7,189,High Risk,Mumbai,Colaba
+19.0127,72.8164,Robbery,2024-10-06,01:51,Sunday,10,Park,4,31,Medium Risk,Mumbai,Worli
+18.934,72.8419,Burglary,2024-01-26,04:20,Friday,1,Commercial,6,98,Medium Risk,Mumbai,Fort CST
+19.0168,72.8238,Robbery,2024-12-04,23:05,Wednesday,12,Industrial,6,135,High Risk,Mumbai,Worli
+18.905,72.8093,Robbery,2025-01-21,21:01,Tuesday,1,Street,3,60,Medium Risk,Mumbai,Colaba
+19.18,72.8482,Theft,2024-09-14,13:53,Saturday,9,Park,5,47,Medium Risk,Mumbai,Malad West
+19.0537,72.8268,Vandalism,2024-05-04,04:35,Saturday,5,Commercial,4,80,Medium Risk,Mumbai,Bandra West
+19.0165,72.8178,Assault,2024-04-26,18:06,Friday,4,Commercial,9,194,High Risk,Mumbai,Worli
+19.1881,72.8521,Robbery,2024-03-01,01:17,Friday,3,Industrial,7,54,High Risk,Mumbai,Malad West
+19.025,72.8221,Robbery,2024-12-11,03:04,Wednesday,12,Commercial,5,78,High Risk,Mumbai,Worli
+19.1167,72.9043,Burglary,2024-07-30,20:16,Tuesday,7,Residential,4,68,Medium Risk,Mumbai,Powai
+18.902,72.8079,Theft,2024-03-15,09:44,Friday,3,Commercial,7,95,Medium Risk,Mumbai,Colaba
+19.1337,72.8342,Fraud,2024-05-13,16:05,Monday,5,Commercial,8,158,High Risk,Mumbai,Andheri West
+19.0516,72.9052,Theft,2024-01-05,11:10,Friday,1,Residential,1,15,Low Risk,Mumbai,Chembur
+19.0198,72.8128,Theft,2024-11-26,21:41,Tuesday,11,Commercial,8,169,High Risk,Mumbai,Worli
+19.0794,72.9042,Theft,2024-12-30,09:29,Monday,12,Commercial,7,180,High Risk,Mumbai,Ghatkopar
+19.1074,72.8245,Theft,2024-08-16,15:43,Friday,8,Park,6,35,Medium Risk,Mumbai,Juhu
+19.1235,72.9099,Theft,2024-03-20,09:21,Wednesday,3,Street,8,117,High Risk,Mumbai,Powai
+19.1036,72.8306,Fraud,2024-05-16,11:11,Thursday,5,Park,2,58,Low Risk,Mumbai,Juhu
+19.1191,72.8991,Theft,2024-06-11,09:33,Tuesday,6,Industrial,5,64,Medium Risk,Mumbai,Powai
+19.0593,72.8356,Assault,2024-09-15,21:15,Sunday,9,Industrial,4,64,Medium Risk,Mumbai,Bandra West
+19.2185,72.9739,Robbery,2024-02-03,19:12,Saturday,2,Residential,1,47,Medium Risk,Mumbai,Thane West
+19.0725,73.0024,Burglary,2025-02-23,02:36,Sunday,2,Commercial,7,94,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.1185,72.9112,Theft,2024-01-19,21:56,Friday,1,Residential,1,67,Low Risk,Mumbai,Powai
+18.9059,72.8178,Theft,2024-02-26,11:10,Monday,2,Commercial,9,121,High Risk,Mumbai,Colaba
+18.9052,72.813,Theft,2024-10-12,18:34,Saturday,10,Commercial,4,120,Medium Risk,Mumbai,Colaba
+19.2134,72.9751,Theft,2024-08-10,14:15,Saturday,8,Residential,6,55,Medium Risk,Mumbai,Thane West
+19.211,72.9707,Assault,2024-02-25,22:14,Sunday,2,Residential,5,26,Medium Risk,Mumbai,Thane West
+19.1426,72.8253,Drug Offense,2024-11-23,23:14,Saturday,11,Commercial,5,188,High Risk,Mumbai,Andheri West
+19.0606,72.8346,Theft,2024-10-24,11:33,Thursday,10,Commercial,7,151,High Risk,Mumbai,Bandra West
+19.0122,72.8096,Theft,2025-02-10,10:02,Monday,2,Commercial,9,194,High Risk,Mumbai,Worli
+19.0674,72.8812,Robbery,2024-10-21,00:54,Monday,10,Commercial,10,92,High Risk,Mumbai,Kurla
+18.9014,72.8122,Assault,2024-02-27,23:42,Tuesday,2,Commercial,8,104,High Risk,Mumbai,Colaba
+19.0693,72.8859,Theft,2024-01-31,14:18,Wednesday,1,Street,8,41,Medium Risk,Mumbai,Kurla
+19.1813,72.8412,Vandalism,2024-06-13,14:22,Thursday,6,Industrial,4,69,Medium Risk,Mumbai,Malad West
+19.0577,72.8274,Assault,2024-12-23,01:18,Monday,12,Commercial,4,73,Medium Risk,Mumbai,Bandra West
+19.1383,72.8335,Theft,2024-07-30,10:18,Tuesday,7,Residential,2,65,Low Risk,Mumbai,Andheri West
+19.1099,72.8323,Fraud,2024-12-16,11:45,Monday,12,Park,3,60,Medium Risk,Mumbai,Juhu
+19.0108,72.8504,Fraud,2025-01-13,20:44,Monday,1,Transit,7,114,High Risk,Mumbai,Dadar
+19.2322,72.8502,Robbery,2025-01-28,23:20,Tuesday,1,Residential,3,75,Medium Risk,Mumbai,Borivali West
+18.9392,72.8352,Theft,2024-08-27,11:42,Tuesday,8,Commercial,8,163,High Risk,Mumbai,Fort CST
+19.0515,72.8977,Theft,2024-03-12,10:16,Tuesday,3,Residential,4,65,Medium Risk,Mumbai,Chembur
+19.1078,72.8245,Drug Offense,2025-02-08,12:20,Saturday,2,Park,1,58,Low Risk,Mumbai,Juhu
+19.1914,72.8514,Robbery,2024-09-28,21:53,Saturday,9,Commercial,6,176,High Risk,Mumbai,Malad West
+19.2315,72.8559,Homicide,2024-08-20,11:02,Tuesday,8,Residential,3,67,Medium Risk,Mumbai,Borivali West
+19.1017,72.8249,Burglary,2024-12-16,18:03,Monday,12,Park,4,72,Medium Risk,Mumbai,Juhu
+19.0156,72.8106,Vandalism,2024-07-13,09:31,Saturday,7,Park,3,17,Low Risk,Mumbai,Worli
+19.1038,72.8277,Vandalism,2024-02-10,19:42,Saturday,2,Park,5,79,Medium Risk,Mumbai,Juhu
+19.0604,72.8361,Vandalism,2024-07-13,22:39,Saturday,7,Commercial,4,106,Medium Risk,Mumbai,Bandra West
+19.0926,72.9123,Vandalism,2024-05-04,01:30,Saturday,5,Park,6,53,Medium Risk,Mumbai,Ghatkopar
+19.1065,72.829,Drug Offense,2024-05-03,13:01,Friday,5,Park,2,56,Low Risk,Mumbai,Juhu
+19.051,72.9032,Assault,2024-02-12,02:03,Monday,2,Residential,6,80,High Risk,Mumbai,Chembur
+19.0916,72.9103,Burglary,2024-12-18,19:13,Wednesday,12,Commercial,7,62,Medium Risk,Mumbai,Ghatkopar
+19.1816,72.8506,Robbery,2024-01-13,22:31,Saturday,1,Commercial,9,70,High Risk,Mumbai,Malad West
+19.2185,72.9849,Theft,2024-11-13,10:41,Wednesday,11,Residential,2,31,Low Risk,Mumbai,Thane West
+18.9474,72.8352,Theft,2025-02-09,09:10,Sunday,2,Commercial,9,185,High Risk,Mumbai,Fort CST
+19.1148,72.9087,Burglary,2024-04-23,03:56,Tuesday,4,Residential,5,70,Medium Risk,Mumbai,Powai
+18.9461,72.8278,Robbery,2024-08-04,00:35,Sunday,8,Commercial,10,189,High Risk,Mumbai,Fort CST
+18.9337,72.8302,Theft,2024-02-15,19:02,Thursday,2,Commercial,7,112,High Risk,Mumbai,Fort CST
+19.0664,72.8874,Fraud,2024-04-01,10:45,Monday,4,Transit,4,159,Medium Risk,Mumbai,Kurla
+19.0489,72.9014,Drug Offense,2024-04-17,08:25,Wednesday,4,Residential,3,26,Low Risk,Mumbai,Chembur
+19.2218,72.9711,Theft,2024-04-05,11:10,Friday,4,Residential,1,19,Low Risk,Mumbai,Thane West
+19.1058,72.8239,Burglary,2024-07-11,20:47,Thursday,7,Transit,6,138,High Risk,Mumbai,Juhu
+19.0461,72.9025,Robbery,2024-12-06,02:19,Friday,12,Residential,6,22,Medium Risk,Mumbai,Chembur
+19.2316,72.8555,Burglary,2024-01-13,02:09,Saturday,1,Residential,2,38,Low Risk,Mumbai,Borivali West
+19.0888,72.9115,Fraud,2024-05-23,09:20,Thursday,5,Commercial,9,188,High Risk,Mumbai,Ghatkopar
+19.1844,72.8434,Burglary,2024-07-14,20:29,Sunday,7,Commercial,7,160,High Risk,Mumbai,Malad West
+19.0108,72.8412,Theft,2024-08-22,21:53,Thursday,8,Transit,5,70,Medium Risk,Mumbai,Dadar
+19.0519,72.8934,Theft,2024-04-23,14:45,Tuesday,4,Residential,4,55,Medium Risk,Mumbai,Chembur
+19.0238,72.8478,Burglary,2024-02-17,00:04,Saturday,2,Transit,5,96,Medium Risk,Mumbai,Dadar
+19.0523,72.8977,Theft,2024-07-09,16:46,Tuesday,7,Residential,5,37,Medium Risk,Mumbai,Chembur
+19.1086,72.8188,Theft,2024-08-03,16:52,Saturday,8,Street,8,104,High Risk,Mumbai,Juhu
+19.0829,72.9016,Burglary,2024-12-19,23:19,Thursday,12,Residential,5,64,Medium Risk,Mumbai,Ghatkopar
+19.2126,72.973,Theft,2024-02-11,21:40,Sunday,2,Residential,2,50,Low Risk,Mumbai,Thane West
+19.0579,72.8929,Assault,2025-01-12,04:44,Sunday,1,Transit,8,129,High Risk,Mumbai,Chembur
+19.0114,72.8483,Robbery,2024-12-01,00:26,Sunday,12,Transit,7,120,High Risk,Mumbai,Dadar
+18.9353,72.8336,Burglary,2024-03-25,03:39,Monday,3,Street,3,63,Medium Risk,Mumbai,Fort CST
+19.1851,72.8454,Assault,2024-12-31,19:43,Tuesday,12,Transit,4,75,Medium Risk,Mumbai,Malad West
+19.0661,72.8879,Burglary,2024-01-20,02:49,Saturday,1,Commercial,10,86,High Risk,Mumbai,Kurla
+19.1403,72.833,Burglary,2024-08-24,02:38,Saturday,8,Commercial,7,66,Medium Risk,Mumbai,Andheri West
+19.1229,72.909,Fraud,2024-03-30,21:46,Saturday,3,Residential,6,60,Medium Risk,Mumbai,Powai
+19.0717,72.8857,Robbery,2024-10-29,00:01,Tuesday,10,Commercial,7,115,High Risk,Mumbai,Kurla
+19.2235,72.8623,Theft,2024-11-25,16:11,Monday,11,Commercial,6,65,Medium Risk,Mumbai,Borivali West
+19.0227,72.8517,Theft,2024-11-14,10:46,Thursday,11,Transit,6,153,High Risk,Mumbai,Dadar
+19.2381,72.8584,Burglary,2024-04-26,20:49,Friday,4,Residential,5,80,Medium Risk,Mumbai,Borivali West
+19.1303,72.8304,Theft,2024-10-23,15:46,Wednesday,10,Commercial,8,60,Medium Risk,Mumbai,Andheri West
+19.0482,72.906,Theft,2025-02-15,15:55,Saturday,2,Residential,1,55,Low Risk,Mumbai,Chembur
+19.0911,72.9091,Fraud,2024-08-09,09:16,Friday,8,Commercial,10,106,High Risk,Mumbai,Ghatkopar
+19.0826,72.9073,Assault,2024-08-23,01:06,Friday,8,Commercial,5,200,High Risk,Mumbai,Ghatkopar
+18.9384,72.8354,Theft,2024-04-28,12:03,Sunday,4,Commercial,8,95,High Risk,Mumbai,Fort CST
+18.9031,72.8214,Theft,2024-03-08,15:41,Friday,3,Commercial,5,107,Medium Risk,Mumbai,Colaba
+19.0829,72.9135,Theft,2024-08-28,16:10,Wednesday,8,Residential,3,69,Medium Risk,Mumbai,Ghatkopar
+19.2343,72.8592,Theft,2024-02-03,21:33,Saturday,2,Residential,2,17,Low Risk,Mumbai,Borivali West
+19.0742,72.8779,Burglary,2024-11-25,23:31,Monday,11,Transit,9,71,High Risk,Mumbai,Kurla
+18.9401,72.842,Robbery,2024-06-04,03:49,Tuesday,6,Commercial,6,149,High Risk,Mumbai,Fort CST
+19.1208,72.9016,Theft,2024-02-05,12:44,Monday,2,Residential,2,16,Low Risk,Mumbai,Powai
+19.0807,73.0014,Vandalism,2024-05-24,04:24,Friday,5,Commercial,7,167,High Risk,Mumbai,Navi Mumbai Vashi
+19.0175,72.8173,Robbery,2024-08-23,00:26,Friday,8,Park,3,26,Medium Risk,Mumbai,Worli
+19.22,72.984,Assault,2024-11-19,23:55,Tuesday,11,Residential,5,76,High Risk,Mumbai,Thane West
+19.0871,72.9137,Theft,2025-01-06,21:35,Monday,1,Commercial,4,194,High Risk,Mumbai,Ghatkopar
+19.0453,72.8974,Theft,2024-11-10,16:59,Sunday,11,Residential,4,70,Medium Risk,Mumbai,Chembur
+19.0157,72.8109,Drug Offense,2024-12-14,14:00,Saturday,12,Commercial,8,119,High Risk,Mumbai,Worli
+19.1181,72.9082,Theft,2024-09-03,11:11,Tuesday,9,Residential,5,31,Medium Risk,Mumbai,Powai
+19.0248,72.8212,Theft,2024-12-14,09:48,Saturday,12,Commercial,9,98,High Risk,Mumbai,Worli
+19.1841,72.846,Theft,2024-08-05,11:26,Monday,8,Industrial,4,131,Medium Risk,Mumbai,Malad West
+19.0777,72.8801,Theft,2024-08-03,10:44,Saturday,8,Transit,9,81,High Risk,Mumbai,Kurla
+19.0601,72.8242,Robbery,2024-11-05,20:17,Tuesday,11,Commercial,9,62,High Risk,Mumbai,Bandra West
+19.0596,72.8935,Robbery,2024-04-07,23:21,Sunday,4,Residential,4,86,Medium Risk,Mumbai,Chembur
+18.9381,72.8342,Drug Offense,2024-04-22,02:42,Monday,4,Commercial,4,90,Medium Risk,Mumbai,Fort CST
+19.0558,72.8356,Burglary,2024-09-26,03:23,Thursday,9,Commercial,7,100,Medium Risk,Mumbai,Bandra West
+18.9054,72.8103,Theft,2024-07-06,21:37,Saturday,7,Commercial,6,100,Medium Risk,Mumbai,Colaba
+19.0137,72.8159,Theft,2024-08-23,19:33,Friday,8,Commercial,6,141,High Risk,Mumbai,Worli
+18.9078,72.822,Burglary,2024-08-03,19:50,Saturday,8,Commercial,8,68,Medium Risk,Mumbai,Colaba
+19.1244,72.9026,Robbery,2024-02-25,03:06,Sunday,2,Residential,5,87,High Risk,Mumbai,Powai
+19.0505,72.9011,Robbery,2024-10-11,04:58,Friday,10,Residential,4,15,Medium Risk,Mumbai,Chembur
+19.0483,72.9066,Drug Offense,2024-02-24,12:33,Saturday,2,Residential,5,72,Medium Risk,Mumbai,Chembur
+19.1435,72.8319,Assault,2024-04-24,01:00,Wednesday,4,Commercial,8,119,High Risk,Mumbai,Andheri West
+18.9364,72.8353,Assault,2024-01-23,02:29,Tuesday,1,Park,6,43,Medium Risk,Mumbai,Fort CST
+19.1214,72.8986,Theft,2024-11-29,14:53,Friday,11,Industrial,6,58,Medium Risk,Mumbai,Powai
+19.2128,72.9783,Assault,2024-01-10,04:07,Wednesday,1,Residential,2,60,Medium Risk,Mumbai,Thane West
+19.0521,72.8995,Robbery,2024-03-15,01:38,Friday,3,Residential,1,83,Medium Risk,Mumbai,Chembur
+19.0709,73.0047,Robbery,2024-06-27,01:38,Thursday,6,Industrial,3,84,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.2217,72.9803,Burglary,2024-05-06,23:28,Monday,5,Residential,4,29,Low Risk,Mumbai,Thane West
+19.1365,72.8348,Theft,2024-05-03,13:18,Friday,5,Commercial,6,111,Medium Risk,Mumbai,Andheri West
+19.0573,72.8924,Theft,2024-06-17,16:06,Monday,6,Industrial,5,75,Medium Risk,Mumbai,Chembur
+19.0734,72.9911,Assault,2024-05-04,21:27,Saturday,5,Commercial,4,87,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.1136,72.8243,Robbery,2024-12-22,21:16,Sunday,12,Street,3,52,Medium Risk,Mumbai,Juhu
+19.0687,72.8824,Theft,2024-02-12,21:05,Monday,2,Transit,5,180,High Risk,Mumbai,Kurla
+19.211,72.9712,Theft,2024-09-03,14:13,Tuesday,9,Residential,3,18,Low Risk,Mumbai,Thane West
+19.0151,72.8483,Theft,2024-05-29,15:27,Wednesday,5,Transit,4,103,Medium Risk,Mumbai,Dadar
+19.105,72.8255,Theft,2024-04-12,11:06,Friday,4,Park,3,56,Low Risk,Mumbai,Juhu
+19.2182,72.9823,Assault,2024-02-11,02:53,Sunday,2,Residential,3,70,Medium Risk,Mumbai,Thane West
+19.1194,72.9121,Burglary,2025-02-17,03:29,Monday,2,Residential,2,63,Low Risk,Mumbai,Powai
+18.9033,72.813,Homicide,2024-11-20,10:18,Wednesday,11,Industrial,8,139,High Risk,Mumbai,Colaba
+19.0532,72.8349,Burglary,2024-08-04,01:38,Sunday,8,Commercial,10,134,High Risk,Mumbai,Bandra West
+19.1125,72.8212,Robbery,2024-12-14,04:53,Saturday,12,Transit,7,109,High Risk,Mumbai,Juhu
+19.0475,72.9007,Burglary,2024-05-25,18:02,Saturday,5,Industrial,8,109,High Risk,Mumbai,Chembur
+19.0775,72.8847,Theft,2024-03-29,13:16,Friday,3,Transit,4,112,Medium Risk,Mumbai,Kurla
+19.0152,72.8522,Burglary,2024-03-05,22:09,Tuesday,3,Transit,10,66,High Risk,Mumbai,Dadar
+19.1801,72.8538,Theft,2024-06-05,17:38,Wednesday,6,Commercial,5,66,Medium Risk,Mumbai,Malad West
+18.9415,72.8291,Burglary,2024-12-07,02:09,Saturday,12,Residential,6,84,Medium Risk,Mumbai,Fort CST
+19.046,72.8964,Assault,2024-10-18,03:47,Friday,10,Residential,4,85,Medium Risk,Mumbai,Chembur
+18.9014,72.8114,Assault,2024-07-14,01:48,Sunday,7,Industrial,6,86,High Risk,Mumbai,Colaba
+19.0582,72.9018,Robbery,2025-01-14,20:58,Tuesday,1,Commercial,10,153,High Risk,Mumbai,Chembur
+19.0878,72.9023,Vandalism,2024-10-15,08:27,Tuesday,10,Commercial,9,87,High Risk,Mumbai,Ghatkopar
+19.0684,72.8801,Theft,2024-01-08,20:43,Monday,1,Transit,9,175,High Risk,Mumbai,Kurla
+19.0245,72.8411,Robbery,2024-06-04,21:18,Tuesday,6,Transit,10,192,High Risk,Mumbai,Dadar
+19.1351,72.8345,Vandalism,2024-01-27,06:37,Saturday,1,Residential,2,45,Low Risk,Mumbai,Andheri West
+19.0798,72.9112,Homicide,2024-05-19,17:20,Sunday,5,Commercial,6,165,High Risk,Mumbai,Ghatkopar
+19.1128,72.9092,Vandalism,2024-03-01,03:07,Friday,3,Residential,2,71,Low Risk,Mumbai,Powai
+19.078,72.8828,Assault,2024-06-21,02:47,Friday,6,Transit,5,77,High Risk,Mumbai,Kurla
+19.2231,72.9721,Robbery,2024-06-20,04:03,Thursday,6,Transit,7,174,High Risk,Mumbai,Thane West
+19.06,72.8223,Robbery,2024-07-03,02:40,Wednesday,7,Commercial,7,76,High Risk,Mumbai,Bandra West
+19.0466,72.8998,Robbery,2024-05-15,19:24,Wednesday,5,Park,6,45,Medium Risk,Mumbai,Chembur
+19.2196,72.9771,Theft,2024-05-29,12:19,Wednesday,5,Residential,1,75,Low Risk,Mumbai,Thane West
+19.2242,72.8536,Assault,2025-02-22,02:14,Saturday,2,Residential,1,17,Low Risk,Mumbai,Borivali West
+19.0667,72.831,Burglary,2024-10-26,02:05,Saturday,10,Commercial,4,97,Medium Risk,Mumbai,Bandra West
+19.1416,72.8213,Theft,2024-07-04,15:39,Thursday,7,Transit,4,61,Medium Risk,Mumbai,Andheri West
+19.0201,72.8436,Theft,2024-05-19,16:02,Sunday,5,Transit,6,62,Medium Risk,Mumbai,Dadar
+19.2372,72.863,Drug Offense,2025-02-16,06:21,Sunday,2,Residential,6,84,Medium Risk,Mumbai,Borivali West
+19.0107,72.8482,Vandalism,2024-10-25,18:55,Friday,10,Transit,6,130,High Risk,Mumbai,Dadar
+19.0555,72.8277,Theft,2024-02-19,20:37,Monday,2,Commercial,5,104,Medium Risk,Mumbai,Bandra West
+19.057,72.9069,Robbery,2025-02-23,04:14,Sunday,2,Residential,1,27,Medium Risk,Mumbai,Chembur
+19.1245,72.9023,Theft,2025-02-17,17:36,Monday,2,Residential,3,76,Medium Risk,Mumbai,Powai
+18.9027,72.8145,Robbery,2024-04-14,18:00,Sunday,4,Commercial,6,155,High Risk,Mumbai,Colaba
+19.1415,72.8276,Burglary,2024-06-28,20:32,Friday,6,Commercial,9,145,High Risk,Mumbai,Andheri West
+19.0134,72.853,Theft,2024-09-04,11:50,Wednesday,9,Transit,5,192,High Risk,Mumbai,Dadar
+19.0755,72.8889,Theft,2025-01-09,11:23,Thursday,1,Transit,6,79,Medium Risk,Mumbai,Kurla
+19.055,72.9016,Vandalism,2025-01-23,17:59,Thursday,1,Residential,6,28,Medium Risk,Mumbai,Chembur
+19.122,72.9115,Theft,2024-11-10,19:51,Sunday,11,Residential,5,25,Medium Risk,Mumbai,Powai
+19.0173,72.8439,Vandalism,2024-02-20,17:19,Tuesday,2,Park,3,54,Low Risk,Mumbai,Dadar
+19.2237,72.8623,Theft,2024-12-07,09:57,Saturday,12,Residential,5,41,Medium Risk,Mumbai,Borivali West
+19.0574,72.8292,Robbery,2024-02-18,00:10,Sunday,2,Commercial,6,74,High Risk,Mumbai,Bandra West
+19.0149,72.8453,Theft,2024-05-13,10:53,Monday,5,Transit,7,82,Medium Risk,Mumbai,Dadar
+19.1834,72.853,Vandalism,2024-12-24,20:06,Tuesday,12,Commercial,7,182,High Risk,Mumbai,Malad West
+19.0579,72.8281,Theft,2024-04-22,19:12,Monday,4,Commercial,6,189,High Risk,Mumbai,Bandra West
+19.014,72.8523,Burglary,2024-12-29,03:08,Sunday,12,Transit,6,183,High Risk,Mumbai,Dadar
+19.2303,72.8599,Burglary,2024-10-21,19:05,Monday,10,Residential,4,58,Medium Risk,Mumbai,Borivali West
+19.0779,72.8854,Theft,2024-05-14,12:41,Tuesday,5,Transit,4,96,Medium Risk,Mumbai,Kurla
+19.225,72.9752,Assault,2024-03-29,02:13,Friday,3,Residential,1,26,Medium Risk,Mumbai,Thane West
+19.0658,72.8231,Robbery,2024-09-27,18:32,Friday,9,Commercial,10,136,High Risk,Mumbai,Bandra West
+19.1877,72.8491,Drug Offense,2024-06-26,23:47,Wednesday,6,Commercial,4,189,High Risk,Mumbai,Malad West
+19.0593,72.8989,Burglary,2024-04-19,00:21,Friday,4,Residential,4,31,Low Risk,Mumbai,Chembur
+19.0851,72.909,Assault,2025-02-02,22:13,Sunday,2,Commercial,5,168,High Risk,Mumbai,Ghatkopar
+19.0206,72.8431,Theft,2024-07-10,15:33,Wednesday,7,Transit,8,89,Medium Risk,Mumbai,Dadar
+19.1107,72.8228,Theft,2024-04-16,10:53,Tuesday,4,Park,4,53,Medium Risk,Mumbai,Juhu
+19.1335,72.8262,Theft,2024-06-15,10:51,Saturday,6,Commercial,4,123,Medium Risk,Mumbai,Andheri West
+19.1346,72.8294,Robbery,2024-12-23,03:43,Monday,12,Commercial,7,166,High Risk,Mumbai,Andheri West
+18.9114,72.8079,Theft,2024-02-14,12:31,Wednesday,2,Commercial,7,112,High Risk,Mumbai,Colaba
+19.0696,72.8833,Theft,2024-07-31,15:26,Wednesday,7,Transit,6,188,High Risk,Mumbai,Kurla
+19.0506,72.9055,Theft,2024-06-27,18:32,Thursday,6,Park,2,62,Low Risk,Mumbai,Chembur
+19.017,72.8525,Theft,2024-01-14,11:32,Sunday,1,Transit,5,136,Medium Risk,Mumbai,Dadar
+19.1804,72.8545,Fraud,2024-02-22,16:31,Thursday,2,Industrial,5,136,Medium Risk,Mumbai,Malad West
+19.073,72.9914,Burglary,2024-09-24,19:41,Tuesday,9,Commercial,6,200,High Risk,Mumbai,Navi Mumbai Vashi
+19.011,72.8233,Assault,2025-02-21,20:42,Friday,2,Commercial,5,118,High Risk,Mumbai,Worli
+19.0669,72.8885,Robbery,2024-05-17,22:38,Friday,5,Transit,5,110,High Risk,Mumbai,Kurla
+18.8997,72.8204,Theft,2024-06-03,12:04,Monday,6,Commercial,6,92,Medium Risk,Mumbai,Colaba
+19.1941,72.855,Robbery,2025-01-24,19:16,Friday,1,Commercial,4,148,High Risk,Mumbai,Malad West
+18.9447,72.8368,Robbery,2024-08-12,23:24,Monday,8,Commercial,4,125,High Risk,Mumbai,Fort CST
+19.2229,72.9816,Assault,2024-10-19,04:57,Saturday,10,Residential,5,37,Medium Risk,Mumbai,Thane West
+19.0106,72.8543,Robbery,2024-11-14,23:05,Thursday,11,Transit,10,91,High Risk,Mumbai,Dadar
+19.1217,72.9076,Burglary,2024-09-25,02:46,Wednesday,9,Residential,6,82,Medium Risk,Mumbai,Powai
+19.066,72.8896,Assault,2024-08-30,04:04,Friday,8,Transit,10,165,High Risk,Mumbai,Kurla
+18.9089,72.8074,Theft,2024-09-22,17:25,Sunday,9,Commercial,6,161,High Risk,Mumbai,Colaba
+19.2149,72.9796,Fraud,2024-01-11,18:09,Thursday,1,Street,8,109,High Risk,Mumbai,Thane West
+19.0719,73.0047,Vandalism,2024-07-21,01:11,Sunday,7,Park,5,82,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.1419,72.8333,Theft,2024-03-30,17:31,Saturday,3,Commercial,8,107,High Risk,Mumbai,Andheri West
+18.9085,72.8218,Theft,2025-02-10,20:46,Monday,2,Commercial,8,134,High Risk,Mumbai,Colaba
+19.1112,72.9113,Theft,2024-10-27,11:30,Sunday,10,Transit,4,98,Medium Risk,Mumbai,Powai
+19.0761,72.9971,Burglary,2024-01-13,19:54,Saturday,1,Commercial,7,191,High Risk,Mumbai,Navi Mumbai Vashi
+19.1131,72.9108,Vandalism,2025-01-15,17:09,Wednesday,1,Residential,5,51,Medium Risk,Mumbai,Powai
+19.1342,72.8287,Burglary,2024-12-30,23:56,Monday,12,Commercial,10,157,High Risk,Mumbai,Andheri West
+19.2361,72.8502,Robbery,2024-11-29,21:31,Friday,11,Residential,6,68,High Risk,Mumbai,Borivali West
+19.0611,72.8225,Theft,2024-01-19,16:54,Friday,1,Commercial,5,91,Medium Risk,Mumbai,Bandra West
+19.0859,72.9035,Theft,2024-09-27,09:43,Friday,9,Residential,3,44,Low Risk,Mumbai,Ghatkopar
+19.0188,72.8459,Robbery,2024-07-13,19:38,Saturday,7,Transit,8,155,High Risk,Mumbai,Dadar
+19.1869,72.8506,Burglary,2024-09-16,19:50,Monday,9,Commercial,7,128,High Risk,Mumbai,Malad West
+19.0227,72.8527,Theft,2024-09-24,12:10,Tuesday,9,Transit,5,157,High Risk,Mumbai,Dadar
+18.9407,72.8325,Theft,2024-07-13,11:01,Saturday,7,Commercial,6,180,High Risk,Mumbai,Fort CST
+19.0796,72.903,Theft,2024-02-07,17:39,Wednesday,2,Commercial,6,79,Medium Risk,Mumbai,Ghatkopar
+19.0135,72.815,Robbery,2024-05-08,20:13,Wednesday,5,Commercial,4,66,Medium Risk,Mumbai,Worli
+19.0817,72.9096,Fraud,2024-05-09,11:34,Thursday,5,Commercial,6,190,High Risk,Mumbai,Ghatkopar
+19.2256,72.9849,Robbery,2024-04-08,18:17,Monday,4,Residential,2,75,Medium Risk,Mumbai,Thane West
+19.0816,72.9973,Assault,2025-02-25,04:21,Tuesday,2,Commercial,8,106,High Risk,Mumbai,Navi Mumbai Vashi
+19.0138,72.8502,Burglary,2024-02-09,04:47,Friday,2,Street,5,136,Medium Risk,Mumbai,Dadar
+19.2152,72.9844,Theft,2024-11-27,19:47,Wednesday,11,Residential,1,53,Low Risk,Mumbai,Thane West
+19.0674,72.8814,Robbery,2024-12-29,00:07,Sunday,12,Transit,7,161,High Risk,Mumbai,Kurla
+19.0771,72.8854,Vandalism,2024-02-07,16:33,Wednesday,2,Street,7,52,Medium Risk,Mumbai,Kurla
+19.0524,72.905,Assault,2024-10-18,02:01,Friday,10,Residential,5,71,Medium Risk,Mumbai,Chembur
+19.0785,72.9134,Robbery,2024-10-31,02:14,Thursday,10,Transit,4,132,High Risk,Mumbai,Ghatkopar
+19.0173,72.8403,Theft,2024-05-25,16:26,Saturday,5,Transit,5,81,Medium Risk,Mumbai,Dadar
+19.1067,72.8328,Burglary,2024-07-18,23:23,Thursday,7,Park,2,26,Low Risk,Mumbai,Juhu
+19.0742,72.8851,Burglary,2024-07-08,21:34,Monday,7,Industrial,7,98,Medium Risk,Mumbai,Kurla
+19.0835,72.9927,Assault,2024-07-23,23:20,Tuesday,7,Commercial,8,141,High Risk,Mumbai,Navi Mumbai Vashi
+19.0236,72.8195,Theft,2025-01-04,13:15,Saturday,1,Commercial,7,121,High Risk,Mumbai,Worli
+19.117,72.9098,Burglary,2024-01-22,04:55,Monday,1,Residential,3,45,Low Risk,Mumbai,Powai
+19.1064,72.8237,Fraud,2024-12-10,13:58,Tuesday,12,Park,3,43,Low Risk,Mumbai,Juhu
+19.0823,72.9978,Theft,2024-03-23,20:39,Saturday,3,Commercial,10,140,High Risk,Mumbai,Navi Mumbai Vashi
+19.2339,72.8585,Theft,2024-12-14,14:44,Saturday,12,Residential,5,63,Medium Risk,Mumbai,Borivali West
+19.0453,72.8927,Vandalism,2024-06-06,12:30,Thursday,6,Residential,5,26,Medium Risk,Mumbai,Chembur
+19.143,72.8296,Burglary,2025-01-15,02:25,Wednesday,1,Commercial,10,163,High Risk,Mumbai,Andheri West
+19.1228,72.9083,Assault,2024-01-23,00:48,Tuesday,1,Residential,2,29,Medium Risk,Mumbai,Powai
+19.1395,72.832,Theft,2024-05-25,17:41,Saturday,5,Street,7,111,High Risk,Mumbai,Andheri West
+19.0166,72.844,Burglary,2025-02-17,02:56,Monday,2,Transit,5,115,Medium Risk,Mumbai,Dadar
+19.2151,72.9786,Theft,2025-02-20,12:57,Thursday,2,Residential,2,24,Low Risk,Mumbai,Thane West
+19.0881,72.9069,Assault,2024-06-06,20:13,Thursday,6,Commercial,6,103,High Risk,Mumbai,Ghatkopar
+19.0727,72.8893,Theft,2024-01-26,09:40,Friday,1,Park,4,48,Medium Risk,Mumbai,Kurla
+19.1182,72.9065,Fraud,2025-01-24,09:04,Friday,1,Residential,1,43,Low Risk,Mumbai,Powai
+19.0894,72.9091,Fraud,2024-03-24,19:57,Sunday,3,Commercial,5,159,High Risk,Mumbai,Ghatkopar
+19.0186,72.8513,Burglary,2024-11-17,18:00,Sunday,11,Transit,4,146,Medium Risk,Mumbai,Dadar
+18.9014,72.8201,Robbery,2024-02-11,18:58,Sunday,2,Commercial,4,149,High Risk,Mumbai,Colaba
+19.0837,72.9028,Theft,2024-07-23,18:04,Tuesday,7,Commercial,5,99,Medium Risk,Mumbai,Ghatkopar
+19.0728,72.8896,Assault,2024-01-11,03:37,Thursday,1,Transit,5,91,High Risk,Mumbai,Kurla
+19.1138,72.9109,Theft,2024-05-24,18:03,Friday,5,Residential,3,19,Low Risk,Mumbai,Powai
+19.1041,72.8263,Vandalism,2025-01-24,05:27,Friday,1,Residential,3,47,Low Risk,Mumbai,Juhu
+19.182,72.8522,Fraud,2024-10-26,14:17,Saturday,10,Commercial,5,85,Medium Risk,Mumbai,Malad West
+19.0478,72.8924,Robbery,2024-03-12,21:12,Tuesday,3,Industrial,6,130,High Risk,Mumbai,Chembur
+18.9446,72.8422,Vandalism,2024-08-14,14:39,Wednesday,8,Commercial,5,131,Medium Risk,Mumbai,Fort CST
+19.1837,72.8504,Vandalism,2024-10-14,00:37,Monday,10,Commercial,6,70,Medium Risk,Mumbai,Malad West
+19.0172,72.8175,Theft,2024-01-29,10:42,Monday,1,Commercial,8,86,Medium Risk,Mumbai,Worli
+19.0851,72.9123,Theft,2024-04-26,10:41,Friday,4,Commercial,7,192,High Risk,Mumbai,Ghatkopar
+19.2219,72.972,Robbery,2024-01-06,20:12,Saturday,1,Street,8,135,High Risk,Mumbai,Thane West
+19.1335,72.8346,Theft,2024-02-08,20:54,Thursday,2,Commercial,6,113,Medium Risk,Mumbai,Andheri West
+19.132,72.8309,Theft,2024-04-26,12:45,Friday,4,Commercial,4,100,Medium Risk,Mumbai,Andheri West
+19.0735,72.9921,Assault,2024-07-03,20:15,Wednesday,7,Residential,3,84,Medium Risk,Mumbai,Navi Mumbai Vashi
+18.9421,72.8368,Burglary,2024-06-07,00:29,Friday,6,Commercial,7,108,Medium Risk,Mumbai,Fort CST
+19.1374,72.8321,Assault,2024-02-15,21:30,Thursday,2,Commercial,7,146,High Risk,Mumbai,Andheri West
+19.2195,72.9853,Theft,2024-07-15,19:03,Monday,7,Residential,1,35,Low Risk,Mumbai,Thane West
+19.0919,72.9097,Robbery,2024-04-03,18:40,Wednesday,4,Commercial,7,132,High Risk,Mumbai,Ghatkopar
+18.9078,72.8131,Fraud,2024-01-29,19:46,Monday,1,Street,3,75,Medium Risk,Mumbai,Colaba
+19.0558,72.8264,Theft,2024-01-27,21:50,Saturday,1,Commercial,10,93,High Risk,Mumbai,Bandra West
+19.0456,72.898,Vandalism,2024-10-07,16:03,Monday,10,Park,3,19,Low Risk,Mumbai,Chembur
+19.1891,72.8427,Theft,2024-03-13,17:24,Wednesday,3,Street,6,103,Medium Risk,Mumbai,Malad West
+18.9074,72.8148,Assault,2024-01-18,01:55,Thursday,1,Commercial,7,107,High Risk,Mumbai,Colaba
+19.1819,72.8434,Theft,2024-07-16,18:20,Tuesday,7,Commercial,4,122,Medium Risk,Mumbai,Malad West
+19.2365,72.8516,Theft,2024-07-14,11:00,Sunday,7,Residential,5,43,Medium Risk,Mumbai,Borivali West
+19.1138,72.831,Theft,2024-02-01,18:39,Thursday,2,Park,4,18,Low Risk,Mumbai,Juhu
+19.0622,72.8353,Theft,2025-01-06,21:26,Monday,1,Commercial,9,162,High Risk,Mumbai,Bandra West
+19.0818,72.9117,Theft,2024-09-23,16:28,Monday,9,Commercial,8,110,High Risk,Mumbai,Ghatkopar
+19.0184,72.8239,Assault,2024-06-09,00:24,Sunday,6,Commercial,4,188,High Risk,Mumbai,Worli
+19.2375,72.8594,Vandalism,2024-07-30,13:26,Tuesday,7,Residential,5,58,Medium Risk,Mumbai,Borivali West
+19.0644,72.8226,Theft,2024-06-02,14:16,Sunday,6,Transit,4,160,Medium Risk,Mumbai,Bandra West
+19.0209,72.8447,Fraud,2024-06-30,21:17,Sunday,6,Transit,7,90,Medium Risk,Mumbai,Dadar
+19.139,72.8311,Fraud,2024-01-05,12:22,Friday,1,Commercial,8,150,High Risk,Mumbai,Andheri West
+19.1806,72.8531,Robbery,2024-10-20,02:32,Sunday,10,Commercial,5,122,High Risk,Mumbai,Malad West
+19.0873,72.9152,Theft,2024-03-02,10:40,Saturday,3,Commercial,6,129,Medium Risk,Mumbai,Ghatkopar
+19.1389,72.8279,Burglary,2024-01-25,04:24,Thursday,1,Residential,1,19,Low Risk,Mumbai,Andheri West
+19.0199,72.8547,Burglary,2024-05-15,00:03,Wednesday,5,Residential,5,53,Medium Risk,Mumbai,Dadar
+19.2262,72.8556,Vandalism,2024-08-13,06:57,Tuesday,8,Residential,4,59,Medium Risk,Mumbai,Borivali West
+19.06,72.8365,Vandalism,2025-01-06,20:20,Monday,1,Commercial,9,162,High Risk,Mumbai,Bandra West
+18.9043,72.8136,Theft,2024-03-13,17:06,Wednesday,3,Commercial,5,143,Medium Risk,Mumbai,Colaba
+19.1318,72.8225,Burglary,2024-10-10,00:08,Thursday,10,Commercial,8,127,High Risk,Mumbai,Andheri West
+19.0469,72.9046,Theft,2024-04-12,14:12,Friday,4,Residential,2,37,Low Risk,Mumbai,Chembur
+19.0122,72.8453,Theft,2024-04-29,14:50,Monday,4,Transit,5,171,High Risk,Mumbai,Dadar
+19.0855,72.902,Fraud,2024-05-16,10:52,Thursday,5,Park,1,62,Low Risk,Mumbai,Ghatkopar
+19.0576,72.8298,Theft,2024-11-30,13:51,Saturday,11,Street,4,56,Medium Risk,Mumbai,Bandra West
+19.0666,72.8336,Robbery,2024-12-01,21:06,Sunday,12,Industrial,6,41,Medium Risk,Mumbai,Bandra West
+19.223,72.9744,Burglary,2024-03-26,18:22,Tuesday,3,Transit,10,127,High Risk,Mumbai,Thane West
+19.0729,73.0001,Burglary,2024-05-27,01:19,Monday,5,Commercial,7,200,High Risk,Mumbai,Navi Mumbai Vashi
+19.0484,72.8948,Robbery,2024-04-10,23:37,Wednesday,4,Residential,2,81,Medium Risk,Mumbai,Chembur
+19.0237,72.8447,Theft,2024-02-18,11:33,Sunday,2,Transit,4,140,Medium Risk,Mumbai,Dadar
+19.0906,72.9137,Robbery,2024-05-05,02:29,Sunday,5,Commercial,9,81,High Risk,Mumbai,Ghatkopar
+19.1386,72.8343,Drug Offense,2024-08-22,02:57,Thursday,8,Industrial,5,45,Medium Risk,Mumbai,Andheri West
+18.9105,72.8187,Theft,2024-07-26,11:53,Friday,7,Street,6,105,Medium Risk,Mumbai,Colaba
+19.0863,72.9156,Vandalism,2025-02-06,09:31,Thursday,2,Commercial,6,180,High Risk,Mumbai,Ghatkopar
+19.1163,72.9061,Fraud,2024-01-22,10:16,Monday,1,Park,4,36,Low Risk,Mumbai,Powai
+19.1206,72.9093,Assault,2024-08-11,18:14,Sunday,8,Residential,3,83,Medium Risk,Mumbai,Powai
+19.0786,72.9924,Robbery,2024-07-11,23:54,Thursday,7,Commercial,6,72,High Risk,Mumbai,Navi Mumbai Vashi
+19.2254,72.8594,Theft,2024-02-16,10:52,Friday,2,Residential,1,75,Low Risk,Mumbai,Borivali West
+19.0164,72.8474,Fraud,2024-11-25,17:13,Monday,11,Transit,10,77,High Risk,Mumbai,Dadar
+19.1814,72.8544,Assault,2024-12-06,22:43,Friday,12,Commercial,4,97,High Risk,Mumbai,Malad West
+19.0221,72.8095,Homicide,2024-08-26,05:22,Monday,8,Commercial,8,198,High Risk,Mumbai,Worli
+19.0895,72.9135,Burglary,2025-02-08,04:53,Saturday,2,Commercial,4,150,Medium Risk,Mumbai,Ghatkopar
+19.1438,72.8321,Homicide,2024-03-03,18:43,Sunday,3,Commercial,9,199,High Risk,Mumbai,Andheri West
+19.0789,73.0009,Drug Offense,2025-01-03,19:42,Friday,1,Commercial,10,154,High Risk,Mumbai,Navi Mumbai Vashi
+18.9135,72.8178,Theft,2024-01-17,21:28,Wednesday,1,Commercial,4,95,Medium Risk,Mumbai,Colaba
+19.0815,72.9958,Drug Offense,2024-08-02,17:47,Friday,8,Commercial,6,147,High Risk,Mumbai,Navi Mumbai Vashi
+18.8996,72.8123,Burglary,2024-10-18,04:38,Friday,10,Commercial,7,175,High Risk,Mumbai,Colaba
+19.135,72.8247,Theft,2024-07-28,19:16,Sunday,7,Commercial,4,146,Medium Risk,Mumbai,Andheri West
+19.1117,72.8212,Vandalism,2024-12-09,16:20,Monday,12,Park,4,54,Medium Risk,Mumbai,Juhu
+19.136,72.8242,Theft,2025-02-04,18:45,Tuesday,2,Commercial,10,162,High Risk,Mumbai,Andheri West
+19.1841,72.842,Assault,2024-10-30,19:07,Wednesday,10,Commercial,5,108,High Risk,Mumbai,Malad West
+19.0689,72.8872,Burglary,2025-01-03,01:38,Friday,1,Industrial,7,129,High Risk,Mumbai,Kurla
+19.0466,72.902,Theft,2024-02-01,14:02,Thursday,2,Residential,6,66,Medium Risk,Mumbai,Chembur
+19.0854,72.9044,Theft,2024-11-17,13:51,Sunday,11,Commercial,8,166,High Risk,Mumbai,Ghatkopar
+18.9417,72.8307,Theft,2024-06-17,17:33,Monday,6,Transit,5,138,Medium Risk,Mumbai,Fort CST
+18.9102,72.8148,Robbery,2025-01-02,00:18,Thursday,1,Commercial,4,121,High Risk,Mumbai,Colaba
+19.0588,72.9028,Assault,2024-06-16,03:03,Sunday,6,Residential,4,71,Medium Risk,Mumbai,Chembur
+19.187,72.8537,Burglary,2024-02-18,03:21,Sunday,2,Transit,5,174,High Risk,Mumbai,Malad West
+19.2261,72.86,Robbery,2024-09-17,01:28,Tuesday,9,Transit,5,94,High Risk,Mumbai,Borivali West
+19.0582,72.901,Robbery,2024-05-14,19:18,Tuesday,5,Residential,6,20,Medium Risk,Mumbai,Chembur
+19.1818,72.8516,Theft,2024-09-24,18:37,Tuesday,9,Commercial,6,93,Medium Risk,Mumbai,Malad West
+19.1288,72.8308,Drug Offense,2025-02-17,12:57,Monday,2,Commercial,5,184,High Risk,Mumbai,Andheri West
+19.0785,72.8914,Theft,2024-02-07,21:46,Wednesday,2,Transit,5,117,Medium Risk,Mumbai,Kurla
+19.119,72.9026,Vandalism,2024-01-27,01:02,Saturday,1,Residential,4,63,Medium Risk,Mumbai,Powai
+19.1935,72.8559,Fraud,2024-09-05,17:18,Thursday,9,Commercial,6,103,Medium Risk,Mumbai,Malad West
+19.0844,72.911,Theft,2024-11-02,19:36,Saturday,11,Commercial,7,135,High Risk,Mumbai,Ghatkopar
+19.0801,72.8789,Burglary,2024-04-10,20:24,Wednesday,4,Transit,10,100,High Risk,Mumbai,Kurla
+19.024,72.842,Fraud,2024-07-01,09:44,Monday,7,Transit,4,87,Medium Risk,Mumbai,Dadar
+18.9334,72.8346,Fraud,2024-12-17,16:26,Tuesday,12,Commercial,6,62,Medium Risk,Mumbai,Fort CST
+19.2286,72.8629,Assault,2024-03-20,20:22,Wednesday,3,Residential,4,49,Medium Risk,Mumbai,Borivali West
+19.0192,72.853,Theft,2024-04-07,13:36,Sunday,4,Transit,10,190,High Risk,Mumbai,Dadar
+19.0136,72.8451,Assault,2024-05-26,01:35,Sunday,5,Transit,7,112,High Risk,Mumbai,Dadar
+19.1206,72.9062,Drug Offense,2024-05-11,12:43,Saturday,5,Residential,2,35,Low Risk,Mumbai,Powai
+19.0766,72.8889,Robbery,2024-03-22,21:09,Friday,3,Transit,4,70,Medium Risk,Mumbai,Kurla
+18.9044,72.8187,Vandalism,2025-02-25,17:33,Tuesday,2,Commercial,6,184,High Risk,Mumbai,Colaba
+19.2127,72.9809,Theft,2024-04-06,15:42,Saturday,4,Residential,4,22,Low Risk,Mumbai,Thane West
+19.1392,72.8285,Assault,2024-02-19,22:52,Monday,2,Commercial,7,93,High Risk,Mumbai,Andheri West
+19.1123,72.8316,Vandalism,2024-10-10,07:05,Thursday,10,Park,5,32,Medium Risk,Mumbai,Juhu
+19.1906,72.8477,Vandalism,2024-01-09,14:00,Tuesday,1,Commercial,5,129,Medium Risk,Mumbai,Malad West
+19.0726,72.9973,Fraud,2024-08-19,13:10,Monday,8,Commercial,10,116,High Risk,Mumbai,Navi Mumbai Vashi
+19.2342,72.8583,Theft,2024-05-19,14:00,Sunday,5,Residential,6,26,Medium Risk,Mumbai,Borivali West
+18.9001,72.8078,Theft,2024-07-10,09:57,Wednesday,7,Residential,4,21,Low Risk,Mumbai,Colaba
+19.02,72.8552,Theft,2024-05-15,18:14,Wednesday,5,Transit,5,149,Medium Risk,Mumbai,Dadar
+19.0743,72.8851,Burglary,2024-06-07,23:11,Friday,6,Park,4,61,Medium Risk,Mumbai,Kurla
+19.1151,72.9075,Vandalism,2024-09-18,10:28,Wednesday,9,Residential,6,81,Medium Risk,Mumbai,Powai
+19.07,72.8849,Drug Offense,2025-01-23,07:04,Thursday,1,Industrial,3,119,Medium Risk,Mumbai,Kurla
+19.0117,72.811,Robbery,2024-06-22,02:56,Saturday,6,Commercial,8,77,High Risk,Mumbai,Worli
+19.2233,72.8614,Drug Offense,2024-07-25,21:16,Thursday,7,Residential,3,77,Medium Risk,Mumbai,Borivali West
+19.111,72.8314,Homicide,2024-03-28,07:24,Thursday,3,Residential,5,83,High Risk,Mumbai,Juhu
+19.1146,72.8229,Burglary,2024-09-24,21:40,Tuesday,9,Park,6,82,Medium Risk,Mumbai,Juhu
+19.1349,72.8311,Fraud,2024-10-23,21:00,Wednesday,10,Commercial,4,122,Medium Risk,Mumbai,Andheri West
+19.0828,72.9024,Theft,2024-11-22,14:57,Friday,11,Commercial,5,149,Medium Risk,Mumbai,Ghatkopar
+19.0489,72.8984,Robbery,2024-03-20,04:10,Wednesday,3,Residential,6,20,Medium Risk,Mumbai,Chembur
+19.194,72.8513,Assault,2024-11-13,21:05,Wednesday,11,Commercial,5,108,High Risk,Mumbai,Malad West
+18.9405,72.8311,Theft,2024-01-16,21:47,Tuesday,1,Commercial,4,137,Medium Risk,Mumbai,Fort CST
+19.0175,72.853,Theft,2024-11-01,21:50,Friday,11,Residential,6,33,Medium Risk,Mumbai,Dadar
+19.0125,72.8464,Theft,2024-02-07,09:17,Wednesday,2,Transit,8,155,High Risk,Mumbai,Dadar
+19.2134,72.9817,Theft,2025-01-08,09:58,Wednesday,1,Residential,1,18,Low Risk,Mumbai,Thane West
+19.1831,72.851,Robbery,2024-10-02,18:32,Wednesday,10,Residential,1,81,Medium Risk,Mumbai,Malad West
+19.2294,72.8533,Drug Offense,2025-01-01,15:36,Wednesday,1,Residential,4,24,Low Risk,Mumbai,Borivali West
+19.08,72.8785,Assault,2024-01-28,00:10,Sunday,1,Transit,8,112,High Risk,Mumbai,Kurla
+19.0841,72.9096,Robbery,2024-11-14,19:18,Thursday,11,Commercial,5,158,High Risk,Mumbai,Ghatkopar
+18.9039,72.8219,Robbery,2024-03-29,18:21,Friday,3,Park,2,42,Medium Risk,Mumbai,Colaba
+19.2179,72.9842,Assault,2024-05-03,23:57,Friday,5,Residential,4,66,Medium Risk,Mumbai,Thane West
+19.1025,72.8268,Theft,2024-08-01,17:45,Thursday,8,Industrial,4,123,Medium Risk,Mumbai,Juhu
+19.1932,72.8452,Burglary,2024-03-18,01:37,Monday,3,Transit,5,107,Medium Risk,Mumbai,Malad West
+18.9104,72.8104,Fraud,2024-07-20,16:50,Saturday,7,Commercial,8,70,Medium Risk,Mumbai,Colaba
+19.23,72.8534,Burglary,2024-05-19,21:38,Sunday,5,Residential,1,77,Low Risk,Mumbai,Borivali West
+19.092,72.9057,Theft,2024-04-11,09:34,Thursday,4,Commercial,7,90,Medium Risk,Mumbai,Ghatkopar
+19.1317,72.827,Theft,2024-09-07,21:49,Saturday,9,Commercial,9,130,High Risk,Mumbai,Andheri West
+19.1335,72.8337,Homicide,2024-11-21,03:39,Thursday,11,Commercial,6,199,High Risk,Mumbai,Andheri West
+19.0818,73.0046,Drug Offense,2025-01-11,05:24,Saturday,1,Commercial,7,164,High Risk,Mumbai,Navi Mumbai Vashi
+19.2262,72.8609,Theft,2024-04-14,12:56,Sunday,4,Residential,5,31,Medium Risk,Mumbai,Borivali West
+19.0798,72.9114,Vandalism,2024-10-25,17:19,Friday,10,Commercial,7,125,High Risk,Mumbai,Ghatkopar
+19.1012,72.8246,Robbery,2024-03-23,19:03,Saturday,3,Park,4,17,Medium Risk,Mumbai,Juhu
+19.0515,72.9002,Vandalism,2024-06-30,00:15,Sunday,6,Residential,5,39,Medium Risk,Mumbai,Chembur
+18.9436,72.8351,Theft,2024-02-04,14:26,Sunday,2,Commercial,8,187,High Risk,Mumbai,Fort CST
+19.068,72.8854,Theft,2024-06-15,17:27,Saturday,6,Industrial,6,42,Medium Risk,Mumbai,Kurla
+19.0783,73.0006,Burglary,2024-08-10,00:08,Saturday,8,Commercial,9,133,High Risk,Mumbai,Navi Mumbai Vashi
+19.0551,72.8949,Burglary,2024-09-02,22:41,Monday,9,Residential,5,75,Medium Risk,Mumbai,Chembur
+18.938,72.8411,Theft,2025-01-06,11:38,Monday,1,Commercial,5,130,Medium Risk,Mumbai,Fort CST
+19.0814,72.9096,Theft,2024-07-04,21:35,Thursday,7,Commercial,9,190,High Risk,Mumbai,Ghatkopar
+19.2172,72.9828,Assault,2024-05-25,00:00,Saturday,5,Commercial,5,157,High Risk,Mumbai,Thane West
+19.1391,72.8219,Vandalism,2024-02-12,03:29,Monday,2,Park,1,69,Low Risk,Mumbai,Andheri West
+19.1362,72.8266,Theft,2024-02-19,21:32,Monday,2,Commercial,8,95,High Risk,Mumbai,Andheri West
+19.0735,72.8835,Vandalism,2025-02-15,20:59,Saturday,2,Transit,9,193,High Risk,Mumbai,Kurla
+19.2284,72.8552,Assault,2024-11-12,00:15,Tuesday,11,Residential,6,25,Medium Risk,Mumbai,Borivali West
+18.9122,72.8073,Assault,2024-04-18,20:55,Thursday,4,Commercial,8,188,High Risk,Mumbai,Colaba
+18.9059,72.8159,Burglary,2024-01-15,22:03,Monday,1,Industrial,3,99,Medium Risk,Mumbai,Colaba
+19.0205,72.8157,Robbery,2024-10-08,19:30,Tuesday,10,Commercial,10,120,High Risk,Mumbai,Worli
+19.0116,72.8407,Assault,2024-03-20,22:14,Wednesday,3,Transit,7,142,High Risk,Mumbai,Dadar
+19.2315,72.8494,Vandalism,2025-02-25,08:58,Tuesday,2,Residential,6,60,Medium Risk,Mumbai,Borivali West
+19.0472,72.8967,Assault,2024-12-14,23:17,Saturday,12,Transit,6,120,High Risk,Mumbai,Chembur
+19.1931,72.8432,Theft,2024-05-04,16:27,Saturday,5,Commercial,6,184,High Risk,Mumbai,Malad West
+19.054,72.8993,Theft,2024-04-01,20:12,Monday,4,Residential,2,44,Low Risk,Mumbai,Chembur
+19.0752,73.0051,Robbery,2024-04-22,23:43,Monday,4,Industrial,3,139,High Risk,Mumbai,Navi Mumbai Vashi
+19.0217,72.8211,Vandalism,2025-01-19,21:05,Sunday,1,Commercial,6,190,High Risk,Mumbai,Worli
+19.0735,72.8869,Theft,2024-02-04,20:10,Sunday,2,Transit,5,92,Medium Risk,Mumbai,Kurla
+19.0624,72.8268,Theft,2024-02-14,18:48,Wednesday,2,Commercial,10,163,High Risk,Mumbai,Bandra West
+18.9032,72.8115,Theft,2024-11-17,09:41,Sunday,11,Commercial,4,183,High Risk,Mumbai,Colaba
+19.2147,72.9798,Assault,2024-01-03,02:13,Wednesday,1,Residential,3,60,Medium Risk,Mumbai,Thane West
+19.183,72.8553,Assault,2024-02-16,21:13,Friday,2,Commercial,5,83,High Risk,Mumbai,Malad West
+19.0112,72.8094,Burglary,2024-04-29,21:58,Monday,4,Transit,10,125,High Risk,Mumbai,Worli
+19.1912,72.8554,Assault,2024-04-22,23:33,Monday,4,Residential,4,84,Medium Risk,Mumbai,Malad West
+19.0532,72.8278,Assault,2024-04-11,04:15,Thursday,4,Commercial,7,68,High Risk,Mumbai,Bandra West
+19.1073,72.8326,Robbery,2024-12-23,00:14,Monday,12,Park,2,43,Medium Risk,Mumbai,Juhu
+19.1157,72.9009,Robbery,2024-02-12,22:29,Monday,2,Commercial,5,137,High Risk,Mumbai,Powai
+19.1345,72.8283,Burglary,2024-04-18,04:40,Thursday,4,Commercial,10,139,High Risk,Mumbai,Andheri West
+19.2154,72.9848,Robbery,2024-03-31,00:41,Sunday,3,Residential,5,34,Medium Risk,Mumbai,Thane West
+19.1301,72.8242,Robbery,2024-01-26,19:11,Friday,1,Commercial,10,200,High Risk,Mumbai,Andheri West
+19.1949,72.8419,Assault,2024-01-01,18:54,Monday,1,Commercial,8,70,High Risk,Mumbai,Malad West
+19.2337,72.8569,Assault,2024-12-25,03:19,Wednesday,12,Residential,6,89,High Risk,Mumbai,Borivali West
+19.0576,72.9025,Burglary,2024-08-15,19:59,Thursday,8,Residential,1,87,Low Risk,Mumbai,Chembur
+19.0893,72.9068,Burglary,2024-10-16,22:07,Wednesday,10,Park,1,27,Low Risk,Mumbai,Ghatkopar
+19.1201,72.9073,Assault,2024-08-18,02:48,Sunday,8,Park,1,20,Low Risk,Mumbai,Powai
+19.083,72.9019,Robbery,2025-02-11,00:23,Tuesday,2,Commercial,8,68,High Risk,Mumbai,Ghatkopar
+18.9002,72.8209,Burglary,2024-07-03,23:12,Wednesday,7,Commercial,10,84,High Risk,Mumbai,Colaba
+19.0797,73.0058,Fraud,2024-07-29,19:29,Monday,7,Commercial,7,131,High Risk,Mumbai,Navi Mumbai Vashi
+19.0719,72.8874,Assault,2024-05-19,21:10,Sunday,5,Transit,7,126,High Risk,Mumbai,Kurla
+19.1294,72.8337,Theft,2024-02-03,10:20,Saturday,2,Commercial,10,191,High Risk,Mumbai,Andheri West
+18.9455,72.8327,Assault,2025-01-17,18:06,Friday,1,Commercial,6,130,High Risk,Mumbai,Fort CST
+19.0749,72.9924,Robbery,2024-10-20,03:51,Sunday,10,Commercial,5,148,High Risk,Mumbai,Navi Mumbai Vashi
+19.1138,72.8288,Burglary,2024-06-09,03:26,Sunday,6,Park,5,51,Medium Risk,Mumbai,Juhu
+19.0741,72.9981,Theft,2024-02-06,21:53,Tuesday,2,Commercial,5,183,High Risk,Mumbai,Navi Mumbai Vashi
+19.0725,72.888,Theft,2024-01-13,17:11,Saturday,1,Park,6,59,Medium Risk,Mumbai,Kurla
+19.2223,72.971,Theft,2024-06-01,21:33,Saturday,6,Commercial,10,127,High Risk,Mumbai,Thane West
+18.9037,72.8126,Theft,2024-05-09,17:49,Thursday,5,Commercial,7,132,High Risk,Mumbai,Colaba
+18.9452,72.8353,Burglary,2024-03-07,02:15,Thursday,3,Residential,2,44,Low Risk,Mumbai,Fort CST
+19.059,72.9,Assault,2024-09-18,00:12,Wednesday,9,Residential,5,42,Medium Risk,Mumbai,Chembur
+19.0834,72.9025,Theft,2024-05-15,20:59,Wednesday,5,Commercial,9,114,High Risk,Mumbai,Ghatkopar
+19.2301,72.8625,Drug Offense,2025-01-18,06:22,Saturday,1,Residential,5,79,Medium Risk,Mumbai,Borivali West
+19.1146,72.8279,Theft,2024-04-06,09:28,Saturday,4,Park,3,78,Medium Risk,Mumbai,Juhu
+19.0523,72.8233,Robbery,2025-01-25,02:21,Saturday,1,Commercial,7,100,High Risk,Mumbai,Bandra West
+19.1155,72.9081,Fraud,2024-08-10,16:01,Saturday,8,Residential,4,16,Low Risk,Mumbai,Powai
+19.0591,72.8959,Burglary,2024-04-18,03:40,Thursday,4,Residential,1,76,Low Risk,Mumbai,Chembur
+19.0771,72.8879,Vandalism,2024-07-24,15:20,Wednesday,7,Transit,6,157,High Risk,Mumbai,Kurla
+19.1039,72.8209,Assault,2024-07-23,22:57,Tuesday,7,Park,1,53,Medium Risk,Mumbai,Juhu
+19.1387,72.8319,Theft,2024-06-25,17:50,Tuesday,6,Commercial,9,123,High Risk,Mumbai,Andheri West
+19.1132,72.8216,Burglary,2024-12-01,20:30,Sunday,12,Park,4,45,Medium Risk,Mumbai,Juhu
+19.1382,72.8218,Burglary,2024-08-17,23:03,Saturday,8,Commercial,7,200,High Risk,Mumbai,Andheri West
+19.0133,72.823,Theft,2024-05-08,19:07,Wednesday,5,Commercial,7,196,High Risk,Mumbai,Worli
+19.0567,72.8934,Assault,2024-12-07,19:16,Saturday,12,Park,3,69,Medium Risk,Mumbai,Chembur
+18.9363,72.8285,Theft,2024-09-09,10:36,Monday,9,Transit,6,141,High Risk,Mumbai,Fort CST
+19.1072,72.8287,Drug Offense,2024-02-18,12:42,Sunday,2,Park,3,67,Medium Risk,Mumbai,Juhu
+19.0583,72.9013,Assault,2024-03-28,02:15,Thursday,3,Residential,3,44,Medium Risk,Mumbai,Chembur
+18.9351,72.8337,Vandalism,2024-07-28,17:13,Sunday,7,Street,4,46,Medium Risk,Mumbai,Fort CST
+19.1143,72.829,Theft,2025-02-03,16:11,Monday,2,Park,4,66,Medium Risk,Mumbai,Juhu
+19.1245,72.9059,Assault,2024-09-13,04:48,Friday,9,Residential,1,16,Low Risk,Mumbai,Powai
+19.2315,72.8576,Theft,2025-01-18,15:30,Saturday,1,Residential,2,49,Low Risk,Mumbai,Borivali West
+19.0727,72.9998,Theft,2024-11-30,12:24,Saturday,11,Residential,4,57,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.2188,72.9775,Robbery,2024-02-24,02:25,Saturday,2,Residential,2,35,Medium Risk,Mumbai,Thane West
+19.1221,72.9096,Vandalism,2024-09-25,21:08,Wednesday,9,Park,1,45,Low Risk,Mumbai,Powai
+19.1127,72.8994,Assault,2024-06-18,21:06,Tuesday,6,Residential,5,57,Medium Risk,Mumbai,Powai
+18.935,72.8423,Theft,2024-03-13,12:38,Wednesday,3,Commercial,4,193,High Risk,Mumbai,Fort CST
+19.0773,72.8835,Fraud,2025-02-16,13:32,Sunday,2,Park,2,53,Low Risk,Mumbai,Kurla
+19.0235,72.8498,Robbery,2024-01-15,19:25,Monday,1,Transit,9,200,High Risk,Mumbai,Dadar
+19.0921,72.9136,Assault,2024-01-07,00:34,Sunday,1,Commercial,7,172,High Risk,Mumbai,Ghatkopar
+19.1227,72.9083,Theft,2025-02-20,18:15,Thursday,2,Commercial,9,163,High Risk,Mumbai,Powai
+19.1415,72.8337,Robbery,2024-11-25,04:06,Monday,11,Commercial,6,167,High Risk,Mumbai,Andheri West
+19.1327,72.8204,Robbery,2024-09-04,21:17,Wednesday,9,Commercial,7,133,High Risk,Mumbai,Andheri West
+19.1053,72.8236,Fraud,2024-08-09,09:30,Friday,8,Park,3,16,Low Risk,Mumbai,Juhu
+19.053,72.9021,Theft,2024-07-10,09:20,Wednesday,7,Industrial,8,85,Medium Risk,Mumbai,Chembur
+19.0456,72.9045,Theft,2024-05-07,09:20,Tuesday,5,Residential,5,55,Medium Risk,Mumbai,Chembur
+18.905,72.8147,Theft,2024-11-28,16:21,Thursday,11,Commercial,6,102,Medium Risk,Mumbai,Colaba
+19.0163,72.82,Assault,2024-03-06,01:29,Wednesday,3,Commercial,6,185,High Risk,Mumbai,Worli
+19.1102,72.8269,Assault,2024-06-30,00:49,Sunday,6,Park,2,76,Medium Risk,Mumbai,Juhu
+19.1223,72.9118,Fraud,2024-01-13,11:42,Saturday,1,Residential,2,23,Low Risk,Mumbai,Powai
+19.0553,72.8945,Burglary,2024-12-07,04:55,Saturday,12,Transit,10,104,High Risk,Mumbai,Chembur
+19.025,72.813,Vandalism,2024-01-12,18:29,Friday,1,Commercial,6,81,Medium Risk,Mumbai,Worli
+19.0625,72.8324,Fraud,2024-02-29,12:46,Thursday,2,Commercial,6,111,Medium Risk,Mumbai,Bandra West
+19.0185,72.8512,Vandalism,2024-07-04,23:39,Thursday,7,Transit,4,171,High Risk,Mumbai,Dadar
+19.0185,72.8155,Theft,2025-01-31,09:03,Friday,1,Commercial,4,79,Medium Risk,Mumbai,Worli
+19.071,72.8822,Robbery,2024-02-05,18:28,Monday,2,Street,3,70,Medium Risk,Mumbai,Kurla
+18.9049,72.8185,Robbery,2024-06-19,18:57,Wednesday,6,Industrial,7,91,High Risk,Mumbai,Colaba
+19.0222,72.8405,Theft,2024-01-14,17:48,Sunday,1,Transit,5,70,Medium Risk,Mumbai,Dadar
+19.0448,72.9037,Vandalism,2024-06-26,15:19,Wednesday,6,Residential,5,36,Medium Risk,Mumbai,Chembur
+19.0627,72.8319,Assault,2024-04-20,19:41,Saturday,4,Industrial,3,128,High Risk,Mumbai,Bandra West
+19.0814,73.0014,Theft,2025-01-18,18:39,Saturday,1,Commercial,5,157,High Risk,Mumbai,Navi Mumbai Vashi
+19.2331,72.8574,Assault,2024-01-29,21:22,Monday,1,Residential,1,60,Medium Risk,Mumbai,Borivali West
+19.1175,72.9013,Drug Offense,2024-11-07,17:24,Thursday,11,Residential,6,23,Medium Risk,Mumbai,Powai
+19.0697,72.8775,Theft,2024-02-24,19:37,Saturday,2,Commercial,6,61,Medium Risk,Mumbai,Kurla
+19.1075,72.8202,Theft,2024-08-25,12:02,Sunday,8,Residential,1,60,Low Risk,Mumbai,Juhu
+19.1405,72.8346,Robbery,2024-05-15,00:39,Wednesday,5,Transit,10,140,High Risk,Mumbai,Andheri West
+19.0841,73.0016,Fraud,2024-09-13,14:59,Friday,9,Park,4,33,Low Risk,Mumbai,Navi Mumbai Vashi
+19.0738,72.878,Assault,2024-09-19,20:09,Thursday,9,Transit,9,193,High Risk,Mumbai,Kurla
+19.1236,72.9122,Vandalism,2024-05-27,16:01,Monday,5,Residential,6,15,Medium Risk,Mumbai,Powai
+19.2293,72.8632,Assault,2024-04-28,18:42,Sunday,4,Residential,3,20,Medium Risk,Mumbai,Borivali West
+19.1364,72.8348,Vandalism,2024-11-13,04:43,Wednesday,11,Commercial,6,67,Medium Risk,Mumbai,Andheri West
+19.0469,72.9039,Burglary,2024-09-30,02:14,Monday,9,Residential,5,83,Medium Risk,Mumbai,Chembur
+19.1857,72.8497,Theft,2024-01-10,21:12,Wednesday,1,Industrial,8,91,High Risk,Mumbai,Malad West
+19.0778,72.8799,Vandalism,2024-07-25,04:55,Thursday,7,Transit,4,194,High Risk,Mumbai,Kurla
+19.0648,72.8316,Fraud,2025-02-14,16:32,Friday,2,Street,3,84,Medium Risk,Mumbai,Bandra West
+19.0136,72.8517,Theft,2024-03-29,12:31,Friday,3,Transit,8,144,High Risk,Mumbai,Dadar
+19.101,72.8309,Theft,2024-04-27,14:09,Saturday,4,Park,2,47,Low Risk,Mumbai,Juhu
+19.0778,73.0045,Vandalism,2025-01-21,22:02,Tuesday,1,Commercial,5,73,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.0116,72.8504,Theft,2024-02-15,11:31,Thursday,2,Transit,4,76,Medium Risk,Mumbai,Dadar
+19.074,72.9986,Theft,2024-02-18,14:43,Sunday,2,Commercial,9,134,High Risk,Mumbai,Navi Mumbai Vashi
+19.1855,72.8504,Robbery,2024-12-14,21:41,Saturday,12,Commercial,10,169,High Risk,Mumbai,Malad West
+19.1427,72.8211,Assault,2024-11-03,20:18,Sunday,11,Industrial,5,116,High Risk,Mumbai,Andheri West
+19.2131,72.9717,Assault,2024-12-08,22:31,Sunday,12,Residential,5,51,Medium Risk,Mumbai,Thane West
+19.1827,72.8433,Theft,2024-11-13,09:51,Wednesday,11,Commercial,7,144,High Risk,Mumbai,Malad West
+19.0812,72.9033,Theft,2025-02-06,14:43,Thursday,2,Commercial,9,141,High Risk,Mumbai,Ghatkopar
+18.9362,72.8299,Theft,2024-04-02,18:42,Tuesday,4,Commercial,5,103,Medium Risk,Mumbai,Fort CST
+19.0912,72.9158,Assault,2024-07-14,21:14,Sunday,7,Commercial,9,66,High Risk,Mumbai,Ghatkopar
+19.1421,72.8244,Theft,2024-12-21,17:08,Saturday,12,Street,4,120,Medium Risk,Mumbai,Andheri West
+19.0766,72.8783,Theft,2024-01-27,14:58,Saturday,1,Transit,8,195,High Risk,Mumbai,Kurla
+19.0131,72.8484,Robbery,2024-09-19,20:09,Thursday,9,Transit,10,61,High Risk,Mumbai,Dadar
+19.0127,72.8164,Theft,2024-08-20,16:32,Tuesday,8,Park,3,21,Low Risk,Mumbai,Worli
+19.0876,72.9119,Vandalism,2024-06-30,04:12,Sunday,6,Commercial,7,141,High Risk,Mumbai,Ghatkopar
+19.0457,72.8924,Assault,2024-02-16,21:50,Friday,2,Residential,1,60,Medium Risk,Mumbai,Chembur
+19.0538,72.8306,Theft,2024-06-04,13:21,Tuesday,6,Commercial,7,132,High Risk,Mumbai,Bandra West
+19.1911,72.8526,Theft,2025-01-28,12:26,Tuesday,1,Commercial,10,126,High Risk,Mumbai,Malad West
+19.1081,72.8214,Burglary,2024-06-17,18:28,Monday,6,Park,4,33,Low Risk,Mumbai,Juhu
+19.2244,72.8538,Assault,2024-09-13,20:35,Friday,9,Residential,1,21,Low Risk,Mumbai,Borivali West
+19.0889,72.912,Assault,2024-04-12,19:11,Friday,4,Commercial,9,199,High Risk,Mumbai,Ghatkopar
+18.9357,72.8403,Theft,2025-01-03,13:22,Friday,1,Commercial,4,197,High Risk,Mumbai,Fort CST
+18.9065,72.8086,Robbery,2024-12-14,00:40,Saturday,12,Commercial,7,168,High Risk,Mumbai,Colaba
+19.1923,72.8544,Burglary,2025-01-22,00:07,Wednesday,1,Transit,5,82,Medium Risk,Mumbai,Malad West
+19.1015,72.8204,Theft,2024-01-17,19:34,Wednesday,1,Park,2,45,Low Risk,Mumbai,Juhu
+19.2177,72.9733,Theft,2025-01-01,11:24,Wednesday,1,Residential,4,82,Medium Risk,Mumbai,Thane West
+18.9339,72.83,Vandalism,2024-03-04,01:11,Monday,3,Commercial,6,163,High Risk,Mumbai,Fort CST
+19.0523,72.8303,Assault,2024-09-05,20:13,Thursday,9,Commercial,4,176,High Risk,Mumbai,Bandra West
+19.1173,72.9127,Burglary,2024-08-07,22:13,Wednesday,8,Residential,5,62,Medium Risk,Mumbai,Powai
+18.934,72.8369,Theft,2024-04-11,13:56,Thursday,4,Commercial,8,68,Medium Risk,Mumbai,Fort CST
+19.0785,73.0036,Theft,2024-10-26,17:09,Saturday,10,Commercial,9,177,High Risk,Mumbai,Navi Mumbai Vashi
+19.056,72.9052,Robbery,2024-02-08,19:14,Thursday,2,Residential,2,55,Medium Risk,Mumbai,Chembur
+19.1305,72.8337,Burglary,2024-01-11,03:18,Thursday,1,Commercial,9,162,High Risk,Mumbai,Andheri West
+19.1157,72.9026,Burglary,2024-11-06,04:14,Wednesday,11,Residential,4,72,Medium Risk,Mumbai,Powai
+19.2228,72.9761,Burglary,2025-02-04,19:23,Tuesday,2,Residential,2,71,Low Risk,Mumbai,Thane West
+19.0504,72.8959,Theft,2024-03-03,16:14,Sunday,3,Residential,3,85,Medium Risk,Mumbai,Chembur
+19.0718,72.9913,Theft,2024-01-10,13:40,Wednesday,1,Commercial,7,182,High Risk,Mumbai,Navi Mumbai Vashi
+18.9132,72.8185,Fraud,2024-10-09,15:14,Wednesday,10,Commercial,9,189,High Risk,Mumbai,Colaba
+19.0831,72.9953,Burglary,2024-04-14,23:11,Sunday,4,Industrial,7,67,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.2357,72.8545,Vandalism,2024-03-13,04:32,Wednesday,3,Residential,2,63,Low Risk,Mumbai,Borivali West
+19.2109,72.9803,Theft,2024-03-25,17:18,Monday,3,Residential,5,41,Medium Risk,Mumbai,Thane West
+19.0664,72.8337,Vandalism,2024-03-18,22:21,Monday,3,Industrial,3,123,Medium Risk,Mumbai,Bandra West
+18.903,72.8205,Theft,2025-01-18,21:37,Saturday,1,Commercial,6,84,Medium Risk,Mumbai,Colaba
+19.0242,72.8118,Vandalism,2024-03-01,09:53,Friday,3,Transit,4,180,High Risk,Mumbai,Worli
+19.2376,72.8612,Assault,2024-01-10,22:08,Wednesday,1,Residential,1,76,Medium Risk,Mumbai,Borivali West
+19.2237,72.8579,Theft,2025-02-17,18:38,Monday,2,Residential,2,85,Medium Risk,Mumbai,Borivali West
+19.0834,72.9992,Theft,2024-07-16,20:11,Tuesday,7,Industrial,5,54,Medium Risk,Mumbai,Navi Mumbai Vashi
+19.1176,72.908,Robbery,2024-05-21,01:37,Tuesday,5,Residential,3,20,Medium Risk,Mumbai,Powai
+19.112,72.9041,Theft,2024-10-19,20:27,Saturday,10,Residential,3,71,Medium Risk,Mumbai,Powai
+19.1122,72.9013,Fraud,2024-05-09,09:05,Thursday,5,Residential,3,50,Low Risk,Mumbai,Powai
+19.0195,72.8526,Theft,2024-06-12,16:14,Wednesday,6,Transit,8,148,High Risk,Mumbai,Dadar
+19.0122,72.8229,Robbery,2024-01-06,18:21,Saturday,1,Commercial,9,75,High Risk,Mumbai,Worli
+19.0119,72.8174,Theft,2024-01-10,13:28,Wednesday,1,Commercial,8,172,High Risk,Mumbai,Worli
+19.0115,72.8473,Assault,2024-09-21,22:10,Saturday,9,Transit,10,111,High Risk,Mumbai,Dadar
+19.0114,72.8492,Theft,2025-01-15,15:39,Wednesday,1,Transit,10,92,High Risk,Mumbai,Dadar
+19.2185,72.9748,Theft,2024-05-17,13:11,Friday,5,Street,3,83,Medium Risk,Mumbai,Thane West
+18.9139,72.8192,Fraud,2024-01-06,17:44,Saturday,1,Street,6,127,Medium Risk,Mumbai,Colaba
+19.2157,72.9845,Theft,2024-03-17,14:04,Sunday,3,Residential,6,34,Medium Risk,Mumbai,Thane West
+19.0661,72.8772,Theft,2024-07-23,10:24,Tuesday,7,Transit,10,199,High Risk,Mumbai,Kurla
+19.0811,72.9947,Theft,2025-02-25,09:00,Tuesday,2,Commercial,6,136,High Risk,Mumbai,Navi Mumbai Vashi
+18.9365,72.8422,Robbery,2024-08-21,03:07,Wednesday,8,Commercial,10,148,High Risk,Mumbai,Fort CST
+19.1317,72.8278,Vandalism,2025-01-08,04:38,Wednesday,1,Commercial,10,189,High Risk,Mumbai,Andheri West
+19.1226,72.9064,Theft,2024-04-27,19:50,Saturday,4,Residential,4,15,Low Risk,Mumbai,Powai
+19.0126,72.8143,Assault,2024-01-13,02:14,Saturday,1,Commercial,5,139,High Risk,Mumbai,Worli
+19.056,72.8967,Robbery,2024-11-16,04:46,Saturday,11,Commercial,9,151,High Risk,Mumbai,Chembur
+19.0229,72.8124,Theft,2024-07-21,09:20,Sunday,7,Commercial,5,105,Medium Risk,Mumbai,Worli
+19.0473,72.8928,Theft,2024-10-23,17:05,Wednesday,10,Residential,2,80,Medium Risk,Mumbai,Chembur
+19.2246,72.8508,Theft,2024-09-22,19:21,Sunday,9,Residential,2,53,Low Risk,Mumbai,Borivali West
+19.0145,72.8498,Robbery,2024-07-20,22:10,Saturday,7,Transit,10,108,High Risk,Mumbai,Dadar
+19.0501,72.8925,Theft,2024-10-06,09:05,Sunday,10,Residential,1,47,Low Risk,Mumbai,Chembur
+19.1135,72.9112,Vandalism,2025-02-08,01:01,Saturday,2,Residential,4,16,Low Risk,Mumbai,Powai
+19.1298,72.8308,Theft,2024-11-12,14:41,Tuesday,11,Commercial,10,80,High Risk,Mumbai,Andheri West
+19.0665,72.824,Theft,2024-08-03,10:58,Saturday,8,Commercial,9,165,High Risk,Mumbai,Bandra West
+19.0656,72.8231,Theft,2024-02-09,11:17,Friday,2,Transit,5,162,High Risk,Mumbai,Bandra West
+19.14,72.8227,Theft,2025-02-02,09:26,Sunday,2,Transit,6,86,Medium Risk,Mumbai,Andheri West
+19.024,72.8162,Theft,2024-07-30,19:08,Tuesday,7,Commercial,7,128,High Risk,Mumbai,Worli
+19.2167,72.9801,Robbery,2024-03-09,02:16,Saturday,3,Street,6,42,Medium Risk,Mumbai,Thane West
+18.9394,72.8409,Assault,2025-01-29,02:36,Wednesday,1,Commercial,4,81,Medium Risk,Mumbai,Fort CST
+19.0543,72.835,Assault,2024-05-24,00:10,Friday,5,Commercial,8,101,High Risk,Mumbai,Bandra West
+19.0491,72.9062,Theft,2024-12-23,18:30,Monday,12,Residential,3,72,Medium Risk,Mumbai,Chembur
+19.0147,72.8149,Robbery,2024-12-04,03:59,Wednesday,12,Commercial,7,95,High Risk,Mumbai,Worli
+19.054,72.9044,Assault,2024-10-27,20:40,Sunday,10,Residential,1,41,Medium Risk,Mumbai,Chembur
+19.0923,72.913,Burglary,2024-08-10,01:35,Saturday,8,Commercial,8,200,High Risk,Mumbai,Ghatkopar
+19.1132,72.8228,Assault,2024-11-22,04:13,Friday,11,Park,5,33,Medium Risk,Mumbai,Juhu
+19.0576,72.8986,Robbery,2024-11-21,04:52,Thursday,11,Residential,5,70,Medium Risk,Mumbai,Chembur
+19.2186,72.974,Vandalism,2025-01-05,17:45,Sunday,1,Commercial,8,162,High Risk,Mumbai,Thane West
+19.1361,72.8288,Vandalism,2024-06-19,02:52,Wednesday,6,Street,7,132,High Risk,Mumbai,Andheri West
+19.0714,72.8806,Burglary,2024-06-27,21:26,Thursday,6,Transit,9,65,Medium Risk,Mumbai,Kurla
+19.2372,72.8599,Theft,2024-12-11,19:43,Wednesday,12,Residential,2,89,Medium Risk,Mumbai,Borivali West
+19.0589,72.8334,Fraud,2024-04-06,20:18,Saturday,4,Commercial,8,73,Medium Risk,Mumbai,Bandra West
+19.0544,72.8976,Assault,2024-11-17,00:54,Sunday,11,Residential,3,20,Medium Risk,Mumbai,Chembur
+19.0555,72.897,Robbery,2024-12-06,21:31,Friday,12,Residential,5,41,Medium Risk,Mumbai,Chembur

@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+12.925,77.5795,Fraud,2024-09-04,19:13,Wednesday,9,Residential,5,52,Medium Risk,Bangalore,Jayanagar
+12.9801,77.6135,Robbery,2024-03-24,21:34,Sunday,3,Commercial,10,132,High Risk,Bangalore,MG Road
+12.9587,77.6931,Assault,2024-08-24,03:38,Saturday,8,Commercial,6,104,High Risk,Bangalore,Marathahalli
+12.9266,77.5876,Robbery,2024-12-20,23:02,Friday,12,Residential,6,46,Medium Risk,Bangalore,Jayanagar
+13.1053,77.5916,Assault,2024-12-18,21:51,Wednesday,12,Residential,6,55,High Risk,Bangalore,Yelahanka
+12.9712,77.5964,Assault,2025-02-05,04:03,Wednesday,2,Transit,9,72,High Risk,Bangalore,Cubbon Park Area
+13.0994,77.5945,Theft,2024-02-15,16:20,Thursday,2,Street,6,113,Medium Risk,Bangalore,Yelahanka
+12.9296,77.6236,Theft,2024-11-14,14:12,Thursday,11,Park,6,29,Medium Risk,Bangalore,Koramangala
+12.918,77.6516,Fraud,2024-04-03,12:15,Wednesday,4,Residential,5,26,Medium Risk,Bangalore,HSR Layout
+12.9551,77.698,Vandalism,2024-08-21,17:58,Wednesday,8,Commercial,9,157,High Risk,Bangalore,Marathahalli
+12.934,77.5912,Assault,2024-06-11,19:17,Tuesday,6,Residential,6,77,High Risk,Bangalore,Jayanagar
+12.9665,77.7028,Theft,2024-12-26,09:23,Thursday,12,Industrial,6,113,Medium Risk,Bangalore,Marathahalli
+12.9202,77.5489,Theft,2024-07-03,11:23,Wednesday,7,Residential,2,25,Low Risk,Bangalore,Banashankari
+12.9114,77.6131,Assault,2024-08-07,21:52,Wednesday,8,Residential,5,53,Medium Risk,Bangalore,BTM Layout
+12.8351,77.6718,Robbery,2024-10-24,01:24,Thursday,10,Industrial,4,40,Medium Risk,Bangalore,Electronic City
+13.003,77.5628,Theft,2024-07-01,19:42,Monday,7,Residential,5,88,Medium Risk,Bangalore,Malleshwaram
+12.9698,77.5936,Burglary,2024-03-19,20:17,Tuesday,3,Park,6,64,Medium Risk,Bangalore,Cubbon Park Area
+12.9713,77.7549,Robbery,2024-02-13,00:31,Tuesday,2,Industrial,4,93,Medium Risk,Bangalore,Whitefield
+12.9247,77.5776,Vandalism,2024-12-17,16:39,Tuesday,12,Residential,1,51,Low Risk,Bangalore,Jayanagar
+12.8324,77.6845,Burglary,2024-07-04,22:34,Thursday,7,Industrial,7,58,Medium Risk,Bangalore,Electronic City
+13.0383,77.6013,Assault,2024-09-02,02:56,Monday,9,Transit,10,74,High Risk,Bangalore,Hebbal
+12.9791,77.612,Fraud,2025-02-06,15:15,Thursday,2,Industrial,5,121,Medium Risk,Bangalore,MG Road
+12.9177,77.6435,Theft,2024-03-18,10:08,Monday,3,Residential,5,38,Medium Risk,Bangalore,HSR Layout
+12.9821,77.6055,Burglary,2025-02-23,04:13,Sunday,2,Commercial,7,111,High Risk,Bangalore,MG Road
+12.9723,77.593,Assault,2024-07-30,20:24,Tuesday,7,Street,8,126,High Risk,Bangalore,Cubbon Park Area
+12.9111,77.6453,Robbery,2024-02-22,22:54,Thursday,2,Residential,2,35,Medium Risk,Bangalore,HSR Layout
+12.9726,77.6349,Theft,2024-03-03,19:47,Sunday,3,Commercial,10,88,High Risk,Bangalore,Indiranagar
+12.9279,77.6318,Vandalism,2024-07-25,18:50,Thursday,7,Park,6,55,Medium Risk,Bangalore,Koramangala
+12.9967,77.57,Assault,2024-03-27,04:53,Wednesday,3,Residential,2,29,Medium Risk,Bangalore,Malleshwaram
+12.982,77.5763,Assault,2024-09-26,04:25,Thursday,9,Transit,8,164,High Risk,Bangalore,Majestic
+12.9271,77.5485,Theft,2024-09-02,14:23,Monday,9,Residential,5,32,Medium Risk,Bangalore,Banashankari
+12.9826,77.5773,Vandalism,2024-05-10,17:22,Friday,5,Transit,4,132,Medium Risk,Bangalore,Majestic
+12.9268,77.541,Burglary,2024-12-13,00:52,Friday,12,Residential,2,37,Low Risk,Bangalore,Banashankari
+12.8419,77.6727,Robbery,2024-07-31,20:31,Wednesday,7,Industrial,8,124,High Risk,Bangalore,Electronic City
+13.0344,77.5935,Theft,2024-09-13,21:51,Friday,9,Transit,9,88,High Risk,Bangalore,Hebbal
+12.9286,77.6216,Fraud,2024-03-14,12:10,Thursday,3,Commercial,9,73,High Risk,Bangalore,Koramangala
+12.9656,77.7045,Burglary,2024-11-13,18:13,Wednesday,11,Commercial,5,60,Medium Risk,Bangalore,Marathahalli
+12.921,77.6111,Vandalism,2024-10-22,19:15,Tuesday,10,Residential,4,32,Low Risk,Bangalore,BTM Layout
+12.9114,77.6445,Burglary,2024-06-22,00:14,Saturday,6,Residential,2,37,Low Risk,Bangalore,HSR Layout
+13.0101,77.5656,Vandalism,2024-12-28,15:25,Saturday,12,Residential,5,32,Medium Risk,Bangalore,Malleshwaram
+12.9319,77.5777,Theft,2024-10-28,18:12,Monday,10,Street,7,52,Medium Risk,Bangalore,Jayanagar
+12.9517,77.6902,Theft,2024-09-30,12:01,Monday,9,Commercial,5,113,Medium Risk,Bangalore,Marathahalli
+12.9254,77.5498,Theft,2024-08-29,13:00,Thursday,8,Industrial,4,69,Medium Risk,Bangalore,Banashankari
+12.9341,77.5777,Theft,2024-10-19,17:03,Saturday,10,Residential,3,75,Medium Risk,Bangalore,Jayanagar
+12.841,77.6821,Burglary,2024-10-29,18:38,Tuesday,10,Industrial,5,133,Medium Risk,Bangalore,Electronic City
+12.927,77.5827,Theft,2024-07-07,12:55,Sunday,7,Street,6,120,Medium Risk,Bangalore,Jayanagar
+12.9153,77.6473,Burglary,2024-08-03,22:50,Saturday,8,Residential,2,76,Low Risk,Bangalore,HSR Layout
+12.9752,77.7551,Theft,2024-07-15,11:51,Monday,7,Industrial,7,93,Medium Risk,Bangalore,Whitefield
+12.9359,77.5822,Theft,2024-10-01,20:13,Tuesday,10,Residential,5,52,Medium Risk,Bangalore,Jayanagar
+12.9839,77.6422,Theft,2024-11-25,09:40,Monday,11,Commercial,5,139,Medium Risk,Bangalore,Indiranagar
+13.0427,77.6007,Theft,2024-09-24,10:40,Tuesday,9,Transit,4,144,Medium Risk,Bangalore,Hebbal
+12.9206,77.6053,Drug Offense,2024-04-04,07:41,Thursday,4,Residential,2,18,Low Risk,Bangalore,BTM Layout
+12.9539,77.699,Theft,2024-04-01,13:07,Monday,4,Commercial,9,75,High Risk,Bangalore,Marathahalli
+12.9766,77.5864,Assault,2024-04-28,18:18,Sunday,4,Park,6,19,Medium Risk,Bangalore,Cubbon Park Area
+12.9688,77.5934,Homicide,2024-07-31,22:30,Wednesday,7,Park,5,90,High Risk,Bangalore,Cubbon Park Area
+12.9077,77.6454,Theft,2024-11-27,16:33,Wednesday,11,Residential,1,87,Low Risk,Bangalore,HSR Layout
+12.9207,77.5467,Theft,2024-03-02,13:41,Saturday,3,Commercial,4,74,Medium Risk,Bangalore,Banashankari
+13.1043,77.593,Robbery,2025-02-14,04:20,Friday,2,Residential,6,21,Medium Risk,Bangalore,Yelahanka
+12.931,77.6301,Fraud,2024-02-04,10:55,Sunday,2,Commercial,10,142,High Risk,Bangalore,Koramangala
+12.9371,77.5816,Theft,2024-01-06,19:34,Saturday,1,Residential,5,73,Medium Risk,Bangalore,Jayanagar
+12.9639,77.7428,Homicide,2024-10-14,15:15,Monday,10,Transit,4,83,Medium Risk,Bangalore,Whitefield
+12.9189,77.5541,Drug Offense,2024-01-11,02:48,Thursday,1,Residential,5,68,Medium Risk,Bangalore,Banashankari
+12.9287,77.6294,Vandalism,2025-02-14,20:51,Friday,2,Commercial,8,133,High Risk,Bangalore,Koramangala
+12.9238,77.6128,Theft,2024-10-22,15:00,Tuesday,10,Commercial,7,114,High Risk,Bangalore,BTM Layout
+12.9757,77.5767,Drug Offense,2024-04-25,17:20,Thursday,4,Transit,10,76,High Risk,Bangalore,Majestic
+12.9693,77.6116,Theft,2024-07-28,15:32,Sunday,7,Commercial,5,115,Medium Risk,Bangalore,MG Road
+12.9761,77.7542,Theft,2024-11-29,09:44,Friday,11,Industrial,5,67,Medium Risk,Bangalore,Whitefield
+12.9838,77.5715,Robbery,2024-07-18,01:21,Thursday,7,Transit,4,120,High Risk,Bangalore,Majestic
+12.8363,77.674,Burglary,2024-02-06,18:24,Tuesday,2,Industrial,5,43,Medium Risk,Bangalore,Electronic City
+12.9781,77.6049,Robbery,2024-02-13,23:29,Tuesday,2,Commercial,10,108,High Risk,Bangalore,MG Road
+12.941,77.6233,Theft,2024-12-02,21:18,Monday,12,Commercial,5,97,Medium Risk,Bangalore,Koramangala
+12.9825,77.6335,Fraud,2024-04-16,16:21,Tuesday,4,Industrial,4,85,Medium Risk,Bangalore,Indiranagar
+12.9279,77.5445,Burglary,2024-10-25,18:22,Friday,10,Residential,6,37,Medium Risk,Bangalore,Banashankari
+12.9646,77.6928,Assault,2024-08-17,21:19,Saturday,8,Commercial,4,78,Medium Risk,Bangalore,Marathahalli
+12.9154,77.6389,Drug Offense,2024-07-12,09:44,Friday,7,Residential,2,23,Low Risk,Bangalore,HSR Layout
+12.9808,77.5943,Assault,2024-02-17,23:17,Saturday,2,Park,3,17,Medium Risk,Bangalore,Cubbon Park Area
+12.9291,77.5465,Drug Offense,2024-12-10,22:06,Tuesday,12,Residential,3,80,Medium Risk,Bangalore,Banashankari
+12.9189,77.6167,Burglary,2024-04-12,18:22,Friday,4,Residential,4,71,Medium Risk,Bangalore,BTM Layout
+12.9638,77.7046,Theft,2025-01-29,12:23,Wednesday,1,Commercial,7,86,Medium Risk,Bangalore,Marathahalli
+12.917,77.6392,Assault,2024-11-26,00:49,Tuesday,11,Residential,1,52,Medium Risk,Bangalore,HSR Layout
+12.9792,77.6135,Theft,2024-09-05,21:16,Thursday,9,Park,4,55,Medium Risk,Bangalore,MG Road
+12.9761,77.7538,Assault,2024-02-14,19:18,Wednesday,2,Industrial,4,128,High Risk,Bangalore,Whitefield
+12.9311,77.5876,Theft,2024-10-02,15:53,Wednesday,10,Industrial,6,47,Medium Risk,Bangalore,Jayanagar
+12.9636,77.7043,Robbery,2024-06-25,23:43,Tuesday,6,Transit,9,130,High Risk,Bangalore,Marathahalli
+13.0359,77.5968,Drug Offense,2024-07-02,15:12,Tuesday,7,Residential,4,20,Low Risk,Bangalore,Hebbal
+13.1053,77.5948,Fraud,2025-01-06,11:40,Monday,1,Street,5,42,Medium Risk,Bangalore,Yelahanka
+12.9294,77.5438,Theft,2024-07-09,10:53,Tuesday,7,Residential,5,20,Medium Risk,Bangalore,Banashankari
+12.846,77.6841,Theft,2025-01-20,21:56,Monday,1,Industrial,8,104,High Risk,Bangalore,Electronic City
+13.1017,77.5958,Theft,2024-03-28,13:13,Thursday,3,Residential,1,15,Low Risk,Bangalore,Yelahanka
+12.972,77.6085,Vandalism,2025-02-12,21:11,Wednesday,2,Commercial,9,180,High Risk,Bangalore,MG Road
+12.9081,77.6426,Theft,2024-09-11,20:10,Wednesday,9,Street,8,99,High Risk,Bangalore,HSR Layout
+13.0083,77.5663,Theft,2024-07-05,18:32,Friday,7,Residential,6,33,Medium Risk,Bangalore,Malleshwaram
+12.9137,77.6034,Burglary,2024-11-28,23:19,Thursday,11,Residential,1,84,Low Risk,Bangalore,BTM Layout
+13.0059,77.5606,Theft,2024-09-15,20:59,Sunday,9,Residential,2,58,Low Risk,Bangalore,Malleshwaram
+12.9697,77.5998,Theft,2024-01-01,16:47,Monday,1,Commercial,10,158,High Risk,Bangalore,MG Road
+13.0289,77.5975,Assault,2024-10-30,04:01,Wednesday,10,Transit,6,81,High Risk,Bangalore,Hebbal
+12.9799,77.6033,Burglary,2024-04-08,19:47,Monday,4,Commercial,6,106,Medium Risk,Bangalore,MG Road
+13.104,77.5903,Theft,2024-10-15,18:01,Tuesday,10,Residential,3,32,Low Risk,Bangalore,Yelahanka
+12.9663,77.7042,Robbery,2024-11-15,23:43,Friday,11,Commercial,8,124,High Risk,Bangalore,Marathahalli
+12.9136,77.6435,Assault,2024-06-12,00:32,Wednesday,6,Park,4,86,Medium Risk,Bangalore,HSR Layout
+12.9153,77.613,Drug Offense,2024-05-04,08:45,Saturday,5,Residential,2,19,Low Risk,Bangalore,BTM Layout
+12.9704,77.5691,Robbery,2024-10-11,23:20,Friday,10,Transit,8,122,High Risk,Bangalore,Majestic
+12.9803,77.5694,Theft,2024-05-20,12:39,Monday,5,Transit,6,193,High Risk,Bangalore,Majestic
+12.9717,77.5667,Drug Offense,2024-07-21,18:57,Sunday,7,Transit,8,183,High Risk,Bangalore,Majestic
+12.8416,77.6728,Burglary,2024-06-22,22:40,Saturday,6,Street,3,80,Medium Risk,Bangalore,Electronic City
+12.9788,77.5725,Theft,2025-02-17,18:30,Monday,2,Transit,8,83,Medium Risk,Bangalore,Majestic
+12.9534,77.704,Fraud,2024-09-16,11:46,Monday,9,Commercial,8,176,High Risk,Bangalore,Marathahalli
+12.9772,77.5699,Burglary,2024-09-18,23:11,Wednesday,9,Transit,9,107,High Risk,Bangalore,Majestic
+13.1011,77.6009,Theft,2024-11-10,13:11,Sunday,11,Industrial,6,107,Medium Risk,Bangalore,Yelahanka
+13.0372,77.6011,Theft,2024-09-11,17:52,Wednesday,9,Transit,9,82,High Risk,Bangalore,Hebbal
+12.9736,77.6115,Fraud,2024-01-23,13:59,Tuesday,1,Residential,5,61,Medium Risk,Bangalore,MG Road
+12.9059,77.6419,Assault,2024-11-13,18:14,Wednesday,11,Residential,2,17,Medium Risk,Bangalore,HSR Layout
+12.9097,77.6097,Fraud,2024-10-25,15:30,Friday,10,Residential,3,76,Medium Risk,Bangalore,BTM Layout
+12.9204,77.5532,Assault,2024-11-20,03:33,Wednesday,11,Residential,3,70,Medium Risk,Bangalore,Banashankari
+12.9126,77.6038,Fraud,2024-11-02,18:16,Saturday,11,Residential,6,19,Medium Risk,Bangalore,BTM Layout
+12.9386,77.6274,Assault,2024-08-19,21:51,Monday,8,Commercial,8,78,High Risk,Bangalore,Koramangala
+12.9712,77.6392,Theft,2024-06-29,19:09,Saturday,6,Commercial,10,113,High Risk,Bangalore,Indiranagar
+12.9766,77.748,Burglary,2025-02-13,20:18,Thursday,2,Industrial,5,72,Medium Risk,Bangalore,Whitefield
+12.922,77.5402,Vandalism,2024-01-22,02:57,Monday,1,Residential,4,68,Medium Risk,Bangalore,Banashankari
+12.9126,77.6048,Assault,2025-02-20,22:11,Thursday,2,Residential,4,27,Medium Risk,Bangalore,BTM Layout
+12.9696,77.5879,Theft,2024-10-21,13:33,Monday,10,Commercial,10,150,High Risk,Bangalore,Cubbon Park Area
+12.9238,77.5501,Assault,2024-10-03,19:06,Thursday,10,Transit,7,185,High Risk,Bangalore,Banashankari
+13.0004,77.5676,Assault,2024-11-06,04:06,Wednesday,11,Residential,6,21,Medium Risk,Bangalore,Malleshwaram
+12.9733,77.6334,Theft,2024-04-29,15:22,Monday,4,Commercial,10,117,High Risk,Bangalore,Indiranagar
+12.91,77.6109,Burglary,2024-03-18,23:21,Monday,3,Residential,4,31,Low Risk,Bangalore,BTM Layout
+12.9161,77.6115,Vandalism,2024-05-18,19:07,Saturday,5,Residential,3,51,Low Risk,Bangalore,BTM Layout
+12.9383,77.5785,Theft,2024-03-25,18:52,Monday,3,Residential,6,18,Medium Risk,Bangalore,Jayanagar
+12.9119,77.608,Vandalism,2024-10-24,17:07,Thursday,10,Residential,4,51,Medium Risk,Bangalore,BTM Layout
+12.9967,77.567,Robbery,2024-11-22,23:14,Friday,11,Residential,3,61,Medium Risk,Bangalore,Malleshwaram
+12.9804,77.6464,Robbery,2024-06-16,20:57,Sunday,6,Commercial,8,153,High Risk,Bangalore,Indiranagar
+12.973,77.5857,Fraud,2024-01-05,17:54,Friday,1,Street,8,116,High Risk,Bangalore,Cubbon Park Area
+13.1036,77.6038,Theft,2024-02-24,09:39,Saturday,2,Residential,6,49,Medium Risk,Bangalore,Yelahanka
+12.9257,77.5472,Burglary,2024-01-14,04:23,Sunday,1,Residential,2,52,Low Risk,Bangalore,Banashankari
+12.9288,77.5441,Burglary,2025-01-30,21:58,Thursday,1,Industrial,5,111,Medium Risk,Bangalore,Banashankari
+12.9793,77.6087,Burglary,2024-07-23,01:33,Tuesday,7,Commercial,7,77,Medium Risk,Bangalore,MG Road
+12.9711,77.6002,Burglary,2024-04-19,22:33,Friday,4,Park,5,28,Medium Risk,Bangalore,Cubbon Park Area
+12.8454,77.678,Theft,2024-10-27,14:53,Sunday,10,Industrial,5,122,Medium Risk,Bangalore,Electronic City
+12.9796,77.5937,Burglary,2025-02-23,20:04,Sunday,2,Park,5,76,Medium Risk,Bangalore,Cubbon Park Area
+12.9413,77.6236,Theft,2025-01-14,09:31,Tuesday,1,Residential,2,65,Low Risk,Bangalore,Koramangala
+12.9388,77.6253,Burglary,2024-06-30,21:25,Sunday,6,Commercial,7,61,Medium Risk,Bangalore,Koramangala
+12.969,77.7537,Burglary,2024-07-25,23:10,Thursday,7,Industrial,6,64,Medium Risk,Bangalore,Whitefield
+12.9846,77.6463,Vandalism,2024-08-07,23:27,Wednesday,8,Residential,5,52,Medium Risk,Bangalore,Indiranagar
+12.844,77.6743,Theft,2025-02-07,17:48,Friday,2,Transit,4,145,Medium Risk,Bangalore,Electronic City
+12.9629,77.7539,Robbery,2024-10-29,00:59,Tuesday,10,Industrial,8,128,High Risk,Bangalore,Whitefield
+13.0993,77.5957,Theft,2024-12-10,16:09,Tuesday,12,Residential,1,64,Low Risk,Bangalore,Yelahanka
+12.971,77.6481,Assault,2024-05-18,02:49,Saturday,5,Commercial,7,152,High Risk,Bangalore,Indiranagar
+12.9126,77.6135,Vandalism,2025-02-03,07:43,Monday,2,Residential,6,72,Medium Risk,Bangalore,BTM Layout
+12.9248,77.5521,Theft,2024-03-04,17:00,Monday,3,Residential,5,34,Medium Risk,Bangalore,Banashankari
+12.9726,77.5908,Theft,2024-10-19,21:08,Saturday,10,Commercial,5,95,Medium Risk,Bangalore,Cubbon Park Area
+13.043,77.6008,Drug Offense,2024-10-08,13:45,Tuesday,10,Transit,5,64,Medium Risk,Bangalore,Hebbal
+12.9558,77.6959,Fraud,2024-07-30,16:37,Tuesday,7,Street,7,44,Medium Risk,Bangalore,Marathahalli
+12.974,77.5942,Theft,2024-09-21,13:39,Saturday,9,Park,5,24,Medium Risk,Bangalore,Cubbon Park Area
+12.9601,77.6964,Vandalism,2024-11-23,05:57,Saturday,11,Commercial,5,146,Medium Risk,Bangalore,Marathahalli
+13.0958,77.5912,Theft,2024-05-22,14:07,Wednesday,5,Residential,6,71,Medium Risk,Bangalore,Yelahanka
+12.9826,77.6458,Drug Offense,2024-11-15,12:26,Friday,11,Commercial,8,173,High Risk,Bangalore,Indiranagar
+12.9829,77.576,Robbery,2024-11-27,00:15,Wednesday,11,Transit,4,110,High Risk,Bangalore,Majestic
+12.9791,77.5757,Vandalism,2024-04-03,17:57,Wednesday,4,Transit,5,89,Medium Risk,Bangalore,Majestic
+12.919,77.5472,Burglary,2024-11-07,00:27,Thursday,11,Street,5,107,Medium Risk,Bangalore,Banashankari
+13.1012,77.5939,Fraud,2024-11-12,09:36,Tuesday,11,Residential,2,53,Low Risk,Bangalore,Yelahanka
+13.0407,77.6044,Vandalism,2024-06-26,18:12,Wednesday,6,Transit,5,161,High Risk,Bangalore,Hebbal
+13.0023,77.5649,Robbery,2024-01-19,18:47,Friday,1,Residential,4,81,Medium Risk,Bangalore,Malleshwaram
+12.8368,77.6703,Theft,2024-04-07,18:24,Sunday,4,Industrial,5,134,Medium Risk,Bangalore,Electronic City
+12.8376,77.6703,Drug Offense,2024-01-19,22:32,Friday,1,Industrial,4,78,Medium Risk,Bangalore,Electronic City
+12.9796,77.6115,Assault,2024-10-17,23:52,Thursday,10,Commercial,7,131,High Risk,Bangalore,MG Road
+12.9172,77.608,Drug Offense,2024-05-24,02:05,Friday,5,Residential,5,37,Medium Risk,Bangalore,BTM Layout
+13.1016,77.5946,Drug Offense,2024-11-19,14:15,Tuesday,11,Residential,3,29,Low Risk,Bangalore,Yelahanka
+12.9763,77.5891,Drug Offense,2024-02-01,16:21,Thursday,2,Residential,2,58,Low Risk,Bangalore,Cubbon Park Area
+12.9296,77.6311,Assault,2024-08-07,21:28,Wednesday,8,Commercial,6,100,High Risk,Bangalore,Koramangala
+12.9616,77.6959,Assault,2024-11-05,00:58,Tuesday,11,Commercial,8,143,High Risk,Bangalore,Marathahalli
+12.9794,77.564,Robbery,2024-12-30,02:03,Monday,12,Transit,5,121,High Risk,Bangalore,Majestic
+12.9739,77.6088,Vandalism,2024-02-01,01:16,Thursday,2,Commercial,6,148,High Risk,Bangalore,MG Road
+12.9317,77.6218,Theft,2024-10-03,09:56,Thursday,10,Commercial,7,80,Medium Risk,Bangalore,Koramangala
+13.0373,77.5918,Vandalism,2024-03-18,06:40,Monday,3,Transit,10,183,High Risk,Bangalore,Hebbal
+13.0304,77.5983,Assault,2024-06-16,20:34,Sunday,6,Transit,6,64,High Risk,Bangalore,Hebbal
+12.9784,77.5854,Assault,2024-08-17,02:07,Saturday,8,Park,6,44,Medium Risk,Bangalore,Cubbon Park Area
+12.9734,77.7528,Theft,2024-03-03,17:13,Sunday,3,Industrial,5,80,Medium Risk,Bangalore,Whitefield
+12.9809,77.6023,Robbery,2024-05-13,23:32,Monday,5,Commercial,7,190,High Risk,Bangalore,MG Road
+12.9169,77.612,Burglary,2024-01-11,03:11,Thursday,1,Residential,4,53,Medium Risk,Bangalore,BTM Layout
+12.9767,77.7459,Theft,2024-12-10,19:55,Tuesday,12,Street,8,49,Medium Risk,Bangalore,Whitefield
+12.9742,77.5961,Theft,2024-04-09,19:21,Tuesday,4,Park,3,39,Low Risk,Bangalore,Cubbon Park Area
+12.9213,77.549,Theft,2024-06-10,15:47,Monday,6,Residential,3,54,Low Risk,Bangalore,Banashankari
+12.9817,77.6339,Theft,2024-01-13,14:35,Saturday,1,Park,1,35,Low Risk,Bangalore,Indiranagar
+12.9418,77.6305,Theft,2024-04-26,19:33,Friday,4,Commercial,10,125,High Risk,Bangalore,Koramangala
+12.9292,77.6277,Assault,2024-11-24,18:41,Sunday,11,Commercial,9,134,High Risk,Bangalore,Koramangala
+12.8368,77.6809,Theft,2024-11-04,16:05,Monday,11,Industrial,8,43,Medium Risk,Bangalore,Electronic City
+12.9793,77.5751,Robbery,2024-10-02,03:31,Wednesday,10,Park,3,63,Medium Risk,Bangalore,Majestic
+12.9318,77.5848,Burglary,2024-01-07,18:13,Sunday,1,Residential,2,46,Low Risk,Bangalore,Jayanagar
+13.0046,77.5635,Theft,2024-11-17,13:50,Sunday,11,Residential,6,27,Medium Risk,Bangalore,Malleshwaram
+12.9817,77.6345,Theft,2024-07-28,13:20,Sunday,7,Commercial,10,92,High Risk,Bangalore,Indiranagar
+12.9548,77.7028,Robbery,2024-08-22,02:40,Thursday,8,Commercial,9,121,High Risk,Bangalore,Marathahalli
+12.9701,77.5923,Robbery,2024-04-02,04:09,Tuesday,4,Park,6,30,Medium Risk,Bangalore,Cubbon Park Area
+12.9649,77.7468,Robbery,2024-01-05,18:32,Friday,1,Industrial,3,100,Medium Risk,Bangalore,Whitefield
+12.834,77.6766,Burglary,2025-01-31,23:38,Friday,1,Street,3,101,Medium Risk,Bangalore,Electronic City
+12.9287,77.5854,Theft,2024-12-21,19:53,Saturday,12,Residential,4,79,Medium Risk,Bangalore,Jayanagar
+12.9728,77.6449,Theft,2024-04-12,15:29,Friday,4,Commercial,5,126,Medium Risk,Bangalore,Indiranagar
+12.9819,77.647,Theft,2024-04-22,14:00,Monday,4,Street,4,58,Medium Risk,Bangalore,Indiranagar
+13.0385,77.5902,Fraud,2024-12-31,11:41,Tuesday,12,Commercial,5,113,Medium Risk,Bangalore,Hebbal
+12.9186,77.5398,Assault,2024-05-24,01:12,Friday,5,Residential,3,21,Medium Risk,Bangalore,Banashankari
+12.9352,77.591,Assault,2024-01-13,19:07,Saturday,1,Industrial,4,65,Medium Risk,Bangalore,Jayanagar
+12.9586,77.6918,Robbery,2024-12-15,01:27,Sunday,12,Commercial,8,106,High Risk,Bangalore,Marathahalli
+12.9833,77.6478,Theft,2025-02-12,21:22,Wednesday,2,Commercial,4,88,Medium Risk,Bangalore,Indiranagar
+12.9284,77.5435,Theft,2024-09-04,11:18,Wednesday,9,Residential,6,25,Medium Risk,Bangalore,Banashankari
+12.9221,77.5429,Theft,2024-11-07,19:37,Thursday,11,Residential,5,29,Medium Risk,Bangalore,Banashankari
+12.9776,77.6474,Theft,2024-10-13,19:30,Sunday,10,Park,1,57,Low Risk,Bangalore,Indiranagar
+12.9123,77.6132,Assault,2024-12-23,22:23,Monday,12,Residential,3,65,Medium Risk,Bangalore,BTM Layout
+13.005,77.5673,Robbery,2024-04-14,01:35,Sunday,4,Residential,6,33,Medium Risk,Bangalore,Malleshwaram
+12.9305,77.5472,Theft,2024-02-29,10:42,Thursday,2,Residential,4,69,Medium Risk,Bangalore,Banashankari
+12.9983,77.5621,Burglary,2024-04-10,03:51,Wednesday,4,Residential,1,54,Low Risk,Bangalore,Malleshwaram
+12.9181,77.6381,Theft,2024-11-20,14:09,Wednesday,11,Residential,5,32,Medium Risk,Bangalore,HSR Layout
+12.9707,77.5906,Assault,2024-11-15,02:07,Friday,11,Commercial,10,83,High Risk,Bangalore,Cubbon Park Area
+12.9552,77.6901,Robbery,2024-09-19,19:30,Thursday,9,Commercial,9,94,High Risk,Bangalore,Marathahalli
+13.105,77.6011,Theft,2024-03-09,14:08,Saturday,3,Residential,5,44,Medium Risk,Bangalore,Yelahanka
+13.0406,77.6,Assault,2024-01-10,00:50,Wednesday,1,Transit,6,104,High Risk,Bangalore,Hebbal
+12.843,77.6758,Theft,2024-04-07,19:57,Sunday,4,Industrial,8,127,High Risk,Bangalore,Electronic City
+13.0957,77.5953,Theft,2024-10-08,19:52,Tuesday,10,Residential,2,33,Low Risk,Bangalore,Yelahanka
+12.979,77.5748,Theft,2025-01-19,20:57,Sunday,1,Park,5,22,Medium Risk,Bangalore,Majestic
+12.9778,77.6446,Theft,2024-01-21,18:35,Sunday,1,Industrial,7,113,High Risk,Bangalore,Indiranagar
+13.0955,77.5965,Robbery,2024-06-23,20:06,Sunday,6,Residential,3,80,Medium Risk,Bangalore,Yelahanka
+12.9189,77.6155,Drug Offense,2025-02-13,03:42,Thursday,2,Residential,3,82,Medium Risk,Bangalore,BTM Layout
+12.9256,77.5434,Assault,2024-11-21,23:24,Thursday,11,Residential,2,74,Medium Risk,Bangalore,Banashankari
+12.9747,77.5778,Theft,2025-02-03,20:22,Monday,2,Transit,7,196,High Risk,Bangalore,Majestic
+12.8339,77.6744,Fraud,2024-11-09,13:34,Saturday,11,Transit,10,170,High Risk,Bangalore,Electronic City
+12.9779,77.6039,Robbery,2024-05-16,23:01,Thursday,5,Commercial,9,63,High Risk,Bangalore,MG Road
+13.1078,77.5956,Theft,2024-03-11,16:14,Monday,3,Residential,4,37,Low Risk,Bangalore,Yelahanka
+12.9054,77.6424,Assault,2024-09-23,02:41,Monday,9,Park,1,26,Medium Risk,Bangalore,HSR Layout
+12.9716,77.7536,Burglary,2024-06-12,23:07,Wednesday,6,Industrial,5,117,Medium Risk,Bangalore,Whitefield
+13.105,77.5933,Drug Offense,2024-06-28,19:02,Friday,6,Residential,6,54,Medium Risk,Bangalore,Yelahanka
+12.9204,77.6174,Theft,2024-06-05,21:59,Wednesday,6,Commercial,8,159,High Risk,Bangalore,BTM Layout
+12.9786,77.6415,Assault,2024-12-05,18:12,Thursday,12,Commercial,7,81,High Risk,Bangalore,Indiranagar
+12.9706,77.5781,Theft,2024-11-06,20:53,Wednesday,11,Transit,10,93,High Risk,Bangalore,Majestic
+13.0414,77.6035,Theft,2024-07-08,20:42,Monday,7,Transit,4,85,Medium Risk,Bangalore,Hebbal
+12.9219,77.5484,Robbery,2024-04-09,01:21,Tuesday,4,Commercial,7,162,High Risk,Bangalore,Banashankari
+13.0322,77.5969,Assault,2024-02-20,03:29,Tuesday,2,Street,4,48,Medium Risk,Bangalore,Hebbal
+12.9269,77.5454,Burglary,2024-11-26,18:20,Tuesday,11,Residential,6,26,Medium Risk,Bangalore,Banashankari
+12.9177,77.6096,Theft,2024-01-13,11:42,Saturday,1,Residential,5,42,Medium Risk,Bangalore,BTM Layout
+12.9125,77.6469,Fraud,2024-01-27,10:23,Saturday,1,Residential,6,45,Medium Risk,Bangalore,HSR Layout
+12.977,77.5639,Robbery,2024-12-22,20:57,Sunday,12,Park,2,64,Medium Risk,Bangalore,Majestic
+12.9319,77.5899,Assault,2025-02-15,23:14,Saturday,2,Residential,2,64,Medium Risk,Bangalore,Jayanagar
+12.91,77.6033,Assault,2024-05-05,00:36,Sunday,5,Residential,4,15,Medium Risk,Bangalore,BTM Layout
+12.9295,77.5823,Robbery,2024-02-23,01:08,Friday,2,Residential,2,25,Medium Risk,Bangalore,Jayanagar
+12.9388,77.6178,Theft,2024-09-03,14:16,Tuesday,9,Industrial,7,92,Medium Risk,Bangalore,Koramangala
+13.0967,77.591,Theft,2024-04-14,20:53,Sunday,4,Park,2,24,Low Risk,Bangalore,Yelahanka
+12.9532,77.6902,Burglary,2024-01-22,21:34,Monday,1,Commercial,6,118,Medium Risk,Bangalore,Marathahalli
+12.9758,77.7494,Robbery,2024-05-29,01:23,Wednesday,5,Industrial,6,110,High Risk,Bangalore,Whitefield
+12.9226,77.5494,Assault,2024-06-15,22:02,Saturday,6,Residential,4,62,Medium Risk,Bangalore,Banashankari
+12.9626,77.7538,Theft,2024-12-07,12:04,Saturday,12,Industrial,3,126,Medium Risk,Bangalore,Whitefield
+12.9292,77.6308,Theft,2024-01-12,09:03,Friday,1,Commercial,4,125,Medium Risk,Bangalore,Koramangala
+12.9267,77.5422,Burglary,2024-12-25,22:06,Wednesday,12,Street,5,134,Medium Risk,Bangalore,Banashankari
+12.9694,77.5664,Theft,2025-01-10,13:53,Friday,1,Transit,7,171,High Risk,Bangalore,Majestic
+13.0964,77.5921,Theft,2024-10-28,12:44,Monday,10,Residential,1,50,Low Risk,Bangalore,Yelahanka
+13.0039,77.5635,Robbery,2024-08-05,01:47,Monday,8,Residential,6,89,High Risk,Bangalore,Malleshwaram
+13.0331,77.6022,Drug Offense,2024-02-16,15:33,Friday,2,Transit,9,130,High Risk,Bangalore,Hebbal
+12.9717,77.614,Assault,2024-11-11,20:58,Monday,11,Transit,5,122,High Risk,Bangalore,MG Road
+12.974,77.6385,Theft,2024-10-24,11:45,Thursday,10,Commercial,4,100,Medium Risk,Bangalore,Indiranagar
+12.967,77.747,Burglary,2024-02-29,03:14,Thursday,2,Industrial,3,76,Medium Risk,Bangalore,Whitefield
+12.9163,77.6146,Assault,2024-05-14,04:05,Tuesday,5,Residential,6,36,Medium Risk,Bangalore,BTM Layout
+13.1066,77.5983,Vandalism,2024-01-05,22:45,Friday,1,Residential,4,61,Medium Risk,Bangalore,Yelahanka
+12.998,77.5665,Drug Offense,2024-01-15,00:26,Monday,1,Residential,2,38,Low Risk,Bangalore,Malleshwaram
+12.964,77.6984,Assault,2024-05-26,22:31,Sunday,5,Residential,3,39,Medium Risk,Bangalore,Marathahalli
+12.8441,77.6804,Assault,2024-01-28,00:56,Sunday,1,Industrial,4,65,Medium Risk,Bangalore,Electronic City
+12.9827,77.5971,Theft,2024-09-10,17:44,Tuesday,9,Park,4,61,Medium Risk,Bangalore,Cubbon Park Area
+13.1006,77.5924,Robbery,2024-12-11,20:22,Wednesday,12,Residential,5,88,High Risk,Bangalore,Yelahanka
+12.9225,77.6033,Drug Offense,2025-01-28,08:58,Tuesday,1,Residential,6,55,Medium Risk,Bangalore,BTM Layout
+13.0072,77.5684,Burglary,2025-02-06,20:44,Thursday,2,Residential,3,43,Low Risk,Bangalore,Malleshwaram
+13.0079,77.562,Theft,2024-07-21,10:59,Sunday,7,Residential,1,85,Low Risk,Bangalore,Malleshwaram
+13.0961,77.5941,Fraud,2024-05-13,21:40,Monday,5,Residential,3,29,Low Risk,Bangalore,Yelahanka
+12.9804,77.6423,Theft,2025-02-06,15:20,Thursday,2,Transit,5,110,Medium Risk,Bangalore,Indiranagar
+12.8432,77.6746,Burglary,2024-04-29,19:52,Monday,4,Industrial,8,91,High Risk,Bangalore,Electronic City
+12.9344,77.5848,Vandalism,2025-02-16,05:23,Sunday,2,Residential,5,83,Medium Risk,Bangalore,Jayanagar
+13.0336,77.5912,Theft,2024-07-22,18:16,Monday,7,Transit,4,186,High Risk,Bangalore,Hebbal
+12.9661,77.7553,Fraud,2024-01-28,10:28,Sunday,1,Industrial,7,62,Medium Risk,Bangalore,Whitefield
+12.9195,77.6496,Theft,2024-04-03,15:20,Wednesday,4,Residential,6,29,Medium Risk,Bangalore,HSR Layout
+13.1013,77.5931,Drug Offense,2024-11-04,20:02,Monday,11,Residential,6,84,Medium Risk,Bangalore,Yelahanka
+12.9067,77.6407,Vandalism,2024-07-14,16:36,Sunday,7,Street,8,94,High Risk,Bangalore,HSR Layout
+12.9833,77.6363,Vandalism,2024-12-29,00:33,Sunday,12,Commercial,5,142,Medium Risk,Bangalore,Indiranagar
+12.9382,77.5884,Homicide,2024-07-23,16:02,Tuesday,7,Residential,5,52,Medium Risk,Bangalore,Jayanagar
+12.9666,77.6928,Assault,2024-03-02,23:35,Saturday,3,Commercial,10,79,High Risk,Bangalore,Marathahalli
+13.094,77.6005,Vandalism,2024-03-18,05:44,Monday,3,Transit,4,83,Medium Risk,Bangalore,Yelahanka
+12.9411,77.6227,Fraud,2024-10-30,11:51,Wednesday,10,Commercial,9,63,Medium Risk,Bangalore,Koramangala
+12.9126,77.6133,Theft,2024-05-30,09:14,Thursday,5,Residential,4,16,Low Risk,Bangalore,BTM Layout
+12.9308,77.6297,Theft,2025-02-24,20:45,Monday,2,Commercial,10,125,High Risk,Bangalore,Koramangala
+12.9309,77.6314,Assault,2024-03-09,23:25,Saturday,3,Commercial,5,119,High Risk,Bangalore,Koramangala
+12.9573,77.6908,Fraud,2024-06-08,12:01,Saturday,6,Commercial,10,130,High Risk,Bangalore,Marathahalli
+12.9056,77.6499,Theft,2024-02-09,15:40,Friday,2,Residential,4,44,Medium Risk,Bangalore,HSR Layout
+12.9845,77.6342,Vandalism,2024-12-14,14:29,Saturday,12,Commercial,6,157,High Risk,Bangalore,Indiranagar
+13.0097,77.5606,Vandalism,2024-02-07,18:02,Wednesday,2,Residential,2,23,Low Risk,Bangalore,Malleshwaram
+12.9216,77.5459,Assault,2024-12-03,20:45,Tuesday,12,Residential,6,81,High Risk,Bangalore,Banashankari
+12.9785,77.6039,Theft,2024-09-23,17:55,Monday,9,Commercial,9,173,High Risk,Bangalore,MG Road
+12.9834,77.564,Theft,2024-05-24,19:48,Friday,5,Street,6,106,Medium Risk,Bangalore,Majestic
+13.0373,77.5991,Theft,2024-01-30,12:38,Tuesday,1,Industrial,4,124,Medium Risk,Bangalore,Hebbal
+12.9726,77.6408,Vandalism,2024-03-16,17:36,Saturday,3,Commercial,6,144,High Risk,Bangalore,Indiranagar
+12.9376,77.6221,Assault,2024-09-15,18:18,Sunday,9,Commercial,6,94,High Risk,Bangalore,Koramangala
+12.9783,77.6043,Theft,2024-02-12,21:13,Monday,2,Commercial,4,143,Medium Risk,Bangalore,MG Road
+12.9356,77.5879,Fraud,2024-11-27,13:02,Wednesday,11,Residential,3,59,Low Risk,Bangalore,Jayanagar
+13.0324,77.6039,Burglary,2024-09-21,20:58,Saturday,9,Transit,5,86,Medium Risk,Bangalore,Hebbal
+12.9776,77.5686,Assault,2025-02-04,04:32,Tuesday,2,Industrial,3,124,High Risk,Bangalore,Majestic
+12.971,77.6035,Robbery,2024-02-10,21:49,Saturday,2,Commercial,10,156,High Risk,Bangalore,MG Road
+12.842,77.6702,Theft,2024-07-01,11:44,Monday,7,Industrial,7,128,High Risk,Bangalore,Electronic City
+12.9698,77.7451,Theft,2025-02-25,18:38,Tuesday,2,Industrial,8,86,Medium Risk,Bangalore,Whitefield
+13.0354,77.5996,Assault,2025-01-05,18:27,Sunday,1,Residential,1,59,Medium Risk,Bangalore,Hebbal
+12.971,77.7485,Vandalism,2024-01-25,11:49,Thursday,1,Industrial,6,40,Medium Risk,Bangalore,Whitefield
+12.9717,77.6053,Robbery,2024-04-14,00:03,Sunday,4,Commercial,9,67,High Risk,Bangalore,MG Road
+12.9582,77.703,Vandalism,2024-08-17,12:20,Saturday,8,Commercial,9,129,High Risk,Bangalore,Marathahalli
+12.9713,77.7491,Homicide,2024-06-08,10:19,Saturday,6,Industrial,4,105,High Risk,Bangalore,Whitefield
+12.9811,77.5961,Assault,2025-01-27,20:32,Monday,1,Park,4,78,Medium Risk,Bangalore,Cubbon Park Area
+13.0085,77.5625,Robbery,2024-01-03,21:17,Wednesday,1,Residential,5,29,Medium Risk,Bangalore,Malleshwaram
+12.969,77.6129,Assault,2024-01-18,04:31,Thursday,1,Commercial,5,165,High Risk,Bangalore,MG Road
+12.9161,77.6093,Drug Offense,2024-06-12,18:38,Wednesday,6,Residential,1,88,Low Risk,Bangalore,BTM Layout
+12.979,77.5962,Theft,2024-01-19,10:40,Friday,1,Park,4,19,Low Risk,Bangalore,Cubbon Park Area
+12.9425,77.6194,Burglary,2024-07-09,21:47,Tuesday,7,Commercial,6,117,Medium Risk,Bangalore,Koramangala
+13.0061,77.5625,Assault,2024-08-27,19:28,Tuesday,8,Park,6,55,High Risk,Bangalore,Malleshwaram
+12.9076,77.6498,Theft,2024-10-09,19:13,Wednesday,10,Residential,5,25,Medium Risk,Bangalore,HSR Layout
+12.9822,77.5757,Fraud,2024-12-26,19:26,Thursday,12,Residential,3,27,Low Risk,Bangalore,Majestic
+12.9053,77.652,Robbery,2024-03-30,18:01,Saturday,3,Park,5,40,Medium Risk,Bangalore,HSR Layout
+13.0305,77.6001,Robbery,2024-10-31,21:53,Thursday,10,Transit,5,158,High Risk,Bangalore,Hebbal
+13.0062,77.5702,Fraud,2024-01-09,09:47,Tuesday,1,Residential,6,28,Medium Risk,Bangalore,Malleshwaram
+12.8402,77.6776,Burglary,2024-12-24,22:42,Tuesday,12,Industrial,3,113,Medium Risk,Bangalore,Electronic City
+12.915,77.6518,Assault,2024-09-30,23:02,Monday,9,Residential,3,69,Medium Risk,Bangalore,HSR Layout
+12.983,77.5985,Burglary,2024-02-05,02:27,Monday,2,Park,2,52,Low Risk,Bangalore,Cubbon Park Area
+12.9311,77.5402,Theft,2024-09-20,21:30,Friday,9,Residential,3,54,Low Risk,Bangalore,Banashankari
+13.102,77.6021,Assault,2024-06-23,22:45,Sunday,6,Residential,1,61,Medium Risk,Bangalore,Yelahanka
+12.8328,77.6836,Assault,2024-02-10,02:29,Saturday,2,Residential,6,30,Medium Risk,Bangalore,Electronic City
+12.9221,77.6112,Burglary,2024-02-19,00:29,Monday,2,Residential,5,44,Medium Risk,Bangalore,BTM Layout
+13.0066,77.5631,Burglary,2024-04-04,23:52,Thursday,4,Residential,6,66,Medium Risk,Bangalore,Malleshwaram
+13.0944,77.5986,Theft,2024-12-28,18:16,Saturday,12,Industrial,5,52,Medium Risk,Bangalore,Yelahanka
+12.9774,77.5933,Burglary,2024-07-10,04:14,Wednesday,7,Park,2,29,Low Risk,Bangalore,Cubbon Park Area
+12.9176,77.616,Theft,2024-07-03,13:06,Wednesday,7,Residential,3,22,Low Risk,Bangalore,BTM Layout
+12.934,77.5854,Robbery,2024-09-15,03:30,Sunday,9,Street,3,121,High Risk,Bangalore,Jayanagar
+12.9727,77.7457,Theft,2025-02-14,10:22,Friday,2,Industrial,3,136,Medium Risk,Bangalore,Whitefield
+12.9231,77.6102,Homicide,2024-11-27,10:36,Wednesday,11,Residential,5,56,Medium Risk,Bangalore,BTM Layout
+13.0988,77.5983,Fraud,2024-08-25,14:12,Sunday,8,Residential,6,22,Medium Risk,Bangalore,Yelahanka
+12.9787,77.5873,Theft,2024-01-14,17:58,Sunday,1,Park,6,38,Medium Risk,Bangalore,Cubbon Park Area
+12.9779,77.5776,Assault,2024-01-09,22:38,Tuesday,1,Transit,5,184,High Risk,Bangalore,Majestic
+12.9144,77.6514,Fraud,2024-11-22,14:54,Friday,11,Industrial,8,124,High Risk,Bangalore,HSR Layout
+13.0073,77.564,Theft,2024-03-14,15:09,Thursday,3,Residential,1,63,Low Risk,Bangalore,Malleshwaram
+13.043,77.602,Robbery,2024-04-12,21:10,Friday,4,Transit,8,117,High Risk,Bangalore,Hebbal
+13.0065,77.5709,Theft,2024-01-02,18:58,Tuesday,1,Residential,3,61,Medium Risk,Bangalore,Malleshwaram
+12.9387,77.6297,Burglary,2024-11-09,02:50,Saturday,11,Commercial,6,131,High Risk,Bangalore,Koramangala
+13.0094,77.5636,Theft,2024-07-12,15:38,Friday,7,Residential,4,29,Low Risk,Bangalore,Malleshwaram
+12.9769,77.6065,Theft,2025-02-05,20:03,Wednesday,2,Commercial,9,82,High Risk,Bangalore,MG Road
+13.0049,77.5577,Vandalism,2024-11-30,22:46,Saturday,11,Residential,3,74,Medium Risk,Bangalore,Malleshwaram
+12.9737,77.5936,Drug Offense,2025-02-24,04:09,Monday,2,Park,1,52,Low Risk,Bangalore,Cubbon Park Area
+13.0962,77.5966,Robbery,2024-10-27,22:49,Sunday,10,Residential,3,83,Medium Risk,Bangalore,Yelahanka
+12.8421,77.6757,Fraud,2025-02-11,18:30,Tuesday,2,Industrial,3,134,Medium Risk,Bangalore,Electronic City
+12.9283,77.5493,Vandalism,2024-07-16,01:13,Tuesday,7,Residential,4,16,Low Risk,Bangalore,Banashankari
+12.9806,77.6412,Homicide,2025-02-18,03:11,Tuesday,2,Commercial,7,120,High Risk,Bangalore,Indiranagar
+12.9133,77.6095,Burglary,2024-03-17,02:00,Sunday,3,Residential,4,62,Medium Risk,Bangalore,BTM Layout
+12.9815,77.5866,Vandalism,2024-11-14,06:37,Thursday,11,Park,6,28,Medium Risk,Bangalore,Cubbon Park Area
+12.9398,77.6314,Robbery,2024-01-25,20:22,Thursday,1,Commercial,9,184,High Risk,Bangalore,Koramangala
+13.0946,77.6013,Theft,2024-12-09,11:01,Monday,12,Residential,1,77,Low Risk,Bangalore,Yelahanka
+13.0096,77.5663,Robbery,2024-01-03,00:16,Wednesday,1,Residential,5,63,Medium Risk,Bangalore,Malleshwaram
+12.9187,77.6072,Theft,2024-01-18,16:45,Thursday,1,Residential,1,66,Low Risk,Bangalore,BTM Layout
+12.9404,77.6213,Fraud,2024-12-01,10:31,Sunday,12,Commercial,10,187,High Risk,Bangalore,Koramangala
+12.9365,77.581,Burglary,2024-10-10,23:12,Thursday,10,Residential,1,27,Low Risk,Bangalore,Jayanagar
+12.9369,77.5804,Vandalism,2024-06-27,18:32,Thursday,6,Residential,1,34,Low Risk,Bangalore,Jayanagar
+13.095,77.5984,Vandalism,2024-02-03,03:52,Saturday,2,Residential,2,86,Medium Risk,Bangalore,Yelahanka
+12.9972,77.5607,Theft,2024-07-18,11:23,Thursday,7,Residential,6,39,Medium Risk,Bangalore,Malleshwaram
+12.9197,77.5412,Fraud,2024-07-09,14:03,Tuesday,7,Street,4,93,Medium Risk,Bangalore,Banashankari
+12.9079,77.6372,Robbery,2024-08-14,03:43,Wednesday,8,Residential,4,42,Medium Risk,Bangalore,HSR Layout
+13.1076,77.5974,Homicide,2024-03-25,06:35,Monday,3,Residential,4,67,Medium Risk,Bangalore,Yelahanka
+12.9146,77.6416,Robbery,2024-04-23,18:49,Tuesday,4,Residential,5,55,Medium Risk,Bangalore,HSR Layout
+12.9567,77.6982,Theft,2024-02-28,09:29,Wednesday,2,Transit,10,94,High Risk,Bangalore,Marathahalli
+12.9542,77.7045,Robbery,2024-09-18,02:39,Wednesday,9,Commercial,6,198,High Risk,Bangalore,Marathahalli
+12.9774,77.6103,Burglary,2024-08-13,20:18,Tuesday,8,Transit,8,163,High Risk,Bangalore,MG Road
+13.0333,77.5912,Assault,2024-07-14,01:28,Sunday,7,Transit,4,129,High Risk,Bangalore,Hebbal
+12.9728,77.7447,Theft,2024-01-21,21:05,Sunday,1,Industrial,6,106,Medium Risk,Bangalore,Whitefield
+12.9706,77.6073,Theft,2024-07-24,14:58,Wednesday,7,Commercial,6,72,Medium Risk,Bangalore,MG Road
+13.0366,77.6017,Theft,2024-04-27,18:24,Saturday,4,Commercial,5,79,Medium Risk,Bangalore,Hebbal
+12.9588,77.7041,Theft,2024-06-08,13:52,Saturday,6,Residential,5,52,Medium Risk,Bangalore,Marathahalli
+12.9107,77.6384,Robbery,2024-06-25,01:52,Tuesday,6,Residential,6,61,High Risk,Bangalore,HSR Layout
+12.9714,77.5982,Robbery,2024-06-25,21:46,Tuesday,6,Park,1,69,Medium Risk,Bangalore,Cubbon Park Area
+12.9322,77.546,Theft,2024-01-30,16:12,Tuesday,1,Residential,1,16,Low Risk,Bangalore,Banashankari
+12.9743,77.6134,Theft,2024-09-25,17:33,Wednesday,9,Commercial,6,178,High Risk,Bangalore,MG Road
+12.9725,77.5704,Vandalism,2024-10-01,10:52,Tuesday,10,Residential,3,67,Medium Risk,Bangalore,Majestic
+12.9639,77.6973,Theft,2024-08-18,15:37,Sunday,8,Industrial,3,106,Medium Risk,Bangalore,Marathahalli
+12.9802,77.5713,Fraud,2024-06-15,15:05,Saturday,6,Industrial,5,90,Medium Risk,Bangalore,Majestic
+12.8455,77.6771,Homicide,2024-12-29,20:18,Sunday,12,Industrial,8,85,High Risk,Bangalore,Electronic City
+12.9249,77.5808,Drug Offense,2025-01-10,00:02,Friday,1,Residential,3,24,Low Risk,Bangalore,Jayanagar
+12.9054,77.6483,Assault,2024-09-29,04:52,Sunday,9,Industrial,7,103,High Risk,Bangalore,HSR Layout
+12.9177,77.6077,Drug Offense,2024-11-29,11:37,Friday,11,Residential,5,32,Medium Risk,Bangalore,BTM Layout
+12.936,77.6191,Burglary,2024-02-05,18:22,Monday,2,Commercial,5,82,Medium Risk,Bangalore,Koramangala
+12.9662,77.6917,Theft,2024-01-02,09:39,Tuesday,1,Park,4,71,Medium Risk,Bangalore,Marathahalli
+13.0102,77.5689,Drug Offense,2024-02-15,05:06,Thursday,2,Industrial,7,79,Medium Risk,Bangalore,Malleshwaram
+12.9419,77.6292,Assault,2024-08-24,22:49,Saturday,8,Commercial,9,158,High Risk,Bangalore,Koramangala
+12.9267,77.5846,Burglary,2024-10-16,01:44,Wednesday,10,Residential,5,77,Medium Risk,Bangalore,Jayanagar
+12.9807,77.5717,Vandalism,2024-07-17,01:01,Wednesday,7,Park,5,54,Medium Risk,Bangalore,Majestic
+12.9518,77.6966,Theft,2024-04-24,17:11,Wednesday,4,Street,3,132,Medium Risk,Bangalore,Marathahalli
+12.8463,77.673,Robbery,2024-05-30,04:41,Thursday,5,Park,2,44,Medium Risk,Bangalore,Electronic City
+12.8404,77.6724,Burglary,2024-04-17,00:51,Wednesday,4,Industrial,3,42,Low Risk,Bangalore,Electronic City
+13.1047,77.596,Drug Offense,2024-03-24,19:50,Sunday,3,Industrial,8,64,Medium Risk,Bangalore,Yelahanka
+12.9054,77.647,Theft,2025-02-23,19:08,Sunday,2,Residential,6,45,Medium Risk,Bangalore,HSR Layout
+12.9267,77.5856,Fraud,2024-05-15,12:41,Wednesday,5,Residential,6,75,Medium Risk,Bangalore,Jayanagar
+12.9736,77.7523,Robbery,2024-11-08,19:06,Friday,11,Residential,5,60,Medium Risk,Bangalore,Whitefield
+12.9124,77.6145,Fraud,2024-07-22,16:25,Monday,7,Residential,5,56,Medium Risk,Bangalore,BTM Layout
+12.9238,77.5911,Fraud,2024-06-17,12:55,Monday,6,Park,6,88,Medium Risk,Bangalore,Jayanagar
+12.8333,77.6748,Theft,2024-05-21,21:59,Tuesday,5,Industrial,5,48,Medium Risk,Bangalore,Electronic City
+12.9703,77.5687,Assault,2025-02-23,20:52,Sunday,2,Transit,5,79,High Risk,Bangalore,Majestic
+12.9676,77.7462,Robbery,2024-10-31,22:53,Thursday,10,Industrial,5,94,High Risk,Bangalore,Whitefield
+12.9633,77.743,Theft,2024-08-03,11:33,Saturday,8,Industrial,8,136,High Risk,Bangalore,Whitefield
+13.0386,77.5903,Vandalism,2025-02-23,00:12,Sunday,2,Transit,7,177,High Risk,Bangalore,Hebbal
+13.0042,77.5623,Theft,2024-01-13,20:36,Saturday,1,Residential,4,75,Medium Risk,Bangalore,Malleshwaram
+12.9815,77.6395,Homicide,2024-12-14,11:08,Saturday,12,Commercial,7,153,High Risk,Bangalore,Indiranagar
+12.9381,77.6314,Theft,2024-04-25,20:18,Thursday,4,Commercial,4,190,High Risk,Bangalore,Koramangala
+12.9137,77.6377,Assault,2024-07-18,21:36,Thursday,7,Transit,9,74,High Risk,Bangalore,HSR Layout
+12.9708,77.594,Fraud,2024-06-26,16:43,Wednesday,6,Park,6,25,Medium Risk,Bangalore,Cubbon Park Area
+12.9734,77.5679,Theft,2024-05-28,18:11,Tuesday,5,Commercial,8,107,High Risk,Bangalore,Majestic
+12.9139,77.6519,Burglary,2024-06-03,22:09,Monday,6,Residential,1,23,Low Risk,Bangalore,HSR Layout
+12.9419,77.6294,Assault,2024-02-04,22:44,Sunday,2,Transit,10,94,High Risk,Bangalore,Koramangala
+12.9586,77.6913,Burglary,2025-02-23,21:31,Sunday,2,Commercial,10,149,High Risk,Bangalore,Marathahalli
+12.9314,77.5416,Theft,2025-02-15,13:03,Saturday,2,Residential,5,56,Medium Risk,Bangalore,Banashankari
+12.9088,77.6474,Assault,2024-10-05,22:04,Saturday,10,Residential,3,32,Medium Risk,Bangalore,HSR Layout
+12.8467,77.6749,Burglary,2024-02-04,03:52,Sunday,2,Industrial,7,40,Medium Risk,Bangalore,Electronic City
+12.9639,77.695,Robbery,2025-01-29,20:07,Wednesday,1,Commercial,6,153,High Risk,Bangalore,Marathahalli
+12.9351,77.5806,Theft,2025-01-31,19:01,Friday,1,Industrial,7,114,High Risk,Bangalore,Jayanagar
+12.9342,77.5822,Drug Offense,2024-08-13,02:49,Tuesday,8,Residential,4,73,Medium Risk,Bangalore,Jayanagar
+12.9118,77.6404,Assault,2024-02-17,20:05,Saturday,2,Residential,4,47,Medium Risk,Bangalore,HSR Layout
+12.9622,77.6911,Theft,2024-06-26,09:30,Wednesday,6,Residential,5,42,Medium Risk,Bangalore,Marathahalli
+12.9334,77.5854,Assault,2025-01-15,03:24,Wednesday,1,Residential,1,19,Low Risk,Bangalore,Jayanagar
+12.9114,77.6409,Assault,2024-03-26,19:25,Tuesday,3,Street,5,41,Medium Risk,Bangalore,HSR Layout
+12.9765,77.6341,Theft,2024-06-27,13:56,Thursday,6,Commercial,6,93,Medium Risk,Bangalore,Indiranagar
+13.0052,77.5659,Theft,2024-09-22,15:19,Sunday,9,Residential,6,82,Medium Risk,Bangalore,Malleshwaram
+12.9162,77.6105,Vandalism,2024-09-22,05:53,Sunday,9,Residential,2,27,Low Risk,Bangalore,BTM Layout
+12.9404,77.6247,Assault,2024-05-28,03:39,Tuesday,5,Commercial,10,192,High Risk,Bangalore,Koramangala
+12.9827,77.6107,Theft,2024-01-30,13:53,Tuesday,1,Commercial,8,149,High Risk,Bangalore,MG Road
+12.9285,77.5811,Theft,2024-06-22,13:35,Saturday,6,Residential,1,59,Low Risk,Bangalore,Jayanagar
+12.9699,77.602,Drug Offense,2024-04-26,20:51,Friday,4,Commercial,9,194,High Risk,Bangalore,MG Road
+12.9805,77.6,Assault,2024-10-10,21:48,Thursday,10,Park,5,78,High Risk,Bangalore,Cubbon Park Area
+12.9292,77.6267,Robbery,2024-11-07,19:57,Thursday,11,Commercial,8,89,High Risk,Bangalore,Koramangala
+13.0353,77.5976,Fraud,2024-08-13,19:02,Tuesday,8,Commercial,8,108,High Risk,Bangalore,Hebbal
+12.9793,77.5711,Fraud,2024-02-24,09:04,Saturday,2,Transit,7,198,High Risk,Bangalore,Majestic
+12.9641,77.6914,Theft,2025-01-29,21:16,Wednesday,1,Commercial,7,161,High Risk,Bangalore,Marathahalli
+13.1073,77.5947,Assault,2024-10-27,19:25,Sunday,10,Residential,5,48,Medium Risk,Bangalore,Yelahanka
+12.9803,77.6354,Theft,2024-09-08,18:08,Sunday,9,Commercial,9,82,High Risk,Bangalore,Indiranagar
+12.9649,77.747,Assault,2024-10-19,19:02,Saturday,10,Industrial,5,87,High Risk,Bangalore,Whitefield
+12.9224,77.5509,Theft,2024-11-30,16:45,Saturday,11,Transit,9,193,High Risk,Bangalore,Banashankari
+12.9841,77.6356,Assault,2024-01-17,00:57,Wednesday,1,Commercial,5,145,High Risk,Bangalore,Indiranagar
+12.9799,77.6003,Theft,2024-07-09,16:25,Tuesday,7,Street,3,73,Medium Risk,Bangalore,Cubbon Park Area
+13.0962,77.6028,Theft,2024-09-21,12:13,Saturday,9,Residential,3,74,Medium Risk,Bangalore,Yelahanka
+12.9068,77.6504,Theft,2024-05-19,15:24,Sunday,5,Residential,1,32,Low Risk,Bangalore,HSR Layout
+12.9324,77.552,Burglary,2024-11-28,04:23,Thursday,11,Residential,5,85,Medium Risk,Bangalore,Banashankari
+12.9622,77.6974,Assault,2025-02-19,19:56,Wednesday,2,Commercial,4,96,High Risk,Bangalore,Marathahalli
+12.9749,77.6354,Vandalism,2024-09-27,00:03,Friday,9,Commercial,6,167,High Risk,Bangalore,Indiranagar
+13.0964,77.5997,Robbery,2024-01-05,03:58,Friday,1,Residential,6,44,Medium Risk,Bangalore,Yelahanka
+12.9811,77.5751,Robbery,2024-10-29,03:04,Tuesday,10,Transit,9,77,High Risk,Bangalore,Majestic
+12.925,77.5458,Theft,2024-10-16,15:29,Wednesday,10,Residential,5,82,Medium Risk,Bangalore,Banashankari
+12.9235,77.5466,Homicide,2024-03-17,22:35,Sunday,3,Residential,4,15,Medium Risk,Bangalore,Banashankari
+13.1001,77.5988,Fraud,2024-07-04,16:49,Thursday,7,Residential,1,50,Low Risk,Bangalore,Yelahanka
+12.9727,77.6363,Assault,2024-03-31,00:45,Sunday,3,Commercial,4,144,High Risk,Bangalore,Indiranagar
+12.8347,77.6765,Theft,2024-03-01,14:38,Friday,3,Industrial,8,107,High Risk,Bangalore,Electronic City
+12.9315,77.5426,Burglary,2024-06-20,23:09,Thursday,6,Residential,2,51,Low Risk,Bangalore,Banashankari
+13.1077,77.5967,Theft,2024-09-11,15:40,Wednesday,9,Residential,1,57,Low Risk,Bangalore,Yelahanka
+13.1016,77.6016,Theft,2024-12-10,12:59,Tuesday,12,Residential,4,62,Medium Risk,Bangalore,Yelahanka
+12.9545,77.7045,Burglary,2024-02-25,19:53,Sunday,2,Commercial,4,194,High Risk,Bangalore,Marathahalli
+12.8335,77.6817,Vandalism,2024-08-03,05:48,Saturday,8,Industrial,8,130,High Risk,Bangalore,Electronic City
+12.9716,77.6417,Theft,2024-03-01,09:45,Friday,3,Commercial,5,96,Medium Risk,Bangalore,Indiranagar
+12.9396,77.6184,Vandalism,2024-10-17,00:39,Thursday,10,Commercial,4,164,Medium Risk,Bangalore,Koramangala
+12.9728,77.6458,Robbery,2024-03-10,01:49,Sunday,3,Industrial,8,71,High Risk,Bangalore,Indiranagar
+12.8457,77.6708,Robbery,2024-03-07,22:46,Thursday,3,Industrial,7,87,High Risk,Bangalore,Electronic City
+12.9711,77.5777,Assault,2024-06-14,19:41,Friday,6,Transit,7,61,High Risk,Bangalore,Majestic
+12.97,77.5876,Theft,2024-12-14,19:56,Saturday,12,Park,6,80,Medium Risk,Bangalore,Cubbon Park Area
+12.9163,77.6397,Burglary,2024-10-29,03:02,Tuesday,10,Park,1,35,Low Risk,Bangalore,HSR Layout
+12.9282,77.6284,Theft,2024-03-12,21:42,Tuesday,3,Commercial,8,127,High Risk,Bangalore,Koramangala
+12.9121,77.6502,Theft,2024-02-14,14:37,Wednesday,2,Residential,5,49,Medium Risk,Bangalore,HSR Layout
+12.976,77.6077,Assault,2024-06-29,20:25,Saturday,6,Commercial,9,74,High Risk,Bangalore,MG Road
+12.9204,77.6047,Robbery,2024-07-19,19:42,Friday,7,Street,6,118,High Risk,Bangalore,BTM Layout
+12.9091,77.6403,Burglary,2024-04-13,00:19,Saturday,4,Residential,6,24,Medium Risk,Bangalore,HSR Layout
+13.1024,77.5949,Burglary,2024-06-20,21:24,Thursday,6,Residential,4,25,Low Risk,Bangalore,Yelahanka
+12.9776,77.6344,Theft,2024-07-21,14:39,Sunday,7,Commercial,9,103,High Risk,Bangalore,Indiranagar
+12.9768,77.7436,Theft,2024-01-30,19:44,Tuesday,1,Street,4,108,Medium Risk,Bangalore,Whitefield
+12.9778,77.5648,Theft,2024-07-05,11:30,Friday,7,Industrial,7,83,Medium Risk,Bangalore,Majestic
+13.0964,77.5896,Burglary,2024-10-14,22:53,Monday,10,Residential,1,51,Low Risk,Bangalore,Yelahanka
+12.8462,77.6711,Robbery,2024-04-27,04:35,Saturday,4,Commercial,5,88,High Risk,Bangalore,Electronic City
+12.9716,77.5858,Homicide,2024-11-18,08:22,Monday,11,Park,1,34,Medium Risk,Bangalore,Cubbon Park Area
+12.9298,77.5898,Theft,2025-01-26,10:07,Sunday,1,Residential,1,70,Low Risk,Bangalore,Jayanagar
+13.1044,77.6025,Assault,2024-09-04,23:47,Wednesday,9,Residential,6,71,High Risk,Bangalore,Yelahanka
+12.9731,77.7437,Robbery,2024-07-22,23:27,Monday,7,Residential,3,75,Medium Risk,Bangalore,Whitefield
+12.9771,77.5875,Robbery,2024-10-15,19:55,Tuesday,10,Park,4,83,Medium Risk,Bangalore,Cubbon Park Area
+12.9558,77.6999,Fraud,2024-06-13,14:42,Thursday,6,Commercial,6,84,Medium Risk,Bangalore,Marathahalli
+12.9327,77.6175,Assault,2024-11-19,02:33,Tuesday,11,Commercial,10,103,High Risk,Bangalore,Koramangala
+12.9716,77.6468,Fraud,2024-04-22,20:47,Monday,4,Commercial,8,121,High Risk,Bangalore,Indiranagar
+12.9167,77.6043,Assault,2024-12-21,20:59,Saturday,12,Residential,2,56,Medium Risk,Bangalore,BTM Layout
+12.9816,77.5871,Assault,2025-02-03,23:07,Monday,2,Park,4,24,Medium Risk,Bangalore,Cubbon Park Area
+12.9314,77.6199,Assault,2024-06-30,01:42,Sunday,6,Residential,6,83,High Risk,Bangalore,Koramangala
+12.9733,77.7542,Theft,2024-09-10,20:57,Tuesday,9,Industrial,4,139,Medium Risk,Bangalore,Whitefield
+12.9811,77.601,Burglary,2024-02-17,22:23,Saturday,2,Commercial,10,176,High Risk,Bangalore,MG Road
+12.9558,77.6957,Theft,2024-05-01,09:14,Wednesday,5,Commercial,7,194,High Risk,Bangalore,Marathahalli
+12.9754,77.5921,Burglary,2024-07-27,20:40,Saturday,7,Park,6,35,Medium Risk,Bangalore,Cubbon Park Area
+13.0098,77.5718,Robbery,2024-09-12,04:56,Thursday,9,Residential,2,74,Medium Risk,Bangalore,Malleshwaram
+12.8421,77.6734,Theft,2024-07-31,13:34,Wednesday,7,Park,3,75,Medium Risk,Bangalore,Electronic City
+12.9325,77.5428,Assault,2024-04-02,19:57,Tuesday,4,Residential,5,63,Medium Risk,Bangalore,Banashankari
+13.0373,77.5998,Vandalism,2025-01-11,23:00,Saturday,1,Transit,7,133,High Risk,Bangalore,Hebbal
+12.9779,77.5901,Fraud,2024-05-02,19:49,Thursday,5,Park,2,83,Medium Risk,Bangalore,Cubbon Park Area
+12.9958,77.5694,Robbery,2024-10-22,20:33,Tuesday,10,Residential,4,89,Medium Risk,Bangalore,Malleshwaram
+12.9791,77.5716,Drug Offense,2024-12-12,00:51,Thursday,12,Transit,9,163,High Risk,Bangalore,Majestic
+12.9708,77.5936,Theft,2024-12-19,20:52,Thursday,12,Street,5,51,Medium Risk,Bangalore,Cubbon Park Area
+12.9322,77.58,Robbery,2024-07-04,02:52,Thursday,7,Residential,3,33,Medium Risk,Bangalore,Jayanagar
+12.9826,77.5677,Assault,2024-02-14,04:06,Wednesday,2,Transit,5,137,High Risk,Bangalore,Majestic
+12.9726,77.5994,Fraud,2024-05-10,16:46,Friday,5,Commercial,7,136,High Risk,Bangalore,MG Road
+12.9857,77.6361,Burglary,2025-01-30,21:17,Thursday,1,Street,3,58,Low Risk,Bangalore,Indiranagar
+12.9384,77.6227,Robbery,2025-01-09,21:38,Thursday,1,Commercial,4,143,High Risk,Bangalore,Koramangala
+13.0058,77.5626,Robbery,2024-12-23,19:19,Monday,12,Residential,5,70,Medium Risk,Bangalore,Malleshwaram
+13.0361,77.5945,Assault,2024-01-14,02:12,Sunday,1,Park,5,68,Medium Risk,Bangalore,Hebbal
+13.0284,77.598,Theft,2024-12-10,16:08,Tuesday,12,Transit,7,100,Medium Risk,Bangalore,Hebbal
+12.9055,77.6383,Vandalism,2024-03-23,13:01,Saturday,3,Residential,6,42,Medium Risk,Bangalore,HSR Layout
+12.9804,77.5741,Burglary,2024-10-11,01:35,Friday,10,Transit,5,134,Medium Risk,Bangalore,Majestic
+12.9814,77.5932,Theft,2024-06-25,09:43,Tuesday,6,Park,4,24,Low Risk,Bangalore,Cubbon Park Area
+12.9717,77.7431,Theft,2025-01-05,13:40,Sunday,1,Industrial,7,136,High Risk,Bangalore,Whitefield
+12.9759,77.5642,Assault,2024-02-21,22:19,Wednesday,2,Transit,7,182,High Risk,Bangalore,Majestic
+12.8384,77.6817,Assault,2024-03-02,18:38,Saturday,3,Industrial,3,95,Medium Risk,Bangalore,Electronic City
+12.9817,77.5897,Theft,2024-10-27,14:41,Sunday,10,Residential,4,79,Medium Risk,Bangalore,Cubbon Park Area
+12.9729,77.645,Assault,2024-09-11,22:57,Wednesday,9,Commercial,10,187,High Risk,Bangalore,Indiranagar
+12.8405,77.6714,Assault,2024-12-09,20:24,Monday,12,Industrial,3,113,Medium Risk,Bangalore,Electronic City
+12.9319,77.617,Burglary,2024-03-26,21:31,Tuesday,3,Commercial,4,66,Medium Risk,Bangalore,Koramangala
+12.9665,77.7045,Burglary,2024-09-03,19:25,Tuesday,9,Commercial,8,185,High Risk,Bangalore,Marathahalli
+12.9764,77.5877,Theft,2025-01-11,18:21,Saturday,1,Park,6,66,Medium Risk,Bangalore,Cubbon Park Area
+12.9731,77.6098,Robbery,2024-07-11,03:40,Thursday,7,Park,1,59,Medium Risk,Bangalore,MG Road
+12.9999,77.5577,Drug Offense,2024-08-13,21:24,Tuesday,8,Residential,2,58,Low Risk,Bangalore,Malleshwaram
+13.1059,77.6008,Homicide,2024-12-13,12:27,Friday,12,Residential,4,82,Medium Risk,Bangalore,Yelahanka
+12.9793,77.5911,Robbery,2024-11-03,18:35,Sunday,11,Park,6,51,Medium Risk,Bangalore,Cubbon Park Area
+12.8442,77.6828,Theft,2024-05-18,10:48,Saturday,5,Industrial,6,41,Medium Risk,Bangalore,Electronic City
+12.9749,77.7564,Theft,2024-09-03,18:43,Tuesday,9,Commercial,7,132,High Risk,Bangalore,Whitefield
+12.9254,77.552,Burglary,2024-08-03,19:57,Saturday,8,Residential,6,27,Medium Risk,Bangalore,Banashankari
+12.9298,77.626,Theft,2024-04-13,12:01,Saturday,4,Commercial,6,185,High Risk,Bangalore,Koramangala
+12.9783,77.6052,Theft,2024-02-16,20:00,Friday,2,Commercial,8,66,Medium Risk,Bangalore,MG Road
+12.9172,77.6491,Robbery,2024-03-13,04:00,Wednesday,3,Residential,1,64,Medium Risk,Bangalore,HSR Layout
+13.0978,77.5974,Assault,2024-05-28,22:39,Tuesday,5,Residential,1,31,Medium Risk,Bangalore,Yelahanka
+12.906,77.6379,Vandalism,2024-11-24,23:57,Sunday,11,Transit,8,134,High Risk,Bangalore,HSR Layout
+12.9727,77.5994,Theft,2024-04-03,10:37,Wednesday,4,Commercial,6,129,Medium Risk,Bangalore,MG Road
+12.9561,77.7016,Drug Offense,2024-12-06,23:36,Friday,12,Commercial,9,87,High Risk,Bangalore,Marathahalli
+13.1034,77.6034,Robbery,2024-11-09,01:06,Saturday,11,Residential,2,61,Medium Risk,Bangalore,Yelahanka
+13.0344,77.5944,Assault,2024-10-01,21:08,Tuesday,10,Transit,7,120,High Risk,Bangalore,Hebbal
+12.9212,77.6124,Assault,2024-01-06,04:10,Saturday,1,Residential,4,29,Medium Risk,Bangalore,BTM Layout
+12.9772,77.6356,Burglary,2024-01-24,02:36,Wednesday,1,Commercial,5,199,High Risk,Bangalore,Indiranagar
+12.8358,77.6776,Drug Offense,2024-10-18,13:12,Friday,10,Residential,5,27,Medium Risk,Bangalore,Electronic City
+13.0287,77.5971,Drug Offense,2025-01-23,17:48,Thursday,1,Transit,4,62,Medium Risk,Bangalore,Hebbal
+12.9812,77.5659,Burglary,2025-02-24,18:37,Monday,2,Transit,10,73,High Risk,Bangalore,Majestic
+12.9419,77.6302,Assault,2024-05-01,02:55,Wednesday,5,Commercial,5,192,High Risk,Bangalore,Koramangala
+12.9226,77.5454,Theft,2025-02-20,11:34,Thursday,2,Residential,5,88,Medium Risk,Bangalore,Banashankari
+13.1019,77.5933,Burglary,2024-05-16,00:44,Thursday,5,Commercial,7,151,High Risk,Bangalore,Yelahanka
+12.9354,77.6272,Burglary,2024-04-19,20:26,Friday,4,Commercial,6,129,Medium Risk,Bangalore,Koramangala
+12.9607,77.6912,Assault,2024-09-12,22:41,Thursday,9,Commercial,10,101,High Risk,Bangalore,Marathahalli
+13.0074,77.5644,Burglary,2024-06-11,21:29,Tuesday,6,Street,6,97,Medium Risk,Bangalore,Malleshwaram
+12.9178,77.6053,Theft,2024-03-04,15:44,Monday,3,Street,4,86,Medium Risk,Bangalore,BTM Layout
+12.8362,77.6698,Theft,2025-02-18,18:14,Tuesday,2,Street,8,58,Medium Risk,Bangalore,Electronic City
+12.9321,77.5767,Theft,2024-12-28,09:28,Saturday,12,Residential,2,20,Low Risk,Bangalore,Jayanagar
+12.974,77.576,Theft,2024-05-10,19:23,Friday,5,Transit,10,168,High Risk,Bangalore,Majestic
+12.9314,77.5766,Theft,2025-01-16,17:27,Thursday,1,Industrial,7,67,Medium Risk,Bangalore,Jayanagar
+12.9346,77.6183,Robbery,2024-01-24,18:34,Wednesday,1,Street,3,46,Medium Risk,Bangalore,Koramangala
+12.9339,77.584,Robbery,2024-03-08,19:40,Friday,3,Transit,5,143,High Risk,Bangalore,Jayanagar
+12.983,77.6032,Theft,2024-03-15,15:51,Friday,3,Commercial,8,74,Medium Risk,Bangalore,MG Road
+12.8325,77.6797,Theft,2024-04-19,18:36,Friday,4,Industrial,6,140,High Risk,Bangalore,Electronic City
+13.0103,77.5633,Vandalism,2025-01-25,22:21,Saturday,1,Residential,3,45,Low Risk,Bangalore,Malleshwaram
+12.9307,77.6293,Burglary,2024-10-05,03:39,Saturday,10,Commercial,8,79,Medium Risk,Bangalore,Koramangala
+12.9298,77.5421,Theft,2024-10-28,14:28,Monday,10,Residential,5,29,Medium Risk,Bangalore,Banashankari
+12.9183,77.5424,Theft,2024-08-22,13:25,Thursday,8,Residential,2,19,Low Risk,Bangalore,Banashankari
+12.9709,77.7549,Theft,2024-02-27,10:15,Tuesday,2,Industrial,4,58,Medium Risk,Bangalore,Whitefield
+12.9763,77.6448,Theft,2024-03-16,11:22,Saturday,3,Commercial,4,94,Medium Risk,Bangalore,Indiranagar
+13.005,77.5683,Theft,2024-03-21,12:26,Thursday,3,Residential,1,71,Low Risk,Bangalore,Malleshwaram
+12.97,77.6003,Robbery,2024-08-30,04:16,Friday,8,Commercial,4,107,High Risk,Bangalore,Cubbon Park Area
+12.9754,77.6013,Theft,2025-01-18,15:57,Saturday,1,Residential,4,68,Medium Risk,Bangalore,MG Road
+12.924,77.5417,Burglary,2024-10-27,18:21,Sunday,10,Residential,1,85,Low Risk,Bangalore,Banashankari
+12.9354,77.6287,Robbery,2024-01-30,02:55,Tuesday,1,Commercial,10,82,High Risk,Bangalore,Koramangala
+12.93,77.6212,Robbery,2024-03-24,21:03,Sunday,3,Park,4,28,Medium Risk,Bangalore,Koramangala
+13.0935,77.599,Theft,2024-11-16,14:22,Saturday,11,Park,4,81,Medium Risk,Bangalore,Yelahanka
+12.9775,77.6042,Assault,2024-05-26,23:10,Sunday,5,Street,3,44,Medium Risk,Bangalore,MG Road
+12.9157,77.6063,Theft,2024-11-16,18:07,Saturday,11,Transit,4,62,Medium Risk,Bangalore,BTM Layout
+12.9175,77.6425,Theft,2024-04-02,19:43,Tuesday,4,Residential,1,28,Low Risk,Bangalore,HSR Layout
+13.1017,77.5906,Theft,2024-09-16,12:16,Monday,9,Residential,5,16,Low Risk,Bangalore,Yelahanka
+12.974,77.6141,Theft,2024-02-13,17:39,Tuesday,2,Industrial,5,58,Medium Risk,Bangalore,MG Road
+12.8363,77.6736,Vandalism,2024-07-03,12:50,Wednesday,7,Commercial,4,159,Medium Risk,Bangalore,Electronic City
+12.9321,77.5796,Robbery,2024-12-14,04:52,Saturday,12,Residential,1,61,Medium Risk,Bangalore,Jayanagar
+12.9332,77.5854,Theft,2024-05-30,16:12,Thursday,5,Residential,3,54,Low Risk,Bangalore,Jayanagar
+12.9367,77.6303,Theft,2024-11-29,14:53,Friday,11,Commercial,4,74,Medium Risk,Bangalore,Koramangala
+12.9166,77.6088,Theft,2024-11-07,14:52,Thursday,11,Residential,2,71,Low Risk,Bangalore,BTM Layout
+12.9343,77.6246,Homicide,2024-11-17,03:04,Sunday,11,Commercial,6,128,High Risk,Bangalore,Koramangala
+12.9185,77.5397,Robbery,2024-10-14,02:23,Monday,10,Street,5,130,High Risk,Bangalore,Banashankari
+12.9249,77.5852,Theft,2024-12-05,11:39,Thursday,12,Residential,3,52,Low Risk,Bangalore,Jayanagar
+12.9709,77.5653,Theft,2024-04-23,10:08,Tuesday,4,Industrial,6,127,Medium Risk,Bangalore,Majestic
+12.9117,77.6154,Assault,2024-07-19,19:21,Friday,7,Transit,10,183,High Risk,Bangalore,BTM Layout
+12.9366,77.6315,Fraud,2024-06-13,10:08,Thursday,6,Commercial,5,164,High Risk,Bangalore,Koramangala
+12.9791,77.5998,Vandalism,2025-01-13,19:05,Monday,1,Commercial,8,168,High Risk,Bangalore,MG Road
+12.9182,77.5442,Assault,2024-10-25,18:17,Friday,10,Residential,1,32,Medium Risk,Bangalore,Banashankari
+13.0961,77.5907,Vandalism,2025-01-23,07:18,Thursday,1,Residential,4,75,Medium Risk,Bangalore,Yelahanka
+12.9804,77.5943,Burglary,2024-06-09,23:27,Sunday,6,Park,3,63,Medium Risk,Bangalore,Cubbon Park Area
+13.0036,77.5638,Assault,2024-07-11,21:05,Thursday,7,Residential,5,70,Medium Risk,Bangalore,Malleshwaram
+12.9187,77.6412,Burglary,2024-10-05,00:07,Saturday,10,Residential,3,24,Low Risk,Bangalore,HSR Layout
+12.9067,77.648,Robbery,2024-06-19,23:03,Wednesday,6,Residential,3,31,Medium Risk,Bangalore,HSR Layout
+13.0973,77.6037,Burglary,2024-01-30,01:23,Tuesday,1,Park,5,31,Medium Risk,Bangalore,Yelahanka
+12.9796,77.6351,Theft,2025-01-09,11:14,Thursday,1,Commercial,4,189,High Risk,Bangalore,Indiranagar
+13.035,77.5955,Assault,2024-10-06,18:11,Sunday,10,Commercial,7,178,High Risk,Bangalore,Hebbal
+12.9278,77.5536,Theft,2025-02-13,14:06,Thursday,2,Street,7,118,High Risk,Bangalore,Banashankari
+12.9395,77.6287,Theft,2024-08-30,18:27,Friday,8,Commercial,6,140,High Risk,Bangalore,Koramangala
+13.0423,77.5924,Vandalism,2024-08-09,02:32,Friday,8,Transit,5,63,Medium Risk,Bangalore,Hebbal
+12.9723,77.6026,Assault,2025-02-23,01:11,Sunday,2,Commercial,4,132,High Risk,Bangalore,MG Road
+12.9647,77.7436,Theft,2024-10-06,11:16,Sunday,10,Industrial,4,136,Medium Risk,Bangalore,Whitefield
+12.9159,77.638,Robbery,2024-03-19,02:45,Tuesday,3,Residential,5,82,High Risk,Bangalore,HSR Layout
+13.005,77.5686,Assault,2024-05-19,20:13,Sunday,5,Residential,6,74,High Risk,Bangalore,Malleshwaram
+12.9722,77.5758,Theft,2024-07-25,14:59,Thursday,7,Transit,4,174,High Risk,Bangalore,Majestic
+12.9349,77.6197,Theft,2024-02-10,12:15,Saturday,2,Commercial,8,62,Medium Risk,Bangalore,Koramangala
+12.9336,77.6281,Theft,2024-07-11,17:42,Thursday,7,Commercial,8,66,Medium Risk,Bangalore,Koramangala
+12.971,77.5652,Vandalism,2024-02-04,17:08,Sunday,2,Transit,10,139,High Risk,Bangalore,Majestic
+12.9201,77.5515,Theft,2024-03-28,15:21,Thursday,3,Commercial,10,115,High Risk,Bangalore,Banashankari
+12.9766,77.5662,Theft,2024-12-17,09:45,Tuesday,12,Transit,6,177,High Risk,Bangalore,Majestic
+12.9837,77.5779,Vandalism,2025-01-11,20:25,Saturday,1,Transit,4,143,Medium Risk,Bangalore,Majestic
+12.9311,77.6191,Theft,2024-02-22,16:42,Thursday,2,Commercial,7,80,Medium Risk,Bangalore,Koramangala
+12.9169,77.6391,Burglary,2024-08-31,22:44,Saturday,8,Commercial,8,117,High Risk,Bangalore,HSR Layout
+13.0327,77.5969,Theft,2024-07-29,11:02,Monday,7,Transit,10,98,High Risk,Bangalore,Hebbal
+12.9254,77.5437,Theft,2025-02-17,10:54,Monday,2,Residential,2,45,Low Risk,Bangalore,Banashankari
+13.1029,77.5914,Fraud,2024-05-01,17:51,Wednesday,5,Street,7,120,High Risk,Bangalore,Yelahanka
+12.9338,77.6211,Theft,2024-11-09,19:19,Saturday,11,Residential,3,50,Low Risk,Bangalore,Koramangala
+12.9754,77.573,Robbery,2024-08-23,19:05,Friday,8,Transit,4,103,High Risk,Bangalore,Majestic
+12.9393,77.6246,Robbery,2025-01-29,00:39,Wednesday,1,Commercial,6,71,High Risk,Bangalore,Koramangala
+12.9251,77.5466,Theft,2024-06-30,20:08,Sunday,6,Street,8,53,Medium Risk,Bangalore,Banashankari
+12.9734,77.6009,Drug Offense,2024-11-10,01:31,Sunday,11,Transit,10,122,High Risk,Bangalore,MG Road
+12.9785,77.6033,Fraud,2024-06-28,12:28,Friday,6,Transit,9,76,High Risk,Bangalore,MG Road
+12.9979,77.5595,Vandalism,2024-05-05,02:10,Sunday,5,Industrial,6,47,Medium Risk,Bangalore,Malleshwaram
+12.9773,77.6434,Vandalism,2024-10-31,23:41,Thursday,10,Commercial,9,86,High Risk,Bangalore,Indiranagar
+12.9693,77.6032,Theft,2024-03-28,19:51,Thursday,3,Commercial,7,167,High Risk,Bangalore,MG Road
+13.0979,77.6,Burglary,2024-01-21,22:32,Sunday,1,Commercial,8,153,High Risk,Bangalore,Yelahanka
+13.0975,77.6013,Assault,2024-09-15,19:23,Sunday,9,Residential,4,89,Medium Risk,Bangalore,Yelahanka
+12.9977,77.562,Robbery,2024-01-05,01:58,Friday,1,Residential,3,45,Medium Risk,Bangalore,Malleshwaram
+13.106,77.5945,Theft,2024-03-03,20:06,Sunday,3,Residential,4,73,Medium Risk,Bangalore,Yelahanka
+12.9722,77.6398,Drug Offense,2024-08-06,13:02,Tuesday,8,Commercial,10,113,High Risk,Bangalore,Indiranagar
+12.9652,77.7039,Vandalism,2024-06-23,23:01,Sunday,6,Commercial,10,60,High Risk,Bangalore,Marathahalli
+12.9639,77.6932,Assault,2024-04-28,18:56,Sunday,4,Street,4,95,High Risk,Bangalore,Marathahalli
+12.9134,77.6102,Burglary,2025-01-09,23:07,Thursday,1,Residential,4,78,Medium Risk,Bangalore,BTM Layout
+12.9375,77.624,Theft,2024-11-12,17:04,Tuesday,11,Commercial,6,188,High Risk,Bangalore,Koramangala
+12.924,77.5439,Fraud,2024-04-12,14:51,Friday,4,Residential,6,30,Medium Risk,Bangalore,Banashankari
+12.847,77.6716,Burglary,2024-03-17,18:51,Sunday,3,Industrial,7,66,Medium Risk,Bangalore,Electronic City
+13.0982,77.5971,Burglary,2024-07-22,04:19,Monday,7,Residential,4,77,Medium Risk,Bangalore,Yelahanka
+12.9198,77.5443,Robbery,2024-04-29,18:25,Monday,4,Residential,6,55,High Risk,Bangalore,Banashankari
+13.0055,77.5586,Burglary,2024-02-16,19:16,Friday,2,Residential,3,49,Low Risk,Bangalore,Malleshwaram
+12.8386,77.6842,Assault,2024-01-31,00:06,Wednesday,1,Industrial,4,104,High Risk,Bangalore,Electronic City
+13.0284,77.5953,Theft,2024-01-16,20:16,Tuesday,1,Transit,7,148,High Risk,Bangalore,Hebbal
+13.0425,77.5977,Robbery,2024-06-22,21:54,Saturday,6,Transit,9,124,High Risk,Bangalore,Hebbal
+12.9292,77.6297,Drug Offense,2024-08-21,03:53,Wednesday,8,Commercial,4,171,High Risk,Bangalore,Koramangala
+12.9787,77.6031,Robbery,2024-09-11,21:14,Wednesday,9,Commercial,8,171,High Risk,Bangalore,MG Road
+12.9419,77.6229,Theft,2024-02-18,20:18,Sunday,2,Commercial,9,178,High Risk,Bangalore,Koramangala
+12.971,77.7544,Theft,2024-04-06,18:56,Saturday,4,Industrial,5,48,Medium Risk,Bangalore,Whitefield
+12.976,77.6022,Vandalism,2024-07-04,14:22,Thursday,7,Commercial,4,69,Medium Risk,Bangalore,MG Road
+12.8381,77.6831,Theft,2024-02-20,18:39,Tuesday,2,Industrial,4,81,Medium Risk,Bangalore,Electronic City
+12.9059,77.6399,Burglary,2024-09-22,19:55,Sunday,9,Residential,5,28,Medium Risk,Bangalore,HSR Layout
+13.035,77.5928,Assault,2024-04-09,00:05,Tuesday,4,Transit,6,117,High Risk,Bangalore,Hebbal
+12.9369,77.6226,Theft,2024-09-13,09:28,Friday,9,Commercial,6,72,Medium Risk,Bangalore,Koramangala
+12.9695,77.7448,Drug Offense,2024-05-04,18:13,Saturday,5,Industrial,7,67,Medium Risk,Bangalore,Whitefield
+12.9518,77.6918,Assault,2024-02-15,18:03,Thursday,2,Commercial,8,103,High Risk,Bangalore,Marathahalli
+12.9349,77.6177,Robbery,2024-12-28,03:43,Saturday,12,Street,5,80,High Risk,Bangalore,Koramangala
+12.8469,77.6758,Vandalism,2024-06-10,14:59,Monday,6,Industrial,6,92,Medium Risk,Bangalore,Electronic City
+12.8398,77.6714,Theft,2024-05-02,18:03,Thursday,5,Industrial,3,45,Low Risk,Bangalore,Electronic City
+12.8416,77.6777,Theft,2025-02-16,21:58,Sunday,2,Industrial,8,52,Medium Risk,Bangalore,Electronic City
+13.0105,77.5608,Vandalism,2024-09-02,21:01,Monday,9,Residential,6,15,Medium Risk,Bangalore,Malleshwaram
+12.9761,77.6022,Burglary,2024-08-23,02:53,Friday,8,Commercial,6,92,Medium Risk,Bangalore,MG Road
+12.9711,77.7529,Theft,2025-02-16,20:14,Sunday,2,Industrial,6,85,Medium Risk,Bangalore,Whitefield
+12.9785,77.6131,Theft,2024-10-16,21:10,Wednesday,10,Commercial,8,85,Medium Risk,Bangalore,MG Road
+12.9798,77.6029,Assault,2024-02-10,23:02,Saturday,2,Commercial,5,175,High Risk,Bangalore,MG Road
+12.9594,77.7004,Assault,2024-02-23,23:48,Friday,2,Commercial,5,184,High Risk,Bangalore,Marathahalli
+12.9372,77.5793,Assault,2024-06-20,23:01,Thursday,6,Residential,5,53,Medium Risk,Bangalore,Jayanagar
+12.9246,77.5857,Fraud,2024-01-06,16:51,Saturday,1,Residential,6,36,Medium Risk,Bangalore,Jayanagar
+12.9775,77.6114,Theft,2024-10-23,18:22,Wednesday,10,Commercial,9,147,High Risk,Bangalore,MG Road
+12.9376,77.5828,Theft,2024-10-29,14:45,Tuesday,10,Residential,6,62,Medium Risk,Bangalore,Jayanagar
+12.914,77.6137,Theft,2024-02-04,16:02,Sunday,2,Residential,2,32,Low Risk,Bangalore,BTM Layout
+12.9606,77.6919,Theft,2024-10-18,19:07,Friday,10,Commercial,10,145,High Risk,Bangalore,Marathahalli
+12.9812,77.5962,Theft,2024-11-13,11:34,Wednesday,11,Commercial,8,107,High Risk,Bangalore,Cubbon Park Area
+13.0313,77.5929,Burglary,2024-01-24,22:45,Wednesday,1,Transit,9,86,High Risk,Bangalore,Hebbal
+12.9521,77.7007,Robbery,2024-05-15,22:05,Wednesday,5,Commercial,6,183,High Risk,Bangalore,Marathahalli
+13.0034,77.5586,Theft,2024-05-11,11:40,Saturday,5,Residential,4,79,Medium Risk,Bangalore,Malleshwaram
+12.9806,77.5925,Vandalism,2025-02-18,12:38,Tuesday,2,Residential,2,65,Low Risk,Bangalore,Cubbon Park Area
+12.9655,77.697,Theft,2024-05-30,18:46,Thursday,5,Commercial,9,177,High Risk,Bangalore,Marathahalli
+12.9354,77.6296,Theft,2024-06-26,17:38,Wednesday,6,Commercial,6,142,High Risk,Bangalore,Koramangala
+12.9761,77.7502,Vandalism,2024-03-03,04:28,Sunday,3,Industrial,4,82,Medium Risk,Bangalore,Whitefield
+12.91,77.603,Robbery,2024-12-26,00:19,Thursday,12,Residential,3,85,Medium Risk,Bangalore,BTM Layout
+12.9765,77.5692,Robbery,2024-07-17,04:46,Wednesday,7,Transit,6,191,High Risk,Bangalore,Majestic
+12.9377,77.5809,Assault,2024-01-18,03:29,Thursday,1,Residential,2,38,Medium Risk,Bangalore,Jayanagar
+12.977,77.5687,Burglary,2024-11-22,03:07,Friday,11,Transit,8,110,High Risk,Bangalore,Majestic
+13.0346,77.6024,Burglary,2024-07-27,02:27,Saturday,7,Transit,5,184,High Risk,Bangalore,Hebbal
+12.9527,77.7022,Drug Offense,2024-06-08,19:36,Saturday,6,Commercial,6,173,High Risk,Bangalore,Marathahalli
+12.9096,77.6146,Burglary,2024-04-25,03:13,Thursday,4,Residential,4,89,Medium Risk,Bangalore,BTM Layout
+12.9724,77.5673,Theft,2024-04-05,14:35,Friday,4,Transit,4,87,Medium Risk,Bangalore,Majestic
+12.9688,77.7425,Assault,2024-10-28,20:40,Monday,10,Industrial,3,81,Medium Risk,Bangalore,Whitefield
+12.9665,77.7475,Theft,2024-02-24,15:12,Saturday,2,Industrial,3,84,Medium Risk,Bangalore,Whitefield
+12.9658,77.7567,Fraud,2024-03-14,13:20,Thursday,3,Industrial,8,65,Medium Risk,Bangalore,Whitefield
+12.917,77.6376,Theft,2025-02-01,15:41,Saturday,2,Residential,5,39,Medium Risk,Bangalore,HSR Layout
+13.0026,77.5614,Theft,2024-10-19,15:35,Saturday,10,Park,1,52,Low Risk,Bangalore,Malleshwaram
+12.9741,77.6074,Robbery,2024-05-30,03:10,Thursday,5,Commercial,6,83,High Risk,Bangalore,MG Road
+12.93,77.5824,Vandalism,2024-09-06,16:27,Friday,9,Residential,5,67,Medium Risk,Bangalore,Jayanagar
+12.966,77.7046,Burglary,2025-01-05,20:55,Sunday,1,Industrial,8,101,High Risk,Bangalore,Marathahalli
+12.9244,77.5868,Fraud,2024-11-26,21:55,Tuesday,11,Residential,5,20,Medium Risk,Bangalore,Jayanagar
+12.9249,77.5896,Theft,2024-04-22,18:38,Monday,4,Residential,3,57,Low Risk,Bangalore,Jayanagar
+12.8356,77.6756,Assault,2024-10-04,02:06,Friday,10,Street,5,135,High Risk,Bangalore,Electronic City
+12.8369,77.6696,Theft,2024-12-17,18:34,Tuesday,12,Industrial,5,129,Medium Risk,Bangalore,Electronic City
+12.965,77.7017,Assault,2024-01-01,19:49,Monday,1,Commercial,6,166,High Risk,Bangalore,Marathahalli
+12.9688,77.7437,Homicide,2024-01-14,00:46,Sunday,1,Industrial,7,125,High Risk,Bangalore,Whitefield
+12.9169,77.611,Burglary,2024-11-14,04:18,Thursday,11,Residential,4,38,Low Risk,Bangalore,BTM Layout
+12.9702,77.5991,Theft,2024-03-01,13:57,Friday,3,Industrial,6,76,Medium Risk,Bangalore,Cubbon Park Area
+12.9821,77.5764,Assault,2024-07-17,04:35,Wednesday,7,Transit,7,95,High Risk,Bangalore,Majestic
+12.9272,77.5909,Assault,2024-07-21,00:29,Sunday,7,Residential,2,45,Medium Risk,Bangalore,Jayanagar
+12.9775,77.5764,Burglary,2024-12-30,23:22,Monday,12,Transit,8,60,Medium Risk,Bangalore,Majestic
+13.0326,77.5993,Theft,2024-03-31,18:57,Sunday,3,Transit,7,100,Medium Risk,Bangalore,Hebbal
+12.9323,77.5856,Robbery,2024-03-18,18:49,Monday,3,Park,1,89,Medium Risk,Bangalore,Jayanagar
+12.9749,77.5646,Theft,2024-10-27,17:53,Sunday,10,Transit,6,147,High Risk,Bangalore,Majestic
+12.913,77.6435,Theft,2024-08-22,13:40,Thursday,8,Industrial,8,51,Medium Risk,Bangalore,HSR Layout
+12.8344,77.6744,Theft,2024-07-22,21:26,Monday,7,Industrial,7,77,Medium Risk,Bangalore,Electronic City
+12.973,77.5649,Theft,2024-04-02,14:03,Tuesday,4,Transit,9,148,High Risk,Bangalore,Majestic
+13.0352,77.5918,Robbery,2024-03-07,03:04,Thursday,3,Transit,9,86,High Risk,Bangalore,Hebbal
+12.9807,77.6482,Theft,2025-02-17,12:22,Monday,2,Commercial,6,104,Medium Risk,Bangalore,Indiranagar
+12.8385,77.6714,Theft,2024-09-10,13:10,Tuesday,9,Industrial,4,113,Medium Risk,Bangalore,Electronic City
+12.9054,77.6423,Burglary,2024-08-04,22:20,Sunday,8,Residential,3,21,Low Risk,Bangalore,HSR Layout
+13.0422,77.6011,Burglary,2025-02-12,01:13,Wednesday,2,Transit,4,170,High Risk,Bangalore,Hebbal
+12.9646,77.7429,Theft,2024-12-14,19:55,Saturday,12,Industrial,5,136,Medium Risk,Bangalore,Whitefield
+13.1054,77.5898,Theft,2024-03-10,14:07,Sunday,3,Residential,3,18,Low Risk,Bangalore,Yelahanka
+12.9727,77.5903,Theft,2025-02-22,09:02,Saturday,2,Park,5,83,Medium Risk,Bangalore,Cubbon Park Area
+12.9139,77.638,Theft,2024-03-01,09:14,Friday,3,Street,3,85,Medium Risk,Bangalore,HSR Layout
+13.0093,77.5613,Theft,2024-02-11,19:22,Sunday,2,Residential,3,32,Low Risk,Bangalore,Malleshwaram
+12.9832,77.5686,Homicide,2024-02-07,06:42,Wednesday,2,Transit,4,119,High Risk,Bangalore,Majestic
+12.9611,77.6944,Fraud,2024-09-01,13:09,Sunday,9,Industrial,8,140,High Risk,Bangalore,Marathahalli
+12.9178,77.645,Theft,2024-04-04,13:13,Thursday,4,Street,5,139,Medium Risk,Bangalore,HSR Layout
+13.0976,77.5984,Burglary,2024-11-14,21:14,Thursday,11,Residential,4,35,Low Risk,Bangalore,Yelahanka
+12.9793,77.6333,Robbery,2024-01-17,02:15,Wednesday,1,Industrial,5,140,High Risk,Bangalore,Indiranagar
+13.0996,77.6014,Theft,2024-12-27,19:57,Friday,12,Residential,2,26,Low Risk,Bangalore,Yelahanka
+12.8437,77.6711,Drug Offense,2024-03-30,12:24,Saturday,3,Transit,8,151,High Risk,Bangalore,Electronic City
+12.9298,77.5827,Fraud,2024-12-11,14:15,Wednesday,12,Residential,2,18,Low Risk,Bangalore,Jayanagar
+13.1,77.5944,Vandalism,2024-10-29,03:42,Tuesday,10,Park,3,63,Medium Risk,Bangalore,Yelahanka
+12.9287,77.5792,Assault,2024-03-29,20:40,Friday,3,Residential,3,60,Medium Risk,Bangalore,Jayanagar
+12.9347,77.6214,Theft,2024-03-29,21:41,Friday,3,Commercial,9,102,High Risk,Bangalore,Koramangala
+12.9335,77.6302,Theft,2024-06-10,13:01,Monday,6,Commercial,8,128,High Risk,Bangalore,Koramangala
+12.9106,77.6408,Fraud,2024-06-19,18:26,Wednesday,6,Residential,2,46,Low Risk,Bangalore,HSR Layout
+13.0307,77.5981,Assault,2024-08-18,22:40,Sunday,8,Park,5,18,Medium Risk,Bangalore,Hebbal
+12.914,77.639,Vandalism,2024-06-28,14:46,Friday,6,Residential,4,54,Medium Risk,Bangalore,HSR Layout
+12.9074,77.6433,Theft,2025-02-16,13:11,Sunday,2,Commercial,8,81,Medium Risk,Bangalore,HSR Layout
+12.9202,77.6043,Fraud,2024-05-16,14:52,Thursday,5,Residential,1,86,Low Risk,Bangalore,BTM Layout
+13.0331,77.6029,Vandalism,2024-12-16,00:06,Monday,12,Transit,8,119,High Risk,Bangalore,Hebbal
+13.0328,77.603,Theft,2024-05-30,21:42,Thursday,5,Park,2,65,Low Risk,Bangalore,Hebbal
+12.9766,77.7519,Robbery,2024-03-24,01:46,Sunday,3,Industrial,5,97,High Risk,Bangalore,Whitefield
+12.9723,77.7478,Robbery,2024-05-06,19:58,Monday,5,Street,7,89,High Risk,Bangalore,Whitefield
+13.0095,77.5671,Assault,2024-07-07,20:03,Sunday,7,Industrial,6,98,High Risk,Bangalore,Malleshwaram
+12.9376,77.6231,Theft,2024-06-14,16:29,Friday,6,Transit,6,60,Medium Risk,Bangalore,Koramangala
+12.9214,77.616,Theft,2025-01-27,13:06,Monday,1,Residential,3,84,Medium Risk,Bangalore,BTM Layout
+12.9727,77.5745,Homicide,2024-12-06,13:25,Friday,12,Park,5,52,Medium Risk,Bangalore,Majestic
+13.0296,77.5984,Burglary,2024-06-29,02:04,Saturday,6,Transit,6,61,Medium Risk,Bangalore,Hebbal
+12.9729,77.5761,Theft,2024-10-30,11:16,Wednesday,10,Transit,4,174,High Risk,Bangalore,Majestic
+12.9122,77.6118,Theft,2024-09-25,12:11,Wednesday,9,Residential,1,44,Low Risk,Bangalore,BTM Layout
+12.9817,77.6405,Robbery,2025-02-12,22:21,Wednesday,2,Industrial,7,54,High Risk,Bangalore,Indiranagar
+13.0431,77.6045,Burglary,2025-01-15,22:36,Wednesday,1,Transit,7,84,Medium Risk,Bangalore,Hebbal
+12.9653,77.7463,Theft,2024-08-03,10:42,Saturday,8,Residential,5,33,Medium Risk,Bangalore,Whitefield
+12.9606,77.7038,Theft,2024-12-31,19:57,Tuesday,12,Commercial,6,156,High Risk,Bangalore,Marathahalli
+12.9748,77.5671,Assault,2025-02-13,19:46,Thursday,2,Transit,10,77,High Risk,Bangalore,Majestic
+12.9157,77.6116,Vandalism,2024-11-30,03:19,Saturday,11,Residential,2,56,Low Risk,Bangalore,BTM Layout
+12.9807,77.6434,Theft,2024-01-14,12:33,Sunday,1,Commercial,8,178,High Risk,Bangalore,Indiranagar
+13.0952,77.5968,Burglary,2024-05-13,04:23,Monday,5,Residential,1,22,Low Risk,Bangalore,Yelahanka
+12.9709,77.6076,Theft,2024-06-30,10:37,Sunday,6,Commercial,4,173,High Risk,Bangalore,MG Road
+12.8443,77.6763,Fraud,2024-07-08,20:45,Monday,7,Industrial,8,126,High Risk,Bangalore,Electronic City
+12.9273,77.5842,Robbery,2024-02-23,22:46,Friday,2,Residential,3,55,Medium Risk,Bangalore,Jayanagar
+12.9646,77.7012,Robbery,2024-05-27,18:22,Monday,5,Commercial,10,60,High Risk,Bangalore,Marathahalli
+13.007,77.5589,Assault,2024-12-28,19:22,Saturday,12,Residential,3,57,Medium Risk,Bangalore,Malleshwaram
+13.0975,77.5961,Burglary,2024-03-04,00:15,Monday,3,Residential,5,50,Medium Risk,Bangalore,Yelahanka
+12.9153,77.6473,Burglary,2024-09-29,19:56,Sunday,9,Residential,1,50,Low Risk,Bangalore,HSR Layout
+12.9107,77.6138,Vandalism,2024-11-26,16:40,Tuesday,11,Residential,2,61,Low Risk,Bangalore,BTM Layout
+12.9986,77.5572,Robbery,2024-08-19,00:01,Monday,8,Transit,6,110,High Risk,Bangalore,Malleshwaram
+13.03,77.5975,Theft,2025-02-21,10:53,Friday,2,Transit,5,123,Medium Risk,Bangalore,Hebbal
+12.938,77.6187,Burglary,2024-03-20,02:32,Wednesday,3,Industrial,3,55,Low Risk,Bangalore,Koramangala
+12.9222,77.5401,Theft,2024-08-22,18:27,Thursday,8,Commercial,6,137,High Risk,Bangalore,Banashankari
+12.9632,77.7448,Burglary,2024-04-24,19:07,Wednesday,4,Industrial,4,110,Medium Risk,Bangalore,Whitefield
+12.8365,77.6763,Burglary,2024-06-28,01:44,Friday,6,Industrial,5,99,Medium Risk,Bangalore,Electronic City
+12.9178,77.6114,Assault,2024-07-11,20:04,Thursday,7,Industrial,6,104,High Risk,Bangalore,BTM Layout
+12.9357,77.5809,Theft,2024-04-25,18:02,Thursday,4,Residential,6,76,Medium Risk,Bangalore,Jayanagar
+12.9054,77.6416,Assault,2024-06-14,00:13,Friday,6,Park,6,33,Medium Risk,Bangalore,HSR Layout
+12.973,77.5861,Burglary,2024-01-19,02:14,Friday,1,Park,2,57,Low Risk,Bangalore,Cubbon Park Area
+12.9713,77.6379,Theft,2024-04-29,19:51,Monday,4,Residential,1,29,Low Risk,Bangalore,Indiranagar
+12.9753,77.7568,Robbery,2024-09-03,00:41,Tuesday,9,Industrial,3,123,High Risk,Bangalore,Whitefield
+12.973,77.5865,Robbery,2024-09-08,21:19,Sunday,9,Park,5,85,High Risk,Bangalore,Cubbon Park Area
+12.9621,77.6905,Robbery,2024-11-06,04:32,Wednesday,11,Transit,5,195,High Risk,Bangalore,Marathahalli
+12.918,77.5449,Robbery,2024-05-20,03:13,Monday,5,Park,6,31,Medium Risk,Bangalore,Banashankari
+12.9722,77.6343,Fraud,2025-02-14,16:00,Friday,2,Commercial,8,171,High Risk,Bangalore,Indiranagar
+12.8437,77.6739,Theft,2024-01-12,17:45,Friday,1,Industrial,3,40,Low Risk,Bangalore,Electronic City
+13.0348,77.6024,Theft,2024-10-12,18:12,Saturday,10,Transit,10,115,High Risk,Bangalore,Hebbal
+13.1072,77.5911,Theft,2024-08-15,09:00,Thursday,8,Residential,6,58,Medium Risk,Bangalore,Yelahanka
+12.9137,77.6435,Robbery,2025-01-09,23:02,Thursday,1,Transit,5,115,High Risk,Bangalore,HSR Layout
+12.9375,77.5842,Burglary,2024-07-15,20:24,Monday,7,Commercial,9,120,High Risk,Bangalore,Jayanagar
+12.9249,77.5435,Fraud,2024-02-22,21:26,Thursday,2,Residential,1,53,Low Risk,Bangalore,Banashankari
+12.9234,77.614,Theft,2024-02-12,11:33,Monday,2,Residential,1,28,Low Risk,Bangalore,BTM Layout
+12.9335,77.6284,Assault,2024-01-22,03:26,Monday,1,Commercial,8,194,High Risk,Bangalore,Koramangala
+12.9752,77.6123,Theft,2024-08-05,16:55,Monday,8,Commercial,6,168,High Risk,Bangalore,MG Road
+12.8361,77.6751,Theft,2024-11-24,15:58,Sunday,11,Industrial,6,46,Medium Risk,Bangalore,Electronic City
+13.106,77.5907,Drug Offense,2024-06-27,06:21,Thursday,6,Residential,6,74,Medium Risk,Bangalore,Yelahanka
+12.9829,77.5747,Theft,2025-02-24,14:11,Monday,2,Transit,5,126,Medium Risk,Bangalore,Majestic
+12.9637,77.7535,Vandalism,2024-08-23,22:42,Friday,8,Industrial,5,69,Medium Risk,Bangalore,Whitefield
+12.9529,77.6941,Theft,2024-11-09,12:00,Saturday,11,Commercial,7,148,High Risk,Bangalore,Marathahalli
+12.9315,77.5515,Burglary,2024-12-02,22:27,Monday,12,Street,8,65,Medium Risk,Bangalore,Banashankari
+12.97,77.7457,Theft,2024-03-01,18:16,Friday,3,Industrial,3,92,Medium Risk,Bangalore,Whitefield
+12.9708,77.7511,Assault,2024-09-06,22:17,Friday,9,Industrial,4,77,Medium Risk,Bangalore,Whitefield
+13.003,77.5647,Theft,2024-09-11,18:08,Wednesday,9,Park,2,51,Low Risk,Bangalore,Malleshwaram
+13.039,77.5954,Burglary,2024-09-10,18:19,Tuesday,9,Industrial,5,96,Medium Risk,Bangalore,Hebbal
+12.9655,77.697,Theft,2024-10-01,11:20,Tuesday,10,Commercial,6,143,High Risk,Bangalore,Marathahalli
+12.9166,77.6377,Fraud,2024-11-13,11:13,Wednesday,11,Residential,1,82,Low Risk,Bangalore,HSR Layout
+12.9069,77.648,Assault,2024-10-08,03:29,Tuesday,10,Residential,2,88,Medium Risk,Bangalore,HSR Layout
+12.9705,77.578,Assault,2024-03-27,22:07,Wednesday,3,Transit,8,118,High Risk,Bangalore,Majestic
+12.9688,77.5929,Fraud,2024-11-06,13:56,Wednesday,11,Park,5,25,Medium Risk,Bangalore,Cubbon Park Area
+12.9302,77.5441,Burglary,2024-07-17,22:59,Wednesday,7,Residential,4,78,Medium Risk,Bangalore,Banashankari
+12.9189,77.6044,Theft,2024-11-24,10:33,Sunday,11,Residential,5,44,Medium Risk,Bangalore,BTM Layout
+12.9112,77.6422,Assault,2024-07-14,02:29,Sunday,7,Residential,1,81,Medium Risk,Bangalore,HSR Layout
+12.9633,77.7529,Drug Offense,2024-04-08,13:38,Monday,4,Industrial,4,100,Medium Risk,Bangalore,Whitefield
+12.9096,77.6497,Assault,2024-06-22,02:30,Saturday,6,Street,7,76,High Risk,Bangalore,HSR Layout
+13.099,77.5914,Theft,2024-01-20,11:23,Saturday,1,Residential,6,47,Medium Risk,Bangalore,Yelahanka
+12.9716,77.6376,Vandalism,2024-02-01,03:41,Thursday,2,Commercial,6,115,Medium Risk,Bangalore,Indiranagar
+12.9553,77.6911,Vandalism,2024-08-02,00:23,Friday,8,Street,4,96,Medium Risk,Bangalore,Marathahalli
+12.9289,77.5415,Robbery,2024-10-13,19:04,Sunday,10,Residential,3,63,Medium Risk,Bangalore,Banashankari
+12.9287,77.5786,Vandalism,2024-07-31,13:44,Wednesday,7,Residential,3,58,Low Risk,Bangalore,Jayanagar
+12.9164,77.6399,Robbery,2024-06-11,18:51,Tuesday,6,Residential,4,80,Medium Risk,Bangalore,HSR Layout
+12.9265,77.5458,Assault,2025-01-20,04:06,Monday,1,Residential,4,27,Medium Risk,Bangalore,Banashankari
+13.0394,77.5974,Theft,2025-01-24,14:44,Friday,1,Transit,6,152,High Risk,Bangalore,Hebbal
+12.9691,77.7497,Theft,2024-12-18,21:22,Wednesday,12,Industrial,8,103,High Risk,Bangalore,Whitefield
+12.9969,77.5674,Assault,2024-05-27,23:48,Monday,5,Residential,2,50,Medium Risk,Bangalore,Malleshwaram
+13.1073,77.5952,Theft,2024-09-24,13:24,Tuesday,9,Residential,2,57,Low Risk,Bangalore,Yelahanka
+12.8359,77.6768,Assault,2024-03-04,20:42,Monday,3,Industrial,5,45,Medium Risk,Bangalore,Electronic City
+12.9096,77.6408,Robbery,2025-02-18,21:29,Tuesday,2,Residential,2,29,Medium Risk,Bangalore,HSR Layout
+12.9794,77.6355,Assault,2024-03-27,02:33,Wednesday,3,Commercial,6,81,High Risk,Bangalore,Indiranagar
+12.9684,77.7532,Theft,2024-09-13,15:39,Friday,9,Industrial,7,42,Medium Risk,Bangalore,Whitefield
+12.9076,77.6516,Assault,2024-10-31,21:24,Thursday,10,Residential,5,58,Medium Risk,Bangalore,HSR Layout
+12.9363,77.5839,Homicide,2024-11-30,02:57,Saturday,11,Residential,6,51,Medium Risk,Bangalore,Jayanagar
+12.9818,77.6361,Theft,2025-02-02,17:40,Sunday,2,Transit,8,186,High Risk,Bangalore,Indiranagar
+13.0095,77.5673,Burglary,2024-07-30,03:32,Tuesday,7,Commercial,9,198,High Risk,Bangalore,Malleshwaram
+12.9769,77.7549,Burglary,2024-12-21,21:53,Saturday,12,Industrial,5,131,Medium Risk,Bangalore,Whitefield
+12.9279,77.5442,Burglary,2024-05-31,22:43,Friday,5,Street,5,57,Medium Risk,Bangalore,Banashankari
+13.0085,77.5599,Assault,2024-11-22,19:58,Friday,11,Residential,6,23,Medium Risk,Bangalore,Malleshwaram
+12.8359,77.6776,Robbery,2025-02-05,04:59,Wednesday,2,Street,7,108,High Risk,Bangalore,Electronic City
+12.9215,77.6166,Theft,2024-11-01,09:36,Friday,11,Residential,2,87,Medium Risk,Bangalore,BTM Layout
+12.9724,77.5761,Theft,2024-05-30,18:25,Thursday,5,Transit,6,188,High Risk,Bangalore,Majestic
+13.0083,77.5675,Robbery,2024-02-26,20:10,Monday,2,Transit,8,88,High Risk,Bangalore,Malleshwaram
+12.8336,77.6831,Assault,2024-08-13,01:51,Tuesday,8,Industrial,5,96,High Risk,Bangalore,Electronic City
+12.9852,77.6377,Burglary,2024-09-23,20:55,Monday,9,Commercial,4,193,High Risk,Bangalore,Indiranagar
+12.9369,77.6244,Drug Offense,2024-04-01,05:43,Monday,4,Commercial,4,133,Medium Risk,Bangalore,Koramangala
+12.9735,77.7494,Drug Offense,2024-04-27,23:13,Saturday,4,Industrial,6,136,High Risk,Bangalore,Whitefield
+12.9631,77.7433,Theft,2024-08-26,21:43,Monday,8,Industrial,7,93,Medium Risk,Bangalore,Whitefield
+12.9839,77.6408,Burglary,2024-03-09,23:32,Saturday,3,Industrial,4,112,Medium Risk,Bangalore,Indiranagar
+12.9139,77.6088,Burglary,2024-07-23,21:43,Tuesday,7,Residential,3,54,Low Risk,Bangalore,BTM Layout
+12.9349,77.6261,Theft,2024-02-12,18:54,Monday,2,Residential,4,36,Low Risk,Bangalore,Koramangala
+12.9075,77.6487,Assault,2024-06-24,22:11,Monday,6,Residential,5,23,Medium Risk,Bangalore,HSR Layout
+13.0997,77.5919,Vandalism,2024-02-13,07:42,Tuesday,2,Residential,1,59,Low Risk,Bangalore,Yelahanka
+12.9597,77.6929,Drug Offense,2024-09-10,07:38,Tuesday,9,Commercial,10,65,High Risk,Bangalore,Marathahalli
+12.976,77.5958,Theft,2024-08-15,13:45,Thursday,8,Industrial,8,74,Medium Risk,Bangalore,Cubbon Park Area
+13.0404,77.5909,Robbery,2024-11-10,00:47,Sunday,11,Park,4,71,Medium Risk,Bangalore,Hebbal
+12.846,77.6823,Robbery,2024-04-20,01:44,Saturday,4,Industrial,3,73,Medium Risk,Bangalore,Electronic City
+12.9752,77.5668,Drug Offense,2024-02-16,01:19,Friday,2,Transit,9,123,High Risk,Bangalore,Majestic
+13.0044,77.5691,Theft,2024-06-15,21:05,Saturday,6,Residential,2,78,Low Risk,Bangalore,Malleshwaram
+12.9588,77.694,Assault,2024-10-29,21:30,Tuesday,10,Commercial,7,107,High Risk,Bangalore,Marathahalli
+13.102,77.5953,Theft,2024-10-21,18:51,Monday,10,Residential,3,40,Low Risk,Bangalore,Yelahanka
+13.0421,77.604,Theft,2025-02-11,16:30,Tuesday,2,Transit,10,90,High Risk,Bangalore,Hebbal
+12.9368,77.5789,Theft,2024-11-26,17:07,Tuesday,11,Residential,5,40,Medium Risk,Bangalore,Jayanagar
+12.9664,77.6985,Theft,2024-09-08,12:32,Sunday,9,Commercial,9,100,High Risk,Bangalore,Marathahalli
+12.9724,77.5982,Theft,2024-07-29,11:27,Monday,7,Park,2,85,Medium Risk,Bangalore,Cubbon Park Area
+13.0977,77.5984,Theft,2024-08-17,16:49,Saturday,8,Commercial,6,196,High Risk,Bangalore,Yelahanka
+13.1021,77.5954,Theft,2024-10-18,17:57,Friday,10,Residential,6,90,Medium Risk,Bangalore,Yelahanka
+12.9149,77.6052,Theft,2024-12-10,18:47,Tuesday,12,Residential,6,33,Medium Risk,Bangalore,BTM Layout
+12.9306,77.6228,Robbery,2024-09-26,23:59,Thursday,9,Commercial,7,64,High Risk,Bangalore,Koramangala
+12.9237,77.5406,Burglary,2024-12-24,03:34,Tuesday,12,Commercial,8,114,High Risk,Bangalore,Banashankari
+12.9093,77.6124,Assault,2024-02-27,04:21,Tuesday,2,Residential,2,86,Medium Risk,Bangalore,BTM Layout
+12.9124,77.6397,Theft,2024-09-06,20:11,Friday,9,Residential,3,56,Low Risk,Bangalore,HSR Layout
+12.9963,77.5681,Theft,2024-08-16,13:41,Friday,8,Residential,1,19,Low Risk,Bangalore,Malleshwaram
+12.9702,77.6095,Assault,2024-03-20,04:49,Wednesday,3,Commercial,5,119,High Risk,Bangalore,MG Road
+12.9129,77.6452,Theft,2024-12-07,18:33,Saturday,12,Residential,4,73,Medium Risk,Bangalore,HSR Layout
+12.98,77.6047,Fraud,2024-05-22,17:49,Wednesday,5,Commercial,9,139,High Risk,Bangalore,MG Road
+12.9842,77.6398,Homicide,2024-10-27,19:07,Sunday,10,Commercial,6,125,High Risk,Bangalore,Indiranagar
+12.9286,77.5497,Theft,2024-06-20,20:02,Thursday,6,Residential,6,72,Medium Risk,Bangalore,Banashankari
+12.9306,77.6194,Fraud,2024-07-09,10:52,Tuesday,7,Transit,10,175,High Risk,Bangalore,Koramangala
+12.9751,77.5919,Theft,2024-02-23,09:01,Friday,2,Park,3,79,Medium Risk,Bangalore,Cubbon Park Area
+12.9162,77.6426,Vandalism,2024-08-30,13:43,Friday,8,Residential,6,24,Medium Risk,Bangalore,HSR Layout
+12.972,77.5949,Theft,2024-05-04,20:03,Saturday,5,Park,4,65,Medium Risk,Bangalore,Cubbon Park Area
+12.916,77.6508,Vandalism,2024-02-03,04:00,Saturday,2,Residential,2,86,Medium Risk,Bangalore,HSR Layout
+13.0096,77.5695,Theft,2025-01-31,13:28,Friday,1,Residential,1,79,Low Risk,Bangalore,Malleshwaram
+12.8446,77.6831,Assault,2024-08-21,04:37,Wednesday,8,Industrial,3,115,High Risk,Bangalore,Electronic City
+12.9316,77.5464,Drug Offense,2024-10-31,15:20,Thursday,10,Residential,3,86,Medium Risk,Bangalore,Banashankari
+12.9055,77.6483,Assault,2024-12-27,02:09,Friday,12,Residential,3,49,Medium Risk,Bangalore,HSR Layout
+12.9643,77.7572,Robbery,2024-06-08,21:23,Saturday,6,Industrial,7,51,High Risk,Bangalore,Whitefield
+12.9104,77.6033,Burglary,2024-08-11,20:34,Sunday,8,Residential,5,60,Medium Risk,Bangalore,BTM Layout
+12.972,77.6452,Theft,2024-09-11,21:19,Wednesday,9,Transit,4,126,Medium Risk,Bangalore,Indiranagar
+12.9579,77.6974,Assault,2024-02-05,19:20,Monday,2,Commercial,7,166,High Risk,Bangalore,Marathahalli
+13.0314,77.5914,Assault,2024-07-03,04:12,Wednesday,7,Transit,8,97,High Risk,Bangalore,Hebbal
+13.1026,77.5998,Theft,2024-06-04,16:34,Tuesday,6,Street,7,103,Medium Risk,Bangalore,Yelahanka
+12.9355,77.5775,Theft,2024-09-11,10:26,Wednesday,9,Residential,5,62,Medium Risk,Bangalore,Jayanagar
+12.9729,77.571,Theft,2024-10-30,18:58,Wednesday,10,Transit,10,60,High Risk,Bangalore,Majestic
+12.9644,77.7043,Theft,2024-10-18,19:19,Friday,10,Commercial,6,88,Medium Risk,Bangalore,Marathahalli
+12.9554,77.6905,Robbery,2024-05-07,04:16,Tuesday,5,Commercial,8,130,High Risk,Bangalore,Marathahalli
+12.9764,77.6406,Theft,2024-06-29,21:30,Saturday,6,Commercial,4,150,Medium Risk,Bangalore,Indiranagar
+13.0965,77.5991,Burglary,2024-06-24,03:47,Monday,6,Transit,10,73,High Risk,Bangalore,Yelahanka
+12.9798,77.5941,Robbery,2025-01-16,23:14,Thursday,1,Commercial,8,150,High Risk,Bangalore,Cubbon Park Area
+12.9191,77.5465,Burglary,2024-07-09,19:55,Tuesday,7,Residential,6,66,Medium Risk,Bangalore,Banashankari
+13.0297,77.5976,Drug Offense,2024-06-20,07:13,Thursday,6,Transit,10,186,High Risk,Bangalore,Hebbal
+12.9727,77.5704,Vandalism,2024-12-21,06:50,Saturday,12,Transit,8,109,High Risk,Bangalore,Majestic
+12.9746,77.6076,Fraud,2025-02-22,12:34,Saturday,2,Commercial,7,181,High Risk,Bangalore,MG Road
+12.9725,77.7545,Theft,2024-04-26,18:30,Friday,4,Industrial,7,71,Medium Risk,Bangalore,Whitefield
+13.1008,77.6015,Burglary,2024-09-23,19:51,Monday,9,Commercial,8,191,High Risk,Bangalore,Yelahanka
+12.9739,77.5769,Drug Offense,2025-01-10,15:37,Friday,1,Transit,7,182,High Risk,Bangalore,Majestic
+12.9805,77.5984,Theft,2024-07-01,09:20,Monday,7,Street,7,71,Medium Risk,Bangalore,Cubbon Park Area
+12.9729,77.7476,Assault,2024-06-28,21:54,Friday,6,Industrial,7,135,High Risk,Bangalore,Whitefield
+12.921,77.5394,Drug Offense,2024-01-20,10:28,Saturday,1,Residential,4,52,Medium Risk,Bangalore,Banashankari
+12.9814,77.6016,Burglary,2024-07-31,21:14,Wednesday,7,Commercial,9,118,High Risk,Bangalore,MG Road
+12.9182,77.6396,Fraud,2024-12-07,13:16,Saturday,12,Residential,3,25,Low Risk,Bangalore,HSR Layout
+12.9638,77.6999,Fraud,2025-01-16,12:21,Thursday,1,Commercial,4,162,Medium Risk,Bangalore,Marathahalli
+12.9739,77.6476,Theft,2024-12-23,13:15,Monday,12,Commercial,10,81,High Risk,Bangalore,Indiranagar
+13.0404,77.592,Assault,2025-02-07,02:56,Friday,2,Transit,9,89,High Risk,Bangalore,Hebbal
+12.9707,77.5899,Assault,2024-12-30,20:22,Monday,12,Park,4,67,Medium Risk,Bangalore,Cubbon Park Area
+13.1065,77.6016,Theft,2025-01-20,15:49,Monday,1,Residential,5,69,Medium Risk,Bangalore,Yelahanka
+12.976,77.6005,Homicide,2024-04-15,13:35,Monday,4,Commercial,10,181,High Risk,Bangalore,MG Road
+12.9797,77.5993,Assault,2024-10-02,22:55,Wednesday,10,Commercial,7,105,High Risk,Bangalore,MG Road
+12.9824,77.644,Theft,2024-09-18,21:19,Wednesday,9,Commercial,8,120,High Risk,Bangalore,Indiranagar
+12.9704,77.6068,Theft,2024-01-05,21:10,Friday,1,Commercial,6,102,Medium Risk,Bangalore,MG Road
+12.982,77.607,Theft,2024-01-26,18:45,Friday,1,Commercial,8,91,High Risk,Bangalore,MG Road
+12.9239,77.5781,Robbery,2024-09-21,18:18,Saturday,9,Industrial,4,112,High Risk,Bangalore,Jayanagar
+12.9658,77.6993,Theft,2024-01-03,10:12,Wednesday,1,Commercial,4,189,High Risk,Bangalore,Marathahalli
+12.968,77.7567,Burglary,2024-10-29,04:50,Tuesday,10,Industrial,5,124,Medium Risk,Bangalore,Whitefield
+12.8447,77.6763,Assault,2024-07-05,22:17,Friday,7,Park,5,37,Medium Risk,Bangalore,Electronic City
+12.983,77.6108,Vandalism,2024-06-03,20:07,Monday,6,Commercial,6,130,High Risk,Bangalore,MG Road
+12.955,77.7036,Burglary,2024-10-29,19:45,Tuesday,10,Commercial,10,79,High Risk,Bangalore,Marathahalli
+13.1024,77.6031,Burglary,2024-06-11,20:30,Tuesday,6,Residential,5,56,Medium Risk,Bangalore,Yelahanka
+12.9176,77.6392,Theft,2024-05-25,20:41,Saturday,5,Residential,2,47,Low Risk,Bangalore,HSR Layout
+12.919,77.6034,Robbery,2024-11-11,22:05,Monday,11,Park,1,51,Medium Risk,Bangalore,BTM Layout
+12.9299,77.5869,Robbery,2024-08-03,00:23,Saturday,8,Residential,4,17,Medium Risk,Bangalore,Jayanagar
+13.0023,77.5625,Burglary,2024-02-10,04:09,Saturday,2,Residential,3,57,Low Risk,Bangalore,Malleshwaram
+12.9753,77.6363,Theft,2024-05-17,21:05,Friday,5,Street,4,111,Medium Risk,Bangalore,Indiranagar
+12.9752,77.6446,Vandalism,2025-02-20,09:30,Thursday,2,Commercial,8,159,High Risk,Bangalore,Indiranagar
+12.9267,77.5867,Homicide,2024-06-02,10:14,Sunday,6,Residential,2,59,Medium Risk,Bangalore,Jayanagar
+12.9786,77.567,Burglary,2024-02-28,18:56,Wednesday,2,Transit,8,198,High Risk,Bangalore,Majestic
+12.841,77.6824,Assault,2024-04-05,02:42,Friday,4,Industrial,5,132,High Risk,Bangalore,Electronic City
+13.1006,77.5986,Fraud,2024-08-03,21:32,Saturday,8,Commercial,6,117,Medium Risk,Bangalore,Yelahanka
+13.036,77.5911,Theft,2024-03-18,19:15,Monday,3,Transit,5,142,Medium Risk,Bangalore,Hebbal
+12.9725,77.6334,Burglary,2024-06-25,21:11,Tuesday,6,Commercial,6,110,Medium Risk,Bangalore,Indiranagar
+12.844,77.6741,Assault,2024-01-04,22:02,Thursday,1,Industrial,7,85,High Risk,Bangalore,Electronic City
+12.9167,77.6469,Robbery,2024-11-04,18:16,Monday,11,Residential,1,15,Low Risk,Bangalore,HSR Layout
+12.9672,77.7571,Theft,2024-09-03,15:21,Tuesday,9,Industrial,6,140,High Risk,Bangalore,Whitefield
+13.0084,77.5715,Assault,2024-05-11,19:58,Saturday,5,Residential,5,69,Medium Risk,Bangalore,Malleshwaram
+12.9099,77.6128,Fraud,2024-10-12,15:35,Saturday,10,Residential,4,85,Medium Risk,Bangalore,BTM Layout
+12.8437,77.675,Assault,2024-04-08,01:08,Monday,4,Residential,2,38,Medium Risk,Bangalore,Electronic City
+12.9823,77.5674,Assault,2024-09-15,18:42,Sunday,9,Park,6,21,Medium Risk,Bangalore,Majestic
+13.0974,77.5893,Fraud,2024-01-05,14:33,Friday,1,Residential,6,62,Medium Risk,Bangalore,Yelahanka
+12.9592,77.6997,Fraud,2025-01-23,18:06,Thursday,1,Commercial,5,144,Medium Risk,Bangalore,Marathahalli
+12.9697,77.5985,Burglary,2024-01-27,19:15,Saturday,1,Transit,9,78,High Risk,Bangalore,Cubbon Park Area
+12.9224,77.5409,Assault,2024-01-10,03:53,Wednesday,1,Industrial,5,45,Medium Risk,Bangalore,Banashankari
+13.0335,77.602,Burglary,2024-09-02,23:42,Monday,9,Transit,5,178,High Risk,Bangalore,Hebbal
+13.002,77.561,Burglary,2024-05-31,21:27,Friday,5,Residential,3,41,Low Risk,Bangalore,Malleshwaram
+12.9732,77.5661,Burglary,2024-04-14,00:47,Sunday,4,Transit,8,113,High Risk,Bangalore,Majestic
+13.1036,77.5891,Vandalism,2024-04-21,21:12,Sunday,4,Residential,3,64,Medium Risk,Bangalore,Yelahanka
+12.93,77.5785,Theft,2024-02-20,19:04,Tuesday,2,Residential,2,20,Low Risk,Bangalore,Jayanagar
+13.036,77.603,Theft,2025-01-18,16:02,Saturday,1,Transit,8,163,High Risk,Bangalore,Hebbal
+12.9775,77.5672,Theft,2024-11-06,13:45,Wednesday,11,Transit,9,180,High Risk,Bangalore,Majestic
+12.9343,77.6285,Drug Offense,2024-05-10,06:53,Friday,5,Commercial,4,174,High Risk,Bangalore,Koramangala
+12.9362,77.6179,Fraud,2024-10-25,16:37,Friday,10,Commercial,9,156,High Risk,Bangalore,Koramangala
+12.9165,77.6492,Drug Offense,2024-12-07,06:20,Saturday,12,Residential,4,30,Low Risk,Bangalore,HSR Layout
+12.9789,77.5681,Robbery,2024-05-18,01:55,Saturday,5,Park,2,33,Medium Risk,Bangalore,Majestic
+12.9758,77.6431,Homicide,2024-10-30,09:16,Wednesday,10,Commercial,10,66,High Risk,Bangalore,Indiranagar
+12.9811,77.6087,Theft,2024-03-16,15:40,Saturday,3,Commercial,9,106,High Risk,Bangalore,MG Road
+13.0009,77.5608,Assault,2025-02-02,18:36,Sunday,2,Residential,1,36,Medium Risk,Bangalore,Malleshwaram
+12.9353,77.6197,Theft,2024-04-12,11:11,Friday,4,Commercial,9,186,High Risk,Bangalore,Koramangala
+12.9283,77.6249,Burglary,2024-12-25,01:44,Wednesday,12,Commercial,10,126,High Risk,Bangalore,Koramangala
+12.9735,77.5772,Assault,2024-03-10,23:09,Sunday,3,Transit,5,151,High Risk,Bangalore,Majestic
+12.9573,77.6911,Theft,2024-07-04,18:21,Thursday,7,Commercial,4,72,Medium Risk,Bangalore,Marathahalli
+12.9376,77.6293,Assault,2024-07-30,23:06,Tuesday,7,Commercial,7,122,High Risk,Bangalore,Koramangala
+12.974,77.5687,Assault,2024-12-04,01:32,Wednesday,12,Transit,7,86,High Risk,Bangalore,Majestic
+12.9634,77.6932,Assault,2024-10-20,18:15,Sunday,10,Street,5,101,High Risk,Bangalore,Marathahalli
+12.9318,77.5427,Theft,2024-01-21,13:30,Sunday,1,Residential,5,28,Medium Risk,Bangalore,Banashankari
+12.9252,77.5775,Fraud,2025-01-05,12:18,Sunday,1,Transit,5,85,Medium Risk,Bangalore,Jayanagar
+12.9782,77.6136,Fraud,2025-01-24,19:46,Friday,1,Commercial,8,61,Medium Risk,Bangalore,MG Road
+12.9367,77.6245,Assault,2024-03-05,00:59,Tuesday,3,Commercial,4,71,Medium Risk,Bangalore,Koramangala
+13.0953,77.5902,Theft,2025-02-15,11:19,Saturday,2,Residential,4,40,Medium Risk,Bangalore,Yelahanka
+12.8453,77.6703,Drug Offense,2024-02-28,17:19,Wednesday,2,Industrial,6,57,Medium Risk,Bangalore,Electronic City
+13.0021,77.5664,Theft,2024-07-29,18:04,Monday,7,Residential,2,88,Medium Risk,Bangalore,Malleshwaram
+12.9189,77.6158,Theft,2024-01-14,18:56,Sunday,1,Residential,5,46,Medium Risk,Bangalore,BTM Layout
+12.9217,77.5463,Fraud,2024-06-02,19:10,Sunday,6,Residential,3,89,Medium Risk,Bangalore,Banashankari
+12.9724,77.6413,Theft,2024-02-27,20:21,Tuesday,2,Industrial,3,86,Medium Risk,Bangalore,Indiranagar
+12.8429,77.6708,Theft,2025-01-01,21:35,Wednesday,1,Street,8,131,High Risk,Bangalore,Electronic City
+12.9747,77.5708,Vandalism,2024-05-15,14:34,Wednesday,5,Transit,5,163,High Risk,Bangalore,Majestic
+12.9749,77.634,Theft,2025-02-16,20:23,Sunday,2,Commercial,10,85,High Risk,Bangalore,Indiranagar
+13.0099,77.5652,Assault,2024-02-11,04:53,Sunday,2,Residential,3,90,Medium Risk,Bangalore,Malleshwaram
+12.9272,77.5866,Theft,2024-12-13,11:32,Friday,12,Industrial,6,130,High Risk,Bangalore,Jayanagar
+13.0,77.5706,Fraud,2024-06-20,11:39,Thursday,6,Industrial,6,66,Medium Risk,Bangalore,Malleshwaram
+12.9721,77.5905,Burglary,2024-11-11,00:54,Monday,11,Park,2,77,Low Risk,Bangalore,Cubbon Park Area
+12.9758,77.6066,Burglary,2024-06-14,21:28,Friday,6,Commercial,7,115,High Risk,Bangalore,MG Road
+12.846,77.6761,Homicide,2024-02-26,01:30,Monday,2,Industrial,5,82,High Risk,Bangalore,Electronic City
+12.9791,77.6344,Vandalism,2024-04-10,19:06,Wednesday,4,Commercial,7,102,Medium Risk,Bangalore,Indiranagar
+12.9621,77.6924,Theft,2025-02-20,10:21,Thursday,2,Commercial,5,85,Medium Risk,Bangalore,Marathahalli
+12.9351,77.5777,Vandalism,2024-07-29,09:50,Monday,7,Residential,2,17,Low Risk,Bangalore,Jayanagar
+12.9128,77.6114,Vandalism,2024-06-09,11:57,Sunday,6,Residential,3,16,Low Risk,Bangalore,BTM Layout
+13.0393,77.6031,Burglary,2025-01-11,02:37,Saturday,1,Transit,8,169,High Risk,Bangalore,Hebbal
+12.9307,77.5796,Homicide,2024-06-13,08:00,Thursday,6,Industrial,3,100,Medium Risk,Bangalore,Jayanagar
+12.9782,77.5896,Burglary,2024-08-31,00:43,Saturday,8,Park,6,61,Medium Risk,Bangalore,Cubbon Park Area
+12.8348,77.6719,Assault,2024-06-19,02:13,Wednesday,6,Industrial,3,135,High Risk,Bangalore,Electronic City
+12.8325,77.6749,Theft,2024-05-19,09:21,Sunday,5,Industrial,7,80,Medium Risk,Bangalore,Electronic City
+13.0978,77.592,Theft,2024-12-11,09:00,Wednesday,12,Residential,4,45,Medium Risk,Bangalore,Yelahanka
+12.9183,77.6127,Theft,2025-02-24,11:24,Monday,2,Residential,6,89,Medium Risk,Bangalore,BTM Layout
+12.9219,77.5538,Assault,2024-11-08,20:34,Friday,11,Residential,3,47,Medium Risk,Bangalore,Banashankari
+12.9734,77.6064,Fraud,2024-02-05,11:51,Monday,2,Transit,9,147,High Risk,Bangalore,MG Road
+13.1042,77.5922,Theft,2024-07-12,11:07,Friday,7,Residential,1,51,Low Risk,Bangalore,Yelahanka
+12.9312,77.5898,Assault,2025-01-02,00:32,Thursday,1,Residential,4,64,Medium Risk,Bangalore,Jayanagar
+12.9708,77.588,Assault,2024-01-23,01:22,Tuesday,1,Park,5,46,Medium Risk,Bangalore,Cubbon Park Area
+13.1003,77.598,Fraud,2024-03-15,16:23,Friday,3,Residential,2,19,Low Risk,Bangalore,Yelahanka
+12.9186,77.6094,Robbery,2024-04-17,18:13,Wednesday,4,Transit,8,87,High Risk,Bangalore,BTM Layout
+12.9324,77.5905,Burglary,2024-08-05,04:44,Monday,8,Residential,3,75,Medium Risk,Bangalore,Jayanagar
+12.9389,77.6233,Assault,2024-01-05,21:40,Friday,1,Commercial,7,172,High Risk,Bangalore,Koramangala
+12.93,77.6315,Homicide,2024-03-10,01:32,Sunday,3,Commercial,8,78,High Risk,Bangalore,Koramangala
+12.837,77.6838,Theft,2024-07-05,16:52,Friday,7,Industrial,3,55,Low Risk,Bangalore,Electronic City
+13.0029,77.5648,Drug Offense,2024-01-30,09:26,Tuesday,1,Residential,4,83,Medium Risk,Bangalore,Malleshwaram

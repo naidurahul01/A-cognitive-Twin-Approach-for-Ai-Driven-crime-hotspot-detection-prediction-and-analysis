@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% block title %}Analysis History — User Portal{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-clock-rotate-left me-2"></i> Your Crime Analysis Ingestion History</h3>
+    <p class="mb-0 text-white-50 small">Access historical crime hotspot predictions, evaluation metrics, and export reports</p>
+  </div>
+  <div>
+    <a href="{{ url_for('user_dashboard') }}" class="btn btn-light btn-sm fw-bold shadow-sm">
+      <i class="fa-solid fa-cloud-arrow-up me-1 text-primary"></i> Upload New CSV
+    </a>
+  </div>
+</div>
+
+<div class="chart-card">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-list text-primary"></i> Ingestion History Records ({{ preds|length }})</h5>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table table-custom table-hover">
+      <thead>
+        <tr>
+          <th>Analysis ID</th>
+          <th>Ingested CSV File</th>
+          <th>Total Records Analyzed</th>
+          <th>Processing Date</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% if preds %}
+          {% for p in preds %}
+            <tr>
+              <td class="fw-bold text-muted">#PRED-{{ p.id }}</td>
+              <td><code>{{ p.filename }}</code></td>
+              <td><span class="badge bg-light text-dark border">{{ p.total_records }} rows</span></td>
+              <td class="text-muted small">{{ p.created_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+              <td>
+                <div class="d-flex gap-2">
+                  <a href="{{ url_for('user_result', pred_id=p.id) }}" class="btn btn-sm btn-primary fw-semibold" style="background: #1a56db;">
+                    <i class="fa-solid fa-chart-pie me-1"></i> View 10 Charts
+                  </a>
+                  <a href="{{ url_for('user_download', pred_id=p.id) }}" class="btn btn-sm btn-outline-secondary" title="Download JSON">
+                    <i class="fa-solid fa-download"></i>
+                  </a>
+                </div>
+              </td>
+            </tr>
+          {% endfor %}
+        {% else %}
+          <tr>
+            <td colspan="5" class="text-center py-5 text-muted">
+              <i class="fa-solid fa-inbox fs-2 mb-2 text-secondary"></i>
+              <p>You haven't run any crime analysis yet.</p>
+              <a href="{{ url_for('user_dashboard') }}" class="btn btn-primary btn-sm fw-bold" style="background: #1a56db;">
+                Upload Crime Dataset
+              </a>
+            </td>
+          </tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

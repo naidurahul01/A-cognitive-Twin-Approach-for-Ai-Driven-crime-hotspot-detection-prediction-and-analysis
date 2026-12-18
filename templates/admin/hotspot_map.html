@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+{% block title %}Cognitive Digital Twin Hotspot Map — Admin{% endblock %}
+
+{% block content %}
+<div class="page-header-banner d-flex justify-content-between align-items-center">
+  <div>
+    <h3 class="fw-bold mb-1"><i class="fa-solid fa-map-location-dot me-2"></i> Cognitive Digital Twin Spatial Hotspot Grid</h3>
+    <p class="mb-0 text-white-50 small">Interactive geographic zone matrix representing urban crime intensity, risk levels, and safety indices</p>
+  </div>
+  <div class="d-flex gap-2">
+    <span class="badge bg-danger px-3 py-2 fw-bold"><i class="fa-solid fa-fire me-1"></i> Hotspot Detection Active</span>
+  </div>
+</div>
+
+<!-- Digital Twin Spatial Matrix Grid -->
+<div class="chart-card mb-4">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-border-all text-primary"></i> 36-Cell Urban Digital Twin Geographic Grid (Bangalore Metropolitan)</h5>
+    <div class="d-flex gap-2">
+      <span class="badge-risk high"><i class="fa-solid fa-circle me-1"></i> High Hotspot (>110 incidents)</span>
+      <span class="badge-risk medium"><i class="fa-solid fa-circle me-1"></i> Medium Risk (55-110)</span>
+      <span class="badge-risk low"><i class="fa-solid fa-circle me-1"></i> Low Risk (<55)</span>
+    </div>
+  </div>
+
+  <div class="hotspot-grid-container">
+    {% for z in zones %}
+      <div class="zone-cell {% if z.risk_level == 'High Risk' %}high-risk{% elif z.risk_level == 'Medium Risk' %}medium-risk{% else %}low-risk{% endif %}">
+        <div class="d-flex justify-content-between align-items-center mb-1">
+          <span class="fw-bold fs-6">{{ z.zone_id }}</span>
+          {% if z.risk_level == 'High Risk' %}
+            <span class="badge bg-danger text-white" style="font-size: 0.65rem;">HIGH</span>
+          {% elif z.risk_level == 'Medium Risk' %}
+            <span class="badge bg-warning text-dark" style="font-size: 0.65rem;">MED</span>
+          {% else %}
+            <span class="badge bg-success text-white" style="font-size: 0.65rem;">LOW</span>
+          {% endif %}
+        </div>
+        <div class="text-muted" style="font-size: 0.72rem;">📍 {{ z.latitude }}, {{ z.longitude }}</div>
+        <div class="d-flex justify-content-between align-items-center mt-2 pt-1 border-top" style="font-size: 0.75rem;">
+          <span class="text-muted">{{ z.dominant_crime }}</span>
+          <strong class="text-dark">{{ z.crime_count }} hits</strong>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- Zone Details Table -->
+<div class="chart-card">
+  <div class="chart-card-header">
+    <h5 class="chart-title"><i class="fa-solid fa-table-list text-primary"></i> Digital Twin Zone Analytical Attributes</h5>
+    <span class="badge bg-light text-dark border">Geo-Spatial Telemetry</span>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table table-custom table-hover">
+      <thead>
+        <tr>
+          <th>Zone ID</th>
+          <th>Latitude</th>
+          <th>Longitude</th>
+          <th>Incident Density Count</th>
+          <th>Dominant Crime Category</th>
+          <th>Safety Score Index</th>
+          <th>Cognitive Risk Classification</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for z in zones %}
+          <tr>
+            <td class="fw-bold">{{ z.zone_id }}</td>
+            <td><code>{{ z.latitude }}</code></td>
+            <td><code>{{ z.longitude }}</code></td>
+            <td><span class="badge bg-light text-dark border">{{ z.crime_count }} events</span></td>
+            <td><span class="badge bg-primary-subtle text-primary border">{{ z.dominant_crime }}</span></td>
+            <td>
+              <div class="d-flex align-items-center gap-2">
+                <div class="progress flex-grow-1" style="height: 6px; width: 60px;">
+                  <div class="progress-bar {% if z.safety_index > 60 %}bg-success{% elif z.safety_index > 35 %}bg-warning{% else %}bg-danger{% endif %}" style="width: {{ z.safety_index }}%;"></div>
+                </div>
+                <span class="small fw-bold">{{ z.safety_index }} / 100</span>
+              </div>
+            </td>
+            <td>
+              {% if z.risk_level == 'High Risk' %}
+                <span class="badge-risk high"><i class="fa-solid fa-triangle-exclamation"></i> High Hotspot</span>
+              {% elif z.risk_level == 'Medium Risk' %}
+                <span class="badge-risk medium"><i class="fa-solid fa-circle-exclamation"></i> Medium Risk</span>
+              {% else %}
+                <span class="badge-risk low"><i class="fa-solid fa-shield-check"></i> Low Risk</span>
+              {% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

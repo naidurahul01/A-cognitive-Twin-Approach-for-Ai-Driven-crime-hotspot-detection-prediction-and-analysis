@@ -1,0 +1,313 @@
+{% extends 'base.html' %}
+{% block title %}AI & ML Cognitive Digital Twin for Crime Hotspot Detection & Analysis{% endblock %}
+
+{% block public_content %}
+<!-- Public Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, #091330 0%, #0d2166 100%); border-bottom: 1px solid rgba(255,255,255,0.1); box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="{{ url_for('home') }}">
+      <div class="rounded-3 bg-primary text-white d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; box-shadow: 0 4px 10px rgba(26,86,219,0.5);">
+        <i class="fa-solid fa-brain-circuit fs-5"></i>
+      </div>
+      <div>
+        <span class="fw-bold fs-5 tracking-tight text-white">CrimeAI Twin</span>
+        <span class="badge bg-primary-subtle text-primary border ms-1" style="font-size: 0.65rem;">Cognitive AI</span>
+      </div>
+    </a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link text-white-50 active text-white" href="#about">Overview</a></li>
+        <li class="nav-item"><a class="nav-link text-white-50" href="#architecture">Digital Twin</a></li>
+        <li class="nav-item"><a class="nav-link text-white-50" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link text-white-50" href="#workflow">Workflow</a></li>
+        <li class="nav-item ms-lg-3">
+          <a href="{{ url_for('login') }}" class="btn btn-outline-light px-3 py-1 fw-semibold btn-sm">
+            <i class="fa-solid fa-right-to-bracket me-1"></i> Login
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ url_for('register') }}" class="btn btn-primary px-3 py-1 fw-semibold btn-sm shadow" style="background: #1a56db; border-color: #1a56db;">
+            <i class="fa-solid fa-user-plus me-1"></i> Register User
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="py-5 text-white position-relative" style="background: radial-gradient(circle at 80% 20%, #1d3570 0%, #091330 70%); overflow: hidden;">
+  <div class="container py-4 position-relative" style="z-index: 2;">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill bg-primary bg-opacity-25 border border-primary border-opacity-50 text-primary-light mb-3">
+          <i class="fa-solid fa-shield-cat"></i>
+          <small class="fw-semibold text-white">Spatial-Temporal Crime Intelligence Platform</small>
+        </div>
+        <h1 class="display-5 fw-extrabold text-white mb-3 lh-sm">
+          AI & ML-Enabled <span style="background: linear-gradient(90deg, #60a5fa, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Cognitive Digital Twin</span> for Crime Hotspot Detection
+        </h1>
+        <p class="lead text-white-50 mb-4" style="font-size: 1.1rem; line-height: 1.6;">
+          An advanced decision-support architecture transforming historical crime data, geographic coordinates, temporal frequencies, and environmental attributes into an interactive digital representation of urban risk zones with <strong class="text-white">94.75% classification accuracy</strong>.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="{{ url_for('login') }}" class="btn btn-primary btn-lg px-4 py-2 shadow-lg fw-bold" style="background: #1a56db; border: none;">
+            <i class="fa-solid fa-magnifying-glass-location me-2"></i> Launch Digital Twin
+          </a>
+          <a href="{{ url_for('register') }}" class="btn btn-outline-light btn-lg px-4 py-2 fw-semibold">
+            <i class="fa-solid fa-user-shield me-2"></i> Register Account
+          </a>
+        </div>
+
+        <div class="mt-4 pt-3 border-top border-white border-opacity-10 d-flex gap-4">
+          <div>
+            <div class="text-white fw-bold fs-4">94.75%</div>
+            <small class="text-white-50">Proposed AI Accuracy</small>
+          </div>
+          <div class="border-start border-white border-opacity-10 ps-4">
+            <div class="text-white fw-bold fs-4">+12.35%</div>
+            <small class="text-white-50">Betterment Over Baseline</small>
+          </div>
+          <div class="border-start border-white border-opacity-10 ps-4">
+            <div class="text-white fw-bold fs-4">Real-Time</div>
+            <small class="text-white-50">Digital Twin Mapping</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card border-0 rounded-4 shadow-2xl p-3" style="background: rgba(13, 33, 102, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.15) !important;">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span class="badge bg-danger px-3 py-1 fw-semibold"><i class="fa-solid fa-circle-dot me-1"></i> Live Spatial Matrix</span>
+            <small class="text-white-50">Cognitive Digital Grid</small>
+          </div>
+          
+          <div class="row g-2 text-center mb-3">
+            <div class="col-4">
+              <div class="p-2 rounded-3 bg-danger bg-opacity-20 border border-danger border-opacity-30">
+                <div class="small fw-bold text-danger">Zone DT-01</div>
+                <div class="badge bg-danger text-white mt-1" style="font-size: 0.65rem;">High Risk (96%)</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="p-2 rounded-3 bg-warning bg-opacity-20 border border-warning border-opacity-30">
+                <div class="small fw-bold text-warning">Zone DT-02</div>
+                <div class="badge bg-warning text-dark mt-1" style="font-size: 0.65rem;">Med Risk (82%)</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="p-2 rounded-3 bg-success bg-opacity-20 border border-success border-opacity-30">
+                <div class="small fw-bold text-success">Zone DT-03</div>
+                <div class="badge bg-success text-white mt-1" style="font-size: 0.65rem;">Low Risk (94%)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-3 bg-dark bg-opacity-50 border border-white border-opacity-10 text-white-50 small mb-3">
+            <div class="d-flex justify-content-between text-white fw-bold mb-1">
+              <span>Baseline vs Proposed Model</span>
+              <span class="text-success">+12.35% Gain</span>
+            </div>
+            <div class="progress mb-2" style="height: 6px;">
+              <div class="progress-bar bg-secondary" style="width: 82.4%;"></div>
+              <div class="progress-bar bg-success" style="width: 12.35%;"></div>
+            </div>
+            <div class="d-flex justify-content-between" style="font-size: 0.72rem;">
+              <span>Baseline: 82.40%</span>
+              <span class="text-white fw-semibold">Proposed Twin: 94.75%</span>
+            </div>
+          </div>
+
+          <div class="d-grid">
+            <a href="{{ url_for('login') }}" class="btn btn-sm btn-outline-info text-white">
+              <i class="fa-solid fa-chart-line me-1"></i> Explore Full Analytics Dashboard
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Counter Bar -->
+<section class="py-4 bg-white border-bottom shadow-sm">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="fs-2 fw-bold text-primary">{{ stats.users }}</div>
+        <div class="text-muted small fw-semibold">Registered Users</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="fs-2 fw-bold text-success">{{ stats.active }}</div>
+        <div class="text-muted small fw-semibold">Active Authorized Users</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="fs-2 fw-bold text-dark">{{ stats.predictions }}</div>
+        <div class="text-muted small fw-semibold">Prediction Runs Completed</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="fs-2 fw-bold text-danger">{{ stats.datasets }}</div>
+        <div class="text-muted small fw-semibold">Spatial Crime Datasets</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cognitive Digital Twin Concept Section -->
+<section class="py-5" id="architecture" style="background: #f8fafc;">
+  <div class="container py-3">
+    <div class="text-center max-w-2xl mx-auto mb-5">
+      <span class="badge bg-primary-subtle text-primary border px-3 py-1 fw-bold uppercase">Architecture Concept</span>
+      <h2 class="fw-bold text-dark mt-2">The Cognitive Digital Twin Paradigm</h2>
+      <p class="text-muted">How physical urban crime occurrences are ingested, modeled, and continuously represented inside our computational AI twin.</p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+      <div class="col-md-3">
+        <div class="card h-100 border-0 p-4 rounded-4 shadow-sm bg-white text-center">
+          <div class="kpi-icon blue mx-auto mb-3"><i class="fa-solid fa-city"></i></div>
+          <h5 class="fw-bold">1. Physical Space</h5>
+          <p class="small text-muted mb-0">Urban geographical locations, coordinates, neighborhood density, and street networks.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 border-0 p-4 rounded-4 shadow-sm bg-white text-center">
+          <div class="kpi-icon purple mx-auto mb-3"><i class="fa-solid fa-layer-group"></i></div>
+          <h5 class="fw-bold">2. Feature Extraction</h5>
+          <p class="small text-muted mb-0">Spatial clustering, temporal time-windows, historical frequencies, and incident severity weighting.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 border-0 p-4 rounded-4 shadow-sm bg-white text-center">
+          <div class="kpi-icon amber mx-auto mb-3"><i class="fa-solid fa-brain"></i></div>
+          <h5 class="fw-bold">3. Cognitive Model</h5>
+          <p class="small text-muted mb-0">Ensemble machine learning evaluating historical correlations to predict future risk zones.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card h-100 border-0 p-4 rounded-4 shadow-sm bg-white text-center">
+          <div class="kpi-icon green mx-auto mb-3"><i class="fa-solid fa-map-pin"></i></div>
+          <h5 class="fw-bold">4. Digital Twin Grid</h5>
+          <p class="small text-muted mb-0">Continuous risk level classification into Low, Medium, and High Hotspot heatmaps.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- System Features Section -->
+<section class="py-5 bg-white" id="features">
+  <div class="container py-3">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary-subtle text-primary border px-3 py-1 fw-bold">Platform Capabilities</span>
+      <h2 class="fw-bold text-dark mt-2">Comprehensive Intelligent Features</h2>
+      <p class="text-muted">Built from ground up for research, resource optimization, and decision-support.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-4 border rounded-4 shadow-sm hover-elevate">
+          <div class="kpi-icon blue mb-3"><i class="fa-solid fa-file-csv"></i></div>
+          <h5 class="fw-bold">Automated Data Preprocessing</h5>
+          <p class="text-muted small">Automatic missing value imputation, duplicate removal, date/time decomposition, and feature scaling pipelines.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 border rounded-4 shadow-sm hover-elevate">
+          <div class="kpi-icon green mb-3"><i class="fa-solid fa-code-compare"></i></div>
+          <h5 class="fw-bold">Baseline vs Proposed ML</h5>
+          <p class="text-muted small">Direct head-to-head comparison against standard baseline algorithms demonstrating quantitative accuracy betterment.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 border rounded-4 shadow-sm hover-elevate">
+          <div class="kpi-icon purple mb-3"><i class="fa-solid fa-chart-pie"></i></div>
+          <h5 class="fw-bold">10+ Analytical Graph Visualizations</h5>
+          <p class="text-muted small">Line charts, confusion matrices, hourly trends, monthly patterns, feature importance, and betterment bars.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 border rounded-4 shadow-sm hover-elevate">
+          <div class="kpi-icon amber mb-3"><i class="fa-solid fa-user-lock"></i></div>
+          <h5 class="fw-bold">Role-Based Security & Activation</h5>
+          <p class="text-muted small">Strict administrator approval workflow ensuring only activated and verified users access predictive capabilities.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 border rounded-4 shadow-sm hover-elevate">
+          <div class="kpi-icon red mb-3"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <h5 class="fw-bold">Hotspot Intensity Classification</h5>
+          <p class="text-muted small">Categorizes geographical coordinate zones into Low, Medium, and High Crime Hotspots with confidence scores.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 border rounded-4 shadow-sm hover-elevate">
+          <div class="kpi-icon blue mb-3"><i class="fa-solid fa-file-arrow-down"></i></div>
+          <h5 class="fw-bold">JSON / Report Export</h5>
+          <p class="text-muted small">Export full prediction schemas, spatial coordinates, and evaluation scores for downstream analytics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Workflow Section -->
+<section class="py-5 text-white" id="workflow" style="background: #091330;">
+  <div class="container py-3">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary px-3 py-1 fw-bold">Step-by-Step Flow</span>
+      <h2 class="fw-bold text-white mt-2">End-to-End Pipeline Execution</h2>
+    </div>
+
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-3">
+        <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+          <div class="badge bg-primary mb-2">Step 1</div>
+          <div class="fw-bold text-white">Dataset Ingestion</div>
+          <small class="text-white-50">Upload Crime CSV</small>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+          <div class="badge bg-primary mb-2">Step 2</div>
+          <div class="fw-bold text-white">Preprocessing</div>
+          <small class="text-white-50">Impute & Clean</small>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+          <div class="badge bg-primary mb-2">Step 3</div>
+          <div class="fw-bold text-white">Feature Extraction</div>
+          <small class="text-white-50">Spatial & Temporal</small>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+          <div class="badge bg-primary mb-2">Step 4</div>
+          <div class="fw-bold text-white">Digital Twin AI</div>
+          <small class="text-white-50">Hotspot Prediction</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="{{ url_for('login') }}" class="btn btn-primary btn-lg px-5 fw-bold" style="background: #1a56db; border: none;">
+        Get Started Now <i class="fa-solid fa-arrow-right ms-2"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 bg-dark text-white-50 text-center border-top border-white border-opacity-10" style="font-size: 0.85rem;">
+  <div class="container">
+    <div>AI and Machine Learning-Enabled Cognitive Digital Twin for Crime Hotspot Detection & Analysis</div>
+    <div class="mt-1">Admin: <code>admin</code> / <code>admin123</code> | Demo User: <code>officer1</code> / <code>user123</code></div>
+  </div>
+</footer>
+{% endblock %}

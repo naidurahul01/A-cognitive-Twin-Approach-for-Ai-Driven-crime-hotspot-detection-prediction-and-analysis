@@ -1,0 +1,92 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level
+12.9716,77.5946,Theft,2024-01-15,22:30,Monday,1,Commercial,8,142,High Risk
+12.9352,77.6245,Assault,2024-01-16,23:15,Tuesday,1,Street,5,88,High Risk
+13.0358,77.5970,Burglary,2024-01-18,02:40,Thursday,1,Residential,3,45,Medium Risk
+12.9784,77.6408,Robbery,2024-01-20,21:10,Saturday,1,Transit,7,120,High Risk
+12.9279,77.6271,Vandalism,2024-01-22,14:20,Monday,1,Park,2,30,Low Risk
+13.0012,77.5641,Drug Offense,2024-01-25,01:10,Thursday,1,Commercial,6,95,High Risk
+12.9141,77.6109,Fraud,2024-01-28,11:45,Sunday,1,Commercial,2,25,Low Risk
+13.0280,77.5409,Theft,2024-02-02,19:30,Friday,2,Residential,4,62,Medium Risk
+12.9611,77.6387,Assault,2024-02-05,22:50,Monday,2,Street,6,110,High Risk
+12.9081,77.6519,Homicide,2024-02-08,00:30,Thursday,2,Industrial,1,18,Medium Risk
+12.9850,77.6050,Theft,2024-02-12,18:15,Monday,2,Commercial,9,165,High Risk
+13.0450,77.5890,Burglary,2024-02-15,03:20,Thursday,2,Residential,3,40,Low Risk
+12.9120,77.5850,Vandalism,2024-02-19,16:40,Monday,2,Park,2,22,Low Risk
+12.9550,77.7010,Robbery,2024-02-23,20:45,Friday,2,Transit,8,135,High Risk
+13.0110,77.6520,Drug Offense,2024-02-27,23:40,Tuesday,2,Street,5,80,Medium Risk
+12.9300,77.5300,Fraud,2024-03-02,10:30,Saturday,3,Commercial,3,35,Low Risk
+12.9900,77.5800,Theft,2024-03-05,17:20,Tuesday,3,Transit,7,115,High Risk
+13.0200,77.6100,Assault,2024-03-09,21:50,Saturday,3,Commercial,6,98,High Risk
+12.8900,77.6000,Burglary,2024-03-12,04:10,Tuesday,3,Residential,4,55,Medium Risk
+12.9400,77.6700,Vandalism,2024-03-16,15:00,Saturday,3,Street,2,28,Low Risk
+12.9750,77.5700,Theft,2024-03-20,20:10,Wednesday,3,Commercial,8,150,High Risk
+13.0500,77.5600,Robbery,2024-03-24,22:15,Sunday,3,Transit,5,78,Medium Risk
+12.9180,77.6320,Drug Offense,2024-03-28,01:50,Thursday,3,Industrial,7,105,High Risk
+13.0050,77.5950,Assault,2024-04-02,23:05,Tuesday,4,Street,8,130,High Risk
+12.9620,77.5380,Theft,2024-04-06,19:40,Saturday,4,Residential,4,60,Medium Risk
+12.9050,77.5670,Fraud,2024-04-10,12:15,Wednesday,4,Commercial,2,20,Low Risk
+13.0380,77.6420,Burglary,2024-04-14,02:30,Sunday,4,Residential,5,70,Medium Risk
+12.9480,77.6120,Theft,2024-04-18,18:50,Thursday,4,Commercial,9,175,High Risk
+12.9820,77.6650,Robbery,2024-04-22,21:30,Monday,4,Transit,6,92,High Risk
+13.0150,77.5250,Vandalism,2024-04-26,16:10,Friday,4,Park,1,15,Low Risk
+12.9230,77.6800,Assault,2024-05-01,22:40,Wednesday,5,Street,7,118,High Risk
+12.9950,77.5450,Drug Offense,2024-05-05,02:10,Sunday,5,Industrial,6,88,High Risk
+13.0600,77.6020,Theft,2024-05-09,20:25,Thursday,5,Transit,8,140,High Risk
+12.8980,77.6400,Burglary,2024-05-13,03:45,Monday,5,Residential,3,42,Low Risk
+12.9420,77.5880,Homicide,2024-05-17,01:20,Friday,5,Street,2,25,High Risk
+12.9730,77.6290,Fraud,2024-05-21,11:00,Tuesday,5,Commercial,3,38,Low Risk
+13.0250,77.5750,Theft,2024-05-25,19:15,Saturday,5,Commercial,7,125,High Risk
+12.9150,77.5500,Assault,2024-05-29,23:30,Wednesday,5,Street,5,82,Medium Risk
+12.9880,77.6820,Robbery,2024-06-03,21:00,Monday,6,Transit,8,155,High Risk
+13.0420,77.6200,Vandalism,2024-06-07,14:50,Friday,6,Park,2,26,Low Risk
+12.9340,77.6050,Theft,2024-06-11,18:30,Tuesday,6,Residential,5,68,Medium Risk
+12.9690,77.5550,Drug Offense,2024-06-15,00:40,Saturday,6,Commercial,7,112,High Risk
+13.0100,77.6680,Burglary,2024-06-19,04:00,Wednesday,6,Residential,4,58,Medium Risk
+12.9020,77.5950,Assault,2024-06-23,22:10,Sunday,6,Street,6,96,High Risk
+12.9580,77.6450,Theft,2024-06-27,20:45,Thursday,6,Commercial,9,180,High Risk
+13.0300,77.5350,Fraud,2024-07-02,13:20,Tuesday,7,Commercial,2,22,Low Risk
+12.9200,77.6600,Robbery,2024-07-06,21:40,Saturday,7,Transit,7,130,High Risk
+12.9800,77.5900,Theft,2024-07-10,19:00,Wednesday,7,Commercial,8,148,High Risk
+13.0550,77.5800,Assault,2024-07-14,23:25,Sunday,7,Street,6,104,High Risk
+12.8920,77.6250,Vandalism,2024-07-18,15:30,Thursday,7,Park,2,24,Low Risk
+12.9460,77.5400,Burglary,2024-07-22,03:15,Monday,7,Residential,4,50,Medium Risk
+13.0000,77.6350,Drug Offense,2024-07-26,01:30,Friday,7,Street,8,122,High Risk
+12.9100,77.6750,Theft,2024-07-30,18:20,Tuesday,7,Residential,5,72,Medium Risk
+12.9650,77.6000,Assault,2024-08-03,22:00,Saturday,8,Commercial,7,115,High Risk
+13.0350,77.6550,Robbery,2024-08-07,20:50,Wednesday,8,Transit,6,90,High Risk
+12.9250,77.5750,Fraud,2024-08-11,10:45,Sunday,8,Commercial,3,32,Low Risk
+12.9920,77.5600,Theft,2024-08-15,19:55,Thursday,8,Commercial,9,168,High Risk
+13.0480,77.6150,Burglary,2024-08-19,02:50,Monday,8,Residential,3,44,Low Risk
+12.8850,77.6100,Vandalism,2024-08-23,16:00,Friday,8,Park,1,18,Low Risk
+12.9520,77.6850,Drug Offense,2024-08-27,00:55,Tuesday,8,Industrial,7,108,High Risk
+13.0180,77.5500,Assault,2024-09-01,23:15,Sunday,9,Street,6,95,High Risk
+12.9380,77.6200,Theft,2024-09-05,18:40,Thursday,9,Transit,8,138,High Risk
+12.9760,77.6500,Robbery,2024-09-09,21:20,Monday,9,Commercial,7,126,High Risk
+13.0400,77.5700,Burglary,2024-09-13,03:30,Friday,9,Residential,4,52,Medium Risk
+12.9080,77.5800,Fraud,2024-09-17,11:30,Tuesday,9,Commercial,2,28,Low Risk
+12.9600,77.5250,Theft,2024-09-21,19:10,Saturday,9,Residential,5,65,Medium Risk
+13.0220,77.6300,Assault,2024-09-25,22:45,Wednesday,9,Street,8,132,High Risk
+12.9170,77.6450,Homicide,2024-09-29,01:10,Sunday,9,Industrial,2,22,High Risk
+12.9840,77.5980,Theft,2024-10-03,20:05,Thursday,10,Commercial,9,172,High Risk
+13.0520,77.5920,Robbery,2024-10-07,21:40,Monday,10,Transit,7,110,High Risk
+12.8950,77.6350,Vandalism,2024-10-11,14:30,Friday,10,Park,2,25,Low Risk
+12.9440,77.5650,Drug Offense,2024-10-15,02:00,Tuesday,10,Street,6,86,High Risk
+13.0080,77.6600,Burglary,2024-10-19,04:20,Saturday,10,Residential,4,48,Medium Risk
+12.9280,77.5900,Assault,2024-10-23,23:50,Wednesday,10,Street,7,114,High Risk
+12.9700,77.6720,Theft,2024-10-27,18:15,Sunday,10,Transit,8,145,High Risk
+13.0320,77.5420,Fraud,2024-10-31,12:00,Thursday,10,Commercial,3,34,Low Risk
+12.9120,77.6900,Robbery,2024-11-04,20:30,Monday,11,Industrial,6,92,High Risk
+12.9860,77.5350,Theft,2024-11-08,19:45,Friday,11,Commercial,8,152,High Risk
+13.0460,77.6080,Assault,2024-11-12,22:15,Tuesday,11,Street,6,102,High Risk
+12.8880,77.5980,Burglary,2024-11-16,03:00,Saturday,11,Residential,3,38,Low Risk
+12.9500,77.6400,Drug Offense,2024-11-20,01:45,Wednesday,11,Commercial,8,128,High Risk
+13.0140,77.5850,Theft,2024-11-24,18:55,Sunday,11,Residential,5,70,Medium Risk
+12.9220,77.5550,Vandalism,2024-11-28,15:15,Thursday,11,Park,1,16,Low Risk
+12.9780,77.6150,Robbery,2024-12-02,21:10,Monday,12,Transit,8,160,High Risk
+13.0360,77.6480,Assault,2024-12-06,23:35,Friday,12,Street,7,120,High Risk
+12.9040,77.6650,Theft,2024-12-10,20:20,Tuesday,12,Commercial,9,185,High Risk
+12.9660,77.5780,Fraud,2024-12-14,10:15,Saturday,12,Commercial,2,24,Low Risk
+13.0260,77.5200,Burglary,2024-12-18,04:15,Wednesday,12,Residential,4,56,Medium Risk
+12.8990,77.6500,Drug Offense,2024-12-22,02:30,Sunday,12,Industrial,6,90,High Risk
+12.9560,77.6250,Theft,2024-12-26,19:25,Thursday,12,Transit,8,142,High Risk
+13.0120,77.6750,Assault,2024-12-30,22:50,Monday,12,Street,8,135,High Risk

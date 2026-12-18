@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+13.0381,80.2293,Theft,2024-02-18,20:45,Sunday,2,Commercial,5,128,Medium Risk,Chennai,T. Nagar
+12.9805,80.2227,Theft,2024-07-04,10:10,Thursday,7,Commercial,10,143,High Risk,Chennai,Velachery
+13.0915,80.292,Burglary,2024-07-24,23:22,Wednesday,7,Commercial,5,76,Medium Risk,Chennai,George Town
+13.0796,80.2554,Assault,2024-12-12,19:07,Thursday,12,Transit,10,177,High Risk,Chennai,Egmore
+13.0814,80.2046,Robbery,2024-10-03,22:58,Thursday,10,Commercial,7,117,High Risk,Chennai,Anna Nagar
+13.0037,80.2732,Burglary,2024-07-27,18:24,Saturday,7,Park,4,69,Medium Risk,Chennai,Besant Nagar
+12.932,80.1013,Fraud,2024-01-05,20:10,Friday,1,Street,5,137,Medium Risk,Chennai,Tambaram
+12.9838,80.2129,Assault,2024-09-17,19:20,Tuesday,9,Residential,6,47,Medium Risk,Chennai,Velachery
+13.0666,80.2011,Theft,2024-08-18,12:38,Sunday,8,Transit,10,121,High Risk,Chennai,Koyambedu
+12.9275,80.1069,Burglary,2024-05-20,00:26,Monday,5,Transit,10,106,High Risk,Chennai,Tambaram
+13.0643,80.24,Robbery,2024-09-17,22:23,Tuesday,9,Commercial,6,75,High Risk,Chennai,Nungambakkam
+13.0352,80.2664,Burglary,2025-02-18,22:45,Tuesday,2,Residential,4,39,Low Risk,Chennai,Mylapore
+13.0587,80.2433,Theft,2024-05-24,14:17,Friday,5,Street,4,44,Medium Risk,Chennai,Nungambakkam
+13.0363,80.2336,Burglary,2024-02-05,19:55,Monday,2,Commercial,7,108,Medium Risk,Chennai,T. Nagar
+13.0628,80.1943,Assault,2024-09-30,04:08,Monday,9,Transit,5,65,Medium Risk,Chennai,Koyambedu
+13.0025,80.2592,Drug Offense,2024-07-03,20:54,Wednesday,7,Residential,6,17,Medium Risk,Chennai,Adyar
+13.0475,80.2755,Burglary,2024-01-01,19:54,Monday,1,Commercial,9,60,Medium Risk,Chennai,Marina Beach Area
+13.0127,80.2019,Theft,2024-04-05,21:07,Friday,4,Industrial,5,134,Medium Risk,Chennai,Guindy
+13.0573,80.2783,Burglary,2024-01-03,18:08,Wednesday,1,Park,6,52,Medium Risk,Chennai,Marina Beach Area
+12.9313,80.098,Theft,2024-11-16,20:02,Saturday,11,Transit,7,153,High Risk,Chennai,Tambaram
+13.0716,80.2581,Theft,2024-02-20,21:32,Tuesday,2,Transit,9,169,High Risk,Chennai,Egmore
+13.0322,80.1534,Vandalism,2024-08-09,07:56,Friday,8,Residential,6,52,Medium Risk,Chennai,Porur
+13.0747,80.2651,Theft,2024-11-04,10:26,Monday,11,Residential,6,58,Medium Risk,Chennai,Egmore
+12.9989,80.2624,Assault,2024-12-03,00:07,Tuesday,12,Park,4,65,Medium Risk,Chennai,Besant Nagar
+13.0665,80.2576,Burglary,2024-02-21,03:32,Wednesday,2,Transit,6,193,High Risk,Chennai,Egmore
+13.0656,80.2351,Burglary,2025-01-31,23:09,Friday,1,Commercial,8,176,High Risk,Chennai,Nungambakkam
+13.0062,80.2592,Assault,2024-09-05,21:54,Thursday,9,Industrial,5,43,Medium Risk,Chennai,Adyar
+13.0008,80.2715,Burglary,2024-09-28,18:50,Saturday,9,Street,6,136,High Risk,Chennai,Besant Nagar
+12.9751,80.2211,Burglary,2024-07-20,01:29,Saturday,7,Residential,4,40,Medium Risk,Chennai,Velachery
+13.0425,80.263,Theft,2024-10-02,21:13,Wednesday,10,Commercial,9,133,High Risk,Chennai,Mylapore
+13.0002,80.2007,Assault,2024-10-31,00:26,Thursday,10,Industrial,4,43,Medium Risk,Chennai,Guindy
+12.9784,80.2108,Assault,2024-03-17,03:30,Sunday,3,Residential,2,57,Medium Risk,Chennai,Velachery
+13.0032,80.2571,Fraud,2024-01-15,15:43,Monday,1,Residential,1,29,Low Risk,Chennai,Adyar
+13.0002,80.2526,Drug Offense,2024-01-06,17:26,Saturday,1,Commercial,10,104,High Risk,Chennai,Adyar
+13.0527,80.2848,Vandalism,2024-04-02,10:16,Tuesday,4,Park,4,66,Medium Risk,Chennai,Marina Beach Area
+13.0599,80.2475,Vandalism,2024-07-05,17:12,Friday,7,Commercial,9,189,High Risk,Chennai,Nungambakkam
+13.084,80.2154,Fraud,2024-04-26,13:28,Friday,4,Industrial,3,138,Medium Risk,Chennai,Anna Nagar
+13.0578,80.239,Theft,2024-11-03,21:56,Sunday,11,Commercial,10,108,High Risk,Chennai,Nungambakkam
+13.0335,80.1493,Theft,2025-02-10,12:30,Monday,2,Residential,4,16,Low Risk,Chennai,Porur
+13.0839,80.2816,Robbery,2024-05-13,21:09,Monday,5,Park,1,74,Medium Risk,Chennai,George Town
+13.031,80.1533,Burglary,2024-08-01,20:06,Thursday,8,Transit,9,193,High Risk,Chennai,Porur
+12.9975,80.2595,Theft,2024-10-02,14:28,Wednesday,10,Residential,1,33,Low Risk,Chennai,Adyar
+13.0815,80.2087,Theft,2024-06-20,21:33,Thursday,6,Residential,3,65,Medium Risk,Chennai,Anna Nagar
+13.0347,80.1497,Assault,2024-03-03,21:48,Sunday,3,Street,3,68,Medium Risk,Chennai,Porur
+13.0873,80.2879,Theft,2024-05-06,16:09,Monday,5,Commercial,5,90,Medium Risk,Chennai,George Town
+13.1162,80.2463,Robbery,2024-04-08,18:59,Monday,4,Industrial,8,96,High Risk,Chennai,Perambur
+13.0762,80.2004,Assault,2024-06-26,02:03,Wednesday,6,Transit,8,71,High Risk,Chennai,Koyambedu
+13.0919,80.29,Theft,2024-06-08,16:03,Saturday,6,Park,4,61,Medium Risk,Chennai,George Town
+13.0076,80.2087,Theft,2024-10-01,14:26,Tuesday,10,Industrial,8,92,High Risk,Chennai,Guindy
+13.0446,80.2413,Vandalism,2025-01-11,07:00,Saturday,1,Commercial,10,159,High Risk,Chennai,T. Nagar
+13.0534,80.2844,Vandalism,2024-02-28,08:49,Wednesday,2,Park,3,32,Low Risk,Chennai,Marina Beach Area
+12.9864,80.2167,Theft,2024-11-22,15:52,Friday,11,Residential,1,20,Low Risk,Chennai,Velachery
+13.0737,80.2628,Theft,2024-10-01,11:05,Tuesday,10,Transit,7,61,Medium Risk,Chennai,Egmore
+12.9815,80.2234,Robbery,2025-01-19,18:03,Sunday,1,Residential,3,64,Medium Risk,Chennai,Velachery
+13.0386,80.2369,Theft,2024-11-05,13:27,Tuesday,11,Commercial,4,127,Medium Risk,Chennai,T. Nagar
+13.0866,80.2153,Theft,2024-01-14,13:04,Sunday,1,Commercial,6,119,Medium Risk,Chennai,Anna Nagar
+13.0529,80.2874,Theft,2024-09-03,10:17,Tuesday,9,Transit,7,85,Medium Risk,Chennai,Marina Beach Area
+13.0573,80.2803,Assault,2024-12-10,04:33,Tuesday,12,Park,1,40,Medium Risk,Chennai,Marina Beach Area
+13.0573,80.2457,Assault,2024-07-03,23:48,Wednesday,7,Transit,5,195,High Risk,Chennai,Nungambakkam
+13.0873,80.2815,Theft,2024-10-24,11:10,Thursday,10,Commercial,8,187,High Risk,Chennai,George Town
+13.0427,80.2802,Robbery,2024-12-16,01:49,Monday,12,Park,2,78,Medium Risk,Chennai,Marina Beach Area
+12.9783,80.2173,Drug Offense,2024-11-22,03:46,Friday,11,Residential,2,71,Low Risk,Chennai,Velachery
+13.1161,80.239,Assault,2024-09-22,00:45,Sunday,9,Industrial,4,75,Medium Risk,Chennai,Perambur
+12.9308,80.0944,Assault,2025-02-24,03:55,Monday,2,Transit,4,156,High Risk,Chennai,Tambaram
+13.0333,80.1505,Assault,2025-01-09,18:56,Thursday,1,Commercial,9,95,High Risk,Chennai,Porur
+12.9285,80.0996,Robbery,2024-11-17,02:52,Sunday,11,Transit,10,91,High Risk,Chennai,Tambaram
+13.1104,80.238,Vandalism,2024-03-22,22:45,Friday,3,Industrial,7,64,Medium Risk,Chennai,Perambur
+13.1088,80.2434,Robbery,2024-12-13,00:20,Friday,12,Industrial,6,68,High Risk,Chennai,Perambur
+13.1159,80.2489,Robbery,2024-07-12,19:40,Friday,7,Residential,3,36,Medium Risk,Chennai,Perambur
+13.0428,80.2328,Theft,2024-01-14,14:50,Sunday,1,Commercial,6,136,High Risk,Chennai,T. Nagar
+13.004,80.2653,Vandalism,2024-06-27,20:27,Thursday,6,Park,3,26,Low Risk,Chennai,Besant Nagar
+13.1044,80.2435,Assault,2024-08-16,21:50,Friday,8,Park,1,55,Medium Risk,Chennai,Perambur
+13.0027,80.2492,Burglary,2024-04-06,18:43,Saturday,4,Residential,4,54,Medium Risk,Chennai,Adyar
+13.0776,80.2552,Robbery,2024-11-20,23:23,Wednesday,11,Commercial,5,112,High Risk,Chennai,Egmore
+13.0777,80.2048,Theft,2024-04-03,11:27,Wednesday,4,Street,5,81,Medium Risk,Chennai,Anna Nagar
+13.0534,80.2457,Theft,2024-11-21,11:37,Thursday,11,Commercial,4,104,Medium Risk,Chennai,Nungambakkam
+13.0671,80.1978,Theft,2024-11-18,19:11,Monday,11,Transit,8,63,Medium Risk,Chennai,Koyambedu
+12.9747,80.213,Theft,2024-11-04,16:21,Monday,11,Residential,6,54,Medium Risk,Chennai,Velachery
+13.1169,80.2394,Theft,2024-12-27,13:58,Friday,12,Industrial,3,123,Medium Risk,Chennai,Perambur
+13.0372,80.268,Theft,2024-09-18,19:16,Wednesday,9,Residential,4,26,Low Risk,Chennai,Mylapore
+13.0818,80.2131,Robbery,2024-06-14,00:00,Friday,6,Commercial,7,158,High Risk,Chennai,Anna Nagar
+13.0841,80.2033,Burglary,2024-12-18,18:09,Wednesday,12,Park,2,27,Low Risk,Chennai,Anna Nagar
+13.0535,80.2432,Drug Offense,2024-08-12,21:12,Monday,8,Commercial,4,166,Medium Risk,Chennai,Nungambakkam
+12.9997,80.204,Theft,2024-10-12,11:58,Saturday,10,Commercial,5,184,High Risk,Chennai,Guindy
+13.0465,80.2804,Assault,2024-05-02,20:21,Thursday,5,Park,5,89,High Risk,Chennai,Marina Beach Area
+13.0487,80.2317,Theft,2024-04-25,18:07,Thursday,4,Commercial,9,124,High Risk,Chennai,T. Nagar
+13.042,80.1551,Vandalism,2024-06-09,07:20,Sunday,6,Residential,4,51,Medium Risk,Chennai,Porur
+13.0422,80.2726,Assault,2024-08-23,21:49,Friday,8,Park,4,16,Medium Risk,Chennai,Mylapore
+13.0036,80.2579,Fraud,2024-04-04,12:16,Thursday,4,Residential,1,88,Low Risk,Chennai,Adyar
+12.9269,80.1027,Theft,2024-07-12,13:24,Friday,7,Transit,9,162,High Risk,Chennai,Tambaram
+13.1152,80.2498,Robbery,2024-02-08,02:25,Thursday,2,Industrial,3,126,High Risk,Chennai,Perambur
+13.0421,80.2339,Theft,2024-07-14,18:08,Sunday,7,Commercial,9,107,High Risk,Chennai,T. Nagar
+13.0969,80.2926,Assault,2024-03-26,00:09,Tuesday,3,Commercial,7,181,High Risk,Chennai,George Town
+13.0638,80.2016,Assault,2024-02-27,03:22,Tuesday,2,Transit,8,108,High Risk,Chennai,Koyambedu
+13.0087,80.2534,Vandalism,2024-10-09,10:07,Wednesday,10,Residential,2,15,Low Risk,Chennai,Adyar
+13.0626,80.1897,Theft,2024-06-05,13:55,Wednesday,6,Transit,7,74,Medium Risk,Chennai,Koyambedu
+13.0366,80.1591,Drug Offense,2024-06-30,19:50,Sunday,6,Residential,1,28,Low Risk,Chennai,Porur
+13.0538,80.2383,Robbery,2024-04-14,22:23,Sunday,4,Commercial,10,110,High Risk,Chennai,Nungambakkam
+13.0415,80.2304,Assault,2024-01-18,19:13,Thursday,1,Commercial,5,160,High Risk,Chennai,T. Nagar
+13.0078,80.199,Assault,2024-10-11,03:42,Friday,10,Park,2,71,Medium Risk,Chennai,Guindy
+13.0445,80.2295,Fraud,2024-03-12,21:24,Tuesday,3,Commercial,7,122,High Risk,Chennai,T. Nagar
+13.0015,80.2736,Robbery,2025-01-19,23:25,Sunday,1,Park,3,75,Medium Risk,Chennai,Besant Nagar
+12.9778,80.2195,Theft,2024-12-22,19:51,Sunday,12,Residential,2,27,Low Risk,Chennai,Velachery
+13.0411,80.2682,Burglary,2024-05-23,00:38,Thursday,5,Residential,6,76,Medium Risk,Chennai,Mylapore
+13.1044,80.2391,Fraud,2024-08-18,18:02,Sunday,8,Industrial,3,134,Medium Risk,Chennai,Perambur
+13.1052,80.2356,Homicide,2024-11-24,00:39,Sunday,11,Industrial,6,123,High Risk,Chennai,Perambur
+13.0757,80.2559,Robbery,2024-10-23,21:16,Wednesday,10,Transit,9,171,High Risk,Chennai,Egmore
+12.9888,80.2161,Theft,2024-02-01,15:14,Thursday,2,Residential,1,74,Low Risk,Chennai,Velachery
+13.0713,80.1984,Vandalism,2024-03-12,22:46,Tuesday,3,Transit,5,197,High Risk,Chennai,Koyambedu
+13.0476,80.2281,Burglary,2025-01-10,03:45,Friday,1,Commercial,9,133,High Risk,Chennai,T. Nagar
+13.0641,80.2416,Burglary,2024-05-15,03:58,Wednesday,5,Commercial,7,62,Medium Risk,Chennai,Nungambakkam
+13.0572,80.2813,Robbery,2024-10-30,02:26,Wednesday,10,Park,5,37,Medium Risk,Chennai,Marina Beach Area
+13.095,80.2815,Drug Offense,2024-01-05,23:47,Friday,1,Commercial,5,176,High Risk,Chennai,George Town
+12.9993,80.2593,Assault,2024-03-08,19:43,Friday,3,Park,2,89,Medium Risk,Chennai,Besant Nagar
+12.9801,80.2168,Theft,2024-07-22,17:09,Monday,7,Residential,1,25,Low Risk,Chennai,Velachery
+13.0509,80.2816,Robbery,2025-02-09,19:36,Sunday,2,Park,2,60,Medium Risk,Chennai,Marina Beach Area
+13.0393,80.265,Assault,2024-02-11,04:39,Sunday,2,Park,3,69,Medium Risk,Chennai,Mylapore
+13.0332,80.2613,Assault,2024-12-21,21:49,Saturday,12,Residential,2,76,Medium Risk,Chennai,Mylapore
+12.9794,80.2247,Theft,2024-05-11,18:30,Saturday,5,Commercial,7,102,Medium Risk,Chennai,Velachery
+13.0082,80.207,Assault,2024-12-21,20:03,Saturday,12,Industrial,8,80,High Risk,Chennai,Guindy
+13.0674,80.2608,Theft,2024-08-12,19:30,Monday,8,Transit,10,136,High Risk,Chennai,Egmore
+13.0441,80.2766,Robbery,2024-06-27,22:37,Thursday,6,Park,5,85,High Risk,Chennai,Marina Beach Area
+13.0409,80.1515,Robbery,2024-05-07,18:39,Tuesday,5,Residential,4,55,Medium Risk,Chennai,Porur
+13.0649,80.2383,Assault,2024-02-08,01:03,Thursday,2,Commercial,9,150,High Risk,Chennai,Nungambakkam
+13.0817,80.2166,Assault,2024-11-06,02:48,Wednesday,11,Commercial,9,196,High Risk,Chennai,Anna Nagar
+13.0882,80.2063,Assault,2024-06-30,18:55,Sunday,6,Commercial,4,63,Medium Risk,Chennai,Anna Nagar
+13.1098,80.2365,Assault,2024-04-16,02:11,Tuesday,4,Industrial,8,72,High Risk,Chennai,Perambur
+12.9994,80.2533,Robbery,2024-01-14,00:21,Sunday,1,Industrial,4,83,Medium Risk,Chennai,Adyar
+13.0918,80.2146,Theft,2024-06-19,14:10,Wednesday,6,Commercial,9,141,High Risk,Chennai,Anna Nagar
+13.108,80.2434,Drug Offense,2024-10-10,04:20,Thursday,10,Industrial,6,77,Medium Risk,Chennai,Perambur
+13.0744,80.2552,Theft,2024-03-07,19:14,Thursday,3,Transit,5,63,Medium Risk,Chennai,Egmore
+13.0562,80.2403,Theft,2024-04-01,19:31,Monday,4,Commercial,9,77,High Risk,Chennai,Nungambakkam
+13.042,80.1584,Theft,2024-04-15,21:40,Monday,4,Residential,4,39,Low Risk,Chennai,Porur
+13.0545,80.2355,Theft,2024-01-30,21:55,Tuesday,1,Industrial,8,119,High Risk,Chennai,Nungambakkam
+13.0421,80.1639,Assault,2024-09-16,00:56,Monday,9,Residential,4,52,Medium Risk,Chennai,Porur
+12.997,80.2648,Drug Offense,2024-02-02,20:34,Friday,2,Commercial,9,143,High Risk,Chennai,Besant Nagar
+13.0102,80.209,Burglary,2025-01-06,20:30,Monday,1,Industrial,3,120,Medium Risk,Chennai,Guindy
+13.0728,80.202,Robbery,2024-11-25,03:27,Monday,11,Industrial,4,74,Medium Risk,Chennai,Koyambedu
+12.998,80.2541,Burglary,2024-08-31,23:14,Saturday,8,Residential,2,20,Low Risk,Chennai,Adyar
+13.0571,80.2487,Assault,2024-02-21,20:37,Wednesday,2,Transit,9,136,High Risk,Chennai,Nungambakkam
+12.9879,80.2201,Burglary,2025-02-10,19:37,Monday,2,Transit,8,173,High Risk,Chennai,Velachery
+13.0139,80.2058,Assault,2024-02-05,02:46,Monday,2,Transit,9,136,High Risk,Chennai,Guindy
+13.1107,80.2455,Vandalism,2024-06-30,15:42,Sunday,6,Industrial,3,128,Medium Risk,Chennai,Perambur
+13.0523,80.2853,Fraud,2024-02-12,21:02,Monday,2,Park,2,52,Low Risk,Chennai,Marina Beach Area
+13.0441,80.1495,Assault,2024-08-18,00:44,Sunday,8,Residential,6,63,High Risk,Chennai,Porur
+13.0629,80.202,Theft,2024-03-17,15:40,Sunday,3,Transit,4,190,High Risk,Chennai,Koyambedu
+13.0417,80.1555,Theft,2024-06-05,14:32,Wednesday,6,Residential,1,83,Low Risk,Chennai,Porur
+12.9189,80.0939,Theft,2025-02-11,13:45,Tuesday,2,Transit,7,176,High Risk,Chennai,Tambaram
+13.0041,80.249,Burglary,2024-04-15,22:12,Monday,4,Residential,3,17,Low Risk,Chennai,Adyar
+12.9756,80.2206,Burglary,2024-09-22,23:06,Sunday,9,Residential,2,60,Low Risk,Chennai,Velachery
+13.0014,80.2579,Theft,2024-11-28,14:50,Thursday,11,Street,8,44,Medium Risk,Chennai,Adyar
+12.9263,80.099,Fraud,2024-02-28,12:53,Wednesday,2,Transit,6,192,High Risk,Chennai,Tambaram
+13.0787,80.2113,Assault,2024-04-07,23:04,Sunday,4,Commercial,10,149,High Risk,Chennai,Anna Nagar
+13.0374,80.2644,Burglary,2025-01-09,01:49,Thursday,1,Residential,4,66,Medium Risk,Chennai,Mylapore
+12.9221,80.0973,Fraud,2025-01-23,16:37,Thursday,1,Transit,7,152,High Risk,Chennai,Tambaram
+13.0459,80.2783,Theft,2025-01-01,12:52,Wednesday,1,Park,4,77,Medium Risk,Chennai,Marina Beach Area
+13.0868,80.2891,Fraud,2024-04-02,10:44,Tuesday,4,Commercial,7,118,High Risk,Chennai,George Town
+13.1171,80.2469,Assault,2024-01-14,23:26,Sunday,1,Industrial,8,74,High Risk,Chennai,Perambur
+13.0452,80.1624,Assault,2024-07-10,18:35,Wednesday,7,Residential,3,51,Medium Risk,Chennai,Porur
+13.0328,80.1559,Theft,2024-06-11,18:26,Tuesday,6,Park,6,21,Medium Risk,Chennai,Porur
+13.0656,80.2498,Theft,2025-01-10,17:22,Friday,1,Transit,9,101,High Risk,Chennai,Nungambakkam
+13.0061,80.2055,Theft,2024-01-04,19:40,Thursday,1,Industrial,8,55,Medium Risk,Chennai,Guindy
+13.042,80.1584,Theft,2024-03-16,09:22,Saturday,3,Industrial,3,71,Medium Risk,Chennai,Porur
+12.9747,80.2162,Theft,2024-09-23,14:24,Monday,9,Residential,5,21,Medium Risk,Chennai,Velachery
+13.0811,80.2163,Vandalism,2024-05-04,09:56,Saturday,5,Commercial,8,80,Medium Risk,Chennai,Anna Nagar
+12.931,80.0947,Theft,2024-09-12,11:06,Thursday,9,Transit,9,78,High Risk,Chennai,Tambaram
+13.107,80.2375,Burglary,2024-07-03,19:40,Wednesday,7,Industrial,5,105,Medium Risk,Chennai,Perambur
+13.0423,80.2373,Theft,2024-02-15,14:55,Thursday,2,Transit,6,199,High Risk,Chennai,T. Nagar
+13.0898,80.2805,Burglary,2025-02-03,01:30,Monday,2,Park,1,89,Low Risk,Chennai,George Town
+13.0421,80.262,Assault,2024-02-01,19:22,Thursday,2,Residential,6,51,Medium Risk,Chennai,Mylapore
+13.0419,80.1556,Robbery,2024-02-05,23:38,Monday,2,Residential,5,31,Medium Risk,Chennai,Porur
+13.044,80.2285,Robbery,2024-08-05,18:51,Monday,8,Commercial,8,200,High Risk,Chennai,T. Nagar
+13.074,80.2627,Theft,2024-11-29,21:55,Friday,11,Transit,4,153,Medium Risk,Chennai,Egmore
+13.1163,80.248,Robbery,2024-01-07,01:17,Sunday,1,Industrial,3,77,Medium Risk,Chennai,Perambur
+13.0918,80.2844,Assault,2025-01-24,01:07,Friday,1,Commercial,9,71,High Risk,Chennai,George Town
+13.0687,80.2013,Assault,2025-01-31,02:48,Friday,1,Transit,6,189,High Risk,Chennai,Koyambedu
+13.1069,80.2402,Vandalism,2024-05-28,05:27,Tuesday,5,Industrial,6,136,High Risk,Chennai,Perambur
+12.9939,80.2494,Assault,2024-09-17,23:07,Tuesday,9,Residential,5,53,Medium Risk,Chennai,Adyar
+13.0474,80.2817,Vandalism,2024-12-17,23:45,Tuesday,12,Park,5,80,Medium Risk,Chennai,Marina Beach Area
+13.1181,80.2492,Theft,2024-05-05,12:29,Sunday,5,Industrial,5,61,Medium Risk,Chennai,Perambur
+13.0452,80.2811,Burglary,2024-04-27,01:45,Saturday,4,Park,3,84,Medium Risk,Chennai,Marina Beach Area
+13.0052,80.2539,Robbery,2024-02-01,21:20,Thursday,2,Residential,6,19,Medium Risk,Chennai,Adyar
+13.0441,80.269,Theft,2024-03-13,14:48,Wednesday,3,Residential,5,43,Medium Risk,Chennai,Mylapore
+13.0486,80.2334,Theft,2024-10-11,10:39,Friday,10,Commercial,9,177,High Risk,Chennai,T. Nagar
+13.1106,80.2365,Assault,2024-06-29,22:44,Saturday,6,Industrial,8,83,High Risk,Chennai,Perambur
+13.0825,80.2132,Burglary,2024-03-22,00:52,Friday,3,Street,4,61,Medium Risk,Chennai,Anna Nagar
+13.0844,80.2041,Theft,2024-10-14,18:27,Monday,10,Commercial,7,96,Medium Risk,Chennai,Anna Nagar
+13.0419,80.2294,Theft,2024-01-18,14:52,Thursday,1,Park,5,36,Medium Risk,Chennai,T. Nagar
+13.0371,80.2692,Burglary,2024-12-13,18:22,Friday,12,Residential,2,36,Low Risk,Chennai,Mylapore
+13.003,80.2704,Assault,2025-02-16,22:57,Sunday,2,Transit,8,107,High Risk,Chennai,Besant Nagar
+13.0719,80.199,Burglary,2024-12-27,02:10,Friday,12,Transit,6,66,Medium Risk,Chennai,Koyambedu
+13.0511,80.2887,Burglary,2024-12-30,02:34,Monday,12,Park,2,52,Low Risk,Chennai,Marina Beach Area
+13.1164,80.2394,Homicide,2025-02-02,21:57,Sunday,2,Street,4,136,High Risk,Chennai,Perambur
+13.0024,80.2502,Assault,2024-05-30,03:19,Thursday,5,Residential,4,73,Medium Risk,Chennai,Adyar
+13.1166,80.2364,Theft,2024-02-03,09:42,Saturday,2,Industrial,4,43,Medium Risk,Chennai,Perambur
+12.9308,80.1068,Homicide,2024-10-10,16:43,Thursday,10,Transit,10,189,High Risk,Chennai,Tambaram
+13.0418,80.2321,Burglary,2025-02-21,18:25,Friday,2,Residential,4,35,Low Risk,Chennai,T. Nagar
+13.0771,80.2549,Burglary,2024-10-05,03:15,Saturday,10,Transit,6,139,High Risk,Chennai,Egmore
+12.9977,80.2699,Theft,2025-01-25,14:08,Saturday,1,Park,2,45,Low Risk,Chennai,Besant Nagar
+13.1088,80.2431,Theft,2024-06-20,18:26,Thursday,6,Industrial,6,50,Medium Risk,Chennai,Perambur
+13.0845,80.2893,Drug Offense,2024-04-09,08:22,Tuesday,4,Street,4,89,Medium Risk,Chennai,George Town
+12.9234,80.0947,Burglary,2025-02-18,03:15,Tuesday,2,Transit,10,149,High Risk,Chennai,Tambaram
+13.116,80.2408,Theft,2024-09-23,20:32,Monday,9,Industrial,8,136,High Risk,Chennai,Perambur
+13.0477,80.2843,Assault,2024-01-21,03:44,Sunday,1,Residential,4,20,Medium Risk,Chennai,Marina Beach Area
+13.0574,80.24,Theft,2024-04-14,09:38,Sunday,4,Transit,8,123,High Risk,Chennai,Nungambakkam
+13.063,80.2383,Theft,2024-03-12,13:11,Tuesday,3,Commercial,8,165,High Risk,Chennai,Nungambakkam
+12.9965,80.2565,Theft,2025-01-05,14:01,Sunday,1,Transit,6,198,High Risk,Chennai,Adyar
+13.0718,80.1972,Robbery,2025-01-29,03:11,Wednesday,1,Transit,10,64,High Risk,Chennai,Koyambedu
+13.0026,80.2684,Burglary,2024-03-27,03:50,Wednesday,3,Park,1,73,Low Risk,Chennai,Besant Nagar
+13.041,80.2611,Theft,2024-07-05,19:23,Friday,7,Residential,5,48,Medium Risk,Chennai,Mylapore
+12.9274,80.1026,Fraud,2024-10-10,15:01,Thursday,10,Industrial,7,95,Medium Risk,Chennai,Tambaram
+13.0433,80.1633,Theft,2024-12-10,09:30,Tuesday,12,Residential,1,27,Low Risk,Chennai,Porur
+13.0361,80.2709,Theft,2024-08-12,16:48,Monday,8,Residential,2,44,Low Risk,Chennai,Mylapore
+13.0941,80.2829,Theft,2024-10-26,18:26,Saturday,10,Park,6,54,Medium Risk,Chennai,George Town
+13.0853,80.2124,Fraud,2024-07-06,10:36,Saturday,7,Commercial,5,177,High Risk,Chennai,Anna Nagar
+13.0348,80.1622,Theft,2024-07-30,10:13,Tuesday,7,Residential,6,28,Medium Risk,Chennai,Porur
+13.0649,80.1973,Theft,2024-09-25,09:38,Wednesday,9,Transit,10,74,High Risk,Chennai,Koyambedu
+13.0883,80.2933,Assault,2024-03-22,04:29,Friday,3,Commercial,7,68,High Risk,Chennai,George Town
+13.0757,80.1965,Homicide,2025-02-03,14:49,Monday,2,Transit,4,95,High Risk,Chennai,Koyambedu
+13.0102,80.2,Vandalism,2024-07-23,08:22,Tuesday,7,Street,3,103,Medium Risk,Chennai,Guindy
+13.0569,80.2813,Theft,2025-01-08,09:28,Wednesday,1,Park,5,35,Medium Risk,Chennai,Marina Beach Area
+13.1085,80.247,Homicide,2024-10-21,13:46,Monday,10,Industrial,8,96,High Risk,Chennai,Perambur
+12.9774,80.2119,Theft,2024-03-06,14:41,Wednesday,3,Residential,6,39,Medium Risk,Chennai,Velachery
+13.0501,80.2899,Fraud,2024-08-24,11:13,Saturday,8,Park,5,88,Medium Risk,Chennai,Marina Beach Area
+13.0972,80.2864,Assault,2024-12-20,03:22,Friday,12,Commercial,9,79,High Risk,Chennai,George Town
+13.0658,80.1916,Theft,2024-09-30,12:09,Monday,9,Transit,5,153,High Risk,Chennai,Koyambedu
+13.0891,80.2129,Theft,2024-05-12,21:17,Sunday,5,Commercial,6,62,Medium Risk,Chennai,Anna Nagar
+13.0475,80.2386,Theft,2024-08-01,11:36,Thursday,8,Park,5,26,Medium Risk,Chennai,T. Nagar
+13.0458,80.2844,Assault,2024-11-27,00:37,Wednesday,11,Park,2,59,Medium Risk,Chennai,Marina Beach Area
+13.0572,80.287,Burglary,2024-07-22,19:14,Monday,7,Park,5,62,Medium Risk,Chennai,Marina Beach Area
+13.0947,80.2837,Burglary,2025-02-23,19:31,Sunday,2,Commercial,8,114,High Risk,Chennai,George Town
+12.9871,80.2188,Theft,2024-12-10,20:02,Tuesday,12,Residential,3,76,Medium Risk,Chennai,Velachery
+13.0134,80.1989,Burglary,2024-11-28,21:53,Thursday,11,Industrial,5,116,Medium Risk,Chennai,Guindy
+12.9261,80.1005,Theft,2024-03-06,10:55,Wednesday,3,Industrial,6,62,Medium Risk,Chennai,Tambaram
+13.0633,80.195,Fraud,2024-02-27,14:18,Tuesday,2,Transit,7,67,Medium Risk,Chennai,Koyambedu
+13.0671,80.1927,Vandalism,2024-01-09,22:42,Tuesday,1,Commercial,6,88,Medium Risk,Chennai,Koyambedu
+13.0014,80.2594,Assault,2024-08-27,01:18,Tuesday,8,Park,1,67,Medium Risk,Chennai,Besant Nagar
+13.0763,80.266,Fraud,2025-02-01,09:21,Saturday,2,Transit,10,136,High Risk,Chennai,Egmore
+13.0656,80.1896,Theft,2024-10-14,10:13,Monday,10,Street,6,81,Medium Risk,Chennai,Koyambedu
+13.0,80.2086,Drug Offense,2024-12-14,14:44,Saturday,12,Park,4,81,Medium Risk,Chennai,Guindy
+13.0093,80.2034,Theft,2025-02-03,16:07,Monday,2,Industrial,5,75,Medium Risk,Chennai,Guindy
+13.0685,80.2643,Robbery,2025-01-21,20:31,Tuesday,1,Transit,9,65,High Risk,Chennai,Egmore
+13.0315,80.1603,Homicide,2024-02-07,06:22,Wednesday,2,Industrial,3,67,Medium Risk,Chennai,Porur
+13.0442,80.2849,Theft,2024-07-22,17:49,Monday,7,Street,3,48,Low Risk,Chennai,Marina Beach Area
+12.9275,80.1063,Burglary,2024-06-11,01:51,Tuesday,6,Transit,8,198,High Risk,Chennai,Tambaram
+13.0298,80.2656,Homicide,2024-07-23,06:07,Tuesday,7,Street,7,139,High Risk,Chennai,Mylapore
+13.0657,80.1899,Burglary,2024-10-17,19:01,Thursday,10,Transit,7,178,High Risk,Chennai,Koyambedu
+13.0005,80.2558,Robbery,2025-02-14,04:53,Friday,2,Residential,3,44,Medium Risk,Chennai,Adyar
+13.0887,80.2115,Assault,2024-10-25,01:28,Friday,10,Commercial,6,158,High Risk,Chennai,Anna Nagar
+13.0778,80.2111,Theft,2024-09-07,12:18,Saturday,9,Commercial,8,183,High Risk,Chennai,Anna Nagar
+13.0333,80.1569,Theft,2025-01-24,16:11,Friday,1,Residential,5,84,Medium Risk,Chennai,Porur
+13.0833,80.2067,Drug Offense,2024-01-27,16:10,Saturday,1,Commercial,6,196,High Risk,Chennai,Anna Nagar
+12.9959,80.2616,Theft,2024-10-25,17:23,Friday,10,Residential,2,67,Low Risk,Chennai,Adyar
+13.003,80.2036,Fraud,2025-02-02,09:03,Sunday,2,Street,5,83,Medium Risk,Chennai,Guindy
+13.0487,80.2287,Theft,2024-12-25,19:47,Wednesday,12,Commercial,4,87,Medium Risk,Chennai,T. Nagar
+13.0003,80.2697,Burglary,2024-04-14,23:54,Sunday,4,Park,2,29,Low Risk,Chennai,Besant Nagar
+13.0328,80.2661,Burglary,2024-11-19,02:05,Tuesday,11,Residential,4,46,Medium Risk,Chennai,Mylapore
+13.0581,80.2461,Robbery,2024-04-08,02:11,Monday,4,Park,2,62,Medium Risk,Chennai,Nungambakkam
+13.075,80.2598,Robbery,2024-09-18,22:38,Wednesday,9,Street,4,133,High Risk,Chennai,Egmore
+13.0723,80.2004,Assault,2024-03-29,02:00,Friday,3,Transit,8,68,High Risk,Chennai,Koyambedu
+13.0627,80.1888,Assault,2024-10-04,23:28,Friday,10,Transit,4,161,High Risk,Chennai,Koyambedu
+13.074,80.255,Theft,2024-04-07,15:19,Sunday,4,Transit,7,162,High Risk,Chennai,Egmore
+13.0501,80.2764,Assault,2024-06-08,22:17,Saturday,6,Commercial,5,126,High Risk,Chennai,Marina Beach Area
+12.9983,80.2696,Theft,2024-05-18,11:41,Saturday,5,Park,5,20,Medium Risk,Chennai,Besant Nagar
+13.0423,80.2608,Robbery,2024-12-26,20:21,Thursday,12,Street,4,129,High Risk,Chennai,Mylapore
+12.9867,80.2188,Theft,2024-03-20,16:12,Wednesday,3,Residential,2,75,Low Risk,Chennai,Velachery
+13.0589,80.2377,Theft,2024-09-06,15:38,Friday,9,Commercial,6,93,Medium Risk,Chennai,Nungambakkam
+13.0428,80.2888,Burglary,2024-07-08,21:11,Monday,7,Park,6,85,Medium Risk,Chennai,Marina Beach Area
+13.0378,80.2704,Theft,2024-09-10,15:58,Tuesday,9,Residential,3,85,Medium Risk,Chennai,Mylapore
+13.0317,80.2612,Theft,2024-06-26,18:53,Wednesday,6,Residential,6,42,Medium Risk,Chennai,Mylapore
+12.9256,80.0975,Assault,2024-03-21,22:44,Thursday,3,Industrial,8,127,High Risk,Chennai,Tambaram
+12.9209,80.1043,Vandalism,2024-11-25,20:33,Monday,11,Transit,7,154,High Risk,Chennai,Tambaram
+13.1155,80.2489,Assault,2024-08-06,21:01,Tuesday,8,Industrial,7,45,High Risk,Chennai,Perambur
+13.043,80.2739,Burglary,2024-02-02,19:56,Friday,2,Residential,3,36,Low Risk,Chennai,Mylapore
+13.0025,80.265,Theft,2025-01-30,09:59,Thursday,1,Park,1,34,Low Risk,Chennai,Besant Nagar
+12.9188,80.0955,Assault,2024-03-28,22:23,Thursday,3,Commercial,6,134,High Risk,Chennai,Tambaram
+13.0798,80.2597,Drug Offense,2024-08-30,21:12,Friday,8,Transit,8,113,High Risk,Chennai,Egmore
+13.1081,80.2477,Burglary,2025-02-09,00:53,Sunday,2,Industrial,3,42,Low Risk,Chennai,Perambur
+12.9778,80.2195,Theft,2025-01-19,18:52,Sunday,1,Residential,1,48,Low Risk,Chennai,Velachery
+13.0599,80.2358,Assault,2025-02-03,02:26,Monday,2,Commercial,4,167,High Risk,Chennai,Nungambakkam
+13.0395,80.273,Fraud,2024-11-11,14:14,Monday,11,Park,4,30,Low Risk,Chennai,Mylapore
+13.0899,80.2899,Burglary,2024-12-12,02:01,Thursday,12,Commercial,8,101,High Risk,Chennai,George Town
+13.1154,80.2402,Burglary,2024-09-22,21:58,Sunday,9,Industrial,4,99,Medium Risk,Chennai,Perambur
+13.0368,80.2747,Theft,2025-01-16,09:59,Thursday,1,Residential,6,45,Medium Risk,Chennai,Mylapore
+13.0401,80.1524,Fraud,2024-10-18,19:16,Friday,10,Residential,5,36,Medium Risk,Chennai,Porur
+13.0092,80.208,Theft,2024-09-23,14:50,Monday,9,Industrial,4,116,Medium Risk,Chennai,Guindy
+12.9873,80.2219,Assault,2024-02-02,19:27,Friday,2,Residential,2,68,Medium Risk,Chennai,Velachery
+13.0654,80.2435,Robbery,2024-06-06,04:28,Thursday,6,Transit,4,101,High Risk,Chennai,Nungambakkam
+12.9809,80.2117,Burglary,2024-03-19,21:55,Tuesday,3,Residential,4,25,Low Risk,Chennai,Velachery
+13.0006,80.2031,Assault,2024-03-15,22:35,Friday,3,Industrial,3,139,High Risk,Chennai,Guindy
+13.0499,80.2764,Burglary,2024-06-02,20:38,Sunday,6,Park,2,17,Low Risk,Chennai,Marina Beach Area
+12.9222,80.1055,Theft,2024-05-30,11:38,Thursday,5,Industrial,8,110,High Risk,Chennai,Tambaram
+13.0468,80.2785,Homicide,2025-02-21,01:23,Friday,2,Park,4,45,Medium Risk,Chennai,Marina Beach Area
+13.0786,80.256,Drug Offense,2024-11-08,02:22,Friday,11,Transit,4,139,Medium Risk,Chennai,Egmore
+12.9886,80.2185,Assault,2024-07-22,20:33,Monday,7,Commercial,10,150,High Risk,Chennai,Velachery
+13.0394,80.2278,Assault,2024-01-23,03:57,Tuesday,1,Industrial,3,86,Medium Risk,Chennai,T. Nagar
+12.987,80.2175,Theft,2024-10-31,09:29,Thursday,10,Residential,2,35,Low Risk,Chennai,Velachery
+13.0375,80.2406,Fraud,2024-03-24,13:39,Sunday,3,Commercial,7,131,High Risk,Chennai,T. Nagar
+12.9935,80.2599,Theft,2025-01-30,13:10,Thursday,1,Park,6,70,Medium Risk,Chennai,Besant Nagar
+13.0688,80.2606,Theft,2025-01-17,15:22,Friday,1,Transit,7,81,Medium Risk,Chennai,Egmore
+13.0622,80.2395,Fraud,2025-01-27,18:08,Monday,1,Commercial,4,190,High Risk,Chennai,Nungambakkam
+13.0019,80.2694,Fraud,2025-01-25,18:12,Saturday,1,Park,3,88,Medium Risk,Chennai,Besant Nagar
+13.0917,80.2884,Homicide,2024-10-16,05:03,Wednesday,10,Commercial,6,162,High Risk,Chennai,George Town
+13.0063,80.2506,Theft,2024-02-26,16:12,Monday,2,Residential,5,77,Medium Risk,Chennai,Adyar
+13.0626,80.2015,Burglary,2024-06-06,19:07,Thursday,6,Park,2,45,Low Risk,Chennai,Koyambedu
+13.0789,80.2652,Theft,2025-02-10,18:40,Monday,2,Transit,10,145,High Risk,Chennai,Egmore
+13.0875,80.2107,Burglary,2024-04-16,20:16,Tuesday,4,Park,3,78,Medium Risk,Chennai,Anna Nagar
+13.0409,80.1638,Assault,2024-04-26,23:33,Friday,4,Residential,5,46,Medium Risk,Chennai,Porur
+13.044,80.2416,Assault,2024-03-23,22:00,Saturday,3,Commercial,6,177,High Risk,Chennai,T. Nagar
+13.0781,80.2142,Drug Offense,2024-08-23,04:07,Friday,8,Commercial,6,172,High Risk,Chennai,Anna Nagar
+13.0898,80.29,Theft,2024-05-06,17:43,Monday,5,Street,5,83,Medium Risk,Chennai,George Town
+13.0036,80.2628,Robbery,2024-09-09,00:48,Monday,9,Residential,6,34,Medium Risk,Chennai,Adyar
+12.9774,80.2157,Theft,2025-01-24,15:53,Friday,1,Street,5,59,Medium Risk,Chennai,Velachery
+13.0364,80.2323,Theft,2024-11-12,09:33,Tuesday,11,Transit,7,150,High Risk,Chennai,T. Nagar
+13.0545,80.2487,Burglary,2024-03-01,18:14,Friday,3,Commercial,9,75,High Risk,Chennai,Nungambakkam
+12.9228,80.0937,Vandalism,2024-09-21,14:19,Saturday,9,Transit,5,147,Medium Risk,Chennai,Tambaram
+13.0772,80.2633,Vandalism,2024-09-22,20:06,Sunday,9,Transit,8,160,High Risk,Chennai,Egmore
+13.0074,80.2517,Fraud,2024-03-04,12:50,Monday,3,Residential,3,71,Medium Risk,Chennai,Adyar
+13.0963,80.2902,Robbery,2024-10-07,03:59,Monday,10,Commercial,9,149,High Risk,Chennai,George Town
+13.0506,80.2776,Theft,2025-02-05,17:08,Wednesday,2,Park,3,18,Low Risk,Chennai,Marina Beach Area
+13.0439,80.2628,Theft,2024-01-13,12:22,Saturday,1,Residential,6,24,Medium Risk,Chennai,Mylapore
+13.0917,80.2932,Burglary,2024-07-27,19:49,Saturday,7,Commercial,5,114,Medium Risk,Chennai,George Town
+12.9984,80.268,Theft,2024-11-11,17:14,Monday,11,Park,3,62,Medium Risk,Chennai,Besant Nagar
+12.9744,80.223,Theft,2024-11-24,21:26,Sunday,11,Residential,1,79,Low Risk,Chennai,Velachery
+13.0389,80.2276,Assault,2024-11-03,21:53,Sunday,11,Commercial,8,76,High Risk,Chennai,T. Nagar
+12.9834,80.2151,Assault,2024-11-01,03:51,Friday,11,Park,3,87,Medium Risk,Chennai,Velachery
+13.0325,80.2667,Theft,2025-01-23,13:12,Thursday,1,Residential,3,76,Medium Risk,Chennai,Mylapore
+12.9192,80.1044,Theft,2024-04-16,16:11,Tuesday,4,Transit,10,171,High Risk,Chennai,Tambaram
+13.074,80.1927,Fraud,2024-07-07,10:44,Sunday,7,Commercial,4,138,Medium Risk,Chennai,Koyambedu
+13.0736,80.1933,Robbery,2024-05-13,22:38,Monday,5,Transit,7,79,High Risk,Chennai,Koyambedu
+13.0479,80.2793,Theft,2025-01-13,10:34,Monday,1,Park,2,35,Low Risk,Chennai,Marina Beach Area
+13.1087,80.2415,Burglary,2025-01-15,21:39,Wednesday,1,Industrial,3,87,Medium Risk,Chennai,Perambur
+13.0922,80.2841,Robbery,2024-06-26,02:04,Wednesday,6,Commercial,6,182,High Risk,Chennai,George Town
+13.0485,80.2829,Drug Offense,2024-09-04,01:37,Wednesday,9,Commercial,4,76,Medium Risk,Chennai,Marina Beach Area
+13.1174,80.2383,Robbery,2024-09-08,20:43,Sunday,9,Industrial,4,86,Medium Risk,Chennai,Perambur
+12.9996,80.2592,Assault,2024-02-25,21:53,Sunday,2,Transit,7,175,High Risk,Chennai,Adyar
+13.0444,80.2359,Theft,2024-04-20,21:33,Saturday,4,Commercial,8,120,High Risk,Chennai,T. Nagar
+13.0483,80.276,Theft,2024-04-08,13:57,Monday,4,Industrial,8,99,High Risk,Chennai,Marina Beach Area
+13.0779,80.2027,Burglary,2024-11-28,01:53,Thursday,11,Commercial,5,68,Medium Risk,Chennai,Anna Nagar
+13.0423,80.1568,Robbery,2024-03-14,21:19,Thursday,3,Residential,3,83,Medium Risk,Chennai,Porur
+12.9784,80.2167,Robbery,2024-09-27,22:37,Friday,9,Residential,6,24,Medium Risk,Chennai,Velachery
+12.9289,80.106,Vandalism,2024-05-02,09:58,Thursday,5,Transit,8,151,High Risk,Chennai,Tambaram
+13.0821,80.2053,Assault,2024-09-26,19:56,Thursday,9,Commercial,4,64,Medium Risk,Chennai,Anna Nagar
+13.0444,80.1541,Theft,2024-02-25,12:35,Sunday,2,Residential,3,25,Low Risk,Chennai,Porur
+13.0779,80.2552,Assault,2024-05-20,22:16,Monday,5,Transit,4,178,High Risk,Chennai,Egmore
+13.0018,80.2548,Robbery,2024-01-14,18:53,Sunday,1,Industrial,6,88,High Risk,Chennai,Adyar
+12.9226,80.0993,Theft,2024-07-30,16:18,Tuesday,7,Industrial,7,62,Medium Risk,Chennai,Tambaram
+13.0893,80.2873,Burglary,2024-10-17,01:19,Thursday,10,Commercial,6,101,Medium Risk,Chennai,George Town
+13.0974,80.2909,Vandalism,2024-07-11,14:33,Thursday,7,Street,4,89,Medium Risk,Chennai,George Town
+13.0393,80.2732,Burglary,2024-12-15,03:44,Sunday,12,Park,3,22,Low Risk,Chennai,Mylapore
+13.0386,80.1614,Robbery,2024-04-20,00:34,Saturday,4,Residential,2,19,Medium Risk,Chennai,Porur
+12.9975,80.2563,Burglary,2024-08-16,22:16,Friday,8,Residential,5,50,Medium Risk,Chennai,Adyar
+13.0925,80.2891,Theft,2024-08-14,14:37,Wednesday,8,Industrial,3,47,Low Risk,Chennai,George Town
+13.0883,80.2856,Vandalism,2025-02-08,05:10,Saturday,2,Commercial,9,61,Medium Risk,Chennai,George Town
+13.0356,80.2641,Assault,2024-04-06,18:10,Saturday,4,Park,3,75,Medium Risk,Chennai,Mylapore
+13.0898,80.2149,Assault,2024-06-07,01:01,Friday,6,Commercial,7,75,High Risk,Chennai,Anna Nagar
+13.0312,80.2716,Fraud,2025-01-14,12:08,Tuesday,1,Transit,6,60,Medium Risk,Chennai,Mylapore
+13.0695,80.2019,Theft,2024-08-06,19:46,Tuesday,8,Transit,4,85,Medium Risk,Chennai,Koyambedu
+13.1096,80.2456,Burglary,2024-06-30,23:35,Sunday,6,Industrial,7,80,Medium Risk,Chennai,Perambur
+13.0416,80.2669,Vandalism,2024-07-31,18:43,Wednesday,7,Residential,1,67,Low Risk,Chennai,Mylapore
+13.0334,80.2625,Robbery,2024-08-17,23:55,Saturday,8,Residential,5,36,Medium Risk,Chennai,Mylapore
+13.0007,80.2601,Vandalism,2024-09-23,09:09,Monday,9,Residential,1,66,Low Risk,Chennai,Adyar
+13.0426,80.1507,Homicide,2025-01-27,01:41,Monday,1,Residential,5,76,High Risk,Chennai,Porur
+12.9872,80.2153,Assault,2024-12-20,02:23,Friday,12,Residential,1,79,Medium Risk,Chennai,Velachery
+12.9305,80.0981,Burglary,2024-06-18,22:05,Tuesday,6,Park,1,66,Low Risk,Chennai,Tambaram
+13.0632,80.1894,Robbery,2024-07-14,20:42,Sunday,7,Transit,8,127,High Risk,Chennai,Koyambedu
+12.9972,80.2635,Theft,2024-11-12,17:42,Tuesday,11,Residential,2,89,Medium Risk,Chennai,Adyar
+13.0666,80.2407,Theft,2025-02-01,21:08,Saturday,2,Commercial,9,84,High Risk,Chennai,Nungambakkam
+13.0299,80.2615,Theft,2024-08-09,13:37,Friday,8,Park,5,68,Medium Risk,Chennai,Mylapore
+13.0373,80.273,Vandalism,2024-02-02,03:21,Friday,2,Residential,6,26,Medium Risk,Chennai,Mylapore
+13.0571,80.2846,Theft,2024-09-05,11:45,Thursday,9,Park,4,78,Medium Risk,Chennai,Marina Beach Area
+13.0862,80.2058,Theft,2024-07-08,10:11,Monday,7,Street,3,65,Medium Risk,Chennai,Anna Nagar
+13.0094,80.1967,Assault,2024-07-31,19:56,Wednesday,7,Industrial,7,65,High Risk,Chennai,Guindy
+13.1056,80.2435,Drug Offense,2024-10-09,14:40,Wednesday,10,Commercial,9,93,High Risk,Chennai,Perambur
+12.9804,80.2191,Robbery,2024-12-30,18:45,Monday,12,Residential,4,60,Medium Risk,Chennai,Velachery
+13.0756,80.1933,Assault,2024-11-30,20:34,Saturday,11,Industrial,7,102,High Risk,Chennai,Koyambedu
+13.0402,80.2373,Theft,2024-07-14,11:35,Sunday,7,Commercial,10,125,High Risk,Chennai,T. Nagar
+13.0357,80.2682,Fraud,2024-12-19,13:00,Thursday,12,Residential,5,22,Medium Risk,Chennai,Mylapore
+13.0399,80.2608,Theft,2024-10-12,14:29,Saturday,10,Residential,2,52,Low Risk,Chennai,Mylapore
+13.0475,80.234,Fraud,2024-11-13,11:08,Wednesday,11,Industrial,8,123,High Risk,Chennai,T. Nagar
+13.0676,80.2595,Assault,2024-04-07,04:30,Sunday,4,Transit,8,93,High Risk,Chennai,Egmore
+13.0618,80.2446,Theft,2025-02-24,21:01,Monday,2,Commercial,10,87,High Risk,Chennai,Nungambakkam
+13.0769,80.2597,Theft,2024-08-27,12:25,Tuesday,8,Transit,9,184,High Risk,Chennai,Egmore
+13.0038,80.208,Theft,2024-07-09,21:18,Tuesday,7,Industrial,4,54,Medium Risk,Chennai,Guindy
+13.0006,80.2561,Assault,2024-04-27,20:55,Saturday,4,Residential,1,79,Medium Risk,Chennai,Adyar
+12.9177,80.1042,Fraud,2024-04-04,16:19,Thursday,4,Transit,10,123,High Risk,Chennai,Tambaram
+13.0326,80.1538,Robbery,2024-02-27,18:02,Tuesday,2,Residential,2,72,Medium Risk,Chennai,Porur
+13.0356,80.2381,Vandalism,2024-03-09,08:06,Saturday,3,Commercial,4,100,Medium Risk,Chennai,T. Nagar
+13.0801,80.2663,Theft,2025-01-21,20:45,Tuesday,1,Park,5,38,Medium Risk,Chennai,Egmore
+13.0558,80.2493,Vandalism,2024-06-14,23:51,Friday,6,Park,2,35,Low Risk,Chennai,Nungambakkam
+13.0443,80.277,Vandalism,2025-02-25,10:36,Tuesday,2,Park,4,57,Medium Risk,Chennai,Marina Beach Area
+13.1085,80.2394,Theft,2024-01-16,17:47,Tuesday,1,Industrial,7,77,Medium Risk,Chennai,Perambur
+12.981,80.2248,Fraud,2024-12-12,17:05,Thursday,12,Residential,1,76,Low Risk,Chennai,Velachery
+13.0674,80.195,Drug Offense,2024-09-16,06:40,Monday,9,Park,5,27,Medium Risk,Chennai,Koyambedu
+13.0408,80.2383,Theft,2024-03-02,14:50,Saturday,3,Commercial,4,153,Medium Risk,Chennai,T. Nagar
+12.9969,80.2608,Assault,2024-09-07,02:21,Saturday,9,Park,6,29,Medium Risk,Chennai,Besant Nagar
+13.0554,80.2891,Burglary,2025-02-01,00:06,Saturday,2,Industrial,4,49,Medium Risk,Chennai,Marina Beach Area
+12.9197,80.0949,Vandalism,2024-07-13,10:32,Saturday,7,Transit,9,131,High Risk,Chennai,Tambaram
+12.9822,80.2145,Robbery,2024-07-24,21:04,Wednesday,7,Residential,5,48,Medium Risk,Chennai,Velachery
+12.9251,80.0942,Burglary,2024-10-04,18:25,Friday,10,Transit,4,86,Medium Risk,Chennai,Tambaram
+13.035,80.2615,Fraud,2024-04-09,19:30,Tuesday,4,Residential,6,46,Medium Risk,Chennai,Mylapore
+13.0422,80.2382,Robbery,2024-02-02,19:19,Friday,2,Commercial,5,175,High Risk,Chennai,T. Nagar
+13.0624,80.194,Assault,2024-05-19,22:53,Sunday,5,Commercial,9,115,High Risk,Chennai,Koyambedu
+13.0845,80.2133,Vandalism,2024-09-21,07:10,Saturday,9,Commercial,4,128,Medium Risk,Chennai,Anna Nagar
+13.0528,80.2823,Burglary,2025-01-27,18:46,Monday,1,Transit,4,154,Medium Risk,Chennai,Marina Beach Area
+13.0025,80.197,Assault,2024-01-12,22:08,Friday,1,Industrial,8,100,High Risk,Chennai,Guindy
+13.0129,80.1982,Fraud,2025-02-11,18:58,Tuesday,2,Industrial,6,99,Medium Risk,Chennai,Guindy
+13.0307,80.1635,Burglary,2024-12-30,22:29,Monday,12,Residential,2,87,Medium Risk,Chennai,Porur
+13.0747,80.1963,Assault,2025-02-25,23:54,Tuesday,2,Transit,10,177,High Risk,Chennai,Koyambedu
+12.9978,80.2557,Assault,2025-02-09,20:37,Sunday,2,Park,3,58,Medium Risk,Chennai,Adyar
+13.0008,80.1993,Fraud,2024-04-22,13:08,Monday,4,Industrial,7,134,High Risk,Chennai,Guindy
+13.0502,80.2765,Fraud,2024-12-31,11:15,Tuesday,12,Park,1,80,Low Risk,Chennai,Marina Beach Area
+13.0338,80.1594,Fraud,2024-04-02,20:56,Tuesday,4,Residential,1,84,Low Risk,Chennai,Porur
+13.0469,80.2781,Vandalism,2024-12-09,11:22,Monday,12,Park,5,52,Medium Risk,Chennai,Marina Beach Area
+13.0669,80.2445,Theft,2024-08-22,19:43,Thursday,8,Commercial,4,142,Medium Risk,Chennai,Nungambakkam
+13.0565,80.2489,Robbery,2024-08-10,21:45,Saturday,8,Commercial,8,151,High Risk,Chennai,Nungambakkam
+12.9869,80.2224,Theft,2024-04-05,20:06,Friday,4,Residential,5,88,Medium Risk,Chennai,Velachery
+13.0808,80.2161,Theft,2024-04-13,12:48,Saturday,4,Industrial,5,134,Medium Risk,Chennai,Anna Nagar
+12.9174,80.1046,Assault,2024-08-07,23:50,Wednesday,8,Transit,4,69,Medium Risk,Chennai,Tambaram
+12.9227,80.1058,Theft,2024-06-07,21:28,Friday,6,Residential,6,85,Medium Risk,Chennai,Tambaram
+13.0569,80.2836,Burglary,2024-08-06,23:08,Tuesday,8,Residential,3,19,Low Risk,Chennai,Marina Beach Area
+12.9174,80.1032,Theft,2025-01-11,18:27,Saturday,1,Transit,5,76,Medium Risk,Chennai,Tambaram
+12.9275,80.0983,Theft,2024-07-26,20:45,Friday,7,Industrial,6,43,Medium Risk,Chennai,Tambaram
+13.007,80.2077,Drug Offense,2024-02-28,22:59,Wednesday,2,Industrial,3,74,Medium Risk,Chennai,Guindy
+12.9845,80.2125,Theft,2024-11-24,11:34,Sunday,11,Transit,5,185,High Risk,Chennai,Velachery
+12.9823,80.2157,Assault,2024-11-12,00:36,Tuesday,11,Transit,4,85,Medium Risk,Chennai,Velachery
+13.0543,80.2426,Robbery,2024-08-04,03:17,Sunday,8,Commercial,6,159,High Risk,Chennai,Nungambakkam
+12.9992,80.2614,Theft,2024-01-17,10:11,Wednesday,1,Residential,4,80,Medium Risk,Chennai,Adyar
+13.0791,80.2127,Assault,2024-09-02,20:01,Monday,9,Commercial,7,136,High Risk,Chennai,Anna Nagar
+13.0568,80.2844,Fraud,2025-02-22,21:30,Saturday,2,Transit,5,79,Medium Risk,Chennai,Marina Beach Area
+13.0879,80.2823,Assault,2024-01-04,01:34,Thursday,1,Commercial,7,159,High Risk,Chennai,George Town
+13.0344,80.1518,Robbery,2024-11-03,18:02,Sunday,11,Residential,5,85,High Risk,Chennai,Porur
+13.0909,80.2034,Fraud,2025-01-12,13:11,Sunday,1,Commercial,4,97,Medium Risk,Chennai,Anna Nagar
+12.9993,80.2561,Theft,2024-10-18,10:47,Friday,10,Residential,5,90,Medium Risk,Chennai,Adyar
+13.1135,80.2425,Drug Offense,2024-01-23,19:57,Tuesday,1,Industrial,4,73,Medium Risk,Chennai,Perambur
+13.1083,80.245,Theft,2024-11-18,10:34,Monday,11,Industrial,7,87,Medium Risk,Chennai,Perambur
+13.044,80.1587,Burglary,2024-07-24,23:05,Wednesday,7,Residential,2,45,Low Risk,Chennai,Porur
+12.9186,80.1044,Assault,2024-02-16,03:42,Friday,2,Transit,9,145,High Risk,Chennai,Tambaram
+13.0046,80.2013,Theft,2024-06-27,09:28,Thursday,6,Industrial,5,103,Medium Risk,Chennai,Guindy
+13.0434,80.2318,Assault,2024-03-01,02:42,Friday,3,Park,6,52,Medium Risk,Chennai,T. Nagar
+13.0886,80.2141,Robbery,2025-02-13,22:09,Thursday,2,Commercial,5,82,High Risk,Chennai,Anna Nagar
+13.0142,80.2086,Theft,2024-01-05,21:16,Friday,1,Street,5,55,Medium Risk,Chennai,Guindy
+13.0693,80.267,Burglary,2024-09-24,02:57,Tuesday,9,Transit,5,157,High Risk,Chennai,Egmore
+13.0865,80.282,Vandalism,2024-10-08,12:06,Tuesday,10,Commercial,10,137,High Risk,Chennai,George Town
+12.9984,80.2565,Robbery,2024-11-26,04:04,Tuesday,11,Residential,2,44,Medium Risk,Chennai,Adyar
+13.0709,80.26,Burglary,2024-11-24,02:14,Sunday,11,Transit,7,175,High Risk,Chennai,Egmore
+13.0749,80.2005,Homicide,2024-05-23,11:01,Thursday,5,Transit,9,121,High Risk,Chennai,Koyambedu
+13.1155,80.2473,Robbery,2024-04-30,22:11,Tuesday,4,Industrial,7,112,High Risk,Chennai,Perambur
+13.0018,80.273,Robbery,2024-01-15,20:17,Monday,1,Park,5,69,Medium Risk,Chennai,Besant Nagar
+13.0896,80.2109,Theft,2024-05-16,11:26,Thursday,5,Commercial,7,181,High Risk,Chennai,Anna Nagar
+13.0043,80.1958,Drug Offense,2024-08-05,23:30,Monday,8,Industrial,4,129,Medium Risk,Chennai,Guindy
+12.9754,80.2144,Theft,2024-05-16,10:58,Thursday,5,Residential,2,75,Low Risk,Chennai,Velachery
+13.0448,80.1499,Theft,2024-12-01,16:31,Sunday,12,Residential,1,30,Low Risk,Chennai,Porur
+13.0686,80.1893,Theft,2024-12-23,21:46,Monday,12,Transit,10,165,High Risk,Chennai,Koyambedu
+12.995,80.2666,Burglary,2024-04-27,20:31,Saturday,4,Park,1,49,Low Risk,Chennai,Besant Nagar
+13.0457,80.2311,Burglary,2024-12-23,22:19,Monday,12,Commercial,4,159,Medium Risk,Chennai,T. Nagar
+12.998,80.27,Robbery,2025-01-08,20:20,Wednesday,1,Park,1,21,Low Risk,Chennai,Besant Nagar
+13.0707,80.1888,Burglary,2024-10-18,18:30,Friday,10,Transit,10,193,High Risk,Chennai,Koyambedu
+13.0758,80.261,Fraud,2024-08-23,19:46,Friday,8,Transit,7,128,High Risk,Chennai,Egmore
+12.9998,80.2548,Theft,2024-03-17,12:42,Sunday,3,Residential,5,41,Medium Risk,Chennai,Adyar
+13.093,80.2882,Drug Offense,2024-02-13,13:46,Tuesday,2,Commercial,5,183,High Risk,Chennai,George Town
+13.0418,80.1505,Theft,2024-09-11,16:53,Wednesday,9,Residential,6,90,Medium Risk,Chennai,Porur
+12.9289,80.1043,Theft,2024-09-15,17:05,Sunday,9,Transit,4,74,Medium Risk,Chennai,Tambaram
+12.9963,80.2507,Assault,2024-03-01,02:08,Friday,3,Residential,5,84,High Risk,Chennai,Adyar
+13.0012,80.2504,Assault,2025-01-11,01:28,Saturday,1,Residential,3,61,Medium Risk,Chennai,Adyar
+13.0009,80.2018,Theft,2024-12-23,13:04,Monday,12,Industrial,3,60,Medium Risk,Chennai,Guindy
+12.9978,80.2723,Theft,2024-07-16,19:15,Tuesday,7,Park,5,72,Medium Risk,Chennai,Besant Nagar
+12.918,80.0955,Theft,2024-11-13,11:27,Wednesday,11,Transit,8,187,High Risk,Chennai,Tambaram
+13.0968,80.2896,Robbery,2024-04-12,04:47,Friday,4,Commercial,6,186,High Risk,Chennai,George Town
+13.0457,80.1561,Theft,2024-08-18,14:30,Sunday,8,Residential,5,73,Medium Risk,Chennai,Porur
+13.0976,80.2879,Assault,2024-08-17,00:38,Saturday,8,Park,3,34,Medium Risk,Chennai,George Town
+13.0764,80.1874,Assault,2024-09-03,23:29,Tuesday,9,Transit,9,150,High Risk,Chennai,Koyambedu
+13.0471,80.2758,Fraud,2024-09-17,14:23,Tuesday,9,Park,2,53,Low Risk,Chennai,Marina Beach Area
+13.0631,80.1928,Robbery,2024-10-24,23:28,Thursday,10,Transit,7,99,High Risk,Chennai,Koyambedu
+13.0599,80.2354,Fraud,2024-05-20,20:02,Monday,5,Street,5,115,Medium Risk,Chennai,Nungambakkam
+13.0655,80.2422,Theft,2024-08-19,10:26,Monday,8,Commercial,7,179,High Risk,Chennai,Nungambakkam
+13.0319,80.2681,Theft,2024-09-12,09:44,Thursday,9,Residential,2,50,Low Risk,Chennai,Mylapore
+13.0011,80.1961,Assault,2025-01-25,04:04,Saturday,1,Industrial,8,122,High Risk,Chennai,Guindy
+12.9878,80.2211,Burglary,2024-02-04,02:23,Sunday,2,Park,2,40,Low Risk,Chennai,Velachery
+13.1092,80.2386,Fraud,2025-02-19,12:18,Wednesday,2,Industrial,7,41,Medium Risk,Chennai,Perambur
+13.0657,80.2436,Robbery,2024-01-22,20:22,Monday,1,Commercial,7,170,High Risk,Chennai,Nungambakkam
+13.0909,80.2844,Robbery,2024-10-01,19:27,Tuesday,10,Residential,1,34,Medium Risk,Chennai,George Town
+13.037,80.2303,Drug Offense,2024-10-17,19:57,Thursday,10,Commercial,10,102,High Risk,Chennai,T. Nagar
+13.0472,80.23,Theft,2024-03-08,21:45,Friday,3,Commercial,8,87,Medium Risk,Chennai,T. Nagar
+13.0451,80.1629,Theft,2024-11-15,21:16,Friday,11,Residential,1,38,Low Risk,Chennai,Porur
+13.0861,80.2063,Theft,2024-06-18,14:23,Tuesday,6,Residential,5,22,Medium Risk,Chennai,Anna Nagar
+13.006,80.2542,Theft,2024-05-11,14:31,Saturday,5,Street,8,81,Medium Risk,Chennai,Adyar
+13.093,80.2814,Assault,2024-04-30,22:59,Tuesday,4,Commercial,5,102,High Risk,Chennai,George Town
+13.0521,80.2784,Robbery,2024-10-01,20:27,Tuesday,10,Park,6,88,High Risk,Chennai,Marina Beach Area
+13.04,80.1634,Theft,2024-08-18,21:45,Sunday,8,Residential,1,18,Low Risk,Chennai,Porur
+13.1175,80.2492,Burglary,2024-05-21,02:28,Tuesday,5,Industrial,6,57,Medium Risk,Chennai,Perambur
+12.9297,80.0962,Assault,2024-02-08,18:20,Thursday,2,Transit,7,171,High Risk,Chennai,Tambaram
+13.0778,80.2152,Theft,2024-12-21,21:39,Saturday,12,Commercial,5,132,Medium Risk,Chennai,Anna Nagar
+13.0308,80.1577,Fraud,2024-10-29,21:35,Tuesday,10,Residential,5,38,Medium Risk,Chennai,Porur
+12.9924,80.2619,Assault,2024-09-07,18:52,Saturday,9,Park,2,83,Medium Risk,Chennai,Besant Nagar
+12.928,80.1001,Robbery,2024-06-11,20:13,Tuesday,6,Transit,4,180,High Risk,Chennai,Tambaram
+13.066,80.2616,Theft,2024-04-05,14:04,Friday,4,Transit,7,145,High Risk,Chennai,Egmore
+12.9284,80.1034,Assault,2025-01-09,23:12,Thursday,1,Transit,5,152,High Risk,Chennai,Tambaram
+13.0356,80.2692,Assault,2025-01-06,02:09,Monday,1,Residential,1,78,Medium Risk,Chennai,Mylapore
+12.9931,80.2685,Theft,2024-06-08,14:37,Saturday,6,Park,6,21,Medium Risk,Chennai,Besant Nagar
+12.926,80.0968,Burglary,2025-01-31,21:14,Friday,1,Transit,5,157,High Risk,Chennai,Tambaram
+13.04,80.2655,Vandalism,2024-11-24,09:03,Sunday,11,Residential,2,90,Medium Risk,Chennai,Mylapore
+13.1056,80.2417,Theft,2024-01-19,16:31,Friday,1,Industrial,7,124,High Risk,Chennai,Perambur
+13.1067,80.2449,Burglary,2024-02-21,18:26,Wednesday,2,Park,6,29,Medium Risk,Chennai,Perambur
+13.0709,80.1892,Theft,2024-01-16,11:46,Tuesday,1,Transit,8,136,High Risk,Chennai,Koyambedu
+13.117,80.2387,Theft,2024-04-23,10:46,Tuesday,4,Industrial,8,71,Medium Risk,Chennai,Perambur
+13.0636,80.2431,Robbery,2024-09-30,20:59,Monday,9,Commercial,7,144,High Risk,Chennai,Nungambakkam
+13.0901,80.2152,Robbery,2024-09-11,21:20,Wednesday,9,Commercial,8,137,High Risk,Chennai,Anna Nagar
+12.925,80.0938,Theft,2024-04-28,10:13,Sunday,4,Transit,5,78,Medium Risk,Chennai,Tambaram
+13.0339,80.1624,Robbery,2024-05-30,03:41,Thursday,5,Residential,6,39,Medium Risk,Chennai,Porur
+13.007,80.21,Theft,2024-11-30,19:21,Saturday,11,Industrial,6,134,High Risk,Chennai,Guindy
+13.0136,80.2076,Theft,2025-01-07,20:18,Tuesday,1,Industrial,3,118,Medium Risk,Chennai,Guindy
+13.0573,80.2428,Theft,2024-06-21,11:27,Friday,6,Commercial,8,73,Medium Risk,Chennai,Nungambakkam
+12.9217,80.1069,Robbery,2024-08-11,23:33,Sunday,8,Street,7,62,High Risk,Chennai,Tambaram
+13.0047,80.262,Burglary,2024-08-03,00:22,Saturday,8,Residential,5,90,Medium Risk,Chennai,Adyar
+12.987,80.2253,Theft,2025-01-14,10:29,Tuesday,1,Residential,1,79,Low Risk,Chennai,Velachery
+13.0121,80.2096,Theft,2025-02-18,20:32,Tuesday,2,Industrial,8,88,Medium Risk,Chennai,Guindy
+12.9999,80.2583,Drug Offense,2024-10-18,23:07,Friday,10,Commercial,4,121,Medium Risk,Chennai,Adyar
+12.9999,80.2044,Robbery,2024-05-05,21:49,Sunday,5,Industrial,4,108,High Risk,Chennai,Guindy
+13.0412,80.2607,Robbery,2025-01-01,21:53,Wednesday,1,Residential,2,61,Medium Risk,Chennai,Mylapore
+13.0938,80.2862,Fraud,2025-01-29,09:04,Wednesday,1,Commercial,7,95,Medium Risk,Chennai,George Town
+13.0096,80.2076,Theft,2024-09-22,16:32,Sunday,9,Industrial,4,60,Medium Risk,Chennai,Guindy
+13.066,80.2663,Theft,2024-02-09,14:21,Friday,2,Transit,10,177,High Risk,Chennai,Egmore
+13.1118,80.2404,Burglary,2024-05-22,04:40,Wednesday,5,Park,1,35,Low Risk,Chennai,Perambur
+13.0967,80.2897,Theft,2025-01-01,20:36,Wednesday,1,Commercial,7,182,High Risk,Chennai,George Town
+13.0409,80.2651,Fraud,2024-03-11,16:58,Monday,3,Residential,5,67,Medium Risk,Chennai,Mylapore
+13.0633,80.2497,Theft,2024-05-22,09:19,Wednesday,5,Commercial,10,126,High Risk,Chennai,Nungambakkam
+13.0115,80.2098,Assault,2024-03-23,02:28,Saturday,3,Industrial,7,44,High Risk,Chennai,Guindy
+13.0563,80.24,Theft,2024-10-03,09:31,Thursday,10,Commercial,10,195,High Risk,Chennai,Nungambakkam
+13.1126,80.2372,Theft,2024-07-23,10:20,Tuesday,7,Industrial,3,52,Low Risk,Chennai,Perambur
+13.0094,80.1959,Vandalism,2024-10-16,11:06,Wednesday,10,Industrial,4,127,Medium Risk,Chennai,Guindy
+13.0589,80.2417,Theft,2025-02-06,11:38,Thursday,2,Commercial,10,186,High Risk,Chennai,Nungambakkam
+13.0627,80.1987,Theft,2024-11-23,09:32,Saturday,11,Industrial,4,127,Medium Risk,Chennai,Koyambedu
+13.0433,80.2704,Assault,2025-02-16,21:49,Sunday,2,Residential,6,26,Medium Risk,Chennai,Mylapore
+13.0428,80.2879,Burglary,2024-07-18,22:20,Thursday,7,Park,5,51,Medium Risk,Chennai,Marina Beach Area
+12.9191,80.104,Assault,2024-12-10,03:04,Tuesday,12,Transit,7,126,High Risk,Chennai,Tambaram
+13.1165,80.2358,Theft,2024-03-14,11:11,Thursday,3,Industrial,8,107,High Risk,Chennai,Perambur
+13.0051,80.2629,Assault,2024-05-25,03:13,Saturday,5,Residential,4,84,Medium Risk,Chennai,Adyar
+13.0827,80.2166,Burglary,2025-02-01,18:10,Saturday,2,Commercial,4,111,Medium Risk,Chennai,Anna Nagar
+13.0003,80.2528,Theft,2024-05-05,12:19,Sunday,5,Residential,6,78,Medium Risk,Chennai,Adyar
+13.0322,80.1504,Theft,2024-01-19,16:37,Friday,1,Residential,1,31,Low Risk,Chennai,Porur
+13.0082,80.2603,Theft,2024-10-01,19:02,Tuesday,10,Residential,4,78,Medium Risk,Chennai,Adyar
+13.0055,80.2534,Theft,2024-09-11,16:50,Wednesday,9,Residential,2,24,Low Risk,Chennai,Adyar
+13.0601,80.2479,Burglary,2024-06-12,20:13,Wednesday,6,Commercial,5,60,Medium Risk,Chennai,Nungambakkam
+13.0575,80.2425,Theft,2024-02-15,09:10,Thursday,2,Commercial,5,91,Medium Risk,Chennai,Nungambakkam
+12.9849,80.2234,Theft,2024-10-08,19:37,Tuesday,10,Residential,4,25,Low Risk,Chennai,Velachery
+13.047,80.2821,Robbery,2024-09-05,20:14,Thursday,9,Park,5,29,Medium Risk,Chennai,Marina Beach Area
+12.998,80.271,Theft,2024-04-28,18:10,Sunday,4,Park,3,68,Medium Risk,Chennai,Besant Nagar
+13.0887,80.2053,Vandalism,2024-06-10,02:23,Monday,6,Commercial,8,70,Medium Risk,Chennai,Anna Nagar
+13.0798,80.2665,Theft,2024-12-08,14:48,Sunday,12,Street,7,101,Medium Risk,Chennai,Egmore
+13.0866,80.2913,Robbery,2024-02-14,04:17,Wednesday,2,Commercial,10,144,High Risk,Chennai,George Town
+13.0985,80.2864,Fraud,2025-01-22,16:56,Wednesday,1,Park,6,51,Medium Risk,Chennai,George Town
+13.0488,80.2757,Assault,2024-04-17,18:14,Wednesday,4,Transit,9,111,High Risk,Chennai,Marina Beach Area
+12.9276,80.0944,Drug Offense,2024-02-23,17:26,Friday,2,Street,3,44,Low Risk,Chennai,Tambaram
+13.0341,80.1542,Assault,2024-01-09,00:47,Tuesday,1,Residential,6,79,High Risk,Chennai,Porur
+13.1051,80.239,Burglary,2024-08-08,20:04,Thursday,8,Industrial,5,80,Medium Risk,Chennai,Perambur
+12.9207,80.1038,Robbery,2024-11-20,01:28,Wednesday,11,Transit,7,86,High Risk,Chennai,Tambaram
+13.0923,80.2915,Robbery,2024-10-24,19:18,Thursday,10,Transit,9,90,High Risk,Chennai,George Town
+13.0004,80.2629,Burglary,2024-10-08,23:01,Tuesday,10,Park,1,64,Low Risk,Chennai,Besant Nagar
+13.052,80.2452,Theft,2024-04-21,13:33,Sunday,4,Transit,10,127,High Risk,Chennai,Nungambakkam
+13.0135,80.1958,Vandalism,2024-04-29,18:21,Monday,4,Industrial,7,77,Medium Risk,Chennai,Guindy
+12.9931,80.2731,Burglary,2024-04-21,01:30,Sunday,4,Transit,6,94,Medium Risk,Chennai,Besant Nagar
+13.0314,80.1568,Theft,2025-02-14,20:02,Friday,2,Commercial,8,178,High Risk,Chennai,Porur
+13.0405,80.1578,Assault,2024-05-27,02:01,Monday,5,Residential,4,64,Medium Risk,Chennai,Porur
+13.0747,80.2545,Burglary,2025-02-17,03:55,Monday,2,Transit,5,153,High Risk,Chennai,Egmore
+13.0908,80.2095,Assault,2024-09-06,23:48,Friday,9,Commercial,6,77,High Risk,Chennai,Anna Nagar
+13.0467,80.279,Robbery,2024-04-26,03:50,Friday,4,Park,3,26,Medium Risk,Chennai,Marina Beach Area
+13.0779,80.2149,Drug Offense,2024-09-17,21:35,Tuesday,9,Commercial,10,104,High Risk,Chennai,Anna Nagar
+13.1136,80.2385,Theft,2024-11-02,17:27,Saturday,11,Industrial,8,51,Medium Risk,Chennai,Perambur
+12.9951,80.2591,Vandalism,2024-07-25,22:56,Thursday,7,Park,6,46,Medium Risk,Chennai,Besant Nagar
+13.0345,80.2303,Theft,2024-12-22,15:35,Sunday,12,Industrial,5,93,Medium Risk,Chennai,T. Nagar
+12.9274,80.0946,Theft,2024-11-02,11:03,Saturday,11,Transit,4,178,High Risk,Chennai,Tambaram
+13.085,80.2115,Burglary,2024-11-05,22:10,Tuesday,11,Industrial,8,108,High Risk,Chennai,Anna Nagar
+13.0004,80.2591,Robbery,2024-04-24,00:30,Wednesday,4,Commercial,5,173,High Risk,Chennai,Besant Nagar
+13.0805,80.2096,Theft,2024-02-02,12:04,Friday,2,Transit,5,87,Medium Risk,Chennai,Anna Nagar
+13.0653,80.2483,Robbery,2024-07-08,01:43,Monday,7,Commercial,9,88,High Risk,Chennai,Nungambakkam
+13.116,80.2387,Robbery,2024-02-14,22:10,Wednesday,2,Industrial,4,112,High Risk,Chennai,Perambur
+13.0318,80.1538,Burglary,2024-02-02,22:48,Friday,2,Industrial,5,131,Medium Risk,Chennai,Porur
+13.0606,80.2387,Assault,2024-09-09,19:30,Monday,9,Commercial,7,189,High Risk,Chennai,Nungambakkam
+13.0838,80.2935,Robbery,2024-05-12,03:38,Sunday,5,Commercial,4,84,Medium Risk,Chennai,George Town
+13.0452,80.2818,Burglary,2024-04-20,00:40,Saturday,4,Park,2,35,Low Risk,Chennai,Marina Beach Area
+13.0521,80.2393,Robbery,2024-02-01,04:40,Thursday,2,Commercial,8,182,High Risk,Chennai,Nungambakkam
+13.074,80.2674,Robbery,2024-04-16,23:14,Tuesday,4,Transit,9,99,High Risk,Chennai,Egmore
+13.098,80.2919,Robbery,2024-02-29,00:26,Thursday,2,Commercial,9,170,High Risk,Chennai,George Town
+13.0437,80.2753,Burglary,2025-02-18,02:23,Tuesday,2,Industrial,5,42,Medium Risk,Chennai,Marina Beach Area
+13.0791,80.2681,Homicide,2024-10-01,21:11,Tuesday,10,Transit,4,140,High Risk,Chennai,Egmore
+13.0468,80.2866,Robbery,2024-03-02,03:11,Saturday,3,Park,5,41,Medium Risk,Chennai,Marina Beach Area
+13.0897,80.2909,Burglary,2024-02-05,02:36,Monday,2,Commercial,9,179,High Risk,Chennai,George Town
+13.0692,80.2601,Burglary,2025-02-05,22:03,Wednesday,2,Transit,5,197,High Risk,Chennai,Egmore
+13.0856,80.21,Theft,2024-12-18,16:34,Wednesday,12,Commercial,10,175,High Risk,Chennai,Anna Nagar
+13.0417,80.2749,Assault,2025-01-17,03:29,Friday,1,Residential,4,31,Medium Risk,Chennai,Mylapore
+13.0974,80.2828,Robbery,2024-07-08,18:21,Monday,7,Street,4,126,High Risk,Chennai,George Town
+13.0477,80.283,Drug Offense,2024-01-24,03:37,Wednesday,1,Park,1,74,Low Risk,Chennai,Marina Beach Area
+12.9849,80.2239,Robbery,2025-01-05,23:52,Sunday,1,Residential,2,46,Medium Risk,Chennai,Velachery
+13.0656,80.2393,Assault,2024-01-05,22:49,Friday,1,Commercial,4,161,High Risk,Chennai,Nungambakkam
+13.0876,80.2878,Robbery,2024-04-27,03:34,Saturday,4,Street,3,96,Medium Risk,Chennai,George Town
+13.0455,80.1634,Theft,2025-01-02,09:17,Thursday,1,Residential,2,16,Low Risk,Chennai,Porur
+13.0806,80.2603,Theft,2024-01-15,11:30,Monday,1,Transit,7,158,High Risk,Chennai,Egmore
+13.0351,80.164,Assault,2024-04-05,22:37,Friday,4,Residential,1,82,Medium Risk,Chennai,Porur
+13.0442,80.1568,Robbery,2024-09-20,00:26,Friday,9,Residential,2,22,Medium Risk,Chennai,Porur
+12.9859,80.2163,Assault,2024-11-29,04:47,Friday,11,Residential,1,19,Low Risk,Chennai,Velachery
+13.0449,80.161,Theft,2024-11-24,20:50,Sunday,11,Residential,2,61,Low Risk,Chennai,Porur
+13.0485,80.234,Burglary,2025-01-06,22:44,Monday,1,Commercial,6,132,High Risk,Chennai,T. Nagar
+13.0044,80.2622,Burglary,2024-10-27,21:24,Sunday,10,Residential,2,80,Medium Risk,Chennai,Adyar
+12.979,80.22,Assault,2024-02-04,23:55,Sunday,2,Residential,1,82,Medium Risk,Chennai,Velachery
+13.078,80.254,Robbery,2024-03-13,21:59,Wednesday,3,Commercial,10,105,High Risk,Chennai,Egmore
+13.0555,80.2829,Theft,2024-02-13,13:31,Tuesday,2,Park,6,59,Medium Risk,Chennai,Marina Beach Area
+13.0617,80.2456,Assault,2024-01-02,02:47,Tuesday,1,Street,5,105,High Risk,Chennai,Nungambakkam
+13.0373,80.1583,Burglary,2024-08-30,00:30,Friday,8,Residential,1,47,Low Risk,Chennai,Porur
+13.045,80.2869,Assault,2024-01-07,00:37,Sunday,1,Park,2,31,Medium Risk,Chennai,Marina Beach Area
+13.0886,80.2829,Robbery,2024-05-13,01:52,Monday,5,Residential,5,49,Medium Risk,Chennai,George Town
+13.014,80.2091,Theft,2024-12-29,13:40,Sunday,12,Industrial,8,112,High Risk,Chennai,Guindy
+13.0863,80.288,Burglary,2024-04-18,21:44,Thursday,4,Transit,8,138,High Risk,Chennai,George Town
+13.0894,80.2926,Robbery,2024-04-27,02:32,Saturday,4,Commercial,6,147,High Risk,Chennai,George Town
+13.0099,80.2076,Drug Offense,2025-02-10,09:20,Monday,2,Industrial,6,92,Medium Risk,Chennai,Guindy
+13.0062,80.2089,Burglary,2024-09-25,02:19,Wednesday,9,Industrial,6,74,Medium Risk,Chennai,Guindy
+13.038,80.266,Robbery,2025-02-06,01:07,Thursday,2,Residential,1,31,Medium Risk,Chennai,Mylapore
+12.994,80.2546,Theft,2024-01-12,11:53,Friday,1,Residential,4,17,Low Risk,Chennai,Adyar
+12.9218,80.0927,Theft,2024-12-05,11:14,Thursday,12,Transit,6,126,Medium Risk,Chennai,Tambaram
+13.0889,80.2852,Assault,2025-01-01,23:13,Wednesday,1,Commercial,8,196,High Risk,Chennai,George Town
+13.0335,80.1621,Theft,2024-10-12,17:10,Saturday,10,Residential,2,57,Low Risk,Chennai,Porur
+13.0429,80.261,Vandalism,2024-10-01,09:31,Tuesday,10,Residential,5,83,Medium Risk,Chennai,Mylapore
+13.0747,80.2623,Theft,2024-02-26,15:17,Monday,2,Transit,7,140,High Risk,Chennai,Egmore
+13.0068,80.2027,Theft,2024-05-03,19:44,Friday,5,Industrial,6,124,Medium Risk,Chennai,Guindy
+13.0356,80.2345,Assault,2024-02-15,01:41,Thursday,2,Commercial,9,116,High Risk,Chennai,T. Nagar
+13.0863,80.286,Theft,2024-11-22,20:46,Friday,11,Commercial,7,70,Medium Risk,Chennai,George Town
+13.075,80.1973,Fraud,2024-09-08,16:55,Sunday,9,Transit,10,174,High Risk,Chennai,Koyambedu
+13.005,80.2093,Robbery,2024-12-12,04:18,Thursday,12,Industrial,3,53,Medium Risk,Chennai,Guindy
+13.0306,80.2694,Burglary,2024-01-25,19:08,Thursday,1,Residential,1,57,Low Risk,Chennai,Mylapore
+13.1167,80.2439,Assault,2024-11-29,18:07,Friday,11,Industrial,6,98,High Risk,Chennai,Perambur
+13.0733,80.1897,Burglary,2024-06-15,21:24,Saturday,6,Transit,5,118,Medium Risk,Chennai,Koyambedu
+13.0312,80.1538,Assault,2024-03-19,20:51,Tuesday,3,Residential,1,81,Medium Risk,Chennai,Porur
+13.0384,80.2728,Theft,2024-03-01,13:56,Friday,3,Street,6,54,Medium Risk,Chennai,Mylapore
+13.0325,80.2732,Vandalism,2024-06-19,08:37,Wednesday,6,Residential,6,55,Medium Risk,Chennai,Mylapore
+12.9877,80.2218,Theft,2024-05-03,13:30,Friday,5,Residential,3,53,Low Risk,Chennai,Velachery
+13.0781,80.2119,Assault,2024-09-17,03:33,Tuesday,9,Commercial,8,171,High Risk,Chennai,Anna Nagar
+13.0791,80.2094,Assault,2024-11-13,01:49,Wednesday,11,Commercial,10,107,High Risk,Chennai,Anna Nagar
+13.0091,80.2053,Theft,2025-02-09,21:12,Sunday,2,Industrial,4,84,Medium Risk,Chennai,Guindy
+13.0125,80.208,Robbery,2024-02-18,01:01,Sunday,2,Industrial,7,81,High Risk,Chennai,Guindy
+13.0316,80.163,Robbery,2024-11-24,23:51,Sunday,11,Residential,5,40,Medium Risk,Chennai,Porur
+12.918,80.0956,Vandalism,2025-02-13,19:54,Thursday,2,Transit,9,119,High Risk,Chennai,Tambaram
+13.1047,80.2469,Assault,2025-01-11,18:06,Saturday,1,Industrial,3,129,High Risk,Chennai,Perambur
+13.0896,80.2068,Theft,2024-08-09,21:34,Friday,8,Commercial,4,139,Medium Risk,Chennai,Anna Nagar
+13.0382,80.2325,Burglary,2024-08-01,01:36,Thursday,8,Transit,8,87,Medium Risk,Chennai,T. Nagar
+12.9995,80.25,Theft,2024-07-01,19:36,Monday,7,Residential,1,25,Low Risk,Chennai,Adyar
+12.9278,80.1054,Assault,2024-05-22,02:40,Wednesday,5,Transit,9,146,High Risk,Chennai,Tambaram
+13.0912,80.2111,Burglary,2024-02-05,04:54,Monday,2,Transit,5,199,High Risk,Chennai,Anna Nagar
+13.0053,80.1972,Burglary,2024-01-06,04:28,Saturday,1,Residential,1,65,Low Risk,Chennai,Guindy
+12.9814,80.2118,Assault,2024-04-19,00:02,Friday,4,Residential,2,47,Medium Risk,Chennai,Velachery
+13.0806,80.2117,Theft,2024-09-07,13:20,Saturday,9,Street,5,129,Medium Risk,Chennai,Anna Nagar
+13.0305,80.2658,Fraud,2024-03-12,18:41,Tuesday,3,Residential,2,72,Low Risk,Chennai,Mylapore
+13.0365,80.2671,Homicide,2024-04-29,11:43,Monday,4,Residential,6,44,Medium Risk,Chennai,Mylapore
+13.0527,80.2828,Theft,2024-10-23,15:52,Wednesday,10,Park,3,16,Low Risk,Chennai,Marina Beach Area
+13.0766,80.1908,Theft,2024-12-30,11:22,Monday,12,Transit,10,164,High Risk,Chennai,Koyambedu
+13.1108,80.2361,Robbery,2024-12-01,02:22,Sunday,12,Commercial,5,101,High Risk,Chennai,Perambur
+13.0312,80.2685,Theft,2024-07-01,21:50,Monday,7,Residential,6,62,Medium Risk,Chennai,Mylapore
+13.0034,80.2069,Theft,2024-01-17,17:49,Wednesday,1,Industrial,4,120,Medium Risk,Chennai,Guindy
+13.089,80.2807,Theft,2024-07-06,16:28,Saturday,7,Street,3,134,Medium Risk,Chennai,George Town
+13.0535,80.2438,Theft,2024-09-26,15:51,Thursday,9,Park,5,77,Medium Risk,Chennai,Nungambakkam
+13.0922,80.2145,Theft,2024-08-07,15:46,Wednesday,8,Commercial,9,118,High Risk,Chennai,Anna Nagar
+13.0809,80.2116,Theft,2024-07-03,12:19,Wednesday,7,Commercial,8,123,High Risk,Chennai,Anna Nagar
+12.9958,80.2495,Theft,2024-07-26,18:56,Friday,7,Street,5,55,Medium Risk,Chennai,Adyar
+13.0062,80.2623,Theft,2024-12-16,09:30,Monday,12,Residential,5,36,Medium Risk,Chennai,Adyar
+13.0354,80.2667,Vandalism,2024-01-11,15:58,Thursday,1,Residential,3,27,Low Risk,Chennai,Mylapore
+13.0729,80.2557,Burglary,2024-04-21,00:47,Sunday,4,Transit,5,75,Medium Risk,Chennai,Egmore
+13.012,80.2076,Vandalism,2024-06-26,04:52,Wednesday,6,Industrial,8,133,High Risk,Chennai,Guindy
+13.0386,80.2378,Assault,2024-10-26,04:43,Saturday,10,Commercial,7,158,High Risk,Chennai,T. Nagar
+12.9939,80.2566,Fraud,2024-01-23,17:24,Tuesday,1,Transit,10,176,High Risk,Chennai,Adyar
+13.1176,80.2495,Assault,2025-02-18,20:32,Tuesday,2,Industrial,7,135,High Risk,Chennai,Perambur
+13.0751,80.2679,Burglary,2024-10-08,19:04,Tuesday,10,Transit,5,135,Medium Risk,Chennai,Egmore
+13.0566,80.2377,Fraud,2024-04-02,13:49,Tuesday,4,Transit,8,80,Medium Risk,Chennai,Nungambakkam
+13.0571,80.2453,Theft,2024-05-08,14:39,Wednesday,5,Commercial,8,190,High Risk,Chennai,Nungambakkam
+12.9309,80.1031,Vandalism,2024-09-21,12:43,Saturday,9,Industrial,5,75,Medium Risk,Chennai,Tambaram
+13.0541,80.2834,Robbery,2024-11-29,19:45,Friday,11,Park,5,39,Medium Risk,Chennai,Marina Beach Area
+13.0475,80.2805,Drug Offense,2024-07-10,08:06,Wednesday,7,Residential,3,17,Low Risk,Chennai,Marina Beach Area
+13.0527,80.2895,Homicide,2024-12-25,19:14,Wednesday,12,Park,2,38,Medium Risk,Chennai,Marina Beach Area
+13.042,80.2667,Drug Offense,2025-02-10,12:01,Monday,2,Residential,5,20,Medium Risk,Chennai,Mylapore
+13.0088,80.2079,Assault,2024-12-03,18:39,Tuesday,12,Industrial,6,129,High Risk,Chennai,Guindy
+13.0363,80.2294,Burglary,2024-07-20,02:10,Saturday,7,Commercial,4,78,Medium Risk,Chennai,T. Nagar
+13.0846,80.2899,Fraud,2024-01-05,17:20,Friday,1,Commercial,4,80,Medium Risk,Chennai,George Town
+13.0464,80.2895,Burglary,2024-06-29,19:01,Saturday,6,Park,1,39,Low Risk,Chennai,Marina Beach Area
+12.9861,80.2166,Robbery,2024-07-18,21:02,Thursday,7,Residential,2,76,Medium Risk,Chennai,Velachery
+13.0734,80.2623,Assault,2025-01-22,01:09,Wednesday,1,Transit,4,86,Medium Risk,Chennai,Egmore
+13.1097,80.2385,Theft,2024-05-12,13:02,Sunday,5,Industrial,3,116,Medium Risk,Chennai,Perambur
+13.0801,80.2683,Drug Offense,2024-11-25,11:42,Monday,11,Transit,6,119,Medium Risk,Chennai,Egmore
+13.0427,80.2306,Theft,2024-10-16,20:08,Wednesday,10,Street,6,86,Medium Risk,Chennai,T. Nagar
+13.0304,80.275,Theft,2025-01-23,16:02,Thursday,1,Residential,5,32,Medium Risk,Chennai,Mylapore
+13.0843,80.2084,Robbery,2024-04-10,01:22,Wednesday,4,Park,4,34,Medium Risk,Chennai,Anna Nagar
+13.1095,80.2477,Burglary,2024-10-12,00:46,Saturday,10,Commercial,8,64,Medium Risk,Chennai,Perambur
+12.9974,80.2588,Theft,2025-02-13,12:29,Thursday,2,Residential,6,29,Medium Risk,Chennai,Adyar
+13.044,80.15,Assault,2024-11-01,18:17,Friday,11,Transit,7,120,High Risk,Chennai,Porur
+13.0344,80.2703,Assault,2024-08-13,04:12,Tuesday,8,Residential,6,45,Medium Risk,Chennai,Mylapore
+12.9212,80.0944,Burglary,2024-12-30,00:35,Monday,12,Transit,6,97,Medium Risk,Chennai,Tambaram
+13.0043,80.2508,Robbery,2024-02-16,03:20,Friday,2,Residential,2,69,Medium Risk,Chennai,Adyar
+13.0906,80.2923,Theft,2024-09-26,17:18,Thursday,9,Commercial,4,188,High Risk,Chennai,George Town
+13.1161,80.2395,Theft,2024-03-20,12:08,Wednesday,3,Industrial,8,65,Medium Risk,Chennai,Perambur
+13.0534,80.2776,Robbery,2024-02-10,20:29,Saturday,2,Park,4,27,Medium Risk,Chennai,Marina Beach Area
+13.0745,80.2607,Burglary,2025-02-07,03:18,Friday,2,Transit,10,189,High Risk,Chennai,Egmore
+13.0432,80.2642,Assault,2024-04-23,23:49,Tuesday,4,Street,5,117,High Risk,Chennai,Mylapore
+13.0702,80.2622,Drug Offense,2024-07-22,15:37,Monday,7,Street,5,87,Medium Risk,Chennai,Egmore
+13.0475,80.2276,Vandalism,2024-04-26,14:24,Friday,4,Commercial,4,78,Medium Risk,Chennai,T. Nagar
+12.9765,80.2251,Assault,2024-08-31,04:59,Saturday,8,Commercial,8,77,High Risk,Chennai,Velachery
+13.0392,80.1599,Burglary,2024-06-22,00:15,Saturday,6,Residential,6,78,Medium Risk,Chennai,Porur
+13.0026,80.2702,Burglary,2024-03-02,19:41,Saturday,3,Park,1,18,Low Risk,Chennai,Besant Nagar
+13.0586,80.2368,Theft,2024-01-21,19:08,Sunday,1,Transit,10,188,High Risk,Chennai,Nungambakkam
+13.0896,80.2816,Theft,2024-01-17,09:26,Wednesday,1,Park,3,60,Medium Risk,Chennai,George Town
+12.9316,80.106,Theft,2025-01-03,09:13,Friday,1,Transit,6,94,Medium Risk,Chennai,Tambaram
+13.0,80.2029,Theft,2024-03-11,09:12,Monday,3,Park,3,54,Low Risk,Chennai,Guindy
+13.0429,80.1587,Robbery,2024-01-09,21:28,Tuesday,1,Residential,5,54,Medium Risk,Chennai,Porur
+13.1148,80.247,Theft,2024-04-16,20:35,Tuesday,4,Industrial,4,75,Medium Risk,Chennai,Perambur
+13.0489,80.2787,Drug Offense,2024-04-03,20:02,Wednesday,4,Park,2,58,Low Risk,Chennai,Marina Beach Area
+13.0897,80.2108,Assault,2024-03-15,22:39,Friday,3,Commercial,9,122,High Risk,Chennai,Anna Nagar
+13.044,80.287,Theft,2024-11-30,17:02,Saturday,11,Park,3,15,Low Risk,Chennai,Marina Beach Area
+12.9953,80.2642,Assault,2024-01-05,03:26,Friday,1,Park,5,63,Medium Risk,Chennai,Besant Nagar
+13.0907,80.2811,Theft,2024-09-29,11:31,Sunday,9,Residential,5,82,Medium Risk,Chennai,George Town
+12.9853,80.2191,Theft,2024-10-11,11:43,Friday,10,Residential,2,44,Low Risk,Chennai,Velachery
+13.005,80.2499,Theft,2024-03-23,16:08,Saturday,3,Residential,5,38,Medium Risk,Chennai,Adyar
+13.0677,80.2654,Assault,2024-01-31,00:27,Wednesday,1,Transit,9,134,High Risk,Chennai,Egmore
+13.0744,80.2623,Theft,2024-11-20,19:49,Wednesday,11,Transit,9,182,High Risk,Chennai,Egmore
+13.0077,80.21,Vandalism,2024-05-06,12:13,Monday,5,Commercial,5,111,Medium Risk,Chennai,Guindy
+13.0564,80.2434,Theft,2024-09-07,14:22,Saturday,9,Commercial,10,70,High Risk,Chennai,Nungambakkam
+12.9873,80.2152,Vandalism,2024-10-07,09:42,Monday,10,Residential,2,53,Low Risk,Chennai,Velachery
+13.0639,80.2487,Fraud,2024-01-09,20:09,Tuesday,1,Commercial,8,122,High Risk,Chennai,Nungambakkam
+13.0806,80.2055,Theft,2024-12-14,13:49,Saturday,12,Commercial,9,154,High Risk,Chennai,Anna Nagar
+12.9861,80.2234,Robbery,2025-01-04,23:25,Saturday,1,Residential,5,40,Medium Risk,Chennai,Velachery
+13.0626,80.239,Assault,2024-11-04,02:49,Monday,11,Commercial,7,166,High Risk,Chennai,Nungambakkam
+13.0491,80.2832,Burglary,2024-08-20,18:47,Tuesday,8,Transit,4,171,High Risk,Chennai,Marina Beach Area
+13.0854,80.2809,Robbery,2024-11-09,00:58,Saturday,11,Industrial,6,61,High Risk,Chennai,George Town
+13.0908,80.2882,Vandalism,2024-03-03,02:19,Sunday,3,Commercial,5,107,Medium Risk,Chennai,George Town
+13.0444,80.1559,Robbery,2024-07-08,04:12,Monday,7,Residential,2,47,Medium Risk,Chennai,Porur
+12.9231,80.0929,Drug Offense,2024-12-26,23:51,Thursday,12,Transit,9,192,High Risk,Chennai,Tambaram
+13.0104,80.1958,Assault,2024-05-10,18:52,Friday,5,Commercial,5,83,High Risk,Chennai,Guindy
+12.9751,80.2202,Assault,2024-02-25,21:17,Sunday,2,Residential,3,18,Medium Risk,Chennai,Velachery
+13.0025,80.2637,Robbery,2025-01-19,01:27,Sunday,1,Residential,1,22,Low Risk,Chennai,Adyar
+13.0532,80.2844,Fraud,2024-09-30,15:00,Monday,9,Industrial,7,81,Medium Risk,Chennai,Marina Beach Area
+13.0458,80.2283,Assault,2024-09-28,18:42,Saturday,9,Commercial,7,97,High Risk,Chennai,T. Nagar
+13.0956,80.289,Theft,2024-04-02,09:41,Tuesday,4,Industrial,7,97,Medium Risk,Chennai,George Town
+12.9247,80.1004,Vandalism,2024-05-08,10:50,Wednesday,5,Transit,9,76,High Risk,Chennai,Tambaram
+12.9876,80.2248,Theft,2024-06-11,12:35,Tuesday,6,Residential,4,68,Medium Risk,Chennai,Velachery
+13.1074,80.2461,Robbery,2024-05-16,22:34,Thursday,5,Industrial,5,110,High Risk,Chennai,Perambur
+13.0657,80.2444,Burglary,2024-07-14,03:49,Sunday,7,Commercial,10,158,High Risk,Chennai,Nungambakkam
+12.9961,80.2613,Theft,2024-09-17,13:43,Tuesday,9,Residential,5,70,Medium Risk,Chennai,Adyar
+13.0028,80.2073,Robbery,2025-02-14,18:23,Friday,2,Industrial,7,128,High Risk,Chennai,Guindy
+13.0353,80.1603,Theft,2024-06-27,09:43,Thursday,6,Residential,2,42,Low Risk,Chennai,Porur
+13.0631,80.1888,Theft,2024-10-25,10:09,Friday,10,Transit,8,155,High Risk,Chennai,Koyambedu
+13.0013,80.2543,Assault,2024-05-31,03:37,Friday,5,Residential,1,53,Medium Risk,Chennai,Adyar
+13.0456,80.1638,Theft,2024-12-03,09:24,Tuesday,12,Residential,3,64,Medium Risk,Chennai,Porur
+13.0519,80.282,Assault,2024-01-16,00:08,Tuesday,1,Transit,8,81,High Risk,Chennai,Marina Beach Area
+12.9193,80.0991,Theft,2024-08-30,15:11,Friday,8,Transit,10,118,High Risk,Chennai,Tambaram
+13.0337,80.1616,Theft,2024-08-10,13:21,Saturday,8,Residential,3,30,Low Risk,Chennai,Porur
+13.0345,80.1555,Theft,2025-02-01,16:13,Saturday,2,Residential,2,38,Low Risk,Chennai,Porur
+12.978,80.2123,Theft,2024-05-26,14:09,Sunday,5,Residential,1,51,Low Risk,Chennai,Velachery
+13.0299,80.2738,Theft,2024-04-06,16:45,Saturday,4,Transit,4,66,Medium Risk,Chennai,Mylapore
+12.9238,80.1075,Theft,2024-08-29,11:14,Thursday,8,Transit,10,181,High Risk,Chennai,Tambaram
+12.923,80.0986,Fraud,2024-12-24,09:25,Tuesday,12,Transit,8,68,Medium Risk,Chennai,Tambaram
+13.032,80.1564,Robbery,2024-08-16,21:14,Friday,8,Transit,7,103,High Risk,Chennai,Porur
+13.078,80.2086,Theft,2024-10-21,15:34,Monday,10,Commercial,4,103,Medium Risk,Chennai,Anna Nagar
+13.013,80.2056,Fraud,2025-01-25,17:56,Saturday,1,Industrial,7,130,High Risk,Chennai,Guindy
+12.9971,80.2609,Robbery,2024-05-28,04:07,Tuesday,5,Park,6,55,High Risk,Chennai,Besant Nagar
+13.0537,80.2416,Theft,2024-10-08,12:48,Tuesday,10,Street,7,131,High Risk,Chennai,Nungambakkam
+13.0418,80.235,Robbery,2024-03-20,03:53,Wednesday,3,Commercial,7,132,High Risk,Chennai,T. Nagar
+13.0502,80.2766,Theft,2024-07-29,14:24,Monday,7,Park,6,68,Medium Risk,Chennai,Marina Beach Area
+12.9273,80.0958,Vandalism,2024-05-13,03:37,Monday,5,Transit,8,149,High Risk,Chennai,Tambaram
+12.9796,80.2215,Burglary,2024-08-29,19:42,Thursday,8,Transit,7,148,High Risk,Chennai,Velachery
+13.0488,80.2822,Robbery,2024-04-07,22:42,Sunday,4,Park,6,69,High Risk,Chennai,Marina Beach Area
+13.0451,80.2332,Robbery,2025-02-21,23:21,Friday,2,Commercial,8,128,High Risk,Chennai,T. Nagar
+13.1176,80.2503,Theft,2024-10-20,21:53,Sunday,10,Industrial,3,70,Medium Risk,Chennai,Perambur
+13.0133,80.2041,Theft,2024-02-15,17:08,Thursday,2,Transit,4,164,Medium Risk,Chennai,Guindy
+13.055,80.2367,Robbery,2024-02-12,02:47,Monday,2,Street,8,101,High Risk,Chennai,Nungambakkam
+13.0857,80.2131,Theft,2024-12-23,18:33,Monday,12,Commercial,8,183,High Risk,Chennai,Anna Nagar
+13.0488,80.2896,Theft,2024-09-01,11:36,Sunday,9,Park,2,51,Low Risk,Chennai,Marina Beach Area
+13.0618,80.2437,Robbery,2024-02-08,01:53,Thursday,2,Commercial,5,179,High Risk,Chennai,Nungambakkam
+13.0045,80.263,Theft,2024-03-08,15:47,Friday,3,Residential,5,81,Medium Risk,Chennai,Adyar
+13.0413,80.1508,Theft,2024-06-14,20:48,Friday,6,Residential,3,44,Low Risk,Chennai,Porur
+12.9236,80.1023,Homicide,2024-10-11,04:54,Friday,10,Street,4,109,High Risk,Chennai,Tambaram
+13.064,80.2399,Assault,2025-01-22,20:52,Wednesday,1,Commercial,7,63,High Risk,Chennai,Nungambakkam
+13.0021,80.2685,Assault,2024-02-04,21:35,Sunday,2,Park,4,43,Medium Risk,Chennai,Besant Nagar
+13.1119,80.2481,Robbery,2024-03-05,20:14,Tuesday,3,Industrial,5,57,Medium Risk,Chennai,Perambur
+13.095,80.2898,Theft,2024-01-05,15:15,Friday,1,Residential,1,55,Low Risk,Chennai,George Town
+13.0925,80.2805,Theft,2025-01-30,18:13,Thursday,1,Commercial,5,63,Medium Risk,Chennai,George Town
+13.0882,80.2868,Robbery,2024-08-09,02:46,Friday,8,Commercial,6,149,High Risk,Chennai,George Town
+12.9984,80.2642,Assault,2024-07-23,20:05,Tuesday,7,Park,6,68,High Risk,Chennai,Besant Nagar
+13.0706,80.194,Robbery,2024-04-12,04:03,Friday,4,Transit,9,71,High Risk,Chennai,Koyambedu
+12.978,80.218,Theft,2024-12-17,15:06,Tuesday,12,Street,3,117,Medium Risk,Chennai,Velachery
+13.0848,80.2096,Theft,2024-10-14,21:37,Monday,10,Commercial,4,137,Medium Risk,Chennai,Anna Nagar
+12.9932,80.2726,Robbery,2024-03-22,01:30,Friday,3,Park,5,84,High Risk,Chennai,Besant Nagar
+13.0396,80.2737,Drug Offense,2024-04-18,16:46,Thursday,4,Residential,2,47,Low Risk,Chennai,Mylapore
+13.0491,80.2792,Vandalism,2024-05-30,20:25,Thursday,5,Park,6,90,Medium Risk,Chennai,Marina Beach Area
+12.9992,80.2522,Assault,2024-05-10,21:36,Friday,5,Residential,4,73,Medium Risk,Chennai,Adyar
+13.0952,80.2919,Theft,2024-03-12,21:36,Tuesday,3,Commercial,8,167,High Risk,Chennai,George Town
+12.978,80.2242,Fraud,2024-05-19,11:42,Sunday,5,Residential,3,44,Low Risk,Chennai,Velachery
+13.055,80.2449,Assault,2024-04-17,03:37,Wednesday,4,Commercial,5,129,High Risk,Chennai,Nungambakkam
+13.0392,80.2737,Robbery,2025-02-09,21:42,Sunday,2,Residential,5,90,High Risk,Chennai,Mylapore
+13.0494,80.2843,Theft,2024-02-27,21:41,Tuesday,2,Industrial,3,64,Medium Risk,Chennai,Marina Beach Area
+13.0731,80.2676,Drug Offense,2025-02-12,05:53,Wednesday,2,Transit,9,67,Medium Risk,Chennai,Egmore
+13.0054,80.265,Robbery,2025-02-07,18:36,Friday,2,Park,6,89,High Risk,Chennai,Besant Nagar
+13.0463,80.2341,Theft,2024-04-08,16:23,Monday,4,Commercial,6,133,High Risk,Chennai,T. Nagar
+13.0019,80.2629,Robbery,2024-06-15,19:35,Saturday,6,Transit,7,146,High Risk,Chennai,Besant Nagar
+12.9762,80.2128,Theft,2024-08-18,13:48,Sunday,8,Residential,5,42,Medium Risk,Chennai,Velachery
+13.0682,80.2622,Burglary,2024-04-29,00:19,Monday,4,Transit,7,196,High Risk,Chennai,Egmore
+13.0418,80.2308,Burglary,2024-09-22,04:55,Sunday,9,Commercial,7,182,High Risk,Chennai,T. Nagar
+13.0399,80.2291,Assault,2025-01-23,22:23,Thursday,1,Commercial,10,145,High Risk,Chennai,T. Nagar
+13.0944,80.2831,Theft,2024-04-03,20:45,Wednesday,4,Commercial,9,148,High Risk,Chennai,George Town
+12.9977,80.2623,Vandalism,2024-10-26,21:41,Saturday,10,Park,4,41,Medium Risk,Chennai,Besant Nagar
+13.0409,80.2393,Fraud,2024-01-13,14:33,Saturday,1,Commercial,10,120,High Risk,Chennai,T. Nagar
+13.0879,80.2817,Vandalism,2024-06-11,07:51,Tuesday,6,Commercial,10,197,High Risk,Chennai,George Town
+13.0521,80.2855,Drug Offense,2025-01-31,17:25,Friday,1,Park,6,79,Medium Risk,Chennai,Marina Beach Area
+13.0014,80.206,Theft,2024-05-03,11:51,Friday,5,Industrial,4,103,Medium Risk,Chennai,Guindy
+13.0034,80.2677,Assault,2024-06-24,02:02,Monday,6,Park,5,51,Medium Risk,Chennai,Besant Nagar
+13.0339,80.1553,Burglary,2024-02-07,19:57,Wednesday,2,Residential,6,40,Medium Risk,Chennai,Porur
+13.0094,80.2068,Fraud,2025-02-07,09:26,Friday,2,Industrial,3,58,Low Risk,Chennai,Guindy
+13.116,80.2437,Robbery,2024-02-10,21:48,Saturday,2,Industrial,6,79,High Risk,Chennai,Perambur
+13.04,80.2381,Burglary,2024-04-29,03:58,Monday,4,Commercial,8,76,Medium Risk,Chennai,T. Nagar
+13.0522,80.2396,Assault,2024-08-07,23:42,Wednesday,8,Commercial,4,150,High Risk,Chennai,Nungambakkam
+12.9281,80.0994,Burglary,2024-10-05,20:11,Saturday,10,Transit,9,134,High Risk,Chennai,Tambaram
+13.0915,80.2123,Burglary,2024-08-18,03:13,Sunday,8,Commercial,6,149,High Risk,Chennai,Anna Nagar
+13.0348,80.2312,Robbery,2024-01-18,18:15,Thursday,1,Commercial,9,79,High Risk,Chennai,T. Nagar
+13.0073,80.2025,Vandalism,2024-11-05,23:34,Tuesday,11,Commercial,6,194,High Risk,Chennai,Guindy
+13.0639,80.1963,Theft,2024-08-23,10:11,Friday,8,Transit,7,176,High Risk,Chennai,Koyambedu
+13.0647,80.2,Theft,2024-05-08,14:52,Wednesday,5,Transit,7,173,High Risk,Chennai,Koyambedu
+13.0117,80.2038,Theft,2024-07-24,09:46,Wednesday,7,Industrial,7,62,Medium Risk,Chennai,Guindy
+13.075,80.2613,Burglary,2024-04-02,03:58,Tuesday,4,Transit,4,108,Medium Risk,Chennai,Egmore
+13.0509,80.2754,Assault,2024-12-17,03:44,Tuesday,12,Park,2,55,Medium Risk,Chennai,Marina Beach Area
+13.0011,80.2729,Fraud,2025-01-24,11:15,Friday,1,Park,6,50,Medium Risk,Chennai,Besant Nagar
+13.0533,80.2388,Theft,2024-01-27,12:32,Saturday,1,Street,8,129,High Risk,Chennai,Nungambakkam
+12.9287,80.0944,Theft,2024-09-07,09:40,Saturday,9,Transit,9,155,High Risk,Chennai,Tambaram
+12.9858,80.218,Burglary,2024-06-07,04:22,Friday,6,Residential,3,36,Low Risk,Chennai,Velachery
+13.0626,80.1938,Robbery,2024-12-16,00:22,Monday,12,Transit,5,122,High Risk,Chennai,Koyambedu
+12.9272,80.0925,Fraud,2024-06-25,16:27,Tuesday,6,Transit,9,100,High Risk,Chennai,Tambaram
+13.0605,80.2394,Homicide,2024-11-27,21:03,Wednesday,11,Commercial,9,101,High Risk,Chennai,Nungambakkam
+13.0074,80.1957,Theft,2024-07-27,20:48,Saturday,7,Industrial,5,69,Medium Risk,Chennai,Guindy
+13.009,80.2099,Theft,2024-12-09,15:28,Monday,12,Industrial,3,123,Medium Risk,Chennai,Guindy
+13.0345,80.2288,Burglary,2024-10-07,03:03,Monday,10,Commercial,8,62,Medium Risk,Chennai,T. Nagar
+13.0954,80.2891,Theft,2024-10-08,20:22,Tuesday,10,Commercial,5,112,Medium Risk,Chennai,George Town
+12.9929,80.267,Theft,2024-03-24,19:29,Sunday,3,Park,3,37,Low Risk,Chennai,Besant Nagar
+12.9269,80.0935,Drug Offense,2024-08-02,10:09,Friday,8,Street,3,118,Medium Risk,Chennai,Tambaram
+12.9216,80.103,Fraud,2025-01-09,19:36,Thursday,1,Transit,9,69,Medium Risk,Chennai,Tambaram
+12.9219,80.1046,Theft,2024-12-25,20:07,Wednesday,12,Transit,5,60,Medium Risk,Chennai,Tambaram
+13.0893,80.2033,Robbery,2024-05-27,02:38,Monday,5,Transit,4,68,Medium Risk,Chennai,Anna Nagar
+13.0737,80.1977,Burglary,2024-08-25,18:19,Sunday,8,Transit,5,129,Medium Risk,Chennai,Koyambedu
+13.0979,80.2807,Burglary,2024-12-01,20:16,Sunday,12,Commercial,10,63,High Risk,Chennai,George Town
+13.1168,80.2374,Fraud,2025-01-16,12:37,Thursday,1,Transit,9,167,High Risk,Chennai,Perambur
+13.0675,80.2609,Robbery,2024-12-01,22:39,Sunday,12,Transit,7,173,High Risk,Chennai,Egmore
+13.1064,80.2479,Theft,2025-02-13,12:24,Thursday,2,Industrial,7,86,Medium Risk,Chennai,Perambur
+12.9246,80.1028,Robbery,2024-11-29,23:43,Friday,11,Transit,10,186,High Risk,Chennai,Tambaram
+13.1167,80.2384,Theft,2024-05-29,19:16,Wednesday,5,Industrial,3,132,Medium Risk,Chennai,Perambur
+12.9949,80.2631,Theft,2024-06-14,21:12,Friday,6,Park,3,72,Medium Risk,Chennai,Besant Nagar
+13.0053,80.2619,Theft,2025-01-28,19:00,Tuesday,1,Transit,9,125,High Risk,Chennai,Besant Nagar
+13.0762,80.2612,Theft,2025-01-28,13:43,Tuesday,1,Street,6,102,Medium Risk,Chennai,Egmore
+13.061,80.2374,Theft,2025-01-08,11:47,Wednesday,1,Commercial,5,182,High Risk,Chennai,Nungambakkam
+13.0705,80.2012,Theft,2024-04-01,12:32,Monday,4,Transit,5,82,Medium Risk,Chennai,Koyambedu
+12.9226,80.0999,Burglary,2024-06-02,19:55,Sunday,6,Transit,10,140,High Risk,Chennai,Tambaram
+12.9888,80.2178,Robbery,2024-01-27,23:20,Saturday,1,Industrial,8,107,High Risk,Chennai,Velachery
+13.0602,80.2437,Theft,2024-09-11,11:10,Wednesday,9,Commercial,7,175,High Risk,Chennai,Nungambakkam
+13.0901,80.2852,Drug Offense,2024-04-12,00:00,Friday,4,Commercial,5,137,Medium Risk,Chennai,George Town
+13.0948,80.2872,Burglary,2024-12-10,22:53,Tuesday,12,Commercial,6,95,Medium Risk,Chennai,George Town
+12.9986,80.2674,Robbery,2024-01-01,23:47,Monday,1,Park,5,42,Medium Risk,Chennai,Besant Nagar
+13.0044,80.2685,Robbery,2024-08-24,01:23,Saturday,8,Transit,4,137,High Risk,Chennai,Besant Nagar
+13.0693,80.2547,Theft,2024-01-28,16:18,Sunday,1,Transit,4,142,Medium Risk,Chennai,Egmore
+13.0475,80.2882,Vandalism,2025-01-15,01:10,Wednesday,1,Park,5,33,Medium Risk,Chennai,Marina Beach Area
+13.0883,80.2125,Theft,2024-03-21,15:39,Thursday,3,Commercial,5,73,Medium Risk,Chennai,Anna Nagar
+12.9756,80.2177,Burglary,2024-07-23,20:38,Tuesday,7,Residential,5,66,Medium Risk,Chennai,Velachery
+13.1163,80.2481,Assault,2024-09-09,22:43,Monday,9,Industrial,7,56,High Risk,Chennai,Perambur
+13.0632,80.2472,Theft,2024-12-15,13:52,Sunday,12,Commercial,10,74,High Risk,Chennai,Nungambakkam
+13.0,80.1974,Assault,2024-06-24,02:27,Monday,6,Industrial,8,134,High Risk,Chennai,Guindy
+13.0015,80.2499,Theft,2024-05-22,17:23,Wednesday,5,Industrial,4,46,Medium Risk,Chennai,Adyar
+13.0442,80.2786,Vandalism,2024-02-26,02:08,Monday,2,Park,3,90,Medium Risk,Chennai,Marina Beach Area
+13.0447,80.2363,Theft,2025-02-22,09:07,Saturday,2,Commercial,10,91,High Risk,Chennai,T. Nagar
+13.032,80.1614,Fraud,2024-11-09,14:03,Saturday,11,Residential,1,53,Low Risk,Chennai,Porur
+13.1158,80.2501,Assault,2024-11-26,04:12,Tuesday,11,Commercial,6,160,High Risk,Chennai,Perambur
+12.9992,80.2508,Theft,2024-08-23,13:35,Friday,8,Residential,4,66,Medium Risk,Chennai,Adyar
+13.0658,80.1873,Burglary,2024-04-16,18:18,Tuesday,4,Street,4,101,Medium Risk,Chennai,Koyambedu
+13.0371,80.2667,Theft,2024-06-18,17:43,Tuesday,6,Residential,3,32,Low Risk,Chennai,Mylapore
+12.9967,80.253,Vandalism,2024-11-10,02:22,Sunday,11,Residential,6,29,Medium Risk,Chennai,Adyar
+12.9885,80.2201,Robbery,2024-02-20,02:17,Tuesday,2,Industrial,7,72,High Risk,Chennai,Velachery
+13.0535,80.2829,Robbery,2024-06-25,22:29,Tuesday,6,Transit,9,111,High Risk,Chennai,Marina Beach Area
+12.9962,80.2637,Robbery,2025-01-04,04:13,Saturday,1,Park,1,48,Medium Risk,Chennai,Besant Nagar
+12.9246,80.1026,Burglary,2024-11-28,23:03,Thursday,11,Transit,8,188,High Risk,Chennai,Tambaram
+13.1138,80.2444,Assault,2024-08-01,23:44,Thursday,8,Industrial,4,67,Medium Risk,Chennai,Perambur
+13.0563,80.237,Robbery,2024-12-10,03:01,Tuesday,12,Transit,4,165,High Risk,Chennai,Nungambakkam
+13.0668,80.2356,Burglary,2024-11-19,04:35,Tuesday,11,Residential,3,79,Medium Risk,Chennai,Nungambakkam
+13.0634,80.1911,Burglary,2024-09-06,02:23,Friday,9,Transit,6,170,High Risk,Chennai,Koyambedu
+13.0928,80.2804,Theft,2024-06-20,21:16,Thursday,6,Commercial,7,72,Medium Risk,Chennai,George Town
+12.9871,80.2176,Theft,2024-11-03,20:54,Sunday,11,Residential,2,23,Low Risk,Chennai,Velachery
+13.0052,80.2618,Assault,2024-12-07,04:21,Saturday,12,Park,1,90,Medium Risk,Chennai,Besant Nagar
+12.9926,80.2594,Robbery,2024-03-05,18:03,Tuesday,3,Park,2,66,Medium Risk,Chennai,Besant Nagar
+13.0565,80.282,Theft,2024-05-05,12:59,Sunday,5,Park,4,44,Medium Risk,Chennai,Marina Beach Area
+13.0545,80.2755,Theft,2024-11-30,19:27,Saturday,11,Park,2,60,Low Risk,Chennai,Marina Beach Area
+12.996,80.2591,Assault,2024-04-16,04:56,Tuesday,4,Residential,4,31,Medium Risk,Chennai,Adyar
+13.1148,80.2487,Vandalism,2024-06-30,21:15,Sunday,6,Industrial,8,111,High Risk,Chennai,Perambur
+13.1105,80.2484,Robbery,2024-11-19,03:34,Tuesday,11,Transit,8,199,High Risk,Chennai,Perambur
+13.0899,80.2826,Theft,2024-05-21,09:19,Tuesday,5,Commercial,10,158,High Risk,Chennai,George Town
+13.045,80.2848,Assault,2025-01-24,03:11,Friday,1,Street,4,121,High Risk,Chennai,Marina Beach Area
+13.0076,80.2044,Theft,2024-07-29,14:51,Monday,7,Industrial,6,99,Medium Risk,Chennai,Guindy
+13.0736,80.1929,Assault,2025-01-21,23:13,Tuesday,1,Transit,5,60,Medium Risk,Chennai,Koyambedu
+12.9773,80.2187,Robbery,2024-01-30,01:33,Tuesday,1,Residential,4,70,Medium Risk,Chennai,Velachery
+13.0687,80.2597,Theft,2024-12-19,11:26,Thursday,12,Residential,3,80,Medium Risk,Chennai,Egmore
+13.0536,80.2485,Theft,2025-02-19,16:04,Wednesday,2,Street,8,67,Medium Risk,Chennai,Nungambakkam
+13.0881,80.2893,Theft,2024-03-16,21:36,Saturday,3,Commercial,5,132,Medium Risk,Chennai,George Town
+13.0366,80.2293,Assault,2025-01-26,03:45,Sunday,1,Street,5,46,Medium Risk,Chennai,T. Nagar
+13.0705,80.189,Burglary,2025-01-20,19:38,Monday,1,Street,4,134,Medium Risk,Chennai,Koyambedu
+12.9314,80.1051,Drug Offense,2024-08-23,00:10,Friday,8,Transit,8,141,High Risk,Chennai,Tambaram
+13.0022,80.1966,Theft,2024-05-06,10:07,Monday,5,Industrial,3,106,Medium Risk,Chennai,Guindy
+13.0031,80.2056,Drug Offense,2024-11-12,02:36,Tuesday,11,Industrial,8,65,Medium Risk,Chennai,Guindy
+13.0409,80.2633,Theft,2024-10-11,20:16,Friday,10,Residential,6,17,Medium Risk,Chennai,Mylapore
+13.065,80.236,Theft,2024-02-02,13:45,Friday,2,Industrial,6,93,Medium Risk,Chennai,Nungambakkam
+13.0918,80.2173,Vandalism,2024-05-13,22:40,Monday,5,Transit,10,194,High Risk,Chennai,Anna Nagar
+13.0399,80.2335,Assault,2024-09-01,03:06,Sunday,9,Commercial,4,87,Medium Risk,Chennai,T. Nagar
+13.0434,80.2868,Assault,2024-07-16,19:36,Tuesday,7,Park,1,19,Low Risk,Chennai,Marina Beach Area
+12.9998,80.2635,Theft,2025-02-22,10:54,Saturday,2,Park,1,38,Low Risk,Chennai,Besant Nagar
+13.0963,80.2939,Theft,2025-01-22,19:37,Wednesday,1,Industrial,7,131,High Risk,Chennai,George Town
+13.063,80.2359,Assault,2025-01-09,23:16,Thursday,1,Commercial,7,108,High Risk,Chennai,Nungambakkam
+13.0553,80.2483,Burglary,2024-04-02,19:29,Tuesday,4,Transit,8,60,Medium Risk,Chennai,Nungambakkam
+13.0913,80.2156,Assault,2025-02-21,19:18,Friday,2,Park,5,36,Medium Risk,Chennai,Anna Nagar
+13.0835,80.2041,Assault,2025-02-25,02:58,Tuesday,2,Commercial,4,97,High Risk,Chennai,Anna Nagar
+12.9207,80.0959,Theft,2024-01-05,21:09,Friday,1,Transit,9,92,High Risk,Chennai,Tambaram
+13.0725,80.2609,Theft,2024-11-24,21:47,Sunday,11,Park,6,52,Medium Risk,Chennai,Egmore
+13.114,80.2456,Theft,2024-01-03,14:34,Wednesday,1,Industrial,5,125,Medium Risk,Chennai,Perambur
+13.0365,80.2604,Fraud,2024-10-06,18:07,Sunday,10,Residential,3,67,Medium Risk,Chennai,Mylapore
+12.9254,80.0973,Fraud,2024-09-04,16:44,Wednesday,9,Residential,6,68,Medium Risk,Chennai,Tambaram
+13.0048,80.2503,Theft,2024-11-23,21:23,Saturday,11,Residential,2,49,Low Risk,Chennai,Adyar
+13.0553,80.282,Homicide,2024-05-02,17:06,Thursday,5,Street,5,115,High Risk,Chennai,Marina Beach Area
+13.0856,80.2054,Theft,2024-03-01,09:31,Friday,3,Commercial,5,153,High Risk,Chennai,Anna Nagar
+13.0518,80.2785,Vandalism,2024-09-26,17:53,Thursday,9,Park,2,59,Low Risk,Chennai,Marina Beach Area
+12.9202,80.1023,Robbery,2024-02-07,02:40,Wednesday,2,Transit,6,140,High Risk,Chennai,Tambaram
+13.0776,80.2055,Theft,2024-01-12,21:46,Friday,1,Commercial,8,151,High Risk,Chennai,Anna Nagar
+12.9302,80.1041,Robbery,2024-03-15,02:06,Friday,3,Transit,9,168,High Risk,Chennai,Tambaram
+13.0007,80.2615,Assault,2024-05-03,20:00,Friday,5,Residential,2,80,Medium Risk,Chennai,Adyar
+12.9864,80.2121,Theft,2024-11-20,11:24,Wednesday,11,Commercial,6,140,High Risk,Chennai,Velachery
+12.9232,80.0989,Theft,2024-09-30,21:30,Monday,9,Transit,7,152,High Risk,Chennai,Tambaram
+13.0555,80.2842,Theft,2024-09-08,11:39,Sunday,9,Park,2,17,Low Risk,Chennai,Marina Beach Area
+13.0978,80.2897,Drug Offense,2024-03-30,01:43,Saturday,3,Park,1,53,Low Risk,Chennai,George Town
+13.088,80.2159,Robbery,2024-09-17,03:08,Tuesday,9,Commercial,10,167,High Risk,Chennai,Anna Nagar
+13.0841,80.2141,Theft,2024-03-30,15:25,Saturday,3,Industrial,6,63,Medium Risk,Chennai,Anna Nagar
+13.1147,80.2389,Theft,2024-04-24,13:02,Wednesday,4,Industrial,3,139,Medium Risk,Chennai,Perambur
+13.0659,80.2564,Robbery,2024-06-03,20:17,Monday,6,Transit,7,162,High Risk,Chennai,Egmore
+13.1064,80.2463,Assault,2024-11-12,20:55,Tuesday,11,Industrial,4,76,Medium Risk,Chennai,Perambur
+13.0686,80.196,Robbery,2024-02-04,03:15,Sunday,2,Transit,10,190,High Risk,Chennai,Koyambedu
+13.0943,80.2837,Robbery,2025-01-12,20:55,Sunday,1,Commercial,6,146,High Risk,Chennai,George Town
+13.053,80.2786,Theft,2024-05-31,12:46,Friday,5,Park,4,75,Medium Risk,Chennai,Marina Beach Area
+12.9217,80.1,Drug Offense,2024-10-07,05:35,Monday,10,Transit,6,90,Medium Risk,Chennai,Tambaram
+13.0616,80.2355,Theft,2024-02-20,19:00,Tuesday,2,Commercial,10,165,High Risk,Chennai,Nungambakkam
+13.0467,80.2372,Theft,2024-10-04,15:48,Friday,10,Commercial,5,91,Medium Risk,Chennai,T. Nagar
+13.008,80.2021,Theft,2024-10-10,13:18,Thursday,10,Commercial,6,69,Medium Risk,Chennai,Guindy
+13.0489,80.2414,Theft,2024-03-21,19:37,Thursday,3,Transit,6,107,Medium Risk,Chennai,T. Nagar
+13.0694,80.1957,Theft,2024-09-07,16:50,Saturday,9,Transit,4,142,Medium Risk,Chennai,Koyambedu
+13.0117,80.2096,Burglary,2024-08-21,19:17,Wednesday,8,Street,8,57,Medium Risk,Chennai,Guindy
+13.0472,80.2328,Robbery,2024-05-04,21:54,Saturday,5,Commercial,7,104,High Risk,Chennai,T. Nagar
+13.0839,80.217,Robbery,2024-09-11,19:27,Wednesday,9,Commercial,10,152,High Risk,Chennai,Anna Nagar
+13.0032,80.2628,Fraud,2024-01-02,13:54,Tuesday,1,Park,5,22,Medium Risk,Chennai,Besant Nagar
+13.0882,80.2937,Theft,2024-07-02,14:18,Tuesday,7,Commercial,5,100,Medium Risk,Chennai,George Town
+13.0353,80.2393,Burglary,2024-08-02,20:22,Friday,8,Commercial,5,196,High Risk,Chennai,T. Nagar
+13.0447,80.2269,Assault,2024-12-21,01:44,Saturday,12,Commercial,4,145,High Risk,Chennai,T. Nagar
+13.1112,80.239,Robbery,2024-05-05,22:00,Sunday,5,Industrial,5,100,High Risk,Chennai,Perambur
+13.0395,80.2601,Homicide,2024-10-05,21:53,Saturday,10,Industrial,6,123,High Risk,Chennai,Mylapore
+13.0902,80.2053,Robbery,2024-08-25,00:02,Sunday,8,Commercial,9,145,High Risk,Chennai,Anna Nagar
+13.0352,80.2615,Burglary,2024-09-11,01:41,Wednesday,9,Street,6,79,Medium Risk,Chennai,Mylapore
+13.0387,80.1509,Burglary,2024-11-05,23:40,Tuesday,11,Residential,6,51,Medium Risk,Chennai,Porur
+13.0861,80.2829,Theft,2024-03-21,14:08,Thursday,3,Commercial,9,132,High Risk,Chennai,George Town
+13.0337,80.2665,Theft,2024-10-05,19:13,Saturday,10,Residential,3,74,Medium Risk,Chennai,Mylapore
+13.0533,80.2752,Robbery,2024-11-05,20:48,Tuesday,11,Park,4,47,Medium Risk,Chennai,Marina Beach Area
+12.9856,80.2144,Vandalism,2025-01-24,17:02,Friday,1,Commercial,6,74,Medium Risk,Chennai,Velachery
+13.0301,80.2726,Assault,2024-10-23,20:30,Wednesday,10,Residential,4,15,Medium Risk,Chennai,Mylapore
+13.0954,80.2934,Theft,2024-05-09,15:14,Thursday,5,Commercial,4,180,High Risk,Chennai,George Town
+13.066,80.2439,Theft,2024-11-01,15:17,Friday,11,Commercial,10,199,High Risk,Chennai,Nungambakkam
+12.9775,80.2173,Drug Offense,2024-12-03,16:21,Tuesday,12,Residential,3,25,Low Risk,Chennai,Velachery
+12.9822,80.2119,Assault,2025-01-23,21:22,Thursday,1,Residential,6,85,High Risk,Chennai,Velachery
+12.9296,80.0987,Theft,2024-09-28,14:25,Saturday,9,Transit,10,69,High Risk,Chennai,Tambaram
+13.1184,80.2477,Theft,2025-01-23,15:23,Thursday,1,Industrial,7,46,Medium Risk,Chennai,Perambur
+13.0034,80.2734,Burglary,2024-02-26,01:28,Monday,2,Park,4,21,Low Risk,Chennai,Besant Nagar
+13.0086,80.2054,Theft,2024-03-20,15:26,Wednesday,3,Industrial,6,91,Medium Risk,Chennai,Guindy
+13.1131,80.2493,Fraud,2024-07-08,12:25,Monday,7,Industrial,6,123,Medium Risk,Chennai,Perambur
+13.0851,80.2944,Vandalism,2024-07-05,12:27,Friday,7,Commercial,10,181,High Risk,Chennai,George Town
+13.0802,80.2047,Burglary,2024-09-08,18:51,Sunday,9,Commercial,10,101,High Risk,Chennai,Anna Nagar
+13.0425,80.2788,Robbery,2024-11-28,21:52,Thursday,11,Park,1,77,Medium Risk,Chennai,Marina Beach Area
+13.0387,80.2747,Theft,2024-11-17,16:15,Sunday,11,Residential,6,39,Medium Risk,Chennai,Mylapore
+12.9741,80.2145,Burglary,2025-01-18,02:42,Saturday,1,Residential,3,58,Low Risk,Chennai,Velachery
+13.1082,80.2494,Assault,2024-07-20,02:57,Saturday,7,Industrial,5,73,Medium Risk,Chennai,Perambur
+13.0435,80.2642,Assault,2024-05-31,03:04,Friday,5,Residential,2,84,Medium Risk,Chennai,Mylapore
+13.0038,80.2046,Homicide,2024-09-11,04:19,Wednesday,9,Industrial,5,108,High Risk,Chennai,Guindy
+13.0084,80.1998,Burglary,2024-09-28,01:39,Saturday,9,Industrial,7,57,Medium Risk,Chennai,Guindy
+13.0541,80.2794,Drug Offense,2024-02-10,16:27,Saturday,2,Park,6,47,Medium Risk,Chennai,Marina Beach Area
+13.0925,80.2911,Assault,2024-09-16,21:19,Monday,9,Industrial,3,41,Medium Risk,Chennai,George Town
+13.0005,80.2517,Theft,2024-07-23,09:52,Tuesday,7,Residential,6,42,Medium Risk,Chennai,Adyar
+13.097,80.2843,Theft,2024-03-09,14:07,Saturday,3,Commercial,7,96,Medium Risk,Chennai,George Town
+13.0035,80.2556,Burglary,2024-08-27,21:30,Tuesday,8,Residential,2,87,Medium Risk,Chennai,Adyar
+13.0899,80.2836,Theft,2024-08-14,18:40,Wednesday,8,Commercial,5,119,Medium Risk,Chennai,George Town
+13.0654,80.239,Assault,2024-05-05,00:51,Sunday,5,Commercial,10,84,High Risk,Chennai,Nungambakkam
+13.0045,80.2702,Drug Offense,2024-07-24,23:53,Wednesday,7,Park,1,39,Low Risk,Chennai,Besant Nagar
+12.9996,80.1978,Assault,2025-01-24,01:30,Friday,1,Industrial,3,96,Medium Risk,Chennai,Guindy
+13.072,80.201,Theft,2024-04-03,21:16,Wednesday,4,Industrial,4,55,Medium Risk,Chennai,Koyambedu
+12.9984,80.2512,Theft,2025-01-30,19:19,Thursday,1,Residential,2,68,Low Risk,Chennai,Adyar
+13.0087,80.2632,Vandalism,2024-06-26,19:13,Wednesday,6,Residential,6,37,Medium Risk,Chennai,Adyar
+13.0092,80.1986,Assault,2024-08-27,23:20,Tuesday,8,Industrial,7,45,High Risk,Chennai,Guindy
+12.9808,80.2118,Theft,2024-05-06,10:39,Monday,5,Residential,1,70,Low Risk,Chennai,Velachery
+13.0431,80.2841,Robbery,2024-08-23,04:15,Friday,8,Park,1,81,Medium Risk,Chennai,Marina Beach Area
+13.0887,80.2853,Theft,2025-01-17,11:20,Friday,1,Park,2,60,Low Risk,Chennai,George Town
+12.9228,80.1054,Robbery,2025-01-06,04:50,Monday,1,Park,4,75,Medium Risk,Chennai,Tambaram
+13.0423,80.2703,Theft,2024-11-04,11:41,Monday,11,Residential,1,30,Low Risk,Chennai,Mylapore
+13.043,80.2785,Robbery,2024-10-29,01:49,Tuesday,10,Park,2,45,Medium Risk,Chennai,Marina Beach Area

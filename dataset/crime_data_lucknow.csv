@@ -1,0 +1,1001 @@
+latitude,longitude,crime_type,date,time,day_of_week,month,location_category,crime_frequency,historical_crime_count,risk_level,city,area_name
+26.9186,80.9482,Theft,2024-04-05,12:59,Friday,4,Residential,4,67,Medium Risk,Lucknow,Janki Puram
+26.9239,80.9415,Burglary,2024-10-11,23:40,Friday,10,Residential,2,15,Low Risk,Lucknow,Janki Puram
+26.8896,80.985,Theft,2024-01-05,18:28,Friday,1,Residential,4,64,Medium Risk,Lucknow,Indira Nagar
+26.8464,80.9943,Burglary,2024-02-26,21:12,Monday,2,Commercial,6,170,High Risk,Lucknow,Gomti Nagar
+26.8434,80.921,Assault,2024-06-24,01:35,Monday,6,Street,3,51,Medium Risk,Lucknow,Aminabad Market
+26.8893,80.9762,Assault,2024-04-04,23:18,Thursday,4,Residential,2,51,Medium Risk,Lucknow,Indira Nagar
+26.8453,80.9234,Theft,2024-03-05,16:24,Tuesday,3,Commercial,5,102,Medium Risk,Lucknow,Aminabad Market
+26.8147,80.9002,Theft,2024-08-17,21:37,Saturday,8,Transit,4,95,Medium Risk,Lucknow,Alambagh
+26.8882,80.9803,Vandalism,2024-07-23,07:57,Tuesday,7,Residential,1,34,Low Risk,Lucknow,Indira Nagar
+26.8775,80.9838,Burglary,2024-12-08,03:26,Sunday,12,Residential,2,82,Medium Risk,Lucknow,Indira Nagar
+26.8659,80.9052,Theft,2024-09-05,18:07,Thursday,9,Commercial,5,155,High Risk,Lucknow,Chowk Old City
+26.8412,81.0041,Drug Offense,2024-06-25,07:17,Tuesday,6,Park,5,46,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.842,81.0146,Assault,2024-12-06,21:15,Friday,12,Street,6,119,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.845,81.0078,Theft,2024-10-01,19:01,Tuesday,10,Residential,1,83,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.812,80.903,Theft,2024-06-02,20:38,Sunday,6,Transit,9,71,High Risk,Lucknow,Alambagh
+26.9226,80.9393,Robbery,2024-11-03,22:28,Sunday,11,Residential,3,36,Medium Risk,Lucknow,Janki Puram
+26.7923,80.9098,Vandalism,2025-01-12,01:36,Sunday,1,Residential,6,77,Medium Risk,Lucknow,Ashiyana
+26.8488,80.9524,Theft,2024-01-15,19:32,Monday,1,Commercial,7,93,Medium Risk,Lucknow,Hazratganj
+26.8972,80.9515,Theft,2024-05-02,09:49,Thursday,5,Residential,3,67,Medium Risk,Lucknow,Vikas Nagar
+26.8496,80.9467,Assault,2024-11-07,20:21,Thursday,11,Commercial,9,130,High Risk,Lucknow,Hazratganj
+26.7857,80.9026,Theft,2024-03-04,11:46,Monday,3,Residential,3,38,Low Risk,Lucknow,Ashiyana
+26.7902,80.9171,Theft,2024-02-22,19:11,Thursday,2,Industrial,7,63,Medium Risk,Lucknow,Ashiyana
+26.7834,80.9065,Robbery,2024-06-11,02:21,Tuesday,6,Residential,6,28,Medium Risk,Lucknow,Ashiyana
+26.8327,80.9261,Theft,2024-10-13,18:33,Sunday,10,Street,4,129,Medium Risk,Lucknow,Charbagh Railway Station
+26.8285,80.9273,Vandalism,2024-04-15,18:37,Monday,4,Transit,7,197,High Risk,Lucknow,Charbagh Railway Station
+26.8764,80.9929,Fraud,2024-10-14,15:52,Monday,10,Street,5,124,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8681,80.9922,Theft,2024-03-20,21:34,Wednesday,3,Transit,6,67,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8812,80.952,Assault,2024-09-16,23:20,Monday,9,Residential,3,44,Medium Risk,Lucknow,Mahanagar
+26.824,80.9057,Burglary,2024-03-08,23:16,Friday,3,Transit,9,106,High Risk,Lucknow,Alambagh
+26.8882,80.9862,Drug Offense,2024-12-23,04:49,Monday,12,Residential,2,19,Low Risk,Lucknow,Indira Nagar
+26.829,80.921,Vandalism,2024-07-26,21:06,Friday,7,Transit,10,131,High Risk,Lucknow,Charbagh Railway Station
+26.9055,80.9547,Theft,2024-06-23,13:02,Sunday,6,Residential,6,85,Medium Risk,Lucknow,Vikas Nagar
+26.8765,80.9867,Assault,2024-10-01,22:42,Tuesday,10,Residential,1,42,Medium Risk,Lucknow,Indira Nagar
+26.8362,81.0066,Assault,2024-04-03,01:09,Wednesday,4,Park,5,40,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.851,80.9498,Assault,2025-02-04,23:10,Tuesday,2,Commercial,5,130,High Risk,Lucknow,Hazratganj
+26.8206,80.905,Assault,2024-01-10,23:48,Wednesday,1,Transit,9,192,High Risk,Lucknow,Alambagh
+26.8551,80.9474,Theft,2024-10-07,20:37,Monday,10,Commercial,9,164,High Risk,Lucknow,Hazratganj
+26.9037,80.9642,Burglary,2024-01-05,04:01,Friday,1,Residential,4,75,Medium Risk,Lucknow,Vikas Nagar
+26.8809,80.9612,Theft,2024-01-04,18:08,Thursday,1,Residential,2,89,Medium Risk,Lucknow,Mahanagar
+26.8994,80.9607,Burglary,2024-01-10,00:57,Wednesday,1,Commercial,5,145,Medium Risk,Lucknow,Vikas Nagar
+26.927,80.9405,Fraud,2024-07-23,10:35,Tuesday,7,Residential,1,72,Low Risk,Lucknow,Janki Puram
+26.8487,80.9223,Burglary,2024-04-20,01:38,Saturday,4,Commercial,4,113,Medium Risk,Lucknow,Aminabad Market
+26.9005,80.9554,Assault,2025-02-19,04:12,Wednesday,2,Industrial,4,84,Medium Risk,Lucknow,Vikas Nagar
+26.9199,80.9359,Theft,2024-10-22,10:50,Tuesday,10,Residential,2,51,Low Risk,Lucknow,Janki Puram
+26.8489,80.9952,Vandalism,2024-09-28,17:21,Saturday,9,Commercial,4,77,Medium Risk,Lucknow,Gomti Nagar
+26.8808,80.9863,Robbery,2024-02-19,20:15,Monday,2,Residential,6,39,Medium Risk,Lucknow,Indira Nagar
+26.8736,80.9033,Vandalism,2025-02-18,01:25,Tuesday,2,Commercial,10,174,High Risk,Lucknow,Chowk Old City
+26.84,81.0159,Fraud,2024-03-03,15:38,Sunday,3,Park,4,34,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8316,80.9138,Assault,2024-09-21,21:45,Saturday,9,Park,5,70,Medium Risk,Lucknow,Charbagh Railway Station
+26.7842,80.9045,Assault,2024-11-13,18:25,Wednesday,11,Residential,3,90,Medium Risk,Lucknow,Ashiyana
+26.8711,80.8984,Theft,2025-01-21,15:33,Tuesday,1,Commercial,7,65,Medium Risk,Lucknow,Chowk Old City
+26.8584,80.9447,Fraud,2024-01-09,16:13,Tuesday,1,Commercial,9,89,High Risk,Lucknow,Hazratganj
+26.8771,80.9914,Theft,2025-02-15,16:07,Saturday,2,Transit,6,91,Medium Risk,Lucknow,Polytechnic Chauraha
+26.7698,80.8876,Drug Offense,2024-10-17,17:16,Thursday,10,Industrial,7,53,Medium Risk,Lucknow,Transport Nagar
+26.8198,80.9,Robbery,2024-09-22,18:04,Sunday,9,Transit,4,139,High Risk,Lucknow,Alambagh
+26.841,81.0181,Fraud,2024-02-26,14:09,Monday,2,Park,1,32,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.85,80.9391,Robbery,2025-01-25,22:05,Saturday,1,Industrial,8,56,High Risk,Lucknow,Hazratganj
+26.8122,80.9026,Vandalism,2024-03-20,12:58,Wednesday,3,Street,7,76,Medium Risk,Lucknow,Alambagh
+26.9207,80.941,Theft,2024-05-25,10:50,Saturday,5,Residential,3,76,Medium Risk,Lucknow,Janki Puram
+26.7682,80.8866,Theft,2024-04-07,13:57,Sunday,4,Park,6,41,Medium Risk,Lucknow,Transport Nagar
+26.839,81.0172,Robbery,2024-02-18,21:15,Sunday,2,Industrial,6,100,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.87,80.9009,Robbery,2024-11-16,01:08,Saturday,11,Transit,4,77,Medium Risk,Lucknow,Chowk Old City
+26.8447,81.0066,Fraud,2024-10-08,12:47,Tuesday,10,Commercial,6,148,High Risk,Lucknow,Gomti Nagar
+26.848,81.0123,Theft,2024-12-18,14:39,Wednesday,12,Park,2,90,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8769,80.9907,Robbery,2025-01-24,01:04,Friday,1,Residential,3,56,Medium Risk,Lucknow,Indira Nagar
+26.8758,80.9595,Robbery,2024-03-06,02:11,Wednesday,3,Residential,6,27,Medium Risk,Lucknow,Mahanagar
+26.8815,81.0502,Assault,2024-07-03,03:59,Wednesday,7,Industrial,4,125,High Risk,Lucknow,Chinhat Industrial Area
+26.9038,80.9625,Burglary,2024-10-23,20:12,Wednesday,10,Residential,3,21,Low Risk,Lucknow,Vikas Nagar
+26.8802,80.9552,Assault,2024-12-24,04:29,Tuesday,12,Commercial,5,196,High Risk,Lucknow,Mahanagar
+26.8277,80.9216,Theft,2024-09-04,11:50,Wednesday,9,Transit,7,144,High Risk,Lucknow,Charbagh Railway Station
+26.867,80.996,Assault,2024-01-02,21:54,Tuesday,1,Transit,7,104,High Risk,Lucknow,Polytechnic Chauraha
+26.8812,80.9877,Burglary,2024-02-18,03:39,Sunday,2,Residential,5,62,Medium Risk,Lucknow,Indira Nagar
+26.8628,81.001,Homicide,2024-03-10,20:37,Sunday,3,Transit,9,197,High Risk,Lucknow,Polytechnic Chauraha
+26.7918,80.9049,Theft,2025-01-22,11:34,Wednesday,1,Residential,4,89,Medium Risk,Lucknow,Ashiyana
+26.8863,81.0384,Homicide,2024-10-07,06:32,Monday,10,Industrial,5,99,High Risk,Lucknow,Chinhat Industrial Area
+26.8551,80.994,Assault,2025-02-01,00:37,Saturday,2,Commercial,6,85,High Risk,Lucknow,Gomti Nagar
+26.8951,80.9521,Burglary,2024-12-16,19:15,Monday,12,Residential,2,60,Low Risk,Lucknow,Vikas Nagar
+26.8383,80.9219,Vandalism,2024-08-28,09:37,Wednesday,8,Commercial,10,158,High Risk,Lucknow,Aminabad Market
+26.8118,80.8956,Robbery,2024-07-13,22:20,Saturday,7,Transit,8,187,High Risk,Lucknow,Alambagh
+26.8304,80.9216,Theft,2024-10-20,10:49,Sunday,10,Transit,5,186,High Risk,Lucknow,Charbagh Railway Station
+26.8697,80.9084,Fraud,2024-11-22,09:55,Friday,11,Residential,3,37,Low Risk,Lucknow,Chowk Old City
+26.8718,80.9021,Theft,2024-12-11,09:46,Wednesday,12,Commercial,7,118,High Risk,Lucknow,Chowk Old City
+26.849,80.9439,Robbery,2025-01-14,22:27,Tuesday,1,Commercial,4,103,High Risk,Lucknow,Hazratganj
+26.7773,80.8822,Assault,2024-09-05,00:23,Thursday,9,Industrial,4,115,High Risk,Lucknow,Transport Nagar
+26.8519,80.9967,Burglary,2024-12-14,02:38,Saturday,12,Industrial,5,69,Medium Risk,Lucknow,Gomti Nagar
+26.7675,80.8834,Burglary,2024-07-12,19:01,Friday,7,Industrial,8,119,High Risk,Lucknow,Transport Nagar
+26.8524,81.0069,Theft,2024-09-11,11:15,Wednesday,9,Commercial,10,68,High Risk,Lucknow,Gomti Nagar
+26.8372,81.0149,Fraud,2024-05-03,20:20,Friday,5,Transit,5,83,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.848,81.0149,Drug Offense,2025-01-22,09:51,Wednesday,1,Park,2,38,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.7878,80.9058,Burglary,2025-01-17,22:16,Friday,1,Industrial,3,88,Medium Risk,Lucknow,Ashiyana
+26.8842,81.0478,Burglary,2025-02-23,03:17,Sunday,2,Industrial,8,84,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8484,80.9269,Robbery,2024-06-07,00:21,Friday,6,Commercial,6,74,High Risk,Lucknow,Aminabad Market
+26.8777,80.9608,Assault,2024-09-29,00:54,Sunday,9,Commercial,8,92,High Risk,Lucknow,Mahanagar
+26.9286,80.9414,Theft,2025-01-20,09:47,Monday,1,Residential,4,15,Low Risk,Lucknow,Janki Puram
+26.8818,80.9858,Theft,2024-05-25,20:57,Saturday,5,Residential,3,75,Medium Risk,Lucknow,Indira Nagar
+26.8668,80.9056,Assault,2024-06-25,01:02,Tuesday,6,Commercial,5,115,High Risk,Lucknow,Chowk Old City
+26.8922,80.9565,Robbery,2024-05-31,03:04,Friday,5,Park,2,55,Medium Risk,Lucknow,Vikas Nagar
+26.8729,80.9914,Drug Offense,2024-12-01,16:40,Sunday,12,Transit,5,62,Medium Risk,Lucknow,Polytechnic Chauraha
+26.7929,80.9098,Robbery,2025-01-29,04:28,Wednesday,1,Residential,4,34,Medium Risk,Lucknow,Ashiyana
+26.9309,80.9478,Theft,2024-11-07,16:25,Thursday,11,Residential,6,26,Medium Risk,Lucknow,Janki Puram
+26.8507,80.9927,Burglary,2025-01-02,23:44,Thursday,1,Commercial,4,140,Medium Risk,Lucknow,Gomti Nagar
+26.8458,80.9965,Vandalism,2024-05-30,18:48,Thursday,5,Commercial,8,67,Medium Risk,Lucknow,Gomti Nagar
+26.8181,80.901,Fraud,2024-01-07,16:47,Sunday,1,Commercial,9,144,High Risk,Lucknow,Alambagh
+26.8743,80.9949,Assault,2024-01-08,22:19,Monday,1,Transit,5,196,High Risk,Lucknow,Polytechnic Chauraha
+26.8429,80.926,Drug Offense,2025-02-24,16:02,Monday,2,Commercial,6,194,High Risk,Lucknow,Aminabad Market
+26.9293,80.9424,Burglary,2024-04-28,04:54,Sunday,4,Residential,1,38,Low Risk,Lucknow,Janki Puram
+26.8547,80.9503,Fraud,2024-03-02,09:51,Saturday,3,Commercial,10,198,High Risk,Lucknow,Hazratganj
+26.9186,80.9493,Drug Offense,2024-03-19,16:22,Tuesday,3,Residential,1,40,Low Risk,Lucknow,Janki Puram
+26.8817,80.9827,Robbery,2024-01-12,20:51,Friday,1,Transit,9,134,High Risk,Lucknow,Indira Nagar
+26.9054,80.9508,Theft,2024-11-19,14:38,Tuesday,11,Residential,2,22,Low Risk,Lucknow,Vikas Nagar
+26.9302,80.939,Burglary,2025-02-12,00:18,Wednesday,2,Residential,5,31,Medium Risk,Lucknow,Janki Puram
+26.8171,80.8991,Assault,2024-05-12,01:37,Sunday,5,Transit,7,176,High Risk,Lucknow,Alambagh
+26.8708,80.9112,Theft,2024-07-13,18:11,Saturday,7,Commercial,4,100,Medium Risk,Lucknow,Chowk Old City
+26.7801,80.8914,Burglary,2024-03-27,01:11,Wednesday,3,Industrial,4,93,Medium Risk,Lucknow,Transport Nagar
+26.7692,80.8863,Robbery,2024-11-23,19:24,Saturday,11,Industrial,6,83,High Risk,Lucknow,Transport Nagar
+26.8907,80.9501,Assault,2024-01-11,01:21,Thursday,1,Residential,4,49,Medium Risk,Lucknow,Vikas Nagar
+26.7815,80.8783,Robbery,2024-08-11,04:58,Sunday,8,Industrial,3,124,High Risk,Lucknow,Transport Nagar
+26.8518,80.9957,Assault,2024-11-12,00:37,Tuesday,11,Residential,3,27,Medium Risk,Lucknow,Gomti Nagar
+26.838,80.9176,Drug Offense,2024-11-09,07:53,Saturday,11,Commercial,5,182,High Risk,Lucknow,Aminabad Market
+26.8742,80.9586,Vandalism,2024-05-24,14:26,Friday,5,Residential,6,15,Medium Risk,Lucknow,Mahanagar
+26.8475,80.9993,Theft,2024-07-25,20:43,Thursday,7,Commercial,4,73,Medium Risk,Lucknow,Gomti Nagar
+26.7906,80.9065,Theft,2024-10-28,17:33,Monday,10,Residential,1,50,Low Risk,Lucknow,Ashiyana
+26.9048,80.9578,Robbery,2024-02-19,03:06,Monday,2,Residential,2,28,Medium Risk,Lucknow,Vikas Nagar
+26.9028,80.9632,Theft,2024-01-02,21:38,Tuesday,1,Residential,3,28,Low Risk,Lucknow,Vikas Nagar
+26.8964,80.9626,Homicide,2024-09-19,01:55,Thursday,9,Residential,2,55,Medium Risk,Lucknow,Vikas Nagar
+26.8718,80.994,Robbery,2024-05-18,21:31,Saturday,5,Transit,10,136,High Risk,Lucknow,Polytechnic Chauraha
+26.8552,80.9475,Theft,2024-11-19,13:13,Tuesday,11,Commercial,8,117,High Risk,Lucknow,Hazratganj
+26.8815,80.9841,Theft,2024-08-19,11:14,Monday,8,Residential,3,38,Low Risk,Lucknow,Indira Nagar
+26.7695,80.8906,Theft,2024-04-23,18:13,Tuesday,4,Industrial,6,43,Medium Risk,Lucknow,Transport Nagar
+26.8524,80.9498,Fraud,2024-10-19,14:48,Saturday,10,Commercial,10,151,High Risk,Lucknow,Hazratganj
+26.8363,81.0149,Robbery,2024-12-31,02:20,Tuesday,12,Park,5,50,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8855,80.98,Theft,2025-01-18,17:35,Saturday,1,Residential,3,76,Medium Risk,Lucknow,Indira Nagar
+26.864,80.9086,Theft,2024-06-08,09:57,Saturday,6,Commercial,8,166,High Risk,Lucknow,Chowk Old City
+26.8485,80.9409,Robbery,2024-08-23,22:21,Friday,8,Commercial,8,127,High Risk,Lucknow,Hazratganj
+26.9051,80.9555,Assault,2024-05-02,21:48,Thursday,5,Industrial,3,92,Medium Risk,Lucknow,Vikas Nagar
+26.8654,80.9065,Assault,2024-02-29,02:12,Thursday,2,Commercial,4,99,High Risk,Lucknow,Chowk Old City
+26.8502,81.0035,Fraud,2024-11-10,19:48,Sunday,11,Commercial,10,109,High Risk,Lucknow,Gomti Nagar
+26.8461,80.947,Theft,2024-12-08,14:25,Sunday,12,Commercial,6,85,Medium Risk,Lucknow,Hazratganj
+26.7893,80.9074,Theft,2025-02-06,20:11,Thursday,2,Residential,1,87,Low Risk,Lucknow,Ashiyana
+26.8166,80.8979,Robbery,2024-05-29,21:33,Wednesday,5,Industrial,3,140,High Risk,Lucknow,Alambagh
+26.9276,80.9487,Theft,2025-02-15,15:00,Saturday,2,Residential,1,33,Low Risk,Lucknow,Janki Puram
+26.8625,80.9001,Theft,2024-06-30,11:16,Sunday,6,Residential,6,78,Medium Risk,Lucknow,Chowk Old City
+26.9022,80.957,Theft,2024-01-24,19:54,Wednesday,1,Residential,4,85,Medium Risk,Lucknow,Vikas Nagar
+26.871,81.0005,Robbery,2024-10-15,19:02,Tuesday,10,Transit,4,87,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8713,80.907,Fraud,2025-01-03,13:04,Friday,1,Park,2,45,Low Risk,Lucknow,Chowk Old City
+26.8778,80.9871,Theft,2024-06-15,13:19,Saturday,6,Residential,4,50,Medium Risk,Lucknow,Indira Nagar
+26.7861,80.9137,Theft,2024-10-10,09:31,Thursday,10,Residential,6,36,Medium Risk,Lucknow,Ashiyana
+26.8394,81.0101,Fraud,2024-08-02,15:26,Friday,8,Park,6,70,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8732,80.9597,Assault,2024-08-14,20:00,Wednesday,8,Residential,3,81,Medium Risk,Lucknow,Mahanagar
+26.8743,80.9031,Theft,2024-01-24,19:19,Wednesday,1,Commercial,9,139,High Risk,Lucknow,Chowk Old City
+26.8708,80.948,Theft,2024-08-14,12:59,Wednesday,8,Residential,1,89,Low Risk,Lucknow,Mahanagar
+26.8575,80.9427,Fraud,2024-09-20,09:45,Friday,9,Commercial,7,156,High Risk,Lucknow,Hazratganj
+26.8334,80.9184,Theft,2024-02-10,17:30,Saturday,2,Transit,6,84,Medium Risk,Lucknow,Charbagh Railway Station
+26.8711,80.9041,Burglary,2024-05-11,04:20,Saturday,5,Commercial,5,68,Medium Risk,Lucknow,Chowk Old City
+26.8306,80.9141,Theft,2025-01-22,14:24,Wednesday,1,Commercial,10,130,High Risk,Lucknow,Charbagh Railway Station
+26.8395,80.9253,Theft,2024-09-05,20:41,Thursday,9,Commercial,5,64,Medium Risk,Lucknow,Aminabad Market
+26.8194,80.9059,Theft,2024-08-07,18:45,Wednesday,8,Transit,8,128,High Risk,Lucknow,Alambagh
+26.847,80.9484,Vandalism,2025-02-20,23:25,Thursday,2,Commercial,9,199,High Risk,Lucknow,Hazratganj
+26.8653,80.9936,Robbery,2025-01-21,20:01,Tuesday,1,Transit,6,77,High Risk,Lucknow,Polytechnic Chauraha
+26.8741,80.9092,Burglary,2024-03-23,23:44,Saturday,3,Commercial,10,105,High Risk,Lucknow,Chowk Old City
+26.8634,80.9927,Theft,2024-04-03,21:13,Wednesday,4,Transit,7,82,Medium Risk,Lucknow,Polytechnic Chauraha
+26.7803,80.888,Theft,2024-06-19,09:04,Wednesday,6,Park,1,39,Low Risk,Lucknow,Transport Nagar
+26.8952,80.9586,Theft,2024-09-29,15:58,Sunday,9,Residential,2,67,Low Risk,Lucknow,Vikas Nagar
+26.8253,80.923,Assault,2024-10-13,00:34,Sunday,10,Street,7,134,High Risk,Lucknow,Charbagh Railway Station
+26.8775,80.9927,Theft,2024-08-05,20:38,Monday,8,Transit,7,198,High Risk,Lucknow,Polytechnic Chauraha
+26.8182,80.8988,Robbery,2024-10-14,01:57,Monday,10,Transit,4,74,Medium Risk,Lucknow,Alambagh
+26.8521,80.9239,Theft,2024-07-22,20:05,Monday,7,Commercial,4,86,Medium Risk,Lucknow,Aminabad Market
+26.8667,80.9013,Burglary,2024-03-06,01:06,Wednesday,3,Commercial,7,136,High Risk,Lucknow,Chowk Old City
+26.8492,81.0038,Theft,2024-05-29,13:25,Wednesday,5,Commercial,4,164,Medium Risk,Lucknow,Gomti Nagar
+26.9041,80.9529,Theft,2024-01-09,19:04,Tuesday,1,Residential,6,61,Medium Risk,Lucknow,Vikas Nagar
+26.8835,80.9499,Burglary,2024-06-25,22:12,Tuesday,6,Residential,5,64,Medium Risk,Lucknow,Mahanagar
+26.8447,81.0048,Assault,2024-03-27,23:01,Wednesday,3,Residential,5,17,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.7675,80.8818,Fraud,2025-01-27,17:53,Monday,1,Industrial,3,80,Medium Risk,Lucknow,Transport Nagar
+26.8321,80.9189,Assault,2024-03-27,19:12,Wednesday,3,Transit,10,198,High Risk,Lucknow,Charbagh Railway Station
+26.931,80.9427,Theft,2024-06-01,16:46,Saturday,6,Residential,6,87,Medium Risk,Lucknow,Janki Puram
+26.8147,80.9009,Theft,2024-11-01,14:53,Friday,11,Transit,4,145,Medium Risk,Lucknow,Alambagh
+26.8852,81.047,Assault,2024-01-27,19:19,Saturday,1,Industrial,8,63,High Risk,Lucknow,Chinhat Industrial Area
+26.7855,80.9111,Burglary,2024-11-10,00:26,Sunday,11,Park,1,21,Low Risk,Lucknow,Ashiyana
+26.8215,80.9026,Theft,2024-10-24,20:03,Thursday,10,Transit,8,110,High Risk,Lucknow,Alambagh
+26.8476,80.9443,Robbery,2024-03-01,20:08,Friday,3,Street,6,97,High Risk,Lucknow,Hazratganj
+26.8445,80.9236,Robbery,2024-09-15,18:43,Sunday,9,Industrial,5,48,Medium Risk,Lucknow,Aminabad Market
+26.8719,80.9095,Robbery,2024-11-21,19:23,Thursday,11,Commercial,7,69,High Risk,Lucknow,Chowk Old City
+26.794,80.9082,Vandalism,2024-06-26,10:40,Wednesday,6,Residential,2,46,Low Risk,Lucknow,Ashiyana
+26.8117,80.9029,Burglary,2024-02-27,23:22,Tuesday,2,Street,7,121,High Risk,Lucknow,Alambagh
+26.8522,80.9929,Assault,2024-12-07,04:21,Saturday,12,Industrial,7,119,High Risk,Lucknow,Gomti Nagar
+26.887,81.0514,Theft,2024-12-21,18:41,Saturday,12,Industrial,7,102,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8814,80.9784,Theft,2024-07-28,19:22,Sunday,7,Residential,5,90,Medium Risk,Lucknow,Indira Nagar
+26.8731,80.9954,Robbery,2025-02-18,21:38,Tuesday,2,Street,7,98,High Risk,Lucknow,Polytechnic Chauraha
+26.8427,80.9252,Assault,2024-07-19,18:50,Friday,7,Commercial,10,71,High Risk,Lucknow,Aminabad Market
+26.8755,80.9976,Fraud,2024-06-19,19:34,Wednesday,6,Transit,5,61,Medium Risk,Lucknow,Polytechnic Chauraha
+26.7876,80.9076,Theft,2024-04-19,19:11,Friday,4,Residential,2,21,Low Risk,Lucknow,Ashiyana
+26.8421,81.0095,Assault,2024-05-20,23:28,Monday,5,Park,1,21,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.846,81.0025,Theft,2024-10-02,16:57,Wednesday,10,Commercial,4,97,Medium Risk,Lucknow,Gomti Nagar
+26.7964,80.9071,Fraud,2024-05-13,14:10,Monday,5,Residential,3,34,Low Risk,Lucknow,Ashiyana
+26.8911,80.9531,Theft,2025-01-04,12:50,Saturday,1,Park,3,76,Medium Risk,Lucknow,Vikas Nagar
+26.8433,81.0004,Homicide,2024-06-10,11:12,Monday,6,Commercial,5,122,High Risk,Lucknow,Gomti Nagar
+26.8359,81.0131,Theft,2024-10-03,16:51,Thursday,10,Park,2,74,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8507,80.9265,Burglary,2024-01-22,19:07,Monday,1,Commercial,6,121,Medium Risk,Lucknow,Aminabad Market
+26.8835,80.9801,Vandalism,2025-02-24,06:27,Monday,2,Residential,5,51,Medium Risk,Lucknow,Indira Nagar
+26.8513,80.9296,Vandalism,2024-11-25,16:14,Monday,11,Commercial,4,104,Medium Risk,Lucknow,Aminabad Market
+26.7847,80.9123,Assault,2024-12-14,18:13,Saturday,12,Residential,1,54,Medium Risk,Lucknow,Ashiyana
+26.8709,80.9599,Assault,2024-07-12,23:40,Friday,7,Residential,3,77,Medium Risk,Lucknow,Mahanagar
+26.8636,80.9996,Robbery,2024-09-16,23:58,Monday,9,Residential,3,40,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8393,80.9324,Theft,2025-02-20,13:10,Thursday,2,Commercial,7,148,High Risk,Lucknow,Aminabad Market
+26.7966,80.9035,Theft,2024-11-21,17:43,Thursday,11,Commercial,8,87,Medium Risk,Lucknow,Ashiyana
+26.8476,80.9281,Vandalism,2024-08-05,17:34,Monday,8,Industrial,7,61,Medium Risk,Lucknow,Aminabad Market
+26.8658,80.9027,Theft,2024-11-01,15:13,Friday,11,Commercial,6,197,High Risk,Lucknow,Chowk Old City
+26.8884,81.0522,Theft,2024-11-05,11:46,Tuesday,11,Industrial,4,63,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8164,80.9092,Theft,2024-08-01,20:25,Thursday,8,Transit,5,103,Medium Risk,Lucknow,Alambagh
+26.7906,80.9042,Robbery,2024-09-26,03:43,Thursday,9,Commercial,6,99,High Risk,Lucknow,Ashiyana
+26.9203,80.9404,Assault,2024-11-04,19:13,Monday,11,Residential,3,22,Medium Risk,Lucknow,Janki Puram
+26.8803,80.9555,Fraud,2024-03-28,12:35,Thursday,3,Transit,10,171,High Risk,Lucknow,Mahanagar
+26.8593,80.9485,Theft,2024-05-08,09:38,Wednesday,5,Commercial,10,60,High Risk,Lucknow,Hazratganj
+26.8758,80.9599,Burglary,2024-01-26,02:47,Friday,1,Residential,4,36,Low Risk,Lucknow,Mahanagar
+26.7884,80.9161,Burglary,2024-06-04,20:25,Tuesday,6,Commercial,6,72,Medium Risk,Lucknow,Ashiyana
+26.8184,80.8984,Homicide,2024-09-10,11:13,Tuesday,9,Street,7,80,High Risk,Lucknow,Alambagh
+26.8542,80.9457,Theft,2024-10-21,20:59,Monday,10,Commercial,5,61,Medium Risk,Lucknow,Hazratganj
+26.8807,80.9543,Assault,2024-12-20,19:07,Friday,12,Residential,6,46,Medium Risk,Lucknow,Mahanagar
+26.8462,80.945,Fraud,2024-11-09,20:59,Saturday,11,Commercial,6,171,High Risk,Lucknow,Hazratganj
+26.839,81.0125,Robbery,2025-01-10,21:33,Friday,1,Park,4,56,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.837,81.0058,Robbery,2024-03-31,20:06,Sunday,3,Park,5,87,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.787,80.9131,Robbery,2024-11-19,18:29,Tuesday,11,Residential,2,29,Medium Risk,Lucknow,Ashiyana
+26.8809,81.0433,Theft,2024-04-30,09:59,Tuesday,4,Industrial,4,112,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8902,81.0383,Burglary,2024-07-13,00:57,Saturday,7,Residential,4,55,Medium Risk,Lucknow,Chinhat Industrial Area
+26.9229,80.9419,Fraud,2024-01-03,13:31,Wednesday,1,Industrial,6,58,Medium Risk,Lucknow,Janki Puram
+26.791,80.9107,Theft,2024-05-10,11:45,Friday,5,Residential,4,30,Low Risk,Lucknow,Ashiyana
+26.9273,80.9368,Burglary,2024-07-23,02:18,Tuesday,7,Street,6,123,Medium Risk,Lucknow,Janki Puram
+26.9029,80.9601,Robbery,2024-12-07,03:09,Saturday,12,Residential,3,21,Medium Risk,Lucknow,Vikas Nagar
+26.9,80.955,Theft,2024-05-15,17:24,Wednesday,5,Street,6,125,Medium Risk,Lucknow,Vikas Nagar
+26.8735,80.9582,Robbery,2024-12-23,21:11,Monday,12,Residential,5,70,Medium Risk,Lucknow,Mahanagar
+26.8735,80.989,Vandalism,2024-05-14,20:56,Tuesday,5,Transit,7,84,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8895,81.051,Assault,2024-12-11,00:33,Wednesday,12,Commercial,7,110,High Risk,Lucknow,Chinhat Industrial Area
+26.7789,80.892,Assault,2024-11-23,18:23,Saturday,11,Industrial,8,83,High Risk,Lucknow,Transport Nagar
+26.852,80.9308,Assault,2025-01-31,01:14,Friday,1,Commercial,9,194,High Risk,Lucknow,Aminabad Market
+26.9181,80.9423,Assault,2024-09-20,21:14,Friday,9,Residential,4,73,Medium Risk,Lucknow,Janki Puram
+26.834,80.9272,Homicide,2024-02-12,14:44,Monday,2,Transit,10,176,High Risk,Lucknow,Charbagh Railway Station
+26.8423,80.9296,Assault,2024-07-22,03:08,Monday,7,Commercial,9,190,High Risk,Lucknow,Aminabad Market
+26.837,80.9267,Burglary,2025-01-06,03:53,Monday,1,Transit,6,190,High Risk,Lucknow,Charbagh Railway Station
+26.7753,80.8865,Burglary,2024-02-05,02:44,Monday,2,Transit,9,121,High Risk,Lucknow,Transport Nagar
+26.8412,80.9305,Vandalism,2024-02-26,22:32,Monday,2,Residential,6,65,Medium Risk,Lucknow,Aminabad Market
+26.8381,81.017,Theft,2024-07-17,14:11,Wednesday,7,Park,5,35,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8429,81.006,Burglary,2024-09-13,00:08,Friday,9,Park,6,23,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.7703,80.8882,Burglary,2024-02-14,02:06,Wednesday,2,Industrial,8,50,Medium Risk,Lucknow,Transport Nagar
+26.85,80.9235,Drug Offense,2024-03-04,15:33,Monday,3,Commercial,7,156,High Risk,Lucknow,Aminabad Market
+26.7716,80.8781,Assault,2025-01-03,00:17,Friday,1,Industrial,7,135,High Risk,Lucknow,Transport Nagar
+26.8854,81.0375,Robbery,2024-07-18,20:53,Thursday,7,Industrial,8,62,High Risk,Lucknow,Chinhat Industrial Area
+26.817,80.9012,Assault,2024-07-21,21:15,Sunday,7,Street,6,73,High Risk,Lucknow,Alambagh
+26.8919,81.0459,Theft,2024-07-30,12:30,Tuesday,7,Industrial,3,70,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8634,80.9124,Fraud,2024-11-13,10:05,Wednesday,11,Residential,2,60,Low Risk,Lucknow,Chowk Old City
+26.8535,80.9491,Drug Offense,2024-05-18,19:30,Saturday,5,Commercial,7,189,High Risk,Lucknow,Hazratganj
+26.8461,81.0055,Robbery,2024-04-04,19:37,Thursday,4,Commercial,6,181,High Risk,Lucknow,Gomti Nagar
+26.8869,81.0515,Theft,2025-02-19,18:58,Wednesday,2,Industrial,3,104,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8233,80.9172,Theft,2024-10-23,15:08,Wednesday,10,Transit,6,180,High Risk,Lucknow,Charbagh Railway Station
+26.836,80.913,Assault,2024-01-31,00:31,Wednesday,1,Transit,8,66,High Risk,Lucknow,Charbagh Railway Station
+26.8672,80.9075,Robbery,2024-08-06,04:14,Tuesday,8,Commercial,5,118,High Risk,Lucknow,Chowk Old City
+26.8889,80.9777,Assault,2024-10-05,03:04,Saturday,10,Industrial,7,92,High Risk,Lucknow,Indira Nagar
+26.8821,80.9845,Theft,2024-11-21,18:33,Thursday,11,Residential,6,16,Medium Risk,Lucknow,Indira Nagar
+26.8924,80.9605,Robbery,2024-01-22,18:28,Monday,1,Residential,2,58,Medium Risk,Lucknow,Vikas Nagar
+26.8164,80.8964,Theft,2025-02-21,12:31,Friday,2,Transit,8,148,High Risk,Lucknow,Alambagh
+26.874,80.9997,Theft,2024-05-02,09:32,Thursday,5,Transit,9,112,High Risk,Lucknow,Polytechnic Chauraha
+26.854,80.9991,Robbery,2024-01-03,01:15,Wednesday,1,Commercial,6,77,High Risk,Lucknow,Gomti Nagar
+26.7812,80.8835,Drug Offense,2024-10-23,15:59,Wednesday,10,Industrial,7,120,High Risk,Lucknow,Transport Nagar
+26.8301,80.9216,Robbery,2024-10-02,02:48,Wednesday,10,Transit,5,78,High Risk,Lucknow,Charbagh Railway Station
+26.8742,80.9046,Theft,2025-01-18,09:07,Saturday,1,Industrial,3,53,Low Risk,Lucknow,Chowk Old City
+26.8879,80.9776,Theft,2024-06-09,18:04,Sunday,6,Residential,1,46,Low Risk,Lucknow,Indira Nagar
+26.9268,80.9439,Theft,2025-01-03,17:48,Friday,1,Park,1,45,Low Risk,Lucknow,Janki Puram
+26.8728,80.9525,Theft,2024-07-19,18:37,Friday,7,Residential,2,33,Low Risk,Lucknow,Mahanagar
+26.8565,81.0007,Theft,2024-06-07,15:02,Friday,6,Commercial,10,199,High Risk,Lucknow,Gomti Nagar
+26.8857,81.0524,Fraud,2024-05-08,12:07,Wednesday,5,Industrial,6,94,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8364,81.0046,Drug Offense,2024-04-23,10:30,Tuesday,4,Park,2,37,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.9222,80.936,Assault,2024-11-25,04:08,Monday,11,Transit,10,135,High Risk,Lucknow,Janki Puram
+26.8646,80.9011,Robbery,2024-04-28,22:32,Sunday,4,Commercial,10,85,High Risk,Lucknow,Chowk Old City
+26.8183,80.9094,Theft,2024-11-02,15:04,Saturday,11,Residential,4,21,Low Risk,Lucknow,Alambagh
+26.8826,80.9593,Assault,2025-01-02,23:58,Thursday,1,Residential,4,57,Medium Risk,Lucknow,Mahanagar
+26.8759,80.9808,Theft,2025-02-25,10:34,Tuesday,2,Residential,3,83,Medium Risk,Lucknow,Indira Nagar
+26.8831,81.0419,Theft,2024-02-26,12:39,Monday,2,Industrial,6,103,Medium Risk,Lucknow,Chinhat Industrial Area
+26.835,81.0076,Theft,2024-06-14,09:26,Friday,6,Park,6,54,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8634,80.9901,Burglary,2024-10-17,23:24,Thursday,10,Transit,6,184,High Risk,Lucknow,Polytechnic Chauraha
+26.7879,80.9169,Theft,2025-01-10,14:59,Friday,1,Residential,4,62,Medium Risk,Lucknow,Ashiyana
+26.8289,80.9197,Theft,2024-10-18,19:38,Friday,10,Transit,6,147,High Risk,Lucknow,Charbagh Railway Station
+26.891,81.0507,Theft,2025-01-31,13:52,Friday,1,Industrial,3,78,Medium Risk,Lucknow,Chinhat Industrial Area
+26.869,80.9018,Vandalism,2024-06-26,07:21,Wednesday,6,Industrial,4,121,Medium Risk,Lucknow,Chowk Old City
+26.8401,80.9209,Burglary,2024-05-07,03:03,Tuesday,5,Industrial,6,121,Medium Risk,Lucknow,Aminabad Market
+26.8888,80.9813,Robbery,2025-02-03,20:47,Monday,2,Residential,5,40,Medium Risk,Lucknow,Indira Nagar
+26.8344,80.9168,Burglary,2024-02-03,03:48,Saturday,2,Transit,9,77,High Risk,Lucknow,Charbagh Railway Station
+26.7777,80.8823,Burglary,2024-03-19,22:58,Tuesday,3,Industrial,4,115,Medium Risk,Lucknow,Transport Nagar
+26.8243,80.9274,Robbery,2024-03-23,20:51,Saturday,3,Transit,4,61,Medium Risk,Lucknow,Charbagh Railway Station
+26.8514,80.9207,Theft,2024-08-04,20:04,Sunday,8,Residential,4,26,Low Risk,Lucknow,Aminabad Market
+26.7758,80.8877,Burglary,2024-04-27,20:22,Saturday,4,Industrial,3,116,Medium Risk,Lucknow,Transport Nagar
+26.8485,80.9527,Theft,2024-11-27,21:30,Wednesday,11,Commercial,7,138,High Risk,Lucknow,Hazratganj
+26.8614,80.9042,Theft,2024-05-16,12:03,Thursday,5,Commercial,6,145,High Risk,Lucknow,Chowk Old City
+26.8257,80.9189,Theft,2024-03-23,20:46,Saturday,3,Transit,9,148,High Risk,Lucknow,Charbagh Railway Station
+26.8561,81.0014,Assault,2024-10-04,19:08,Friday,10,Commercial,10,129,High Risk,Lucknow,Gomti Nagar
+26.8666,80.9882,Burglary,2024-05-24,19:38,Friday,5,Transit,10,171,High Risk,Lucknow,Polytechnic Chauraha
+26.8736,80.9509,Burglary,2024-08-13,23:13,Tuesday,8,Residential,3,26,Low Risk,Lucknow,Mahanagar
+26.8525,81.0003,Drug Offense,2024-05-11,21:04,Saturday,5,Commercial,7,174,High Risk,Lucknow,Gomti Nagar
+26.8108,80.9041,Theft,2024-01-06,13:49,Saturday,1,Street,7,60,Medium Risk,Lucknow,Alambagh
+26.7796,80.891,Assault,2024-12-31,20:06,Tuesday,12,Industrial,3,59,Medium Risk,Lucknow,Transport Nagar
+26.8153,80.9025,Fraud,2024-02-16,17:20,Friday,2,Industrial,6,107,Medium Risk,Lucknow,Alambagh
+26.8831,81.0382,Theft,2024-03-20,17:54,Wednesday,3,Residential,6,59,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8736,80.9076,Robbery,2024-09-04,19:23,Wednesday,9,Commercial,10,122,High Risk,Lucknow,Chowk Old City
+26.8387,81.0186,Assault,2024-06-14,04:36,Friday,6,Park,2,90,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8477,80.9176,Theft,2024-06-18,13:22,Tuesday,6,Commercial,9,146,High Risk,Lucknow,Aminabad Market
+26.9012,80.9567,Theft,2024-11-29,16:43,Friday,11,Residential,2,82,Medium Risk,Lucknow,Vikas Nagar
+26.8108,80.9032,Theft,2024-07-29,17:58,Monday,7,Transit,10,180,High Risk,Lucknow,Alambagh
+26.8402,80.9274,Robbery,2024-04-21,23:53,Sunday,4,Commercial,4,169,High Risk,Lucknow,Aminabad Market
+26.8148,80.9022,Robbery,2024-10-28,03:37,Monday,10,Transit,5,154,High Risk,Lucknow,Alambagh
+26.8781,81.0392,Burglary,2024-05-14,23:26,Tuesday,5,Industrial,7,42,Medium Risk,Lucknow,Chinhat Industrial Area
+26.775,80.8797,Robbery,2025-02-24,19:43,Monday,2,Industrial,5,59,Medium Risk,Lucknow,Transport Nagar
+26.9012,80.9617,Theft,2024-10-05,21:56,Saturday,10,Residential,3,41,Low Risk,Lucknow,Vikas Nagar
+26.8218,80.9064,Robbery,2024-12-23,20:20,Monday,12,Transit,4,161,High Risk,Lucknow,Alambagh
+26.8773,80.9532,Assault,2024-06-19,19:39,Wednesday,6,Residential,1,83,Medium Risk,Lucknow,Mahanagar
+26.8199,80.9009,Theft,2024-11-04,17:48,Monday,11,Transit,10,64,High Risk,Lucknow,Alambagh
+26.8841,80.9855,Robbery,2024-06-20,00:25,Thursday,6,Residential,4,46,Medium Risk,Lucknow,Indira Nagar
+26.7825,80.9166,Theft,2024-05-13,10:55,Monday,5,Street,8,79,Medium Risk,Lucknow,Ashiyana
+26.842,81.015,Assault,2024-07-17,21:19,Wednesday,7,Park,5,60,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8776,80.9856,Assault,2025-01-08,03:27,Wednesday,1,Residential,1,26,Medium Risk,Lucknow,Indira Nagar
+26.8707,80.991,Robbery,2024-03-18,19:48,Monday,3,Transit,10,84,High Risk,Lucknow,Polytechnic Chauraha
+26.8584,80.9431,Theft,2024-08-26,13:47,Monday,8,Commercial,6,92,Medium Risk,Lucknow,Hazratganj
+26.8705,80.9501,Theft,2024-12-29,20:09,Sunday,12,Residential,3,90,Medium Risk,Lucknow,Mahanagar
+26.9011,80.9627,Theft,2024-05-16,10:37,Thursday,5,Residential,4,17,Low Risk,Lucknow,Vikas Nagar
+26.8783,80.9515,Robbery,2025-01-04,21:08,Saturday,1,Transit,8,120,High Risk,Lucknow,Mahanagar
+26.9186,80.9345,Burglary,2024-01-01,20:01,Monday,1,Residential,5,86,Medium Risk,Lucknow,Janki Puram
+26.8853,81.0502,Theft,2024-08-26,12:50,Monday,8,Transit,10,60,High Risk,Lucknow,Chinhat Industrial Area
+26.8381,80.9248,Theft,2024-01-24,10:11,Wednesday,1,Commercial,8,156,High Risk,Lucknow,Aminabad Market
+26.8828,80.9906,Theft,2024-04-13,15:28,Saturday,4,Park,6,76,Medium Risk,Lucknow,Indira Nagar
+26.8769,80.9879,Burglary,2024-12-27,01:09,Friday,12,Transit,6,77,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8862,80.9803,Robbery,2024-10-27,22:27,Sunday,10,Residential,6,46,Medium Risk,Lucknow,Indira Nagar
+26.8407,80.9232,Theft,2024-11-16,18:44,Saturday,11,Commercial,7,146,High Risk,Lucknow,Aminabad Market
+26.844,81.0111,Theft,2024-03-26,20:22,Tuesday,3,Park,4,89,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8825,80.9888,Assault,2024-10-24,21:33,Thursday,10,Residential,4,88,Medium Risk,Lucknow,Indira Nagar
+26.8476,80.9404,Burglary,2024-08-23,01:03,Friday,8,Industrial,3,60,Medium Risk,Lucknow,Hazratganj
+26.8849,80.9852,Robbery,2024-06-23,18:20,Sunday,6,Residential,1,43,Medium Risk,Lucknow,Indira Nagar
+26.8436,80.9944,Theft,2025-01-14,20:46,Tuesday,1,Commercial,10,187,High Risk,Lucknow,Gomti Nagar
+26.7968,80.9105,Vandalism,2025-02-18,03:37,Tuesday,2,Residential,3,32,Low Risk,Lucknow,Ashiyana
+26.8534,81.0018,Fraud,2025-01-03,15:07,Friday,1,Commercial,6,77,Medium Risk,Lucknow,Gomti Nagar
+26.7926,80.9047,Vandalism,2024-08-23,10:34,Friday,8,Residential,5,17,Low Risk,Lucknow,Ashiyana
+26.8741,80.9492,Robbery,2024-04-01,22:05,Monday,4,Commercial,9,90,High Risk,Lucknow,Mahanagar
+26.8113,80.9004,Theft,2024-09-18,18:54,Wednesday,9,Transit,8,181,High Risk,Lucknow,Alambagh
+26.7927,80.9118,Assault,2024-10-05,23:24,Saturday,10,Street,8,107,High Risk,Lucknow,Ashiyana
+26.8417,81.0093,Fraud,2024-10-16,10:02,Wednesday,10,Park,1,83,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8682,80.8986,Assault,2024-08-14,03:23,Wednesday,8,Commercial,10,111,High Risk,Lucknow,Chowk Old City
+26.7884,80.9028,Robbery,2024-03-13,00:04,Wednesday,3,Residential,3,75,Medium Risk,Lucknow,Ashiyana
+26.8469,81.0145,Theft,2024-11-18,19:17,Monday,11,Park,3,65,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8503,80.9416,Assault,2024-08-20,21:50,Tuesday,8,Commercial,8,66,High Risk,Lucknow,Hazratganj
+26.7711,80.8906,Theft,2024-01-07,20:33,Sunday,1,Industrial,8,58,Medium Risk,Lucknow,Transport Nagar
+26.889,81.0483,Assault,2024-05-05,20:51,Sunday,5,Industrial,6,66,High Risk,Lucknow,Chinhat Industrial Area
+26.9054,80.953,Theft,2025-01-15,17:32,Wednesday,1,Residential,3,27,Low Risk,Lucknow,Vikas Nagar
+26.8434,81.0132,Robbery,2024-07-05,03:51,Friday,7,Transit,10,197,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.846,80.951,Assault,2024-08-31,22:52,Saturday,8,Commercial,5,78,High Risk,Lucknow,Hazratganj
+26.8351,80.9172,Theft,2024-12-16,14:30,Monday,12,Transit,9,152,High Risk,Lucknow,Charbagh Railway Station
+26.8128,80.9087,Burglary,2024-02-23,01:08,Friday,2,Transit,9,103,High Risk,Lucknow,Alambagh
+26.882,80.9766,Theft,2024-03-22,17:04,Friday,3,Residential,3,77,Medium Risk,Lucknow,Indira Nagar
+26.8863,81.0399,Robbery,2024-06-22,19:45,Saturday,6,Industrial,3,77,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8518,80.9522,Assault,2024-11-04,20:07,Monday,11,Commercial,7,199,High Risk,Lucknow,Hazratganj
+26.8251,80.9238,Assault,2024-11-23,04:37,Saturday,11,Transit,6,195,High Risk,Lucknow,Charbagh Railway Station
+26.8478,80.9304,Robbery,2024-06-06,23:33,Thursday,6,Commercial,5,100,High Risk,Lucknow,Aminabad Market
+26.8545,80.9442,Theft,2024-04-16,20:47,Tuesday,4,Commercial,8,63,Medium Risk,Lucknow,Hazratganj
+26.8729,80.9998,Assault,2024-04-02,03:30,Tuesday,4,Transit,4,73,Medium Risk,Lucknow,Polytechnic Chauraha
+26.9314,80.9382,Robbery,2024-05-31,02:56,Friday,5,Residential,6,71,High Risk,Lucknow,Janki Puram
+26.8817,81.0505,Drug Offense,2024-04-02,22:29,Tuesday,4,Industrial,6,129,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8573,80.9404,Assault,2024-04-29,21:57,Monday,4,Commercial,10,121,High Risk,Lucknow,Hazratganj
+26.8511,80.9236,Theft,2025-02-08,19:03,Saturday,2,Commercial,7,187,High Risk,Lucknow,Aminabad Market
+26.8492,81.003,Theft,2024-10-05,21:30,Saturday,10,Commercial,8,155,High Risk,Lucknow,Gomti Nagar
+26.8194,80.8991,Assault,2024-08-04,19:47,Sunday,8,Transit,7,183,High Risk,Lucknow,Alambagh
+26.8442,81.0045,Robbery,2025-02-24,01:50,Monday,2,Commercial,6,182,High Risk,Lucknow,Gomti Nagar
+26.8706,80.9907,Burglary,2024-11-08,00:16,Friday,11,Transit,4,99,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8816,81.0485,Homicide,2024-09-01,03:48,Sunday,9,Industrial,3,93,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8722,80.9077,Robbery,2025-01-26,01:45,Sunday,1,Commercial,5,124,High Risk,Lucknow,Chowk Old City
+26.8716,80.9017,Vandalism,2024-12-25,22:15,Wednesday,12,Commercial,10,127,High Risk,Lucknow,Chowk Old City
+26.8273,80.9229,Theft,2024-02-25,14:39,Sunday,2,Transit,4,167,Medium Risk,Lucknow,Charbagh Railway Station
+26.8378,80.9267,Robbery,2024-02-04,00:41,Sunday,2,Transit,5,184,High Risk,Lucknow,Aminabad Market
+26.8436,81.0041,Robbery,2025-01-02,21:21,Thursday,1,Park,3,74,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8482,81.0091,Drug Offense,2024-11-07,00:03,Thursday,11,Park,4,20,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8993,80.9514,Robbery,2024-06-30,23:29,Sunday,6,Residential,2,87,Medium Risk,Lucknow,Vikas Nagar
+26.8226,80.9008,Theft,2024-01-07,14:02,Sunday,1,Transit,4,169,Medium Risk,Lucknow,Alambagh
+26.8567,80.9389,Burglary,2024-02-14,20:22,Wednesday,2,Park,4,37,Low Risk,Lucknow,Hazratganj
+26.831,80.9198,Theft,2024-09-21,18:16,Saturday,9,Transit,8,112,High Risk,Lucknow,Charbagh Railway Station
+26.8586,80.9404,Assault,2024-08-08,21:36,Thursday,8,Commercial,4,158,High Risk,Lucknow,Hazratganj
+26.886,80.9797,Burglary,2024-11-05,18:10,Tuesday,11,Residential,5,56,Medium Risk,Lucknow,Indira Nagar
+26.8865,80.9839,Assault,2024-09-13,18:41,Friday,9,Residential,3,42,Medium Risk,Lucknow,Indira Nagar
+26.8909,80.9515,Theft,2025-02-25,14:21,Tuesday,2,Park,4,77,Medium Risk,Lucknow,Vikas Nagar
+26.8396,81.0103,Theft,2024-06-30,09:05,Sunday,6,Park,6,43,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8311,80.9208,Vandalism,2024-06-03,05:06,Monday,6,Transit,5,81,Medium Risk,Lucknow,Charbagh Railway Station
+26.8885,80.9812,Assault,2024-07-21,18:25,Sunday,7,Transit,8,148,High Risk,Lucknow,Indira Nagar
+26.8831,80.9493,Theft,2024-06-17,19:11,Monday,6,Residential,2,35,Low Risk,Lucknow,Mahanagar
+26.8479,80.9968,Robbery,2024-02-10,18:13,Saturday,2,Commercial,9,133,High Risk,Lucknow,Gomti Nagar
+26.8372,81.0097,Assault,2025-01-18,01:00,Saturday,1,Transit,10,137,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.8388,80.9186,Burglary,2024-10-08,01:48,Tuesday,10,Commercial,9,183,High Risk,Lucknow,Aminabad Market
+26.8831,81.0449,Homicide,2024-07-09,14:06,Tuesday,7,Industrial,6,135,High Risk,Lucknow,Chinhat Industrial Area
+26.8505,80.9282,Assault,2024-07-17,03:34,Wednesday,7,Commercial,5,146,High Risk,Lucknow,Aminabad Market
+26.786,80.9073,Fraud,2024-02-15,20:22,Thursday,2,Street,8,129,High Risk,Lucknow,Ashiyana
+26.8463,81.0071,Fraud,2024-03-15,14:17,Friday,3,Commercial,7,132,High Risk,Lucknow,Gomti Nagar
+26.8113,80.8973,Fraud,2024-11-28,09:07,Thursday,11,Transit,7,166,High Risk,Lucknow,Alambagh
+26.7765,80.8875,Assault,2024-10-29,00:22,Tuesday,10,Industrial,6,41,Medium Risk,Lucknow,Transport Nagar
+26.8183,80.9022,Theft,2025-01-12,16:40,Sunday,1,Transit,8,62,Medium Risk,Lucknow,Alambagh
+26.8553,80.9968,Theft,2024-10-05,19:36,Saturday,10,Commercial,7,93,Medium Risk,Lucknow,Gomti Nagar
+26.8694,80.988,Burglary,2025-01-14,21:29,Tuesday,1,Park,4,84,Medium Risk,Lucknow,Polytechnic Chauraha
+26.7895,80.9097,Theft,2024-05-14,15:37,Tuesday,5,Residential,6,61,Medium Risk,Lucknow,Ashiyana
+26.8523,80.9518,Assault,2024-04-02,22:53,Tuesday,4,Commercial,10,186,High Risk,Lucknow,Hazratganj
+26.8509,80.9253,Theft,2024-08-04,15:51,Sunday,8,Commercial,7,171,High Risk,Lucknow,Aminabad Market
+26.875,80.9589,Theft,2024-11-12,15:56,Tuesday,11,Residential,3,42,Low Risk,Lucknow,Mahanagar
+26.8451,80.9301,Vandalism,2025-01-11,22:10,Saturday,1,Commercial,8,62,Medium Risk,Lucknow,Aminabad Market
+26.8739,80.9927,Assault,2024-12-11,01:48,Wednesday,12,Transit,7,105,High Risk,Lucknow,Polytechnic Chauraha
+26.8494,80.9949,Drug Offense,2024-09-22,05:56,Sunday,9,Commercial,6,70,Medium Risk,Lucknow,Gomti Nagar
+26.7785,80.8824,Drug Offense,2024-10-07,22:06,Monday,10,Industrial,4,88,Medium Risk,Lucknow,Transport Nagar
+26.8316,80.923,Robbery,2024-08-03,23:12,Saturday,8,Transit,6,68,High Risk,Lucknow,Charbagh Railway Station
+26.8642,80.9948,Theft,2024-02-26,09:05,Monday,2,Transit,10,165,High Risk,Lucknow,Polytechnic Chauraha
+26.8793,81.0518,Assault,2024-04-09,03:34,Tuesday,4,Industrial,6,42,Medium Risk,Lucknow,Chinhat Industrial Area
+26.883,81.0491,Burglary,2024-05-09,01:24,Thursday,5,Industrial,8,53,Medium Risk,Lucknow,Chinhat Industrial Area
+26.9281,80.9428,Burglary,2024-12-20,19:09,Friday,12,Residential,4,81,Medium Risk,Lucknow,Janki Puram
+26.8695,81.0013,Assault,2024-10-09,23:27,Wednesday,10,Transit,6,173,High Risk,Lucknow,Polytechnic Chauraha
+26.789,80.9106,Theft,2025-02-01,15:38,Saturday,2,Residential,6,38,Medium Risk,Lucknow,Ashiyana
+26.7892,80.9061,Assault,2024-11-22,03:08,Friday,11,Residential,2,67,Medium Risk,Lucknow,Ashiyana
+26.8534,80.9453,Assault,2024-07-08,22:39,Monday,7,Commercial,6,105,High Risk,Lucknow,Hazratganj
+26.8487,81.0047,Burglary,2024-08-11,20:23,Sunday,8,Commercial,9,79,High Risk,Lucknow,Gomti Nagar
+26.7945,80.9093,Vandalism,2024-03-11,04:32,Monday,3,Residential,3,53,Low Risk,Lucknow,Ashiyana
+26.8719,80.9027,Theft,2024-12-29,17:35,Sunday,12,Commercial,5,195,High Risk,Lucknow,Chowk Old City
+26.8564,80.9994,Vandalism,2024-09-08,11:48,Sunday,9,Commercial,7,132,High Risk,Lucknow,Gomti Nagar
+26.8985,80.9596,Burglary,2024-12-19,01:21,Thursday,12,Street,6,89,Medium Risk,Lucknow,Vikas Nagar
+26.8748,81.0021,Vandalism,2024-09-23,02:51,Monday,9,Transit,8,69,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8827,81.0388,Fraud,2024-11-21,12:05,Thursday,11,Industrial,7,73,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8632,80.9948,Theft,2025-02-21,21:34,Friday,2,Transit,5,158,High Risk,Lucknow,Polytechnic Chauraha
+26.8199,80.9051,Theft,2024-01-01,09:13,Monday,1,Transit,7,158,High Risk,Lucknow,Alambagh
+26.8786,80.9818,Assault,2024-01-04,19:00,Thursday,1,Residential,4,55,Medium Risk,Lucknow,Indira Nagar
+26.8541,80.9943,Robbery,2024-12-16,18:07,Monday,12,Commercial,5,165,High Risk,Lucknow,Gomti Nagar
+26.8908,81.0514,Robbery,2024-04-03,00:07,Wednesday,4,Industrial,6,108,High Risk,Lucknow,Chinhat Industrial Area
+26.8372,80.9206,Assault,2024-05-16,21:38,Thursday,5,Transit,7,93,High Risk,Lucknow,Charbagh Railway Station
+26.8683,80.9974,Vandalism,2024-06-27,15:22,Thursday,6,Transit,8,197,High Risk,Lucknow,Polytechnic Chauraha
+26.881,80.95,Assault,2024-01-26,00:11,Friday,1,Residential,3,29,Medium Risk,Lucknow,Mahanagar
+26.7774,80.891,Theft,2025-02-01,16:27,Saturday,2,Industrial,8,64,Medium Risk,Lucknow,Transport Nagar
+26.8827,80.9603,Robbery,2024-01-07,23:19,Sunday,1,Residential,1,85,Medium Risk,Lucknow,Mahanagar
+26.8462,80.9443,Theft,2024-04-27,14:34,Saturday,4,Street,4,52,Medium Risk,Lucknow,Hazratganj
+26.8773,80.9907,Assault,2025-01-06,23:54,Monday,1,Transit,6,128,High Risk,Lucknow,Polytechnic Chauraha
+26.8579,80.9413,Burglary,2025-01-04,18:28,Saturday,1,Commercial,9,200,High Risk,Lucknow,Hazratganj
+26.8598,80.9398,Vandalism,2024-09-09,15:08,Monday,9,Commercial,5,60,Medium Risk,Lucknow,Hazratganj
+26.8468,81.0049,Theft,2024-01-08,21:09,Monday,1,Commercial,6,188,High Risk,Lucknow,Gomti Nagar
+26.9018,80.9556,Robbery,2024-11-11,21:01,Monday,11,Residential,5,78,High Risk,Lucknow,Vikas Nagar
+26.8391,80.9281,Drug Offense,2025-01-28,09:06,Tuesday,1,Commercial,7,158,High Risk,Lucknow,Aminabad Market
+26.8909,81.0465,Theft,2024-09-23,21:54,Monday,9,Street,7,88,Medium Risk,Lucknow,Chinhat Industrial Area
+26.879,81.0412,Theft,2024-12-01,09:08,Sunday,12,Industrial,7,97,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8792,81.051,Burglary,2024-01-06,19:55,Saturday,1,Industrial,5,124,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8656,80.909,Theft,2024-01-17,20:42,Wednesday,1,Commercial,10,200,High Risk,Lucknow,Chowk Old City
+26.8735,80.958,Theft,2024-05-10,20:24,Friday,5,Residential,2,24,Low Risk,Lucknow,Mahanagar
+26.8792,81.0429,Vandalism,2024-09-12,14:48,Thursday,9,Industrial,3,103,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8572,80.994,Vandalism,2024-06-06,14:12,Thursday,6,Industrial,8,125,High Risk,Lucknow,Gomti Nagar
+26.8238,80.9249,Theft,2024-11-07,21:24,Thursday,11,Transit,10,137,High Risk,Lucknow,Charbagh Railway Station
+26.884,80.978,Theft,2024-12-13,16:25,Friday,12,Residential,2,55,Low Risk,Lucknow,Indira Nagar
+26.9241,80.9441,Fraud,2024-01-27,11:09,Saturday,1,Residential,5,88,Medium Risk,Lucknow,Janki Puram
+26.8936,80.9617,Fraud,2024-04-10,12:43,Wednesday,4,Park,3,20,Low Risk,Lucknow,Vikas Nagar
+26.846,81.0122,Theft,2024-08-06,20:27,Tuesday,8,Transit,7,184,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.8819,80.9881,Burglary,2024-10-04,18:52,Friday,10,Residential,1,73,Low Risk,Lucknow,Indira Nagar
+26.8157,80.9094,Burglary,2024-03-07,02:47,Thursday,3,Transit,8,69,Medium Risk,Lucknow,Alambagh
+26.7853,80.9086,Theft,2024-03-12,14:01,Tuesday,3,Residential,4,69,Medium Risk,Lucknow,Ashiyana
+26.8642,80.9119,Robbery,2024-04-28,20:51,Sunday,4,Commercial,7,156,High Risk,Lucknow,Chowk Old City
+26.8518,80.9177,Burglary,2024-06-25,21:50,Tuesday,6,Commercial,6,149,High Risk,Lucknow,Aminabad Market
+26.9219,80.9477,Theft,2024-05-20,21:26,Monday,5,Residential,5,15,Low Risk,Lucknow,Janki Puram
+26.8802,80.9535,Theft,2024-12-28,09:18,Saturday,12,Residential,2,55,Low Risk,Lucknow,Mahanagar
+26.8428,81.0067,Assault,2024-03-27,23:26,Wednesday,3,Park,4,19,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.9253,80.9372,Robbery,2024-03-26,22:10,Tuesday,3,Residential,5,40,Medium Risk,Lucknow,Janki Puram
+26.8149,80.9025,Burglary,2025-02-12,01:50,Wednesday,2,Transit,7,91,Medium Risk,Lucknow,Alambagh
+26.8994,80.9547,Theft,2025-01-05,10:16,Sunday,1,Transit,4,77,Medium Risk,Lucknow,Vikas Nagar
+26.8758,80.9553,Theft,2024-01-07,10:47,Sunday,1,Residential,4,79,Medium Risk,Lucknow,Mahanagar
+26.8979,80.9641,Burglary,2024-04-28,19:40,Sunday,4,Residential,4,68,Medium Risk,Lucknow,Vikas Nagar
+26.884,81.0381,Homicide,2024-03-29,19:42,Friday,3,Industrial,3,121,High Risk,Lucknow,Chinhat Industrial Area
+26.847,81.0075,Theft,2024-03-21,10:37,Thursday,3,Industrial,8,53,Medium Risk,Lucknow,Gomti Nagar
+26.8874,81.0485,Theft,2024-09-22,13:44,Sunday,9,Industrial,8,67,Medium Risk,Lucknow,Chinhat Industrial Area
+26.9199,80.948,Assault,2024-03-21,19:14,Thursday,3,Residential,3,88,Medium Risk,Lucknow,Janki Puram
+26.8425,80.9307,Burglary,2024-03-10,03:37,Sunday,3,Commercial,5,139,Medium Risk,Lucknow,Aminabad Market
+26.8741,80.9901,Theft,2024-04-29,16:19,Monday,4,Commercial,9,160,High Risk,Lucknow,Polytechnic Chauraha
+26.8502,80.9269,Theft,2025-02-07,15:03,Friday,2,Residential,5,62,Medium Risk,Lucknow,Aminabad Market
+26.8758,81.0003,Theft,2025-01-26,12:33,Sunday,1,Transit,10,188,High Risk,Lucknow,Polytechnic Chauraha
+26.7917,80.9147,Robbery,2024-10-01,01:24,Tuesday,10,Residential,1,78,Medium Risk,Lucknow,Ashiyana
+26.8453,81.016,Robbery,2024-01-28,21:29,Sunday,1,Industrial,3,43,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8523,80.9208,Theft,2024-06-08,16:31,Saturday,6,Commercial,6,124,Medium Risk,Lucknow,Aminabad Market
+26.7742,80.8854,Fraud,2024-05-22,17:05,Wednesday,5,Industrial,3,54,Low Risk,Lucknow,Transport Nagar
+26.8672,80.8979,Assault,2024-07-02,22:10,Tuesday,7,Commercial,8,79,High Risk,Lucknow,Chowk Old City
+26.8483,80.9506,Burglary,2024-09-11,00:22,Wednesday,9,Commercial,9,176,High Risk,Lucknow,Hazratganj
+26.7794,80.8906,Theft,2024-01-21,13:06,Sunday,1,Industrial,8,48,Medium Risk,Lucknow,Transport Nagar
+26.8432,81.0108,Theft,2024-04-23,18:53,Tuesday,4,Street,7,106,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.88,80.9816,Vandalism,2024-04-11,14:55,Thursday,4,Residential,5,31,Medium Risk,Lucknow,Indira Nagar
+26.9008,80.9519,Burglary,2025-02-16,01:32,Sunday,2,Residential,4,20,Low Risk,Lucknow,Vikas Nagar
+26.877,80.9878,Assault,2024-02-26,22:33,Monday,2,Residential,1,90,Medium Risk,Lucknow,Indira Nagar
+26.8849,81.0401,Robbery,2024-01-08,02:27,Monday,1,Industrial,5,81,High Risk,Lucknow,Chinhat Industrial Area
+26.8546,80.9523,Fraud,2024-01-15,20:35,Monday,1,Park,2,36,Low Risk,Lucknow,Hazratganj
+26.832,80.9232,Fraud,2024-07-22,19:23,Monday,7,Transit,10,98,High Risk,Lucknow,Charbagh Railway Station
+26.8891,80.9899,Burglary,2024-12-20,01:45,Friday,12,Industrial,7,138,High Risk,Lucknow,Indira Nagar
+26.9299,80.9412,Robbery,2024-05-02,02:26,Thursday,5,Industrial,6,76,High Risk,Lucknow,Janki Puram
+26.8846,81.0377,Theft,2024-02-14,10:58,Wednesday,2,Industrial,3,80,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8486,81.0028,Assault,2024-06-03,03:54,Monday,6,Commercial,7,89,High Risk,Lucknow,Gomti Nagar
+26.852,80.9221,Theft,2025-01-14,20:24,Tuesday,1,Street,8,68,Medium Risk,Lucknow,Aminabad Market
+26.8497,80.9232,Theft,2025-02-11,17:22,Tuesday,2,Commercial,8,100,High Risk,Lucknow,Aminabad Market
+26.8776,81.0456,Assault,2024-12-26,20:54,Thursday,12,Industrial,6,107,High Risk,Lucknow,Chinhat Industrial Area
+26.8464,80.9234,Homicide,2024-01-01,16:27,Monday,1,Commercial,8,61,High Risk,Lucknow,Aminabad Market
+26.7792,80.8889,Assault,2024-11-27,04:46,Wednesday,11,Industrial,4,105,High Risk,Lucknow,Transport Nagar
+26.8649,80.911,Robbery,2024-05-26,01:37,Sunday,5,Commercial,9,130,High Risk,Lucknow,Chowk Old City
+26.8649,80.9021,Theft,2024-03-29,12:37,Friday,3,Commercial,8,167,High Risk,Lucknow,Chowk Old City
+26.9275,80.9407,Drug Offense,2024-09-27,00:50,Friday,9,Residential,4,46,Medium Risk,Lucknow,Janki Puram
+26.8491,80.9954,Assault,2024-04-02,01:58,Tuesday,4,Commercial,6,164,High Risk,Lucknow,Gomti Nagar
+26.92,80.9407,Vandalism,2025-01-20,17:40,Monday,1,Residential,4,68,Medium Risk,Lucknow,Janki Puram
+26.8605,80.9083,Burglary,2024-06-10,20:06,Monday,6,Commercial,9,120,High Risk,Lucknow,Chowk Old City
+26.8263,80.921,Theft,2024-10-06,09:00,Sunday,10,Street,3,113,Medium Risk,Lucknow,Charbagh Railway Station
+26.824,80.9153,Theft,2024-02-07,14:17,Wednesday,2,Transit,5,127,Medium Risk,Lucknow,Charbagh Railway Station
+26.7809,80.8841,Theft,2024-09-24,17:46,Tuesday,9,Industrial,8,92,High Risk,Lucknow,Transport Nagar
+26.8915,81.0442,Theft,2024-10-04,14:57,Friday,10,Industrial,4,114,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8907,80.9629,Drug Offense,2024-09-18,06:35,Wednesday,9,Residential,1,85,Low Risk,Lucknow,Vikas Nagar
+26.8246,80.9236,Burglary,2024-05-06,22:46,Monday,5,Commercial,9,89,High Risk,Lucknow,Charbagh Railway Station
+26.8728,80.898,Theft,2024-04-06,12:10,Saturday,4,Commercial,6,185,High Risk,Lucknow,Chowk Old City
+26.8458,80.993,Assault,2025-02-13,23:06,Thursday,2,Transit,8,158,High Risk,Lucknow,Gomti Nagar
+26.8769,80.9942,Robbery,2024-03-20,02:30,Wednesday,3,Transit,7,134,High Risk,Lucknow,Polytechnic Chauraha
+26.85,81.0019,Burglary,2024-03-18,02:46,Monday,3,Commercial,7,180,High Risk,Lucknow,Gomti Nagar
+26.8181,80.8966,Theft,2024-02-04,10:45,Sunday,2,Transit,8,88,Medium Risk,Lucknow,Alambagh
+26.851,80.9992,Theft,2024-06-06,18:37,Thursday,6,Industrial,6,84,Medium Risk,Lucknow,Gomti Nagar
+26.8705,80.9555,Theft,2024-06-08,14:49,Saturday,6,Park,4,69,Medium Risk,Lucknow,Mahanagar
+26.9017,80.9605,Theft,2025-01-20,18:40,Monday,1,Residential,3,75,Medium Risk,Lucknow,Vikas Nagar
+26.7739,80.8778,Drug Offense,2024-03-25,18:24,Monday,3,Industrial,4,73,Medium Risk,Lucknow,Transport Nagar
+26.8412,81.017,Fraud,2024-05-16,12:30,Thursday,5,Park,1,84,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.844,81.0049,Fraud,2024-05-07,11:59,Tuesday,5,Commercial,5,167,High Risk,Lucknow,Gomti Nagar
+26.8713,81.0002,Burglary,2024-05-31,22:57,Friday,5,Park,5,62,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8615,80.9085,Vandalism,2024-07-16,03:36,Tuesday,7,Commercial,4,97,Medium Risk,Lucknow,Chowk Old City
+26.8485,81.004,Fraud,2024-09-23,13:16,Monday,9,Commercial,6,162,High Risk,Lucknow,Gomti Nagar
+26.8712,80.9502,Theft,2024-02-14,21:23,Wednesday,2,Residential,1,89,Low Risk,Lucknow,Mahanagar
+26.8778,80.9795,Burglary,2024-05-01,19:06,Wednesday,5,Residential,6,88,Medium Risk,Lucknow,Indira Nagar
+26.8491,81.0022,Robbery,2024-08-18,19:41,Sunday,8,Commercial,8,146,High Risk,Lucknow,Gomti Nagar
+26.8768,80.954,Assault,2024-10-02,01:03,Wednesday,10,Residential,1,70,Medium Risk,Lucknow,Mahanagar
+26.9212,80.9381,Theft,2025-02-08,12:20,Saturday,2,Residential,6,33,Medium Risk,Lucknow,Janki Puram
+26.8563,81.0025,Theft,2024-11-02,13:50,Saturday,11,Residential,1,30,Low Risk,Lucknow,Gomti Nagar
+26.8145,80.9082,Assault,2024-05-12,04:01,Sunday,5,Transit,7,69,High Risk,Lucknow,Alambagh
+26.8479,80.9207,Assault,2024-05-13,19:41,Monday,5,Commercial,8,92,High Risk,Lucknow,Aminabad Market
+26.7712,80.8897,Fraud,2024-02-26,14:45,Monday,2,Industrial,4,140,Medium Risk,Lucknow,Transport Nagar
+26.8209,80.9038,Theft,2024-12-07,20:43,Saturday,12,Transit,4,186,High Risk,Lucknow,Alambagh
+26.7826,80.9076,Homicide,2024-04-03,00:01,Wednesday,4,Industrial,6,107,High Risk,Lucknow,Ashiyana
+26.8745,80.9979,Theft,2024-12-20,10:47,Friday,12,Transit,7,117,High Risk,Lucknow,Polytechnic Chauraha
+26.7722,80.8907,Assault,2024-07-04,23:11,Thursday,7,Park,1,50,Medium Risk,Lucknow,Transport Nagar
+26.8477,81.0186,Burglary,2025-01-23,19:56,Thursday,1,Industrial,5,140,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8534,80.9951,Theft,2024-10-29,19:38,Tuesday,10,Commercial,9,88,High Risk,Lucknow,Gomti Nagar
+26.8505,80.9975,Vandalism,2024-02-28,05:08,Wednesday,2,Commercial,6,69,Medium Risk,Lucknow,Gomti Nagar
+26.8469,81.0029,Burglary,2025-01-22,22:33,Wednesday,1,Transit,10,87,High Risk,Lucknow,Gomti Nagar
+26.7696,80.8856,Theft,2024-06-02,15:08,Sunday,6,Residential,1,89,Low Risk,Lucknow,Transport Nagar
+26.8454,80.9213,Theft,2025-02-07,18:00,Friday,2,Commercial,7,140,High Risk,Lucknow,Aminabad Market
+26.7832,80.9077,Drug Offense,2024-02-04,08:03,Sunday,2,Residential,3,27,Low Risk,Lucknow,Ashiyana
+26.9177,80.936,Robbery,2024-07-05,22:58,Friday,7,Residential,2,23,Medium Risk,Lucknow,Janki Puram
+26.8233,80.9189,Vandalism,2024-03-16,07:08,Saturday,3,Transit,4,95,Medium Risk,Lucknow,Charbagh Railway Station
+26.8731,80.9054,Assault,2024-10-11,19:21,Friday,10,Commercial,10,190,High Risk,Lucknow,Chowk Old City
+26.8944,80.9558,Theft,2024-05-28,10:08,Tuesday,5,Residential,2,23,Low Risk,Lucknow,Vikas Nagar
+26.8485,81.0062,Robbery,2024-09-12,02:17,Thursday,9,Commercial,10,176,High Risk,Lucknow,Gomti Nagar
+26.8548,80.951,Theft,2024-03-01,21:43,Friday,3,Commercial,6,139,High Risk,Lucknow,Hazratganj
+26.8558,80.9507,Robbery,2024-05-26,20:31,Sunday,5,Commercial,7,108,High Risk,Lucknow,Hazratganj
+26.8844,81.0391,Burglary,2025-01-10,20:15,Friday,1,Industrial,6,92,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8495,80.941,Drug Offense,2024-07-01,16:12,Monday,7,Residential,4,38,Low Risk,Lucknow,Hazratganj
+26.853,80.946,Assault,2024-06-03,20:47,Monday,6,Commercial,7,159,High Risk,Lucknow,Hazratganj
+26.8834,80.9874,Assault,2024-02-29,00:10,Thursday,2,Residential,4,40,Medium Risk,Lucknow,Indira Nagar
+26.8156,80.8998,Homicide,2024-06-09,12:59,Sunday,6,Transit,5,98,High Risk,Lucknow,Alambagh
+26.8664,80.903,Theft,2025-01-10,10:27,Friday,1,Commercial,9,183,High Risk,Lucknow,Chowk Old City
+26.7823,80.8821,Theft,2024-04-10,12:38,Wednesday,4,Transit,5,200,High Risk,Lucknow,Transport Nagar
+26.7908,80.9128,Assault,2024-04-23,01:31,Tuesday,4,Residential,4,34,Medium Risk,Lucknow,Ashiyana
+26.7955,80.9082,Theft,2024-10-03,11:28,Thursday,10,Transit,4,122,Medium Risk,Lucknow,Ashiyana
+26.787,80.904,Burglary,2024-11-20,21:37,Wednesday,11,Residential,1,30,Low Risk,Lucknow,Ashiyana
+26.8879,80.9837,Fraud,2024-05-10,17:31,Friday,5,Industrial,8,56,Medium Risk,Lucknow,Indira Nagar
+26.9017,80.9537,Theft,2025-01-08,14:53,Wednesday,1,Residential,2,24,Low Risk,Lucknow,Vikas Nagar
+26.8158,80.9044,Assault,2025-02-10,22:35,Monday,2,Transit,6,163,High Risk,Lucknow,Alambagh
+26.8464,80.9216,Theft,2024-11-25,17:49,Monday,11,Transit,5,107,Medium Risk,Lucknow,Aminabad Market
+26.7829,80.9113,Assault,2024-06-06,20:37,Thursday,6,Residential,1,84,Medium Risk,Lucknow,Ashiyana
+26.781,80.8909,Theft,2024-09-30,14:28,Monday,9,Industrial,5,77,Medium Risk,Lucknow,Transport Nagar
+26.8712,80.9992,Theft,2024-02-09,13:33,Friday,2,Transit,7,183,High Risk,Lucknow,Polytechnic Chauraha
+26.7948,80.9162,Theft,2024-02-01,21:10,Thursday,2,Residential,2,48,Low Risk,Lucknow,Ashiyana
+26.9298,80.9433,Assault,2024-12-14,18:26,Saturday,12,Residential,2,35,Medium Risk,Lucknow,Janki Puram
+26.8264,80.9229,Theft,2024-09-27,10:55,Friday,9,Residential,5,49,Medium Risk,Lucknow,Charbagh Railway Station
+26.895,80.9587,Drug Offense,2024-11-18,04:18,Monday,11,Residential,5,27,Medium Risk,Lucknow,Vikas Nagar
+26.8524,80.9965,Theft,2024-07-29,20:34,Monday,7,Commercial,9,73,High Risk,Lucknow,Gomti Nagar
+26.8762,80.9825,Fraud,2024-11-28,13:47,Thursday,11,Residential,1,49,Low Risk,Lucknow,Indira Nagar
+26.8722,80.947,Vandalism,2024-04-06,18:56,Saturday,4,Residential,2,29,Low Risk,Lucknow,Mahanagar
+26.8796,81.0495,Theft,2024-07-05,20:11,Friday,7,Industrial,7,68,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8913,81.0448,Drug Offense,2024-12-02,01:23,Monday,12,Street,4,56,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8462,80.9946,Robbery,2024-01-09,21:19,Tuesday,1,Commercial,6,169,High Risk,Lucknow,Gomti Nagar
+26.7815,80.8867,Homicide,2024-09-20,18:32,Friday,9,Industrial,6,116,High Risk,Lucknow,Transport Nagar
+26.8537,80.9959,Theft,2024-12-22,16:51,Sunday,12,Park,6,74,Medium Risk,Lucknow,Gomti Nagar
+26.7818,80.8841,Theft,2025-01-07,13:34,Tuesday,1,Industrial,3,107,Medium Risk,Lucknow,Transport Nagar
+26.864,80.9071,Theft,2024-04-17,09:43,Wednesday,4,Commercial,8,170,High Risk,Lucknow,Chowk Old City
+26.8875,81.0377,Assault,2025-01-10,01:06,Friday,1,Industrial,5,58,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8452,81.0126,Homicide,2024-11-06,16:06,Wednesday,11,Park,3,53,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8893,81.0389,Theft,2024-10-29,19:14,Tuesday,10,Industrial,6,91,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8118,80.9096,Burglary,2024-12-19,00:17,Thursday,12,Transit,8,174,High Risk,Lucknow,Alambagh
+26.8776,80.9472,Drug Offense,2024-04-02,15:57,Tuesday,4,Residential,6,73,Medium Risk,Lucknow,Mahanagar
+26.9,80.9584,Theft,2024-05-28,19:27,Tuesday,5,Transit,4,63,Medium Risk,Lucknow,Vikas Nagar
+26.8831,80.9764,Theft,2024-10-02,19:29,Wednesday,10,Residential,5,81,Medium Risk,Lucknow,Indira Nagar
+26.821,80.8988,Theft,2024-10-11,21:58,Friday,10,Commercial,8,61,Medium Risk,Lucknow,Alambagh
+26.8876,80.9825,Assault,2024-03-09,21:52,Saturday,3,Residential,1,84,Medium Risk,Lucknow,Indira Nagar
+26.8441,81.0044,Vandalism,2024-01-24,22:22,Wednesday,1,Commercial,6,68,Medium Risk,Lucknow,Gomti Nagar
+26.8529,80.9464,Burglary,2024-11-25,01:02,Monday,11,Commercial,4,136,Medium Risk,Lucknow,Hazratganj
+26.8233,80.9149,Vandalism,2024-08-08,10:20,Thursday,8,Transit,4,144,Medium Risk,Lucknow,Charbagh Railway Station
+26.8371,80.9137,Theft,2024-11-30,13:07,Saturday,11,Transit,4,173,High Risk,Lucknow,Charbagh Railway Station
+26.8108,80.9028,Theft,2024-11-14,09:44,Thursday,11,Transit,10,88,High Risk,Lucknow,Alambagh
+26.8527,80.9386,Robbery,2025-01-21,21:45,Tuesday,1,Commercial,7,125,High Risk,Lucknow,Hazratganj
+26.8229,80.924,Robbery,2024-04-10,03:48,Wednesday,4,Transit,9,146,High Risk,Lucknow,Charbagh Railway Station
+26.8805,80.9507,Theft,2024-05-27,11:34,Monday,5,Residential,4,83,Medium Risk,Lucknow,Mahanagar
+26.8131,80.9093,Assault,2025-01-25,21:58,Saturday,1,Park,4,17,Medium Risk,Lucknow,Alambagh
+26.8904,80.982,Theft,2024-01-19,11:29,Friday,1,Residential,3,16,Low Risk,Lucknow,Indira Nagar
+26.8552,80.9513,Theft,2024-11-08,14:58,Friday,11,Commercial,7,138,High Risk,Lucknow,Hazratganj
+26.8481,80.9532,Fraud,2024-12-01,15:50,Sunday,12,Commercial,4,137,Medium Risk,Lucknow,Hazratganj
+26.828,80.9243,Drug Offense,2024-03-25,07:48,Monday,3,Transit,5,182,High Risk,Lucknow,Charbagh Railway Station
+26.8764,80.9892,Vandalism,2025-01-12,09:28,Sunday,1,Transit,5,119,Medium Risk,Lucknow,Polytechnic Chauraha
+26.8567,80.9494,Assault,2024-06-20,23:41,Thursday,6,Commercial,9,158,High Risk,Lucknow,Hazratganj
+26.8352,81.0038,Theft,2024-09-04,13:42,Wednesday,9,Park,1,50,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.852,80.9928,Assault,2024-04-08,00:09,Monday,4,Commercial,8,180,High Risk,Lucknow,Gomti Nagar
+26.8895,80.9784,Burglary,2025-02-12,01:37,Wednesday,2,Residential,5,38,Medium Risk,Lucknow,Indira Nagar
+26.785,80.907,Vandalism,2024-04-27,07:59,Saturday,4,Residential,6,65,Medium Risk,Lucknow,Ashiyana
+26.797,80.9048,Assault,2024-05-26,20:05,Sunday,5,Residential,4,20,Medium Risk,Lucknow,Ashiyana
+26.8732,80.991,Theft,2024-01-28,10:58,Sunday,1,Transit,6,163,High Risk,Lucknow,Polytechnic Chauraha
+26.9235,80.935,Assault,2024-12-30,22:41,Monday,12,Residential,2,62,Medium Risk,Lucknow,Janki Puram
+26.7818,80.888,Theft,2025-02-01,18:00,Saturday,2,Industrial,8,133,High Risk,Lucknow,Transport Nagar
+26.8512,81.0023,Theft,2024-04-25,14:54,Thursday,4,Commercial,10,166,High Risk,Lucknow,Gomti Nagar
+26.7783,80.8921,Robbery,2024-03-15,18:32,Friday,3,Industrial,8,86,High Risk,Lucknow,Transport Nagar
+26.8844,80.9782,Assault,2025-02-06,00:23,Thursday,2,Residential,1,57,Medium Risk,Lucknow,Indira Nagar
+26.824,80.9087,Robbery,2024-04-05,23:04,Friday,4,Transit,10,107,High Risk,Lucknow,Alambagh
+26.8234,80.9132,Theft,2024-05-27,12:59,Monday,5,Transit,4,169,Medium Risk,Lucknow,Charbagh Railway Station
+26.9207,80.942,Theft,2024-03-29,15:28,Friday,3,Residential,6,49,Medium Risk,Lucknow,Janki Puram
+26.8467,81.0123,Theft,2024-10-31,15:29,Thursday,10,Park,5,32,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8768,80.9971,Theft,2024-10-16,19:54,Wednesday,10,Transit,6,172,High Risk,Lucknow,Polytechnic Chauraha
+26.9197,80.9457,Theft,2024-05-14,21:41,Tuesday,5,Residential,5,18,Low Risk,Lucknow,Janki Puram
+26.9252,80.9419,Drug Offense,2024-10-17,08:29,Thursday,10,Residential,1,39,Low Risk,Lucknow,Janki Puram
+26.8148,80.9044,Robbery,2024-01-25,04:26,Thursday,1,Transit,6,93,High Risk,Lucknow,Alambagh
+26.9189,80.9414,Burglary,2024-04-13,21:46,Saturday,4,Residential,2,82,Medium Risk,Lucknow,Janki Puram
+26.8463,81.0069,Robbery,2024-04-09,18:44,Tuesday,4,Residential,6,20,Medium Risk,Lucknow,Gomti Nagar
+26.9233,80.9405,Assault,2024-03-17,21:14,Sunday,3,Residential,2,31,Medium Risk,Lucknow,Janki Puram
+26.8868,80.9843,Fraud,2024-07-12,20:35,Friday,7,Residential,5,41,Medium Risk,Lucknow,Indira Nagar
+26.8371,80.9146,Theft,2024-04-08,20:05,Monday,4,Transit,9,140,High Risk,Lucknow,Charbagh Railway Station
+26.8468,81.0124,Robbery,2024-03-11,01:06,Monday,3,Park,4,31,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8685,80.9008,Drug Offense,2024-04-13,15:25,Saturday,4,Commercial,10,117,High Risk,Lucknow,Chowk Old City
+26.8344,81.006,Robbery,2024-10-23,18:25,Wednesday,10,Park,4,84,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8451,81.0027,Drug Offense,2024-08-07,12:14,Wednesday,8,Commercial,5,137,Medium Risk,Lucknow,Gomti Nagar
+26.7786,80.888,Robbery,2024-06-29,19:16,Saturday,6,Street,3,49,Medium Risk,Lucknow,Transport Nagar
+26.775,80.8851,Burglary,2025-01-20,20:41,Monday,1,Industrial,7,132,High Risk,Lucknow,Transport Nagar
+26.8152,80.898,Theft,2024-01-30,12:33,Tuesday,1,Transit,10,92,High Risk,Lucknow,Alambagh
+26.8502,80.9286,Drug Offense,2024-02-29,19:24,Thursday,2,Residential,4,89,Medium Risk,Lucknow,Aminabad Market
+26.8785,80.9596,Assault,2024-07-02,03:58,Tuesday,7,Residential,2,32,Medium Risk,Lucknow,Mahanagar
+26.8329,80.9149,Theft,2024-04-25,11:08,Thursday,4,Transit,7,183,High Risk,Lucknow,Charbagh Railway Station
+26.8221,80.8978,Theft,2024-12-16,17:45,Monday,12,Transit,9,70,High Risk,Lucknow,Alambagh
+26.8281,80.9188,Theft,2024-03-03,18:00,Sunday,3,Transit,7,169,High Risk,Lucknow,Charbagh Railway Station
+26.8244,80.9201,Theft,2025-02-05,18:11,Wednesday,2,Transit,6,112,Medium Risk,Lucknow,Charbagh Railway Station
+26.8818,81.0448,Theft,2024-03-01,16:05,Friday,3,Industrial,6,140,High Risk,Lucknow,Chinhat Industrial Area
+26.8689,80.9026,Drug Offense,2024-12-01,22:05,Sunday,12,Commercial,5,90,Medium Risk,Lucknow,Chowk Old City
+26.7876,80.9089,Robbery,2024-09-17,21:52,Tuesday,9,Residential,1,54,Medium Risk,Lucknow,Ashiyana
+26.9,80.958,Theft,2024-01-16,20:28,Tuesday,1,Residential,2,21,Low Risk,Lucknow,Vikas Nagar
+26.7728,80.8883,Robbery,2024-09-07,03:09,Saturday,9,Industrial,7,86,High Risk,Lucknow,Transport Nagar
+26.855,81.0013,Drug Offense,2024-10-17,01:16,Thursday,10,Commercial,7,130,High Risk,Lucknow,Gomti Nagar
+26.9294,80.9429,Theft,2024-09-21,16:13,Saturday,9,Residential,6,84,Medium Risk,Lucknow,Janki Puram
+26.8405,80.9241,Burglary,2024-07-25,00:37,Thursday,7,Commercial,9,169,High Risk,Lucknow,Aminabad Market
+26.8839,81.0459,Vandalism,2024-05-30,08:08,Thursday,5,Industrial,6,110,Medium Risk,Lucknow,Chinhat Industrial Area
+26.7898,80.9149,Theft,2024-03-31,17:34,Sunday,3,Residential,4,22,Low Risk,Lucknow,Ashiyana
+26.8498,80.9493,Theft,2024-10-28,16:38,Monday,10,Commercial,9,128,High Risk,Lucknow,Hazratganj
+26.9219,80.9422,Burglary,2024-01-23,18:24,Tuesday,1,Residential,6,45,Medium Risk,Lucknow,Janki Puram
+26.8396,80.9249,Theft,2024-08-03,16:47,Saturday,8,Street,7,128,High Risk,Lucknow,Aminabad Market
+26.8654,80.9007,Assault,2024-05-18,19:31,Saturday,5,Street,5,123,High Risk,Lucknow,Chowk Old City
+26.8268,80.9169,Robbery,2025-01-11,23:33,Saturday,1,Transit,9,158,High Risk,Lucknow,Charbagh Railway Station
+26.8913,81.0481,Assault,2024-05-23,04:13,Thursday,5,Park,6,61,High Risk,Lucknow,Chinhat Industrial Area
+26.8793,81.0496,Theft,2024-06-22,10:24,Saturday,6,Industrial,8,126,High Risk,Lucknow,Chinhat Industrial Area
+26.8755,80.9088,Robbery,2024-10-05,04:23,Saturday,10,Commercial,7,143,High Risk,Lucknow,Chowk Old City
+26.8575,80.9963,Theft,2024-03-04,16:11,Monday,3,Commercial,4,65,Medium Risk,Lucknow,Gomti Nagar
+26.7868,80.9155,Drug Offense,2024-04-29,21:09,Monday,4,Residential,5,50,Medium Risk,Lucknow,Ashiyana
+26.9222,80.9446,Robbery,2024-08-09,04:27,Friday,8,Residential,6,36,Medium Risk,Lucknow,Janki Puram
+26.8819,81.0487,Burglary,2024-09-09,04:15,Monday,9,Industrial,4,105,Medium Risk,Lucknow,Chinhat Industrial Area
+26.852,80.9202,Drug Offense,2024-09-30,15:24,Monday,9,Commercial,5,94,Medium Risk,Lucknow,Aminabad Market
+26.899,80.954,Assault,2024-10-02,04:44,Wednesday,10,Residential,4,82,Medium Risk,Lucknow,Vikas Nagar
+26.8372,80.9206,Theft,2024-09-01,10:46,Sunday,9,Transit,4,147,Medium Risk,Lucknow,Charbagh Railway Station
+26.8266,80.9169,Assault,2024-03-03,18:44,Sunday,3,Industrial,3,87,Medium Risk,Lucknow,Charbagh Railway Station
+26.8541,80.9428,Theft,2024-10-10,21:07,Thursday,10,Industrial,3,92,Medium Risk,Lucknow,Hazratganj
+26.8552,80.9399,Theft,2024-07-08,11:20,Monday,7,Transit,5,72,Medium Risk,Lucknow,Hazratganj
+26.7869,80.9144,Burglary,2024-04-04,21:57,Thursday,4,Residential,1,72,Low Risk,Lucknow,Ashiyana
+26.8471,81.0066,Robbery,2024-04-13,04:48,Saturday,4,Park,2,53,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8466,80.9506,Burglary,2025-01-17,01:50,Friday,1,Commercial,5,102,Medium Risk,Lucknow,Hazratganj
+26.8937,80.9548,Assault,2024-11-13,18:54,Wednesday,11,Residential,3,31,Medium Risk,Lucknow,Vikas Nagar
+26.8902,80.9815,Theft,2024-04-30,10:10,Tuesday,4,Residential,1,32,Low Risk,Lucknow,Indira Nagar
+26.8427,80.9183,Theft,2024-01-18,10:43,Thursday,1,Commercial,10,161,High Risk,Lucknow,Aminabad Market
+26.7699,80.8862,Assault,2025-01-29,18:29,Wednesday,1,Industrial,6,117,High Risk,Lucknow,Transport Nagar
+26.9258,80.9403,Burglary,2025-01-01,02:27,Wednesday,1,Park,5,48,Medium Risk,Lucknow,Janki Puram
+26.8384,81.0104,Theft,2024-12-13,20:13,Friday,12,Park,1,33,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8734,80.9084,Assault,2024-07-09,03:16,Tuesday,7,Transit,9,187,High Risk,Lucknow,Chowk Old City
+26.8695,80.898,Assault,2024-10-20,22:57,Sunday,10,Commercial,5,94,High Risk,Lucknow,Chowk Old City
+26.8545,80.9994,Vandalism,2024-08-26,03:30,Monday,8,Residential,1,31,Low Risk,Lucknow,Gomti Nagar
+26.8236,80.9156,Vandalism,2024-10-17,13:24,Thursday,10,Transit,7,147,High Risk,Lucknow,Charbagh Railway Station
+26.8838,80.9887,Burglary,2024-04-10,19:12,Wednesday,4,Residential,2,43,Low Risk,Lucknow,Indira Nagar
+26.8424,81.0171,Theft,2024-10-16,19:21,Wednesday,10,Residential,6,87,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8631,80.9019,Theft,2024-09-04,12:34,Wednesday,9,Commercial,5,65,Medium Risk,Lucknow,Chowk Old City
+26.7891,80.9041,Homicide,2025-01-31,03:40,Friday,1,Residential,6,46,Medium Risk,Lucknow,Ashiyana
+26.8691,80.9986,Drug Offense,2024-08-17,14:52,Saturday,8,Transit,10,180,High Risk,Lucknow,Polytechnic Chauraha
+26.8146,80.9077,Assault,2024-07-31,19:42,Wednesday,7,Transit,10,84,High Risk,Lucknow,Alambagh
+26.826,80.921,Robbery,2025-01-25,03:42,Saturday,1,Transit,6,178,High Risk,Lucknow,Charbagh Railway Station
+26.9008,80.953,Theft,2024-02-07,12:24,Wednesday,2,Residential,2,85,Medium Risk,Lucknow,Vikas Nagar
+26.7911,80.9047,Assault,2024-12-25,18:50,Wednesday,12,Transit,8,186,High Risk,Lucknow,Ashiyana
+26.8459,80.9949,Theft,2024-12-12,12:26,Thursday,12,Commercial,10,161,High Risk,Lucknow,Gomti Nagar
+26.7767,80.8851,Theft,2024-05-07,17:24,Tuesday,5,Industrial,4,76,Medium Risk,Lucknow,Transport Nagar
+26.7961,80.9146,Homicide,2024-05-19,05:36,Sunday,5,Residential,2,86,Medium Risk,Lucknow,Ashiyana
+26.8801,81.0422,Fraud,2024-05-19,15:28,Sunday,5,Industrial,7,110,High Risk,Lucknow,Chinhat Industrial Area
+26.8394,80.9179,Theft,2024-06-05,10:25,Wednesday,6,Commercial,8,125,High Risk,Lucknow,Aminabad Market
+26.7868,80.9106,Burglary,2025-02-10,18:25,Monday,2,Residential,4,46,Medium Risk,Lucknow,Ashiyana
+26.9277,80.942,Robbery,2024-07-12,21:20,Friday,7,Residential,1,78,Medium Risk,Lucknow,Janki Puram
+26.8631,80.9081,Robbery,2024-08-06,03:03,Tuesday,8,Residential,4,83,Medium Risk,Lucknow,Chowk Old City
+26.8254,80.9067,Theft,2024-09-24,19:58,Tuesday,9,Transit,9,92,High Risk,Lucknow,Alambagh
+26.8784,80.958,Robbery,2024-08-13,02:12,Tuesday,8,Residential,5,33,Medium Risk,Lucknow,Mahanagar
+26.828,80.9213,Theft,2024-07-17,15:16,Wednesday,7,Transit,7,145,High Risk,Lucknow,Charbagh Railway Station
+26.791,80.9142,Theft,2024-10-15,15:44,Tuesday,10,Residential,4,65,Medium Risk,Lucknow,Ashiyana
+26.8311,80.9222,Assault,2024-10-14,00:11,Monday,10,Park,3,37,Medium Risk,Lucknow,Charbagh Railway Station
+26.8229,80.9186,Theft,2024-08-19,17:30,Monday,8,Industrial,4,86,Medium Risk,Lucknow,Charbagh Railway Station
+26.7704,80.8889,Robbery,2024-05-05,23:17,Sunday,5,Industrial,3,95,Medium Risk,Lucknow,Transport Nagar
+26.9043,80.953,Homicide,2024-10-03,10:05,Thursday,10,Residential,5,80,High Risk,Lucknow,Vikas Nagar
+26.8783,81.0449,Robbery,2024-02-29,23:19,Thursday,2,Industrial,6,123,High Risk,Lucknow,Chinhat Industrial Area
+26.7828,80.9068,Assault,2025-02-18,20:41,Tuesday,2,Residential,4,71,Medium Risk,Lucknow,Ashiyana
+26.8661,80.9988,Robbery,2024-04-12,22:47,Friday,4,Transit,6,83,High Risk,Lucknow,Polytechnic Chauraha
+26.9054,80.9523,Assault,2024-08-06,03:25,Tuesday,8,Residential,3,87,Medium Risk,Lucknow,Vikas Nagar
+26.8745,80.9522,Homicide,2024-07-25,03:07,Thursday,7,Industrial,5,122,High Risk,Lucknow,Mahanagar
+26.8921,80.9594,Theft,2024-01-18,09:28,Thursday,1,Residential,3,33,Low Risk,Lucknow,Vikas Nagar
+26.9222,80.937,Theft,2025-02-22,10:05,Saturday,2,Residential,2,44,Low Risk,Lucknow,Janki Puram
+26.8572,80.9526,Robbery,2024-01-24,20:52,Wednesday,1,Commercial,5,114,High Risk,Lucknow,Hazratganj
+26.8477,81.0004,Burglary,2024-10-22,01:33,Tuesday,10,Commercial,8,143,High Risk,Lucknow,Gomti Nagar
+26.788,80.9084,Burglary,2024-06-14,23:22,Friday,6,Residential,6,32,Medium Risk,Lucknow,Ashiyana
+26.8411,81.0093,Vandalism,2024-05-05,19:00,Sunday,5,Park,2,39,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.867,80.9019,Burglary,2024-11-11,20:54,Monday,11,Commercial,4,181,High Risk,Lucknow,Chowk Old City
+26.8491,80.9239,Assault,2024-03-10,22:32,Sunday,3,Commercial,9,171,High Risk,Lucknow,Aminabad Market
+26.8439,80.9939,Theft,2024-11-24,11:13,Sunday,11,Park,4,73,Medium Risk,Lucknow,Gomti Nagar
+26.8194,80.9067,Vandalism,2024-05-14,03:52,Tuesday,5,Transit,7,83,Medium Risk,Lucknow,Alambagh
+26.8875,81.0481,Robbery,2024-05-21,20:39,Tuesday,5,Transit,6,165,High Risk,Lucknow,Chinhat Industrial Area
+26.9054,80.9561,Burglary,2024-02-06,04:08,Tuesday,2,Residential,6,24,Medium Risk,Lucknow,Vikas Nagar
+26.8477,81.0011,Theft,2024-11-15,10:23,Friday,11,Commercial,5,155,High Risk,Lucknow,Gomti Nagar
+26.8168,80.8964,Burglary,2024-06-08,21:11,Saturday,6,Industrial,8,126,High Risk,Lucknow,Alambagh
+26.794,80.9122,Burglary,2024-08-08,02:49,Thursday,8,Park,6,41,Medium Risk,Lucknow,Ashiyana
+26.8234,80.923,Assault,2024-07-06,22:53,Saturday,7,Park,1,21,Low Risk,Lucknow,Charbagh Railway Station
+26.863,80.9882,Robbery,2024-11-23,00:16,Saturday,11,Transit,7,61,High Risk,Lucknow,Polytechnic Chauraha
+26.8838,80.9581,Drug Offense,2024-05-11,00:19,Saturday,5,Transit,9,180,High Risk,Lucknow,Mahanagar
+26.7898,80.9107,Theft,2024-05-23,16:51,Thursday,5,Residential,6,39,Medium Risk,Lucknow,Ashiyana
+26.8483,80.9243,Assault,2024-08-13,02:47,Tuesday,8,Commercial,6,193,High Risk,Lucknow,Aminabad Market
+26.8138,80.8961,Theft,2024-01-01,09:05,Monday,1,Transit,9,151,High Risk,Lucknow,Alambagh
+26.9308,80.9347,Fraud,2024-06-06,17:44,Thursday,6,Park,5,31,Medium Risk,Lucknow,Janki Puram
+26.847,80.9967,Fraud,2024-09-25,12:52,Wednesday,9,Commercial,10,118,High Risk,Lucknow,Gomti Nagar
+26.8878,80.9869,Burglary,2024-11-17,04:35,Sunday,11,Residential,2,38,Low Risk,Lucknow,Indira Nagar
+26.8549,80.9961,Drug Offense,2024-01-30,14:45,Tuesday,1,Commercial,4,97,Medium Risk,Lucknow,Gomti Nagar
+26.8232,80.9241,Fraud,2024-12-14,19:28,Saturday,12,Transit,8,87,Medium Risk,Lucknow,Charbagh Railway Station
+26.889,81.0486,Assault,2024-04-01,21:56,Monday,4,Industrial,3,115,High Risk,Lucknow,Chinhat Industrial Area
+26.845,81.0067,Theft,2024-09-01,18:40,Sunday,9,Park,5,41,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8958,80.9548,Robbery,2024-12-11,02:14,Wednesday,12,Street,3,105,Medium Risk,Lucknow,Vikas Nagar
+26.8815,80.9781,Theft,2024-04-20,14:00,Saturday,4,Residential,6,47,Medium Risk,Lucknow,Indira Nagar
+26.7885,80.9123,Theft,2024-03-01,14:28,Friday,3,Transit,8,94,High Risk,Lucknow,Ashiyana
+26.8883,81.0472,Assault,2024-10-25,00:21,Friday,10,Residential,6,55,High Risk,Lucknow,Chinhat Industrial Area
+26.9315,80.9444,Theft,2024-11-24,12:59,Sunday,11,Commercial,7,99,Medium Risk,Lucknow,Janki Puram
+26.8142,80.9025,Burglary,2025-01-18,22:08,Saturday,1,Transit,4,78,Medium Risk,Lucknow,Alambagh
+26.8264,80.9223,Drug Offense,2024-03-30,02:10,Saturday,3,Transit,10,193,High Risk,Lucknow,Charbagh Railway Station
+26.931,80.943,Burglary,2024-01-01,02:25,Monday,1,Residential,5,64,Medium Risk,Lucknow,Janki Puram
+26.8708,80.8996,Assault,2025-02-12,02:25,Wednesday,2,Industrial,5,132,High Risk,Lucknow,Chowk Old City
+26.8486,81.0047,Theft,2024-10-18,12:27,Friday,10,Commercial,9,181,High Risk,Lucknow,Gomti Nagar
+26.8506,80.9283,Assault,2024-09-03,23:23,Tuesday,9,Commercial,8,119,High Risk,Lucknow,Aminabad Market
+26.8908,80.9608,Theft,2024-01-08,12:38,Monday,1,Residential,2,55,Low Risk,Lucknow,Vikas Nagar
+26.8812,80.9591,Theft,2024-04-17,13:36,Wednesday,4,Residential,1,87,Low Risk,Lucknow,Mahanagar
+26.8872,80.9778,Burglary,2024-03-24,21:09,Sunday,3,Residential,5,75,Medium Risk,Lucknow,Indira Nagar
+26.7815,80.8893,Homicide,2024-01-26,10:11,Friday,1,Residential,3,49,Medium Risk,Lucknow,Transport Nagar
+26.8341,81.0129,Robbery,2024-02-19,03:41,Monday,2,Park,4,81,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8509,80.9476,Theft,2024-11-23,11:14,Saturday,11,Commercial,5,76,Medium Risk,Lucknow,Hazratganj
+26.871,80.9905,Theft,2024-03-21,14:00,Thursday,3,Transit,8,109,High Risk,Lucknow,Polytechnic Chauraha
+26.8758,80.9998,Assault,2024-07-11,19:47,Thursday,7,Transit,9,129,High Risk,Lucknow,Polytechnic Chauraha
+26.8468,81.0154,Assault,2024-06-27,01:07,Thursday,6,Park,5,52,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.9019,80.956,Theft,2024-10-12,10:45,Saturday,10,Residential,5,55,Medium Risk,Lucknow,Vikas Nagar
+26.8951,80.9601,Assault,2025-02-11,18:11,Tuesday,2,Park,6,72,High Risk,Lucknow,Vikas Nagar
+26.8477,80.9395,Theft,2024-04-26,15:03,Friday,4,Commercial,8,143,High Risk,Lucknow,Hazratganj
+26.8978,80.9619,Burglary,2024-09-07,04:18,Saturday,9,Residential,4,32,Low Risk,Lucknow,Vikas Nagar
+26.8823,81.0475,Assault,2024-02-28,18:49,Wednesday,2,Transit,10,174,High Risk,Lucknow,Chinhat Industrial Area
+26.8311,80.9155,Theft,2024-10-20,16:42,Sunday,10,Transit,4,125,Medium Risk,Lucknow,Charbagh Railway Station
+26.8759,81.0008,Vandalism,2024-10-03,12:17,Thursday,10,Transit,5,167,High Risk,Lucknow,Polytechnic Chauraha
+26.8714,80.9081,Theft,2024-08-07,19:23,Wednesday,8,Industrial,7,138,High Risk,Lucknow,Chowk Old City
+26.8564,81.0043,Theft,2024-05-27,14:57,Monday,5,Commercial,10,76,High Risk,Lucknow,Gomti Nagar
+26.8636,80.9963,Robbery,2024-12-19,01:25,Thursday,12,Transit,4,159,High Risk,Lucknow,Polytechnic Chauraha
+26.8117,80.9072,Theft,2024-03-17,13:07,Sunday,3,Transit,9,102,High Risk,Lucknow,Alambagh
+26.8714,80.9573,Theft,2024-09-25,15:38,Wednesday,9,Residential,3,73,Medium Risk,Lucknow,Mahanagar
+26.88,81.0441,Theft,2024-08-12,13:10,Monday,8,Residential,1,18,Low Risk,Lucknow,Chinhat Industrial Area
+26.9313,80.9398,Vandalism,2024-05-26,23:59,Sunday,5,Residential,5,43,Medium Risk,Lucknow,Janki Puram
+26.8626,80.9909,Assault,2024-11-15,23:34,Friday,11,Commercial,6,100,High Risk,Lucknow,Polytechnic Chauraha
+26.8974,80.954,Burglary,2025-02-13,00:51,Thursday,2,Residential,1,21,Low Risk,Lucknow,Vikas Nagar
+26.8764,80.9783,Assault,2024-11-03,20:19,Sunday,11,Residential,5,48,Medium Risk,Lucknow,Indira Nagar
+26.8228,80.9272,Robbery,2024-05-09,20:27,Thursday,5,Residential,5,35,Medium Risk,Lucknow,Charbagh Railway Station
+26.8796,80.9526,Robbery,2024-01-03,01:19,Wednesday,1,Residential,5,42,Medium Risk,Lucknow,Mahanagar
+26.872,80.9082,Burglary,2024-11-28,23:47,Thursday,11,Commercial,7,70,Medium Risk,Lucknow,Chowk Old City
+26.8398,80.9271,Assault,2024-06-23,23:42,Sunday,6,Commercial,4,134,High Risk,Lucknow,Aminabad Market
+26.8236,80.8986,Theft,2024-05-13,20:59,Monday,5,Street,4,61,Medium Risk,Lucknow,Alambagh
+26.8713,81.0004,Theft,2024-11-23,16:34,Saturday,11,Transit,4,97,Medium Risk,Lucknow,Polytechnic Chauraha
+26.886,81.052,Vandalism,2024-03-17,13:25,Sunday,3,Industrial,8,80,Medium Risk,Lucknow,Chinhat Industrial Area
+26.9237,80.9361,Assault,2024-10-07,21:59,Monday,10,Park,5,74,Medium Risk,Lucknow,Janki Puram
+26.8111,80.9007,Robbery,2024-10-31,18:44,Thursday,10,Commercial,6,180,High Risk,Lucknow,Alambagh
+26.8707,80.9605,Robbery,2024-10-21,21:34,Monday,10,Commercial,6,130,High Risk,Lucknow,Mahanagar
+26.8279,80.9244,Robbery,2024-02-22,04:06,Thursday,2,Transit,6,104,High Risk,Lucknow,Charbagh Railway Station
+26.8751,80.9108,Burglary,2024-12-04,20:41,Wednesday,12,Commercial,7,98,Medium Risk,Lucknow,Chowk Old City
+26.7725,80.8837,Vandalism,2025-02-04,16:33,Tuesday,2,Industrial,7,89,Medium Risk,Lucknow,Transport Nagar
+26.8766,80.948,Robbery,2024-09-08,21:24,Sunday,9,Residential,3,47,Medium Risk,Lucknow,Mahanagar
+26.9296,80.9365,Theft,2024-01-07,15:21,Sunday,1,Residential,6,77,Medium Risk,Lucknow,Janki Puram
+26.8384,80.9323,Robbery,2024-06-14,18:52,Friday,6,Residential,1,27,Medium Risk,Lucknow,Aminabad Market
+26.8447,80.9984,Theft,2024-04-20,17:52,Saturday,4,Commercial,7,177,High Risk,Lucknow,Gomti Nagar
+26.8682,80.9045,Theft,2024-11-17,10:21,Sunday,11,Commercial,9,70,High Risk,Lucknow,Chowk Old City
+26.8406,80.9179,Fraud,2024-09-22,19:51,Sunday,9,Commercial,5,98,Medium Risk,Lucknow,Aminabad Market
+26.8525,80.9982,Theft,2024-01-03,21:12,Wednesday,1,Street,7,93,Medium Risk,Lucknow,Gomti Nagar
+26.8501,80.9191,Robbery,2025-02-19,02:01,Wednesday,2,Commercial,10,123,High Risk,Lucknow,Aminabad Market
+26.8932,80.95,Assault,2024-06-25,18:57,Tuesday,6,Residential,4,46,Medium Risk,Lucknow,Vikas Nagar
+26.9238,80.9468,Theft,2025-01-09,12:57,Thursday,1,Residential,1,60,Low Risk,Lucknow,Janki Puram
+26.776,80.8828,Robbery,2024-04-11,18:00,Thursday,4,Industrial,7,113,High Risk,Lucknow,Transport Nagar
+26.768,80.8909,Theft,2024-05-22,11:08,Wednesday,5,Residential,5,27,Medium Risk,Lucknow,Transport Nagar
+26.856,80.9417,Theft,2024-04-17,12:03,Wednesday,4,Industrial,4,92,Medium Risk,Lucknow,Hazratganj
+26.87,80.99,Assault,2025-01-23,20:09,Thursday,1,Transit,5,143,High Risk,Lucknow,Polytechnic Chauraha
+26.9261,80.9453,Theft,2024-10-08,20:50,Tuesday,10,Residential,5,61,Medium Risk,Lucknow,Janki Puram
+26.9277,80.9458,Assault,2024-08-29,20:09,Thursday,8,Residential,3,85,Medium Risk,Lucknow,Janki Puram
+26.8476,80.9313,Homicide,2024-10-18,15:04,Friday,10,Park,1,85,Medium Risk,Lucknow,Aminabad Market
+26.8455,81.0178,Burglary,2025-01-10,22:05,Friday,1,Park,5,63,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.852,80.9215,Robbery,2024-05-18,04:51,Saturday,5,Commercial,6,142,High Risk,Lucknow,Aminabad Market
+26.8212,80.9088,Vandalism,2024-01-15,22:59,Monday,1,Street,7,74,Medium Risk,Lucknow,Alambagh
+26.784,80.9094,Theft,2025-02-12,14:47,Wednesday,2,Residential,6,55,Medium Risk,Lucknow,Ashiyana
+26.8321,80.9158,Vandalism,2024-07-18,16:39,Thursday,7,Transit,8,193,High Risk,Lucknow,Charbagh Railway Station
+26.8844,80.9593,Fraud,2024-08-01,11:50,Thursday,8,Residential,6,65,Medium Risk,Lucknow,Mahanagar
+26.7811,80.8814,Burglary,2024-03-06,02:35,Wednesday,3,Industrial,7,79,Medium Risk,Lucknow,Transport Nagar
+26.8248,80.9239,Theft,2024-04-15,20:08,Monday,4,Transit,7,65,Medium Risk,Lucknow,Charbagh Railway Station
+26.8648,80.9028,Fraud,2024-01-09,18:59,Tuesday,1,Commercial,4,195,High Risk,Lucknow,Chowk Old City
+26.892,81.0381,Vandalism,2024-03-11,21:25,Monday,3,Industrial,8,123,High Risk,Lucknow,Chinhat Industrial Area
+26.8555,80.9447,Robbery,2024-11-16,21:29,Saturday,11,Commercial,4,200,High Risk,Lucknow,Hazratganj
+26.8756,80.9532,Fraud,2024-06-04,16:00,Tuesday,6,Residential,1,42,Low Risk,Lucknow,Mahanagar
+26.8553,81.0053,Robbery,2024-11-17,04:51,Sunday,11,Commercial,4,181,High Risk,Lucknow,Gomti Nagar
+26.7849,80.9166,Theft,2024-08-11,14:44,Sunday,8,Commercial,6,165,High Risk,Lucknow,Ashiyana
+26.8785,80.989,Robbery,2025-01-25,02:43,Saturday,1,Transit,10,105,High Risk,Lucknow,Indira Nagar
+26.8238,80.8991,Vandalism,2024-11-30,20:02,Saturday,11,Transit,4,174,High Risk,Lucknow,Alambagh
+26.85,80.9266,Theft,2025-02-21,18:22,Friday,2,Commercial,9,61,Medium Risk,Lucknow,Aminabad Market
+26.8854,80.9798,Robbery,2024-05-03,22:10,Friday,5,Residential,1,51,Medium Risk,Lucknow,Indira Nagar
+26.8434,81.0051,Drug Offense,2024-10-25,14:23,Friday,10,Park,3,81,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8687,80.8994,Homicide,2024-03-21,17:14,Thursday,3,Park,4,77,Medium Risk,Lucknow,Chowk Old City
+26.8543,80.9988,Theft,2024-10-08,21:12,Tuesday,10,Commercial,8,142,High Risk,Lucknow,Gomti Nagar
+26.7868,80.9029,Drug Offense,2025-01-14,08:56,Tuesday,1,Residential,6,25,Medium Risk,Lucknow,Ashiyana
+26.8184,80.8989,Robbery,2025-01-31,21:14,Friday,1,Transit,4,92,Medium Risk,Lucknow,Alambagh
+26.8526,81.0054,Assault,2024-06-11,03:45,Tuesday,6,Residential,4,50,Medium Risk,Lucknow,Gomti Nagar
+26.9175,80.9479,Burglary,2024-05-05,03:50,Sunday,5,Residential,6,79,Medium Risk,Lucknow,Janki Puram
+26.9245,80.9458,Robbery,2024-06-08,03:27,Saturday,6,Street,8,132,High Risk,Lucknow,Janki Puram
+26.8659,81.0015,Robbery,2024-08-19,20:44,Monday,8,Transit,4,155,High Risk,Lucknow,Polytechnic Chauraha
+26.8454,81.0056,Theft,2024-12-13,16:10,Friday,12,Residential,3,45,Low Risk,Lucknow,Gomti Nagar
+26.8488,81.0044,Theft,2024-09-20,09:18,Friday,9,Commercial,5,117,Medium Risk,Lucknow,Gomti Nagar
+26.8873,81.0461,Assault,2024-11-25,21:24,Monday,11,Industrial,3,95,Medium Risk,Lucknow,Chinhat Industrial Area
+26.7726,80.8835,Burglary,2024-02-07,04:17,Wednesday,2,Industrial,6,75,Medium Risk,Lucknow,Transport Nagar
+26.9323,80.9476,Theft,2024-06-20,14:35,Thursday,6,Commercial,5,173,High Risk,Lucknow,Janki Puram
+26.8845,81.0456,Burglary,2025-02-12,00:23,Wednesday,2,Industrial,4,124,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8343,81.0175,Theft,2024-07-30,11:11,Tuesday,7,Park,1,68,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.7716,80.8924,Theft,2025-02-24,20:17,Monday,2,Industrial,7,128,High Risk,Lucknow,Transport Nagar
+26.8504,80.9513,Assault,2024-01-14,04:57,Sunday,1,Commercial,5,175,High Risk,Lucknow,Hazratganj
+26.8772,80.9916,Robbery,2024-07-07,19:35,Sunday,7,Street,4,99,High Risk,Lucknow,Polytechnic Chauraha
+26.8542,80.9474,Robbery,2024-10-17,22:21,Thursday,10,Commercial,6,131,High Risk,Lucknow,Hazratganj
+26.7859,80.9123,Vandalism,2024-06-11,07:45,Tuesday,6,Street,3,92,Medium Risk,Lucknow,Ashiyana
+26.926,80.9427,Fraud,2024-12-08,16:38,Sunday,12,Park,2,83,Medium Risk,Lucknow,Janki Puram
+26.8355,81.0158,Burglary,2024-09-12,20:38,Thursday,9,Park,6,65,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8786,80.9581,Theft,2024-05-16,18:28,Thursday,5,Industrial,5,58,Medium Risk,Lucknow,Mahanagar
+26.8501,81.0008,Theft,2024-07-31,21:43,Wednesday,7,Residential,2,74,Low Risk,Lucknow,Gomti Nagar
+26.8242,80.9038,Theft,2024-12-10,11:35,Tuesday,12,Transit,8,92,High Risk,Lucknow,Alambagh
+26.8559,80.9473,Robbery,2024-05-17,01:24,Friday,5,Commercial,5,147,High Risk,Lucknow,Hazratganj
+26.776,80.8785,Assault,2025-01-19,18:33,Sunday,1,Industrial,3,45,Medium Risk,Lucknow,Transport Nagar
+26.9293,80.9427,Theft,2024-04-27,14:52,Saturday,4,Park,2,39,Low Risk,Lucknow,Janki Puram
+26.8675,80.9884,Theft,2025-02-15,09:36,Saturday,2,Transit,5,172,High Risk,Lucknow,Polytechnic Chauraha
+26.8839,80.9863,Theft,2024-06-12,14:17,Wednesday,6,Residential,5,67,Medium Risk,Lucknow,Indira Nagar
+26.8891,81.0457,Drug Offense,2024-03-27,18:13,Wednesday,3,Residential,6,48,Medium Risk,Lucknow,Chinhat Industrial Area
+26.838,80.9179,Fraud,2024-10-15,09:29,Tuesday,10,Commercial,9,123,High Risk,Lucknow,Aminabad Market
+26.8726,80.958,Theft,2024-07-27,13:15,Saturday,7,Park,4,20,Low Risk,Lucknow,Mahanagar
+26.8317,80.9274,Assault,2024-09-15,03:34,Sunday,9,Transit,8,87,High Risk,Lucknow,Charbagh Railway Station
+26.7792,80.887,Theft,2024-04-23,14:54,Tuesday,4,Industrial,6,137,High Risk,Lucknow,Transport Nagar
+26.8718,80.9575,Robbery,2024-11-25,03:22,Monday,11,Industrial,8,103,High Risk,Lucknow,Mahanagar
+26.883,80.9766,Assault,2024-05-23,20:48,Thursday,5,Residential,5,74,Medium Risk,Lucknow,Indira Nagar
+26.8386,81.0161,Theft,2024-07-20,11:53,Saturday,7,Park,1,70,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8813,80.9596,Theft,2025-01-13,18:02,Monday,1,Commercial,6,157,High Risk,Lucknow,Mahanagar
+26.8393,80.9194,Assault,2024-03-09,18:52,Saturday,3,Commercial,9,109,High Risk,Lucknow,Aminabad Market
+26.9198,80.9482,Burglary,2024-02-18,01:03,Sunday,2,Residential,5,50,Medium Risk,Lucknow,Janki Puram
+26.8822,80.988,Theft,2024-12-18,10:05,Wednesday,12,Street,5,71,Medium Risk,Lucknow,Indira Nagar
+26.7684,80.8832,Fraud,2024-11-04,10:51,Monday,11,Transit,4,66,Medium Risk,Lucknow,Transport Nagar
+26.8229,80.9074,Theft,2024-03-13,10:58,Wednesday,3,Street,4,139,Medium Risk,Lucknow,Alambagh
+26.8204,80.903,Fraud,2024-07-21,18:34,Sunday,7,Transit,4,100,Medium Risk,Lucknow,Alambagh
+26.8741,80.9106,Robbery,2024-08-12,02:03,Monday,8,Commercial,5,198,High Risk,Lucknow,Chowk Old City
+26.8348,80.9246,Theft,2024-03-05,14:47,Tuesday,3,Transit,4,92,Medium Risk,Lucknow,Charbagh Railway Station
+26.8766,80.9896,Assault,2024-12-09,20:15,Monday,12,Residential,4,72,Medium Risk,Lucknow,Indira Nagar
+26.8869,80.977,Theft,2024-03-22,20:24,Friday,3,Residential,3,45,Low Risk,Lucknow,Indira Nagar
+26.8751,80.9595,Theft,2024-03-10,18:09,Sunday,3,Residential,1,71,Low Risk,Lucknow,Mahanagar
+26.8571,80.998,Burglary,2024-10-16,02:12,Wednesday,10,Commercial,6,96,Medium Risk,Lucknow,Gomti Nagar
+26.8556,81.0045,Theft,2024-02-14,16:54,Wednesday,2,Commercial,8,190,High Risk,Lucknow,Gomti Nagar
+26.8425,80.9291,Robbery,2024-12-13,02:49,Friday,12,Commercial,10,82,High Risk,Lucknow,Aminabad Market
+26.8105,80.9053,Robbery,2024-04-08,01:08,Monday,4,Transit,9,185,High Risk,Lucknow,Alambagh
+26.7728,80.8841,Theft,2024-07-19,09:18,Friday,7,Industrial,3,52,Low Risk,Lucknow,Transport Nagar
+26.8198,80.9044,Theft,2024-06-22,10:32,Saturday,6,Transit,7,140,High Risk,Lucknow,Alambagh
+26.7853,80.9095,Assault,2024-10-08,02:31,Tuesday,10,Park,3,55,Medium Risk,Lucknow,Ashiyana
+26.8856,81.0421,Assault,2025-01-21,21:26,Tuesday,1,Transit,8,191,High Risk,Lucknow,Chinhat Industrial Area
+26.7798,80.8864,Assault,2024-07-08,23:01,Monday,7,Industrial,4,53,Medium Risk,Lucknow,Transport Nagar
+26.7885,80.9138,Theft,2024-11-24,15:59,Sunday,11,Residential,1,56,Low Risk,Lucknow,Ashiyana
+26.8148,80.9086,Theft,2024-09-03,10:53,Tuesday,9,Industrial,4,133,Medium Risk,Lucknow,Alambagh
+26.8702,80.9477,Drug Offense,2024-08-25,08:48,Sunday,8,Residential,2,39,Low Risk,Lucknow,Mahanagar
+26.8163,80.896,Fraud,2024-02-05,16:29,Monday,2,Transit,6,182,High Risk,Lucknow,Alambagh
+26.8359,81.0117,Theft,2024-07-30,16:09,Tuesday,7,Street,7,92,Medium Risk,Lucknow,Janeshwar Mishra Park Area
+26.8585,80.9492,Theft,2024-09-11,20:43,Wednesday,9,Park,2,74,Low Risk,Lucknow,Hazratganj
+26.875,80.9084,Theft,2024-07-21,13:56,Sunday,7,Commercial,9,153,High Risk,Lucknow,Chowk Old City
+26.7745,80.8816,Fraud,2024-09-30,12:20,Monday,9,Industrial,3,97,Medium Risk,Lucknow,Transport Nagar
+26.8903,81.0402,Theft,2024-02-11,10:07,Sunday,2,Industrial,5,50,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8808,81.0475,Theft,2024-07-07,20:17,Sunday,7,Industrial,4,95,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8696,80.9558,Theft,2024-04-23,09:40,Tuesday,4,Residential,1,75,Low Risk,Lucknow,Mahanagar
+26.825,80.9189,Burglary,2024-10-30,03:48,Wednesday,10,Residential,3,51,Low Risk,Lucknow,Charbagh Railway Station
+26.8765,80.9797,Vandalism,2024-09-06,16:06,Friday,9,Park,4,67,Medium Risk,Lucknow,Indira Nagar
+26.8796,81.0492,Robbery,2024-05-14,22:54,Tuesday,5,Park,1,18,Low Risk,Lucknow,Chinhat Industrial Area
+26.7825,80.8815,Fraud,2024-11-28,13:20,Thursday,11,Commercial,8,105,High Risk,Lucknow,Transport Nagar
+26.9273,80.9487,Theft,2024-05-26,12:00,Sunday,5,Residential,6,47,Medium Risk,Lucknow,Janki Puram
+26.8477,80.9235,Theft,2024-04-29,18:07,Monday,4,Residential,4,29,Low Risk,Lucknow,Aminabad Market
+26.8515,80.9985,Theft,2024-12-11,19:44,Wednesday,12,Commercial,8,142,High Risk,Lucknow,Gomti Nagar
+26.844,81.0169,Theft,2024-08-07,15:44,Wednesday,8,Park,4,17,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.895,80.9642,Robbery,2024-08-01,02:58,Thursday,8,Residential,2,32,Medium Risk,Lucknow,Vikas Nagar
+26.883,80.947,Theft,2024-10-07,12:47,Monday,10,Transit,5,136,Medium Risk,Lucknow,Mahanagar
+26.852,80.9965,Assault,2024-01-14,19:29,Sunday,1,Commercial,6,94,High Risk,Lucknow,Gomti Nagar
+26.8252,80.9244,Vandalism,2024-05-15,19:48,Wednesday,5,Transit,7,115,High Risk,Lucknow,Charbagh Railway Station
+26.8492,81.0026,Fraud,2024-02-12,18:06,Monday,2,Transit,6,186,High Risk,Lucknow,Gomti Nagar
+26.7704,80.8924,Fraud,2024-11-09,11:45,Saturday,11,Industrial,7,131,High Risk,Lucknow,Transport Nagar
+26.8226,80.922,Theft,2024-07-04,15:04,Thursday,7,Transit,8,153,High Risk,Lucknow,Charbagh Railway Station
+26.8509,80.9427,Fraud,2025-01-04,19:46,Saturday,1,Commercial,4,129,Medium Risk,Lucknow,Hazratganj
+26.8648,80.9898,Vandalism,2024-04-29,08:25,Monday,4,Transit,8,101,High Risk,Lucknow,Polytechnic Chauraha
+26.7889,80.9081,Robbery,2024-12-31,19:10,Tuesday,12,Residential,3,20,Medium Risk,Lucknow,Ashiyana
+26.8751,80.9943,Burglary,2025-01-27,00:37,Monday,1,Transit,7,142,High Risk,Lucknow,Polytechnic Chauraha
+26.8725,81.0001,Burglary,2024-03-30,02:02,Saturday,3,Transit,5,162,High Risk,Lucknow,Polytechnic Chauraha
+26.8836,81.0387,Assault,2025-01-03,23:49,Friday,1,Transit,9,143,High Risk,Lucknow,Chinhat Industrial Area
+26.8718,80.9095,Robbery,2025-02-05,19:08,Wednesday,2,Commercial,5,115,High Risk,Lucknow,Chowk Old City
+26.815,80.9066,Theft,2024-08-29,15:41,Thursday,8,Residential,5,27,Medium Risk,Lucknow,Alambagh
+26.891,80.9504,Vandalism,2024-04-29,23:26,Monday,4,Residential,1,46,Low Risk,Lucknow,Vikas Nagar
+26.7814,80.8831,Drug Offense,2024-04-20,20:07,Saturday,4,Industrial,7,102,Medium Risk,Lucknow,Transport Nagar
+26.7792,80.8823,Theft,2024-04-20,20:27,Saturday,4,Industrial,7,106,Medium Risk,Lucknow,Transport Nagar
+26.8206,80.9063,Theft,2024-02-08,10:08,Thursday,2,Industrial,5,105,Medium Risk,Lucknow,Alambagh
+26.8698,81.0,Assault,2024-10-02,18:04,Wednesday,10,Transit,4,156,High Risk,Lucknow,Polytechnic Chauraha
+26.7802,80.8835,Theft,2024-03-10,21:02,Sunday,3,Industrial,8,69,Medium Risk,Lucknow,Transport Nagar
+26.884,80.9552,Fraud,2024-07-01,11:39,Monday,7,Residential,5,22,Medium Risk,Lucknow,Mahanagar
+26.7737,80.8916,Fraud,2024-04-22,14:09,Monday,4,Industrial,6,86,Medium Risk,Lucknow,Transport Nagar
+26.8986,80.963,Theft,2024-09-30,13:35,Monday,9,Residential,1,85,Low Risk,Lucknow,Vikas Nagar
+26.8895,80.9904,Theft,2024-08-01,09:14,Thursday,8,Residential,2,45,Low Risk,Lucknow,Indira Nagar
+26.8634,80.99,Burglary,2024-12-17,03:02,Tuesday,12,Park,2,71,Low Risk,Lucknow,Polytechnic Chauraha
+26.8557,81.0021,Burglary,2024-02-20,01:02,Tuesday,2,Commercial,8,180,High Risk,Lucknow,Gomti Nagar
+26.8538,81.0057,Fraud,2024-11-03,21:46,Sunday,11,Commercial,9,157,High Risk,Lucknow,Gomti Nagar
+26.8691,80.909,Assault,2024-05-27,02:21,Monday,5,Commercial,7,181,High Risk,Lucknow,Chowk Old City
+26.871,80.9117,Theft,2025-01-04,13:59,Saturday,1,Commercial,6,191,High Risk,Lucknow,Chowk Old City
+26.8761,80.9473,Burglary,2024-05-03,03:18,Friday,5,Industrial,7,43,Medium Risk,Lucknow,Mahanagar
+26.8344,81.0142,Assault,2024-03-09,19:19,Saturday,3,Commercial,6,200,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.8614,80.9071,Assault,2025-02-01,00:58,Saturday,2,Transit,8,121,High Risk,Lucknow,Chowk Old City
+26.8761,80.9502,Theft,2024-10-18,13:21,Friday,10,Street,4,103,Medium Risk,Lucknow,Mahanagar
+26.894,80.9608,Burglary,2025-01-05,19:41,Sunday,1,Industrial,3,80,Medium Risk,Lucknow,Vikas Nagar
+26.9255,80.9463,Drug Offense,2025-01-25,22:08,Saturday,1,Residential,2,78,Low Risk,Lucknow,Janki Puram
+26.8659,80.909,Assault,2025-01-11,03:30,Saturday,1,Commercial,10,188,High Risk,Lucknow,Chowk Old City
+26.7745,80.8776,Burglary,2025-02-04,23:19,Tuesday,2,Industrial,4,94,Medium Risk,Lucknow,Transport Nagar
+26.8126,80.8955,Theft,2024-10-20,14:23,Sunday,10,Transit,7,104,Medium Risk,Lucknow,Alambagh
+26.8181,80.8974,Assault,2024-06-11,23:16,Tuesday,6,Transit,6,172,High Risk,Lucknow,Alambagh
+26.8476,80.9192,Robbery,2025-01-08,02:39,Wednesday,1,Commercial,7,122,High Risk,Lucknow,Aminabad Market
+26.8835,80.9466,Assault,2024-09-22,04:29,Sunday,9,Residential,6,26,Medium Risk,Lucknow,Mahanagar
+26.7961,80.9092,Burglary,2025-02-03,00:21,Monday,2,Residential,1,49,Low Risk,Lucknow,Ashiyana
+26.8927,80.953,Burglary,2025-02-15,04:07,Saturday,2,Street,3,55,Low Risk,Lucknow,Vikas Nagar
+26.8862,80.9902,Fraud,2024-01-30,19:48,Tuesday,1,Park,6,42,Medium Risk,Lucknow,Indira Nagar
+26.8448,81.0068,Theft,2024-02-21,19:00,Wednesday,2,Commercial,4,75,Medium Risk,Lucknow,Gomti Nagar
+26.8722,80.901,Robbery,2024-07-14,18:19,Sunday,7,Commercial,5,188,High Risk,Lucknow,Chowk Old City
+26.8138,80.897,Theft,2025-02-13,16:04,Thursday,2,Transit,10,74,High Risk,Lucknow,Alambagh
+26.8869,81.0516,Theft,2024-11-24,12:41,Sunday,11,Industrial,4,77,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8414,80.9276,Theft,2024-02-20,09:31,Tuesday,2,Industrial,8,111,High Risk,Lucknow,Aminabad Market
+26.856,81.0022,Assault,2024-05-22,20:32,Wednesday,5,Commercial,6,154,High Risk,Lucknow,Gomti Nagar
+26.8908,80.9522,Theft,2024-08-02,19:21,Friday,8,Residential,5,48,Medium Risk,Lucknow,Vikas Nagar
+26.8405,80.9233,Assault,2024-04-15,19:25,Monday,4,Commercial,4,83,Medium Risk,Lucknow,Aminabad Market
+26.8841,80.9544,Fraud,2024-05-17,13:24,Friday,5,Transit,4,92,Medium Risk,Lucknow,Mahanagar
+26.8461,81.0097,Assault,2024-05-22,22:32,Wednesday,5,Park,6,86,High Risk,Lucknow,Janeshwar Mishra Park Area
+26.8722,80.9056,Burglary,2024-02-23,23:05,Friday,2,Commercial,6,99,Medium Risk,Lucknow,Chowk Old City
+26.846,81.0176,Theft,2024-02-11,14:36,Sunday,2,Park,1,44,Low Risk,Lucknow,Janeshwar Mishra Park Area
+26.8861,80.9807,Assault,2024-11-12,02:54,Tuesday,11,Residential,5,66,Medium Risk,Lucknow,Indira Nagar
+26.7831,80.903,Assault,2025-01-15,01:26,Wednesday,1,Residential,4,75,Medium Risk,Lucknow,Ashiyana
+26.7931,80.9049,Theft,2024-03-17,20:47,Sunday,3,Residential,1,39,Low Risk,Lucknow,Ashiyana
+26.8597,80.9413,Robbery,2024-08-15,03:27,Thursday,8,Industrial,6,134,High Risk,Lucknow,Hazratganj
+26.8395,80.9208,Drug Offense,2024-08-13,05:49,Tuesday,8,Commercial,6,197,High Risk,Lucknow,Aminabad Market
+26.9277,80.9493,Robbery,2024-05-31,22:52,Friday,5,Street,4,72,Medium Risk,Lucknow,Janki Puram
+26.85,81.0004,Theft,2024-11-30,09:42,Saturday,11,Commercial,7,76,Medium Risk,Lucknow,Gomti Nagar
+26.8747,80.999,Vandalism,2024-02-18,04:15,Sunday,2,Park,6,38,Medium Risk,Lucknow,Polytechnic Chauraha
+26.9293,80.9408,Theft,2024-06-07,13:38,Friday,6,Residential,1,67,Low Risk,Lucknow,Janki Puram
+26.8485,80.92,Theft,2024-02-05,17:04,Monday,2,Park,1,20,Low Risk,Lucknow,Aminabad Market
+26.8815,81.047,Assault,2024-04-18,22:26,Thursday,4,Industrial,4,88,Medium Risk,Lucknow,Chinhat Industrial Area
+26.8648,80.9011,Theft,2024-07-30,11:21,Tuesday,7,Commercial,10,142,High Risk,Lucknow,Chowk Old City
+26.8533,80.9934,Theft,2024-01-08,18:12,Monday,1,Transit,9,167,High Risk,Lucknow,Gomti Nagar
+26.8941,80.9521,Robbery,2024-12-21,00:31,Saturday,12,Industrial,7,46,High Risk,Lucknow,Vikas Nagar
+26.8339,80.9195,Burglary,2024-03-20,03:38,Wednesday,3,Transit,7,127,High Risk,Lucknow,Charbagh Railway Station
+26.8721,80.9957,Burglary,2024-09-11,18:16,Wednesday,9,Transit,9,156,High Risk,Lucknow,Polytechnic Chauraha
+26.8931,80.9619,Theft,2024-08-03,16:02,Saturday,8,Commercial,9,155,High Risk,Lucknow,Vikas Nagar
+26.8753,80.8981,Theft,2024-03-31,17:25,Sunday,3,Commercial,10,112,High Risk,Lucknow,Chowk Old City
+26.7695,80.8875,Burglary,2024-12-02,18:31,Monday,12,Transit,7,65,Medium Risk,Lucknow,Transport Nagar
+26.9048,80.9614,Theft,2024-12-24,15:33,Tuesday,12,Street,7,86,Medium Risk,Lucknow,Vikas Nagar
+26.8516,80.9974,Assault,2024-11-15,19:29,Friday,11,Commercial,8,175,High Risk,Lucknow,Gomti Nagar
+26.8793,80.9832,Fraud,2024-03-14,16:50,Thursday,3,Residential,1,58,Low Risk,Lucknow,Indira Nagar
+26.9007,80.9513,Theft,2024-05-10,12:03,Friday,5,Residential,2,24,Low Risk,Lucknow,Vikas Nagar
+26.9178,80.9393,Fraud,2024-12-17,14:39,Tuesday,12,Residential,4,69,Medium Risk,Lucknow,Janki Puram
+26.8523,80.9952,Theft,2024-01-18,17:54,Thursday,1,Commercial,4,106,Medium Risk,Lucknow,Gomti Nagar
+26.8486,80.9415,Theft,2024-12-24,09:13,Tuesday,12,Residential,1,89,Low Risk,Lucknow,Hazratganj
+26.781,80.8855,Theft,2024-06-10,12:42,Monday,6,Industrial,4,92,Medium Risk,Lucknow,Transport Nagar
+26.7837,80.9062,Fraud,2024-09-01,18:52,Sunday,9,Residential,4,35,Low Risk,Lucknow,Ashiyana
+26.7841,80.9073,Theft,2025-01-23,14:42,Thursday,1,Residential,5,46,Medium Risk,Lucknow,Ashiyana
+26.7823,80.8858,Robbery,2024-02-14,01:50,Wednesday,2,Industrial,6,107,High Risk,Lucknow,Transport Nagar
+26.8464,80.9934,Theft,2024-06-07,18:41,Friday,6,Commercial,7,167,High Risk,Lucknow,Gomti Nagar
+26.8626,80.9058,Theft,2025-02-10,12:06,Monday,2,Commercial,10,129,High Risk,Lucknow,Chowk Old City
+26.8486,80.9932,Theft,2024-11-30,20:18,Saturday,11,Commercial,8,111,High Risk,Lucknow,Gomti Nagar
+26.8749,80.947,Homicide,2024-02-07,06:33,Wednesday,2,Transit,6,103,High Risk,Lucknow,Mahanagar
+26.8722,80.9927,Theft,2024-05-30,14:49,Thursday,5,Transit,7,180,High Risk,Lucknow,Polytechnic Chauraha
+26.7807,80.8881,Theft,2024-11-10,20:13,Sunday,11,Industrial,8,133,High Risk,Lucknow,Transport Nagar
+26.7846,80.9033,Theft,2024-06-15,12:09,Saturday,6,Residential,3,65,Medium Risk,Lucknow,Ashiyana
+26.8664,80.9002,Theft,2024-09-21,09:58,Saturday,9,Commercial,4,172,High Risk,Lucknow,Chowk Old City
+26.8975,80.9645,Burglary,2024-07-17,19:08,Wednesday,7,Residential,6,43,Medium Risk,Lucknow,Vikas Nagar
+26.8449,81.0034,Vandalism,2024-06-17,06:06,Monday,6,Commercial,6,112,Medium Risk,Lucknow,Gomti Nagar

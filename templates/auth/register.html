@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block title %}User Registration — CrimeAI Digital Twin{% endblock %}
+
+{% block public_content %}
+<div class="min-vh-100 d-flex align-items-center justify-content-center py-5" style="background: radial-gradient(circle at 50% 30%, #1d3570 0%, #091330 100%);">
+  <div class="container" style="max-width: 480px;">
+    <div class="text-center mb-4">
+      <a href="{{ url_for('home') }}" class="d-inline-flex align-items-center gap-2 text-decoration-none text-white mb-2">
+        <div class="rounded-3 bg-primary text-white d-flex align-items-center justify-content-center" style="width: 44px; height: 44px; box-shadow: 0 4px 12px rgba(26,86,219,0.5);">
+          <i class="fa-solid fa-brain-circuit fs-4"></i>
+        </div>
+        <span class="fs-4 fw-bold">CrimeAI Twin</span>
+      </a>
+      <p class="text-white-50 small">New Analyst / Officer Registration</p>
+    </div>
+
+    <div class="card border-0 rounded-4 shadow-2xl overflow-hidden" style="background: #ffffff;">
+      <div class="p-4 text-white text-center" style="background: linear-gradient(135deg, #0d2166 0%, #1a56db 100%);">
+        <h4 class="fw-bold mb-1">Create User Account</h4>
+        <small class="text-white-50">Requires Administrator approval before activation</small>
+      </div>
+
+      <div class="p-4">
+        <form method="POST" action="{{ url_for('register') }}">
+          <div class="mb-3">
+            <label class="form-label small fw-bold text-dark">Desired Username</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light border-end-0 text-muted"><i class="fa-solid fa-user"></i></span>
+              <input type="text" name="username" class="form-control bg-light border-start-0" placeholder="e.g. analyst_john" required autofocus>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small fw-bold text-dark">Official Email Address</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light border-end-0 text-muted"><i class="fa-solid fa-envelope"></i></span>
+              <input type="email" name="email" class="form-control bg-light border-start-0" placeholder="john@police.gov" required>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small fw-bold text-dark">Account Password</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light border-end-0 text-muted"><i class="fa-solid fa-lock"></i></span>
+              <input type="password" name="password" class="form-control bg-light border-start-0" placeholder="Minimum 6 characters" required>
+            </div>
+          </div>
+
+          <div class="alert alert-warning py-2 px-3 small border-0 d-flex align-items-center mb-3" style="background: #fffbeb; color: #92400e;">
+            <i class="fa-solid fa-circle-exclamation me-2 fs-5"></i>
+            <div>Account will remain inactive until Admin activates it in the User Management portal.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100 py-2 fw-bold shadow-sm mb-3" style="background: #1a56db; border: none;">
+            <i class="fa-solid fa-user-plus me-2"></i> Register Account
+          </button>
+        </form>
+
+        <div class="text-center small text-muted">
+          Already registered? <a href="{{ url_for('login') }}" class="fw-bold text-primary text-decoration-none">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
